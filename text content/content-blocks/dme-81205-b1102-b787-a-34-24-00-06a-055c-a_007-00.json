@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-24-00-06a-055c-a_007-00",
+  "ata": "34",
+  "subAta": "24",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-24-00-06A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Integrated Standby Flight Display System \u2013 Component Location\nSystems Description Section\n787Integrated Standby Flight Display System\nComponent Location\nDescription1.Flight CompartmentThe ISFD (Integrated Standby Flight Display) is in the center forward panel (P2).Figure\u00a01\u00a0\u00a0ISFD Component Location\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISFD Component LocationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

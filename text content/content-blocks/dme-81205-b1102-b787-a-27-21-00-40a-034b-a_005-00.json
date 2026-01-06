@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-40a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-40A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Remote Electronics Unit \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Remote Electronics Unit\nComponent Description\nDescription1.PurposeThe rudder REU (Remote Electronics Unit) controls the rudder surface actuators with inputs from the ACE (Actuator Control Electronics) modules in the FCE (Flight Control Electronics) cabinets.2.GeneralThere is an REU (Remote Electronics Unit) for each rudder PCU (Power Control Unit). The rudder REU (Remote Electronics Unit)s attach to the PCU (Power Control Unit)s.The rudder REU (Remote Electronics Unit) has a four-wire interface to the FCE (Flight Control Electronics) cabinets. This is for 28V (Volts)DC (Direct Current) power/return and a bi-directional data bus. The REU (Remote Electronics Unit) receives digital FCE (Flight Control Electronics) commands and changes them to analog/discrete commands that are used to move the servo actuator and control REU (Remote Electronics Unit) discrete outputs. The REU (Remote Electronics Unit) sends these data to the FCE (Flight Control Electronics):\u25cfTransducer positions\u25cfDiscrete input status\u25cfMonitor status\u25cfCommand wraparounds.The FCE (Flight Control Electronics) removes electrical power from the rudder REU (Remote Electronics Unit) if it finds that the REU (Remote Electronics Unit) does not respond to commands. The REU (Remote Electronics Unit) commands the actuator to the passive condition if the FCE (Flight Control Electronics) does not send a command within a defined transmission interval.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

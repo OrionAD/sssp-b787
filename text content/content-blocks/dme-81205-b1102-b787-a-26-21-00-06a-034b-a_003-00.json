@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-21-00-06a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "21",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-21-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fire Extinguishing System - Engine Fire Extinguishing Bottle Squib \u2013 Component Description\nSystems Description Section\n787Engine Fire Extinguishing System - Engine Fire Extinguishing Bottle Squib\nComponent Description\nDescription1.GeneralThere are two squibs in the discharge assembly at the bottom of the fire extinguishing bottle. It is near a bottle diaphragm (safety relief rupture disc) that can break. The diaphragm seals the pressurized bottle.2.OperationYou can remove and replace the squib without removing the fire extinguishing bottle.When the squib operates, it makes a hole in the diaphragm at the bottle/discharge port interface. If there is too much pressure in the bottle, the diaphragm will break and discharge the bottle contents.The safety relief rupture disc breaks between 1815\u00a0psig (12,514\u00a0kPa) and 2015\u00a0psig (13,893\u00a0kPa) at 160\u00b0F (71\u00b0C). For either condition (squib operation or pressure rupture), the agent releases into the engine fire zone.Figure\u00a01\u00a0\u00a0EXTINGUISHING - ENGINE FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - ENGINE FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

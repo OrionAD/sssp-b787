@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-00a-110a-a_008-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System \u2013 Operation\nSystems Description Section\n787Low Range Radio Altimeter System\nOperation\nDescription1.EFIS/DSP Control PanelThe EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) controls the radio minimums and resets the radio minimums alert. The RADIO/BARO MINS control has these concentric controls:\u25cfMinimums reference selector \u2013 this is a two-position selector to select either radio or barometric minimums\u25cfMinimums selector \u2013 turn this selector left or right to select the radio minimums value from 0 to 999 feet\u25cfRadio minimums RST (Reset) switch \u2013 push this switch to reset the radio minimums alert.2.Radio Minimums RST SwitchPush this switch to reset the radio minimums alert.When airplane is on ground or above radio minimum altitude, pushing the RST (Reset) switch blanks the radio minimum display.When airplane is below radio minimums altitude, pushing the RST (Reset) switch will cause these operations:\u25cfRadio minimum reset value to green\u25cfRA (Radio Altitude) indication changes from amber to white.3.Radio Minimums ResetAny of these actions resets the radio minimums alert:\u25cfPushing the radio minimums RST (Reset) switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfSelecting the radio minimums RST (Reset) switch on alternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) page on a. MFD (Multi Function Display)\u25cfThe airplane climbs 75 feet above the radio minimums value\u25cfThe airplane lands.Figure\u00a01\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-31-00-04a-034b-a_005-00",
+  "ata": "30",
+  "subAta": "31",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-31-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pitot-Static Anti-Ice System - Angle of Attack Sensor \u2013 Component Description\nSystems Description Section\n787Pitot-Static Anti-Ice System - Angle of Attack Sensor\nComponent Description\nDescription1.PurposeThe AOA (Angle of Attack) sensor gives airplane pitch attitude data.2.GeneralThe AOA (Angle of Attack) sensor has an internal heater element that prevents ice on the sensor. There is also an internal heater for the AOA (Angle of Attack) case. This helps the probe move freely up or down. The heater control is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

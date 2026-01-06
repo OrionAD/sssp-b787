@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-01a-055c-a_014-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-01A-055C-A_014-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System \u2013 Component Location\nSystems Description Section\n787Passenger Oxygen System\nComponent Location\nDescription1.Component LocationThe oxygen box assembly is in the PSU (Passenger Service Unit).PSU (Passenger Service Unit)s are at these locations:\u25cfPassenger compartment\u25cfAttendant seats\u25cfLavatories\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfGalleys.These components are on the oxygen box assembly:\u25cfOxygen cylinder and initiator assembly\u25cfOxygen masks (number depends on location)\u25cfOCU (Oxygen Control Unit)\u25cfLED (Light Emitting Diode) card (indicators)\u25cfDoor latch.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATION - OFAR\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATION - OFARFigure\u00a03\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATION - OFCR\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - COMPONENT LOCATION - OFCRLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

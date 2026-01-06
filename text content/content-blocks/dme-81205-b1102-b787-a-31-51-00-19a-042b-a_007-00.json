@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-19a-042b-a_007-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-19A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Power \u2013 Description of Interface\nSystems Description Section\n787Caution and Warning Systems - Power\nDescription of Interface\nDescription1.Stick Shaker PowerThe left stick shaker gets 28V (Volts)DC (Direct Current) power from the captain instrument bus through RPDU (Remote Power Distribution Unit) 73.The right stick shaker gets 28V (Volts)DC (Direct Current) power from the first officer instrument bus through RPDU (Remote Power Distribution Unit) 72.The caution and warning systems control the stick shaker ECB (Electronic Circuit Breaker). This is through the DSC (Direct System Control) function of the SSPC (Solid State Power Controller).2.Nose Gear Pressure Transducer PowerThe two nose gear pressure transducers get 28V (Volts)DC (Direct Current) from the 28V (Volts)DC (Direct Current)L (Left) bus through RPDU (Remote Power Distribution Unit) 73.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - POWER - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - POWER - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

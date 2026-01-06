@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-00a-018a-a_010-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-00A-018A-A_010-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function \u2013 Introduction\nSystems Description Section\n787Airplane Condition Monitoring Function\nIntroduction\nDescription1.GeneralThe Airplane Condition Monitoring Function (ACMF) is part of the Onboard Health Management System (OHMS).The ACMF does these functions:\u25cfCollects data\u25cfMonitors data\u25cfRecords data.The airplane systems data is related to these functions:\u25cfMaintenance\u25cfPerformance\u25cfTroubleshooting\u25cfTrends.The ACMF uses the data to make reports.The airline can use the reports for these functions:\u25cfAnalyze airplane performance\u25cfAnalyze trends\u25cfAnalyze important events\u25cfHelp in fault isolation.2.Abbreviations and Acronyms\u25cfACARS (Aircraft Communications Addressing And Reporting System)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfAMI (Airline Modifiable Information)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCMF (Communication Management Function)\u25cfCPL (Continuous Parameter Logging)\u25cfDGA (Data Gathering Application)\u25cfDU (Display Unit)\u25cfEFB (Electronic Flight Bag)\u25cfEU (Electronics Unit)\u25cfFTS (File Transfer System)\u25cfGBST (Ground Based Software Tool)\u25cfGG (Graphics Generator)\u25cfGPM (General Processing Module)\u25cfGUI (Graphical User Interface)\u25cfLRU (Line Replaceable Unit)\u25cfMCDF (Maintenance Control Display Function)\u25cfMSD (Mass Storage Device)\u25cfNIM (Network Interface Module)\u25cfOHMS (Onboard Health Management System)\u25cfOPR (Onboard Programmable Report)\u25cfPCM (Power Conditioning Module)\u25cfPMT (Port Mapping Table)\u25cfQAR (Quick Access Recorder)\u25cfUMD (Universal Maintenance Device).Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

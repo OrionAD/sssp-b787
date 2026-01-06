@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-13-01-00a-034b-a_006-00",
+  "ata": "38",
+  "subAta": "13",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-13-01-00A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Water Heater \u2013 Component Description\nSystems Description Section\n787Lavatory Water Heater\nComponent Description\nDescription1.PurposeThe water heater increases the temperature of the water for the lavatory sink.2.GeneralThe water heater uses water from the potable water system and increases its temperature. The water heater capacity is 1 liter. It has temperature and pressure protection. The water heater is an electrically energized device. Its control is from the CCR (Common Computing Resource).Figure\u00a01\u00a0\u00a0LAVATORY WATER HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY WATER HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

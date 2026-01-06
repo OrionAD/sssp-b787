@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-31-00-02a-034b-a_011-00",
+  "ata": "56",
+  "subAta": "31",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-31-00-02A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door-Mounted Windows - Door-Mounted Electrically Dimmable Window \u2013 Component Description\nSystems Description Section\n787Door-Mounted Windows - Door-Mounted Electrically Dimmable Window\nComponent Description\nDescription1.GeneralThe door-mounted EDW (Electrically Dimmable Window)s makes the window full clear or full dark.2.System DescriptionThe EDW (Electrically Dimmable Window) has two thin layers of glass with an electrochromic polymer gel in between. Each glass layer has a conductive coating on the inside. Epoxy bonds the glass layers together and seals the polymer gel between them. There are two leads on opposite sides of the window that provide power to the electrochromic gel to dim the window. When a voltage is applied to the gel, the gel is chemically reduced on the cathode and oxidized on the anode. The oxidization of the gel causes the windows to darken. The maximum voltage to the EDW (Electrically Dimmable Window) is 1.2V (Volts)DC (Direct Current).A foam mount assembly holds the EDW (Electrically Dimmable Window) in position and protects the glass on the EDW (Electrically Dimmable Window). The only way to control the quantity of light that comes through each EDW (Electrically Dimmable Window) is to use the switch/controller in the liner above the window. Before removing the window, you must disarm the door and set the EPAS (Emergency Power Assist System) safety switch to the safe position.3.Components and InterfacesThe EDW (Electrically Dimmable Window)s have an interface with the RPDU (Remote Power Distribution Unit). Each door-mounted EDW (Electrically Dimmable Window) is physically independent from the other door-mounted EDW (Electrically Dimmable Window)s. It is a functionally independent system that is not connected to the CSS (Cabin Services System).Figure\u00a01\u00a0\u00a0DOOR-MOUNTED WINDOWS - DOOR-MOUNTED ELECTRICALLY DIMMABLE WINDOW - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED WINDOWS - DOOR-MOUNTED ELECTRICALLY DIMMABLE WINDOW - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

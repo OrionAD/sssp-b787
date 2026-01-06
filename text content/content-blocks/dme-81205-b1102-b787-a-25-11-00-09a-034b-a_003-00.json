@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-11-00-09a-034b-a_003-00",
+  "ata": "25",
+  "subAta": "11",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-11-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Seats - First Observer Seat \u2013 Component Description\nSystems Description Section\n787Flight Compartment Seats - First Observer Seat\nComponent Description\nDescription1.First Observer SeatThe first observer seat is attached to seat tracks. The seat tracks are attached to the floor.The left armrest moves out of the usual position for storage. The right armrest includes a fold-out work table.The first observer seat has these manual adjustments:\u25cfHorizontal\u25cfVertical\u25cfRecline\u25cfLumbar\u25cfArmrest\u25cfHeadrest.The weight of the first observer seat is 63\u00a0lb (29\u00a0kg).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT SEATS - FIRST OBSERVER SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT SEATS - FIRST OBSERVER SEAT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

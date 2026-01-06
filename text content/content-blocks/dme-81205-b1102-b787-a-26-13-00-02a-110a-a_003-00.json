@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-13-00-02a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "13",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-13-00-02A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Lavatory Smoke Detection - Lavatory Smoke Detector - Test \u2013 Operation\nSystems Description Section\n787Lavatory Smoke Detection - Lavatory Smoke Detector - Test\nOperation\nDescription1.GeneralThe lavatory smoke detectors do an automatic test when electrical power is on. For a manual test, push the self-test switch on the smoke detector.2.TestPush and hold the test switch for 3 seconds for the manual test to complete. If there are no faults with the detector, these are the indications:\u25cfSmoke detector horn aural warning comes on\u25cfSteady red LED (Light Emitting Diode) light on the smoke detector\u25cfLavatory call light above the lavatory door flashes\u25cfCabin attendant master call light in the passenger cabin flashes\u25cfCabin chime near the lavatory comes on\u25cfA smoke message shows on the flight attendant panel\u25cfAn EICAS (Engine Indication and Crew Alerting System) message shows.When you release the test switch, the indications go away.When smoke is detected, the indications are the same as the indications for the manual test.Figure\u00a01\u00a0\u00a0DETECTION - OPERATION - SMOKE DETECTOR TEST\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DETECTION - OPERATION - SMOKE DETECTOR TESTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

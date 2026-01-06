@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-12a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Information Sign \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Information Sign\nComponent Description\nDescription1.GeneralThere are information signs in the passenger areas and lavatories.The information signs in the passenger area give FASTEN SEAT BELT information.The information signs in the lavatory give RETURN TO SEAT information.2.Physical DescriptionThe information signs have a fixed LED (Light Emitting Diode) backlit graphic.The graphic shows one of these:\u25cfRETURN TO SEAT\u25cfFASTEN SEAT BELT.There are two kinds of information signs:\u25cfSmall\u25cfLarge.3.Small Information SignsSmall information signs are in these areas:\u25cfAbove passenger seats\u25cfIn lavatories\u25cfIn crew rest areas\u25cfIn galleys.The sign has LED (Light Emitting Diode) modules. If the LED (Light Emitting Diode) fails, you must replace the assembly.4.Large Information SignsLarge information signs are part of the smart sign assembly. The top LCD (Liquid Crystal Display) display shows programmable information. The bottom display is a fixed LED (Light Emitting Diode) backlit graphic. The graphic shows FASTEN SEAT BELTS.Large information signs are on the forward and aft end caps of the center stowage bins. The location and quantity can change based on cabin configuration.The sign has LED (Light Emitting Diode) modules. If the LED (Light Emitting Diode) fails, you must replace the smart sign assembly.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INFORMATION SIGN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INFORMATION SIGN - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INFORMATION LIGHTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INFORMATION LIGHTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

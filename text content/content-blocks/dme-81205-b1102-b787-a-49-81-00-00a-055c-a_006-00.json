@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-81-00-00a-055c-a_006-00",
+  "ata": "49",
+  "subAta": "81",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-81-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Exhaust System \u2013 Component Location\nSystems Description Section\n787APU Exhaust System\nComponent Location\nDescription1.APU CompartmentThese components of the APU (Auxiliary Power Unit) exhaust system are in the APU (Auxiliary Power Unit) compartment:\u25cfAPU (Auxiliary Power Unit) exhaust duct acoustic liner\u25cfAPU (Auxiliary Power Unit) exhaust bellows\u25cfAPU (Auxiliary Power Unit) exhaust duct insulation blankets (2)\u25cfAPU (Auxiliary Power Unit) exhaust muffler bulkhead insulation blankets (2).Figure\u00a01\u00a0\u00a0APU EXHAUST SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

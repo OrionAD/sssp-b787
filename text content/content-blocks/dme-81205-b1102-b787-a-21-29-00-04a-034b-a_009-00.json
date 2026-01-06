@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-29-00-04a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "29",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-29-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Air Distribution System - OFCR Supply Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Air Distribution System - OFCR Supply Shutoff Valve\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) supply SOV (Shutoff Valve) opens to supply conditioned air to the OFCR (Overhead Flight Crew Rest).2.GeneralThe OFCR (Overhead Flight Crew Rest) supply SOV (Shutoff Valve) is normally open to supply passenger cabin zone D conditioned air to the OFCR (Overhead Flight Crew Rest) air distribution system. The OFCR (Overhead Flight Crew Rest) supply SOV (Shutoff Valve) closes when smoke conditions occur that cause the OFCR (Overhead Flight Crew Rest) exhaust SOV (Shutoff Valve) to open. The inlet air to the OFCR (Overhead Flight Crew Rest) supply SOV (Shutoff Valve) comes from these devices, in sequence:\u25cfIn-line heater\u25cfTemperature sensor\u25cfHumidifier.The outlet of the OFCR (Overhead Flight Crew Rest) supply SOV (Shutoff Valve) is the duct to the OFCR (Overhead Flight Crew Rest) distribution duct. Downstream, this duct connects to the exhaust SOV (Shutoff Valve) and the OFCR (Overhead Flight Crew Rest)PAO (Personal Air Outlet) ducts.Figure\u00a01\u00a0\u00a0CREW REST AREA AIR DISTRIBUTION SYSTEM - OFCR SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA AIR DISTRIBUTION SYSTEM - OFCR SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-34a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-34A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Variable Camber Trim Unit \u2013 Description of Function\nSystems Description Section\n787Trailing Edge Flap System - Variable Camber Trim Unit\nDescription of Function\nDescription1.GeneralThe TEVC (Trailing Edge Variable Camber) system has these two functions:\u25cfTEVC-LA (Trailing Edge Variable Camber Load Alleviation)\u25cfTEVC-DR (Trailing Edge Variable Camber Drag Reduction).TEVC-LA (Trailing Edge Variable Camber Load Alleviation) operates during climb phases of flight. TEVC-LA (Trailing Edge Variable Camber Load Alleviation) decreases wing loading by moving wing loading inboard, along the wing.TEVC-DR (Trailing Edge Variable Camber Drag Reduction) operates in cruise flight. TEVC-DR (Trailing Edge Variable Camber Drag Reduction) decreases drag made by the wing in cruise flight by improving wing aerodynamic performance.2.Functional DescriptionThe TEVC (Trailing Edge Variable Camber) function permits individual adjustment of the inboard flaps separately from the outboard flaps. The TEVC (Trailing Edge Variable Camber) function commands the TE (Trailing Edge) flap PDU (Power Drive Unit) electric motor to move the inboard and outboard flaps to the desired position.The TEVC (Trailing Edge Variable Camber) function is independent of any inputs from the flight compartment.There is no indication in the flight compartment for surface panel movement during TEVC (Trailing Edge Variable Camber) system operation because the movement is very small.To avoid scrubbing of spoiler and flap panels during movement, the spoiler panels are raised slightly. Also, flaperons will extend a maximum of 0.5 degree.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - VARIABLE CAMBER TRIM UNIT - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - VARIABLE CAMBER TRIM UNIT - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

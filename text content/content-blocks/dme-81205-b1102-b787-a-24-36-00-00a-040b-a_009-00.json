@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-36-00-00a-040b-a_009-00",
+  "ata": "24",
+  "subAta": "36",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-36-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Electrical Brake Power Conversion System \u2013 General System Description\nSystems Description Section\n787Electrical Brake Power Conversion System\nGeneral System Description\nDescription1.PurposeThe EBPCS (Electrical Brake Power Conversion System) gives 28V (Volts)DC (Direct Current) and \u00b1130V (Volts)DC (Direct Current) power to the EBAC (Electric Brake Actuator Controller).There are four EBPSU (Electric Brake Power Supply Unit)s. They are in the P500 and P600 power conversion panels.2.GeneralThe P500 power conversion panel receives 235V (Volts)AC (Alternating Current) power from the L1 235V (Volts)AC (Alternating Current) bus or the left ATU (Autotransformer Unit).The P600 power conversion panel receives 235V (Volts)AC (Alternating Current) power from the R1 and R2 235V (Volts)AC (Alternating Current) buses or the right ATU (Autotransformer Unit).There are two TRU (Transformer Rectifier Unit)s in each power conversion panel that convert the 235V (Volts)AC (Alternating Current) power into 28V (Volts)DC (Direct Current) power for use by the EBPSU (Electric Brake Power Supply Unit)s.The EBPSU (Electric Brake Power Supply Unit)s can also receive 28V (Volts)DC (Direct Current) power directly from the HBB (Hot Battery Bus) if necessary. They connect to the HBB (Hot Battery Bus) with the HBBC (Hot Battery Bus Contactor).3.OperationThe EBPSU (Electric Brake Power Supply Unit)s convert the 28V (Volts)DC (Direct Current) power input into \u00b1130V (Volts)DC (Direct Current) power. The EBPSU (Electric Brake Power Supply Unit)s send the \u00b1130V (Volts)DC (Direct Current) and 28V (Volts)DC (Direct Current) power to the EBAC (Electric Brake Actuator Controller)s.Figure\u00a01\u00a0\u00a0ELECTRIC BRAKE POWER CONVERSION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRIC BRAKE POWER CONVERSION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

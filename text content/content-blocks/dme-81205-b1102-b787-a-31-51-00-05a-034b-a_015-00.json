@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-05a-034b-a_015-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-05A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Stick Shaker \u2013 Component Description\nSystems Description Section\n787Caution and Warning Systems - Stick Shaker\nComponent Description\nDescription1.GeneralThere are two stick shakers in the forward EE (Electronic Equipment) bay. They cause a vibration in the control columns. The vibration tells the flight crew that the airplane is near a stall condition. To operate, the stick shakers must have a power signal and a ground signal.The stick shakers are 28V (Volts)DC (Direct Current) motors.The left stick shaker actuator gets power from the captain instrument bus through RPDU (Remote Power Distribution Unit) 73. The right stick shaker actuator gets power from the first officer instrument bus through RPDU (Remote Power Distribution Unit) 72.2.Stick Shaker OperationThe DCAF (Display and Crew Alerting Function) determines if there is a stall condition. The DCAF (Display and Crew Alerting Function) also uses airplane data to find when the airplane is near a stall condition. When two of the four DCAF (Display and Crew Alerting Function)s find that the airplane is near a stall condition, they send data to the RPDU (Remote Power Distribution Unit)s through the CDN (Common Data Network). The data causes the RPDU (Remote Power Distribution Unit) to send power to the stick shakers. The DCAF (Display and Crew Alerting Function) also sends control data to RDC (Remote Data Concentrator) 11 and RDC (Remote Data Concentrator) 2. This control data causes the RDC (Remote Data Concentrator)s to send a ground signal to the stick shakers. The stick shakers operate when they receive a 28V (Volts)DC (Direct Current) power signal and a ground signal. This redundant logic decreases the chance of non-commanded operation of the stick shakers.3.Maintenance Tip If a GPM (General Processing Module) with the SWF (Stall Warning Function) does an in-flight reset, the crew alerting ground test occurs when the two engines are shut down. These are the indications that the test is operating:\u25cfStick shakers operate\u25cfMaster warning and caution lights come on\u25cfCommunication/warning speakers operate.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STICK SHAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STICK SHAKER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STICK SHAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STICK SHAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

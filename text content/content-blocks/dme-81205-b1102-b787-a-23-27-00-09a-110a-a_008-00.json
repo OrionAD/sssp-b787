@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-09a-110a-a_008-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-09A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - Master \u2013 Operation\nSystems Description Section\n787DCMF - Manager - Master\nOperation\nDescription1.GeneralThese NESB (Non Exclusive Selector Button)s show on the Master manager page:\u25cfTwo NESB (Non Exclusive Selector Button)s to start a data link system reset\u25cfTwo NESB (Non Exclusive Selector Button)s to start a data link system restart.Initially, the DATA LINK SYSTEM RESET NESB (Non Exclusive Selector Button) and the RESTART DATA LINK NESB (Non Exclusive Selector Button) show.When you select the DATA LINK SYSTEM RESET NESB (Non Exclusive Selector Button), the CONFIRM RESET NESB (Non Exclusive Selector Button) shows. When you select the CONFIRM RESET NESB (Non Exclusive Selector Button), the data link system reset starts.When you select the RESTART DATA LINK NESB (Non Exclusive Selector Button), the CONFIRM RESTART NESB (Non Exclusive Selector Button) shows. When you select the CONFIRM RESTART NESB (Non Exclusive Selector Button), the system will start a cold start of the master CMF (Communication Management Function).2.Status Message FieldThe Master manager status field will show the most recent 23 Master manager status messages.Each status message shows this data:\u25cfThe time that the message was generated\u25cfThe message text.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - MASTER - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - MASTER - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

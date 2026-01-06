@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-00-00-04a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "00",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-00-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lights - Light Assembly - HID \u2013 Component Description\nSystems Description Section\n787Lights - Light Assembly - HID\nComponent Description\nDescription1.GeneralThese lighting systems use HID (High Intensity Discharge) light assemblies:\u25cfCargo exterior lights\u25cfWing illumination lights\u25cfLanding, turnoff, and taxi lights.These are the components of an HID (High Intensity Discharge) light assembly:\u25cfLens\u25cfRetainer\u25cfHID (High Intensity Discharge) lamp capsule\u25cfBallast\u25cfIgnition unit.You change the ignition unit and ballast as part of the housing assembly.Figure\u00a01\u00a0\u00a0LIGHTS - LIGHT ASSEMBLY - HID - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LIGHTS - LIGHT ASSEMBLY - HID - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

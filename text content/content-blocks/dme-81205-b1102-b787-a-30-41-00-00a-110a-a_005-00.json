@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-00a-110a-a_005-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-00A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Window Heat System \u2013 Operation\nSystems Description Section\n787Window Heat System\nOperation\nDescription1.GeneralThe electrically energized window heat system prevents ice on the two forward windows in the flight deck and prevents fog on all the windows in the flight deck. Control of the window heat system is from the CCS (Common Core System) through SPDU (Secondary Power Distribution Unit) circuit cards. The SPDU (Secondary Power Distribution Unit)s are part of power distribution panels P300 and P400. The control for window heat is 0%, 33%, or 100%.2.Control SwitchesThe window heat control switches are on the P5 window heat control panel.There is one heat control switch for each window (4). The switches are normally set in the ON position. The switch shows an ON indication when the window has electrical power. The switch shows INOP when the window heat is selected off or when there is a failureThe two forward windows each have one BACKUP heater switch. The BACKUP switches can provide power only if the PRIMARY forward window heat is selected off or fails. When selected to ON, power goes to the forward window backup anti-fog heater.3.Head-Down DisplayThe HDD (Head-Down Display) shows EICAS (Engine Indication and Crew Alerting System) messages for the window heat system. There are advisory and status messages when the overhead switches are selected off. These messages also show for defective conditions of the window heater circuit. When there is a defective condition of the window heater, there are also status messages. These status messages also show when there is a defective condition in a backup circuit for the left or right forward window heat.Figure\u00a01\u00a0\u00a0WINDOW HEAT SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOW HEAT SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

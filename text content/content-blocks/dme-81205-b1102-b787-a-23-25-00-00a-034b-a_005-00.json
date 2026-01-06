@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-25-00-00a-034b-a_005-00",
+  "ata": "23",
+  "subAta": "25",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-25-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Low Frequency Underwater Locator System \u2013 Component Description\nSystems Description Section\n787Low Frequency Underwater Locator System\nComponent Description\nDescription1.GeneralThe LF-ULD (Low Frequency-Underwater Locator Device) is a cylindrical, ruggedized, waterproof, and weatherproof housing that can withstand extreme environmental conditions, high acceleration impact shock, and deep-sea pressure up to 20,000 feet below sea level.The LF-ULD (Low Frequency-Underwater Locator Device) stays in a continuous standby mode until it is immersed in salt water or fresh water. When the LF-ULD (Low Frequency-Underwater Locator Device) is immersed in salt water or fresh water, it automatically activates and transmits a low-frequency pulsed sonic signal for up to 90 days.The following table shows the LF-ULD (Low Frequency-Underwater Locator Device) operating characteristics:\u00a0Table\u00a01Operating RangeApproximately 12 nmi (22 km)Operating Frequency8.8 kHz Operating Depth~20,000 feet (6,096 m)Pulse Permanence 10 ms minimumPulse Repetition Rate1 pulse every 10 secondsOperating Life90 days minimumBattery Service Life6 yearsAcoustic Output - Initial 160 dBAcoustic Output - After 90 days157 dBRadiation Pattern80% of a sphereThe LF-ULD (Low Frequency-Underwater Locator Device) is powered by a single C-size cell battery. The battery is a non-rechargeable 3.6V (Volts)DC (Direct Current) lithium thionyl chloride single-cell power source.The LF-ULD (Low Frequency-Underwater Locator Device) is mounted on a steel arrestor extender that will contain any ejected debris if there is a lithium thermal runaway event.Figure\u00a01\u00a0\u00a0Low Frequency Underwater Locator System - Low Frequency Underwater Locating Device\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Low Frequency Underwater Locator System - Low Frequency Underwater Locating DeviceLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

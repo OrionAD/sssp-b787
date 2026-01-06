@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-83a-034b-a_005-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-83A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Hydraulic Interface Function \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Hydraulic Interface Function\nComponent Description\nDescription1.PurposeThe HYDIF (Hydraulic Interface Function) does the maintenance, control, and indication functions of the hydraulic system.2.DescriptionThe HYDIF (Hydraulic Interface Function) receives control and sensor data on the CDN (Common Data Network) from the flight compartment and these systems:\u25cfAvionics\u25cfElectrical\u25cfECS (Environmental Control System)s\u25cfFuel\u25cfHydraulic\u25cfPropulsion\u25cfMechanical\u25cfFlight controls.There are three copies of the HYDIF (Hydraulic Interface Function) software. HYDIF (Hydraulic Interface Function) software operates as either the left HYDIF (Hydraulic Interface Function), providing operation for the left hydraulic system and half of the center hydraulic system, or as the right HYDIF (Hydraulic Interface Function), providing operation for the right hydraulic system and the other half of the center hydraulic system. A backup HYDIF (Hydraulic Interface Function) operates as a left or right HYDIF (Hydraulic Interface Function) if there is a failure of the primary left or right HYDIF (Hydraulic Interface Function).3.HYDIF IndicationsHYDIF (Hydraulic Interface Function) processes the hydraulic system sensor inputs, analyzes them, and sends output to the DCAF (Display and Crew Alerting Function) and shows indications in the flight compartment.The following indications are shown:\u25cfLow pump pressures\u25cfLow system pressures\u25cfPump and reservoir temps\u25cfPump overheat\u25cfReservoir quantity and status\u25cfLow reservoir pressure and overheat\u25cfPump on/off status\u25cfShutoff valve open/closed status\u25cfRAT (Ram Air Turbine) unlocked\u25cfRAT (Ram Air Turbine)RPM (Revolutions Per Minute)\u25cfRAT (Ram Air Turbine) pressure\u25cfIsolation valve status\u25cfRAT (Ram Air Turbine) generator heater failure\u25cfCD (Case Drain) differential pressures.4.LocationThe primary left HYDIF (Hydraulic Interface Function) is in the L1 GPM (General Processing Module) of the left CCR (Common Computing Resource) cabinet.The primary right HYDIF (Hydraulic Interface Function) is in the R4 GPM (General Processing Module) of the right CCR (Common Computing Resource) cabinet. The backup HYDIF (Hydraulic Interface Function) is in the L4 GPM (General Processing Module) of the left CCR (Common Computing Resource) cabinet.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - HYDRAULIC INTERFACE FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - HYDRAULIC INTERFACE FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

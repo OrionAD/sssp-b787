@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-11a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Feel and Centering Mechanism \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Feel and Centering Mechanism\nComponent Description\nDescription1.PurposeThe rudder pedal feel and centering mechanism supplies feel and centering forces to the rudder pedals.2.GeneralThe rudder feel and centering mechanism uses compression springs to produce resistance between the rudder pedal position and the rudder pedal main shaft.It is mounted to the first officer\u2019s rudder control main shaft.Two compression springs are used for redundancy.The feel and centering mechanism is not a LRU (Line Replaceable Unit).Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - FEEL AND CENTERING MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - FEEL AND CENTERING MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

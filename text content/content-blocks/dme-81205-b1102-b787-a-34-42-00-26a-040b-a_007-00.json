@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-26a-040b-a_007-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-26A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar System \u2013 General System Description\nSystems Description Section\n787ISS - Weather Radar System\nGeneral System Description\nDescription1.GeneralThe WXR (Weather Radar) function combines weather scan and PWS (Predictive Wind-Shear) functions. It uses the WXR (Weather Radar)-2100 Multiscan radar system.The ISSPU (Integrated Surveillance System Processor Unit)s send control data to the onside RTM (Receiver/Transmitter Module) through a fiber-optic cable. The RTM (Receiver/Transmitter Module) makes the X-band transmit signal and sends it to the flat plate antenna through a waveguide. A waveguide switch connects the left or right RTM (Receiver/Transmitter Module) to the flat plate antenna. The flat plate antenna transmits the signal and receives the reflected reply. The RTM (Receiver/Transmitter Module) amplifies the return signal, changes it to a digital format, and sends it to the onside ISSPU (Integrated Surveillance System Processor Unit) through a fiber-optic cable.The RTM (Receiver/Transmitter Module) also makes the drive signals for the antenna drive unit. The antenna drive unit moves the flat plate antenna in the scan and elevation axes. The drive unit also sends flat plate antenna position data to the RTM (Receiver/Transmitter Module). The RTM (Receiver/Transmitter Module) sends this data to the ISSPU (Integrated Surveillance System Processor Unit) for antenna pointing control.The normal antenna radar sweep is +/-90 DEG (Degree). Each sweep takes 4 seconds. When the antenna sweeps left to right, the captain WXR (Weather Radar) data updates. When the antenna sweeps right to left, the first officer WXR (Weather Radar) data updates. During PWS (Predictive Wind-Shear) operation, radar sweep is +/-60 DEG (Degree). Each sweep takes 3 seconds. Sweeps alternate between normal weather and PWS (Predictive Wind-Shear) data updates. Captain and first officer data updates with every sweep.The antenna transmit frequency is 9.33 GHz (Gigahertz) (X-band). Peak transmit power is 50 W (Watts).The ISSPU (Integrated Surveillance System Processor Unit) gets airplane attitude data from the CDN (Common Data Network). It uses this data in the antenna stabilization calculations.Each ISSPU (Integrated Surveillance System Processor Unit) sends 28V (Volts)DC (Direct Current) power to the onside RTM (Receiver/Transmitter Module).The WXR (Weather Radar) system supplies visual indication, supplies two-level turbulence data for display. The receiver processes the return signal to determine the two-level turbulence data.Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-00a-055c-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cargo Handling System \u2013 Component Location\nSystems Description Section\n787Cargo Handling System\nComponent Location\nDescription1.Forward and Aft Cargo CompartmentsThe forward and aft cargo compartments have similar CHS (Cargo Handling System) components. These are the components:\u25cfPDU (Power Drive Unit)s\u25cfBall mats\u25cfRoller trays\u25cfEnd locks\u25cfRollout/stop locks\u25cfSill rollers\u25cfSide guides\u25cfCHS (Cargo Handling System) locks\u25cfCenter guides\u25cfCenter stop assemblies\u25cfVariable lead-in guides\u25cfBraking casters\u25cfDoorway entrance guides\u25cfTie-down fittings\u25cfCeiling system trays\u25cfMCP (Main Control Panel) with joystick\u25cfCMDU (Cargo Maintenance Display Unit).\u25cfCHS (Cargo Handling System) nets.Figure\u00a01\u00a0\u00a0CARGO HANDLING SYSTEM - INSIDE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO HANDLING SYSTEM - INSIDE - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0CARGO HANDLING SYSTEM - OUTSIDE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO HANDLING SYSTEM - OUTSIDE - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-38a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-38A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Elevator Control System - Elevator Indication \u2013 Operation\nSystems Description Section\n787Elevator Control System - Elevator Indication\nOperation\nDescription1.GeneralThe flight controls (FCTL) synoptic page shows primary control surface positions.The elevator PCU (Power Control Unit) actuator piston is also a LVDT (Linear Variable Differential Transformer) that sends actuator position feedback signals to the REU (Remote Electronics Unit) and the FCE (Flight Control Electronics) cabinets.Under normal conditions, the indicators are white pointers. The pointers (indicator arrows) will move up and down to show the actual surface movement.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - ELEVATOR INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - ELEVATOR INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

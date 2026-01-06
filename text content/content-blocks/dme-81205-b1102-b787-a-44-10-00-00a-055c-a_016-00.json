@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-00a-055c-a_016-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-00A-055C-A_016-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems \u2013 Component Location\nSystems Description Section\n787Cabin Core Systems\nComponent Location\nDescription1.GeneralThe CSS (Cabin Services System) components are in these locations:\u25cfCabin\u25cfCrown area\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfForward EE (Electronic Equipment) bay.2.Crown AreaThese CCS (Cabin Core System)s components are in the crown area above the cabin ceiling:\u25cfCZU (Cabin Zone Unit)\u2013 one each in the forward, mid, and aft cabin zones\u25cfSDM (Speaker Drive Module)\u2013 number and locations set by configuration.3.Overhead Flight Crew RestThese CCS (Cabin Core System)s components are in the OFCR (Overhead Flight Crew Rest):\u25cfCAH (Cabin Attendant Handset)\u25cfPSM (Passenger Service Module)\u25cfSpeakers.4.Overhead Flight Attendant RestThese CCS (Cabin Core System)s components are in the OFAR (Overhead Flight Attendant Rest):\u25cfCAH (Cabin Attendant Handset)\u25cfPSM (Passenger Service Module)\u25cfSpeakers.Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN - 1Figure\u00a02\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN - 2Figure\u00a03\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FLIGHT DECK - 1\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FLIGHT DECK - 1Figure\u00a04\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FLIGHT DECK - 2\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FLIGHT DECK - 2Figure\u00a05\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a06\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - PASSENGER ADDRESS SYSTEM\u25cf\u00a0Figure\u00a06\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - PASSENGER ADDRESS SYSTEMFigure\u00a07\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - PASSENGER SERVICE SYSTEM\u25cf\u00a0Figure\u00a07\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - PASSENGER SERVICE SYSTEMFigure\u00a08\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN INTERPHONE SYSTEM\u25cf\u00a0Figure\u00a08\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - COMPONENT LOCATION - CABIN INTERPHONE SYSTEMLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

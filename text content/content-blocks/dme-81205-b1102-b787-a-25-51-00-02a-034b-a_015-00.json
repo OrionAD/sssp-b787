@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-51-00-02a-034b-a_015-00",
+  "ata": "25",
+  "subAta": "51",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-51-00-02A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "OFCR - Entrance Enclosure Module \u2013 Component Description\nSystems Description Section\n787OFCR - Entrance Enclosure Module\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) entrance enclosure module gives the flight crew access to the OFCR (Overhead Flight Crew Rest).2.GeneralThe OFCR (Overhead Flight Crew Rest) entrance enclosure module has a door and a stairway with a seat at the top. A door latch lets the flight crew open the door for access to the stairway. The door latch has a key code set by the airline. Figure\u00a01\u00a0\u00a0OFCR - ENTRANCE ENCLOSURE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OFCR - ENTRANCE ENCLOSURE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

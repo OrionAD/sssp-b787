@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-19a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-19A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Door Liners, Panels and Covers \u2013 Component Description\nSystems Description Section\n787PED System - Door Liners, Panels and Covers\nComponent Description\nDescription1.PurposeThe panels and covers on the PED (Passenger Entry Door) soundproof, insulate, and prevent damage to the inner part of the door. The insulation blankets have three layers:\u25cfAcoustic blanket\u25cfBay blanket\u25cfOver blanket.Covers on top of the insulation blankets prevent damage to the door. Door covers attach to the PED (Passenger Entry Door) with cover-mounting brackets. The main cover has three pieces. One piece covers the PED (Passenger Entry Door) above the handle and two pieces, one fixed and one movable, cover the hinge. In addition, there is one window reveal and a fixed hinge cover that determines the width of the exit. The door also has a bustle-mounted cover that encloses a slide raft. The covers contain door and slide operating instructions for crew and passengers.Figure\u00a01\u00a0\u00a0PED SYSTEM - DOOR LINERS, PANELS AND COVERS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - DOOR LINERS, PANELS AND COVERS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

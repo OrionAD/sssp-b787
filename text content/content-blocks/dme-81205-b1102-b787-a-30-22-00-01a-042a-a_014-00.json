@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-22-00-01a-042a-a_014-00",
+  "ata": "30",
+  "subAta": "22",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-22-00-01A-042A-A_014-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Cabin Air Compressor Inlet Ice Protection \u2013 Description of Function\nSystems Description Section\n787Cabin Air Compressor Inlet Ice Protection\nDescription of Function\nDescription1.GeneralThe CIPS (CAC Inlet Ice Protection System) uses electrical heaters to prevent ice on the leading edges of the two CAC (Cabin Air Compressor) inlet ducts.2.PowerThe CCS (Common Core System) controls the CIPS (CAC Inlet Ice Protection System) heaters through the RPDU (Remote Power Distribution Unit). The electrical power is 3-phase 115V (Volts)AC (Alternating Current).3.Ice Prevention on the CAC Duct InletsNormally, when the PIDS (Primary Ice Detection System) senses ice conditions, the CIPS (CAC Inlet Ice Protection System) heaters receive electrical power and make the CAC (Cabin Air Compressor) inlets hot. Ice does not form on the inlets when they are hot. The two temperature sensors in each CAC (Cabin Air Compressor) inlet lip send data to the CCS (Common Core System) for control and display. If the PIDS (Primary Ice Detection System) has a complete malfunction, the flight crew can select the ANTI-ICE ENGINE control switch to the ON position. When the control switch is ON, the CIPS (CAC Inlet Ice Protection System) comes on and prevents ice off the inlets in a backup mode of operation. There are no flight deck controls for normal CIPS (CAC Inlet Ice Protection System) operation. The CIPS (CAC Inlet Ice Protection System) does not operate on the ground when the CAC (Cabin Air Compressor) inlet blocker doors extend.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - CABIN AIR COMPRESSOR INLET ICE PROTECTION (30-22)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - CABIN AIR COMPRESSOR INLET ICE PROTECTION (30-22)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-15-00-04a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "15",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-15-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Console and Lining - Side Console \u2013 Component Description\nSystems Description Section\n787Flight Compartment Console and Lining - Side Console\nComponent Description\nDescription1.PurposeThe flight deck side consoles have work areas and hold equipment necessary for airplane operation.2.LocationThe flight deck side consoles are on the left and right side of the flight compartment, aft of the forward consoles.3.Physical DescriptionThe side consoles can have this equipment installed:\u25cfBook stowage\u25cfCup holder\u25cfDecompression vent\u25cfFlight kit retention\u25cfFold down table\u25cfMaintenance access panel\u25cfOxygen box\u25cfPaper clip\u25cfPED (Portable Electronic Device) power outlet\u25cfMiscellaneous stowage\u25cfStowable table\u25cfSuitcase retention.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - SIDE CONSOLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - SIDE CONSOLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

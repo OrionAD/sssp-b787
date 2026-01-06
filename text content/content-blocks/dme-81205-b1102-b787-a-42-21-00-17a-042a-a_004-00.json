@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-17a-042a-a_004-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-17A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Common Core System - CCS Startup Modes \u2013 Description of Function\nSystems Description Section\n787Common Core System - CCS Startup Modes\nDescription of Function\nDescription1.General \u2013 CCS Startup Modes \u2013 UnihibitedThe CCS (Common Core System) has two startup modes:\u25cfUninhibited startup\u25cfInhibited startup.During normal conditions, the CCS (Common Core System) will start in the uninhibited mode.When external power is available, the left CCR (Common Computing Resource) cabinet will do a PBIT (Power-up Built-In Test) first. It operates in 2 to 3 minutes. After the left CCR (Common Computing Resource) cabinet power-up is complete, the right CCR (Common Computing Resource) cabinet will do a PBIT (Power-up Built-In Test). It operates in 2 to 3 minutes.\u25cfIf external power is available, the lower center HDD (Head-Down Display) shows the default display. The display is a CDU (Control Display Unit).\u25cfIf external power is ON, all five HDD (Head-Down Display) displays will show.When the airplane is on battery power, the left CCR (Common Computing Resource) cabinet will do a PBIT (Power-up Built-In Test). After approximately 2 to 3 minutes, these displays show:\u25cfCaptain inboard HDD (Head-Down Display) shows the EICAS (Engine Indication and Crew Alerting System) display\u25cfLower center HDD (Head-Down Display) shows the CDU (Control Display Unit).The right CCR (Common Computing Resource) cabinet does not have power on battery power.2.General \u2013 CCS Startup Modes \u2013 InhibitedThe CCS (Common Core System) will start in the inhibited mode during these conditions:\u25cfAirplane is in the air\u25cfA fuel cutoff switch is in the RUN position\u25cfNo fuel cutoff switch data is available.During the inhibited start-up mode, the CCR (Common Computing Resource) cabinet does a partial PBIT (Power-up Built-In Test). \u25cfDisplays will show in 60 seconds\u25cfHosted functions are available between 55 and 75 seconds.\u25cfNetwork switches, FOX (Fiber Optic Translator) modules, and RDC (Remote Data Concentrator)s always start in less than 45 seconds.Figure\u00a01\u00a0\u00a0CCS - OPERATION - CCS START-UP MODES - UNINHIBITED\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CCS - OPERATION - CCS START-UP MODES - UNINHIBITEDFigure\u00a02\u00a0\u00a0CSS - OPERATION - CSS START-UP MODES - INHIBITED\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - OPERATION - CSS START-UP MODES - INHIBITEDLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-04a-034b-a_015-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-04A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Crew Information System/Maintenance System File Server Module \u2013 Component Description\nSystems Description Section\n787Core Network System - Crew Information System/Maintenance System File Server Module\nComponent Description\nDescription1.GeneralThe CIS/MS (Crew Information System/Maintenance System) is a FSM (File Server Module) with a MSD (Mass Storage Device). It is a COTS (Commercial off the Shelf) unit.The CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) has these components:\u25cf100 GB (Gigabyte)MSD (Mass Storage Device)\u25cf2 GB (Gigabyte) of RAM (Random Access Memory)\u25cf256 MB (MEGABYTE)PCMCIA (Personal Computer Memory Card Interface Adapter) card\u25cfPentium CPU (Central Processing Unit) rated at 1.6 GHz (Gigahertz).The PCMCIA (Personal Computer Memory Card Interface Adapter) memory card contains the operational software need to start (boot) the FSM (File Server Module).It uses the Linux OPS (Operational Program Software) or VxWorks, which is a slightly modified version of Linux.There are five FSM (File Server Module) slots in the core network cabinet. The CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) is in the second slot.There are electrical connectors on the front panel of the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) to connect to the NIM (Network Interface Module). The internal cabinet backplane bus connects the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) to other modules in the core network cabinet.The CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) has boot software in its flash memory. This lets the CIS/MS (Crew Information System/Maintenance System) initial operational software load in the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module). If it is necessary to load the operational software again, the boot software in the flash memory does this data load function.2.Physical DescriptionThe CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) has two captive screws that hold it in the core network cabinet.It has one external Ethernet connector and one internal Ethernet connector.These are the dimensions of the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module):\u25cf13.0\u00a0in. (33.0\u00a0cm) high\u25cf1.66\u00a0in. (4.2\u00a0cm) wide\u25cf156.3\u00a0in. (397.0\u00a0cm) long.The CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) weighs 3.8\u00a0lb (1.7\u00a0kg).There are no indications on the front panel of the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module).Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - CIS/MS FSM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CIS/MS FSM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

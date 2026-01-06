@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-00a-110a-a_009-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-00A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Emergency Lights \u2013 Operation\nSystems Description Section\n787Emergency Lights\nOperation\nDescription1.GeneralThe emergency lights system gives light for passengers and crew to find the exits. The system does internal tests and reports to the AHMS (Airplane Health Management System). The system monitors the airplane power and adjusts to hold battery capacity.2.ControlControl of the emergency lights system is either automatic or manual. Selection of manual or automatic operation is from the flight deck. Manual control is from the flight deck or an ASP (Attendant Switch Panel). A test switch in the cabin turns the system on for a short time to permit inspection.The emergency lighting system has three modes of control: \u25cfON\u25cfOFF\u25cfARMED.ON is manual activation. All emergency lights come on.In the OFF mode, the emergency lights do not come on when electrical power is removed from the airplane.ARMED is the normal mode. In the ARMED mode, each WCU (WELS Control Unit) monitors the 115V (Volts)AC (Alternating Current) battery charging power and turns the lights on if the power fails.The EMER LIGHTS switch on the M-ASP (Master Attendant Switch Panel) has NORMAL and ON positions. In NORMAL mode, the system is in the condition commanded by the flight deck. The ON position overrides the flight deck command and causes the emergency lights to come on.When you push the EMER LIGHTS TEST switch on the M-ASP (Master Attendant Switch Panel), a signal goes through the CDN (Common Data Network) to the master prime WCU (WELS Control Unit). The master prime WCU (WELS Control Unit) sends a test start signal to the other three prime WCU (WELS Control Unit)s and to all the remote WCU (WELS Control Unit)s. The signal to the remote WCU (WELS Control Unit)s is wireless. All emergency lights come on for 120 seconds. During this time, you can monitor the light assemblies for output or physical damage. During test operation, the prime WCU (WELS Control Unit)s send a signal to the test switch to cause the test switch to flash on and off. When the test is complete, all WCU (WELS Control Unit)s report their health status to the prime WCU (WELS Control Unit). If there are no faults, the flashing LED (Light Emitting Diode) goes off. If there are system faults, the prime WCU (WELS Control Unit) sends a signal for the LED (Light Emitting Diode) to stay on. The test switch is only a go/no-go indication. Use the CMCF (Central Maintenance Computing Function) to find the associated MM (Maintenance Message) and fault isolation procedure(s). There is a CMCF (Central Maintenance Computing Function) special function to reset the test switch LED (Light Emitting Diode) after you correct the fault(s).3.IndicationAn EICAS (Engine Indication and Crew Alerting System) advisory message shows if the airplane has power and any of these conditions exist:\u25cfEMER LIGHTS switch is not in the ARMED position.\u25cfEMER LIGHTS switch is in the ARMED position and the EMER LIGHTS switch on the M-ASP (Master Attendant Switch Panel) is in the ON position.\u25cfEMER LIGHTS switch is in the ARMED position and 115V (Volts)AC (Alternating Current) power to one or more of the prime WCU (WELS Control Unit)s fails.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

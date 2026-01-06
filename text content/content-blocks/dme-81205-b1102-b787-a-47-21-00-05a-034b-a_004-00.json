@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-05a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Piccolo Tube \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Piccolo Tube\nComponent Description\nDescription1.PurposeThe main tank piccolo tubes help to distribute a balanced concentration of NEA (Nitrogen Enriched Air) into each of the main fuel tanks.The piccolo tubes go from the outboard end of each main tank to the sump area for that main tank. The piccolo tubes connect to the main tank NEA (Nitrogen Enriched Air) distribution lines through the main tank in-line check valves.2.GeneralThe piccolo tubes are NEA (Nitrogen Enriched Air) distribution lines with holes that let the NEA (Nitrogen Enriched Air) go into the fuel tanks. The tube holes in each fuel tank bay are different diameters. The hole diameters get larger as the tube goes toward the inboard of the wing. This causes more flow area inboard.The NEA (Nitrogen Enriched Air) distribution line for the main tanks first goes outboard and then curves back inboard. The piccolo tubes are downstream of the inboard curve.The piccolo tubes are between ribs 11 and 32 in each main tank.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - PICCOLO TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - PICCOLO TUBE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - PICCOLO TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - PICCOLO TUBE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

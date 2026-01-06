@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-30a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-30A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Maintenance Enable/Disable Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Maintenance Enable/Disable Dialog Box\nOperation\nDescription1.GeneralPush the HELP button to show the Help dialog box for the maintenance enable/disable dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) to show the HELP button.Push the GO BACK button to close the maintenance enable/disable dialog box and go back to the previous display.2.FLIGHT LEG TRANSITION ENABLE/DISABLE AreaThe FLIGHT LEG TRANSITION ENABLE/DISABLE area of the dialog box changes the state of the flight leg transition to enabled or disabled.The FLIGHT LEG TRANSITION ENABLE/DISABLE text box shows the condition of the flight leg transition. One of two messages shows in the text box.Two buttons control the condition of the flight leg transition. One button is active at a time.The LEG ENABLE button is active when this text is in the FLIGHT LEG TRANSITION ENABLE/DISABLE text box: \u201cThe Flight Leg Transition is Disabled.\u201dPush the LEG ENABLE button to change the state of the flight leg transition from disabled to enabled.The LEG DISABLE button is active when this text is in the FLIGHT LEG TRANSITION ENABLE/DISABLE text box: \u201cThe Flight Leg Transition is Enabled. A new Flight Leg will begin at the next engine start.\u201cPush the LEG DISABLE button to change the state of the flight leg transition from enabled to disabled.3.MAINTENANCE PHASE ENABLE/DISABLE AreaThe MAINTENANCE PHASE ENABLE/DISABLE area of the dialog box prevents or allows the storage of faults during maintenance.The MAINTENANCE PHASE ENABLE/DISABLE text box shows the condition of the maintenance phase. This text box has two messages.Two buttons control the condition of the maintenance phase. One button is active at a time.The PHASE ENABLE button is active when this text is in the MAINTENANCE PHASE ENABLE/DISABLE text box: \u201cThe Maintenance Phase is Disabled.\u201dPush the PHASE ENABLE button to change the state of the maintenance phase from disabled to enabled.The PHASE DISABLE button is active when this text is in the MAINTENANCE PHASE ENABLE/DISABLE text box: \u201cThe Maintenance Phase is Enabled.\u201dPush the LEG DISABLE button to change the state of the flight leg transition from enabled to disabled.Figure\u00a01\u00a0\u00a0CMCF - MAINTENANCE ENABLE/DISABLE DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - MAINTENANCE ENABLE/DISABLE DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

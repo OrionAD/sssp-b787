@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-00-00-00a-040b-a_007-00",
+  "ata": "50",
+  "subAta": "00",
+  "system": "Cargo/Accessory",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-00-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Cargo and Accessory Compartments \u2013 General System Description\nSystems Description Section\n787Cargo and Accessory Compartments\nGeneral System Description\nDescription1.Primary SubsystemsThese are the primary subsystems of the cargo and accessory compartment systems:\u25cfCargo compartment furnishings\u25cfCHS (Cargo Handling System).2.System Description \u2013 Cargo Compartment FurnishingsThese are the cargo compartment furnishings:\u25cfLiners and panels\u25cfFloor panels and walkways\u25cfDecompression panels\u25cfDividers and nets\u25cfAccess doors and panels.The cargo compartment furnishings supply Class C fire protection and isolation of fire extinguishing agents from the passenger compartment. There are different materials used in the linings, panels, and other devices of the cargo compartment furnishings. Some panels are flexible to give access to other systems installed behind, above, or below them. Some panels have emergency decompression functions. 3.System Description \u2013 Cargo Handling System There is a forward CHS (Cargo Handling System) and an aft CHS (Cargo Handling System). The two systems operate in the same way. The CHS (Cargo Handling System) in each cargo compartment has equipment and devices to automatically load or unload ULD (Unit Loading Devices) (containers) and pallets into and out of the cargo compartments. There is also equipment to automatically move ULD (Unit Loading Devices) and pallets in the cargo compartments. There are devices that align ULD (Unit Loading Devices) and pallets during their movement and devices to lock them into the correct locations.Figure\u00a01\u00a0\u00a0SYNOPTIC - CARGO COMPARTMENTS (50-00)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CARGO COMPARTMENTS (50-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

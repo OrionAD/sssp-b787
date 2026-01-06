@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-28a-055c-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-28A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System \u2013 Component Location\nSystems Description Section\n787Trailing Edge Flap System\nComponent Location\nDescription1.Main Landing Gear Wheel WellsThese components of the TE (Trailing Edge) flap system are in the MLG (Main Landing Gear) wheel wells:\u25cfFlap/slat HCM (Hydraulic Control Module) (right W/W (Wheel Well))\u25cfTE (Trailing Edge) flap PDU (Power Drive Unit) (right W/W (Wheel Well))\u25cfTE (Trailing Edge) flap PDU (Power Drive Unit) hydraulic motor (right W/W (Wheel Well))\u25cfTE (Trailing Edge) flap PDU (Power Drive Unit) electric motor (right W/W (Wheel Well))\u25cfTE (Trailing Edge) flap geared rotary actuator\u25cfTE (Trailing Edge) flap drive mechanism\u25cfTE (Trailing Edge) flap door assembly\u25cfTE (Trailing Edge) flap drive gearbox\u25cfTE (Trailing Edge) flap torque tube\u25cfTE (Trailing Edge) flap torque tube support\u25cfTE (Trailing Edge) flap torque tube coupling.2.WingsThese components of the TE (Trailing Edge) flap system are on the wings, near the rear spar:\u25cfTE (Trailing Edge) flap GRA (Geared Rotary Actuator)\u25cfQuill shaft\u25cfVCTU (Variable Camber Trim Unit)\u25cfTE (Trailing Edge) flap\u25cfTE (Trailing Edge) flap drive mechanism\u25cfFlap support fairing\u25cfTE (Trailing Edge) flap drive gearbox\u25cfTE (Trailing Edge) flap torque tube\u25cfTE (Trailing Edge) flap torque tube support\u25cfTE (Trailing Edge) flap torque tube coupling.3.FuselageThese components of the TE (Trailing Edge) flap system are on the fuselage near the wings:\u25cfFillet fairing\u25cfDroop panel.4.Flight DeckThese components of the TE (Trailing Edge) are in the flight deck on the P10 panel:\u25cfTE (Trailing Edge) flap control lever\u25cfAlternate flaps control module.5.Aft EE BayThe TE (Trailing Edge) flap EMCU (Electric Motor Control Unit) is in the aft EE (Electronic Equipment) bay.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - LEFT MLG WHEEL WELL - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - LEFT MLG WHEEL WELL - 1Figure\u00a02\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - LEFT MLG WHEEL WELL - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - LEFT MLG WHEEL WELL - 2Figure\u00a03\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - RIGHT MLG WHEEL WELL - 1\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - RIGHT MLG WHEEL WELL - 1Figure\u00a04\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - RIGHT MLG WHEEL WELL - 2\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - RIGHT MLG WHEEL WELL - 2Figure\u00a05\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - WINGS - DRIVE COMPONENTS - INBOARD\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - WINGS - DRIVE COMPONENTS - INBOARDFigure\u00a06\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - WINGS - DRIVE COMPONENTS - OUTBOARD\u25cf\u00a0Figure\u00a06\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION - WINGS - DRIVE COMPONENTS - OUTBOARDFigure\u00a07\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a07\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

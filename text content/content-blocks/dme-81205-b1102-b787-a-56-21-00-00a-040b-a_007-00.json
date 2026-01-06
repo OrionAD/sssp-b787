@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-00a-040b-a_007-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System \u2013 General System Description\nSystems Description Section\n787Passenger Compartment Window System\nGeneral System Description\nDescription1.GeneralAll the windows in the passenger compartment are electrically dimmable. There are no mechanical shades. The window assembly does not have a vent hole.2.System DescriptionThe passenger compartment windows on the 787 are 65 percent larger than the windows on conventional airplanes. Each window assembly has three panes:\u25cfA plastic inner pane, also known as the reveal assembly\u25cfAn EDW (Electrically Dimmable Window) middle pane, also known simply as an EDW (Electrically Dimmable Window)\u25cfA structural plastic outer pane. The correct name for this pane is a passenger compartment window. The entire window assembly is also called a passenger compartment window.There is a seal around the edge of the structural outer pane, between the structural outer pane and the window frame. All three panes must be removed and installed from inside the airplane. The structural outer pane (passenger compartment window) is made of three layers of acrylic. The outer layer is thicker and stiffer than the other two layers. The inner layer is the fail-safe pane. The inner and outer layers of the structural pane are treated with polysiloxane for hardness and UV (Ultraviolet) protection.Twelve nut plates are attached to the window frame. Twelve spring clips and retention receptacle clips are attached to the structural outer pane. Screws fasten the spring clips to the nut plates to hold the window in position. The retention receptacle clips fit into the 12 plug clips on the EDW (Electrically Dimmable Window) to hold the EDW (Electrically Dimmable Window) in position.The reveal assembly is held to the sidewall panel with six retention clips. The retention clips are on the sidewall panel. A special tool is used to remove the reveal assembly.The EDW (Electrically Dimmable Window) has a design life of 70,000 opaque/transparent cycles. It takes less than 60 seconds to fully darken the window.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0WINDOWS (56-00)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOWS (56-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

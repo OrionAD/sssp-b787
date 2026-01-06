@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-44-00-01a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "44",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-44-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Parking Brake System - Parking Brake and Alternate Pitch Trim Module \u2013 Component Description\nSystems Description Section\n787Parking Brake System - Parking Brake and Alternate Pitch Trim Module\nComponent Description\nDescription1.PurposeThe parking brake lever in the parking brake and alternate pitch trim module operates with the brake pedals to set the parking brake.The alternate pitch trim switches in the parking brake and alternate pitch trim module supply trim inputs to the flight control system.2.GeneralThe parking brake lever has these parts:\u25cfSwitches (2) \u2013 give sequence control of parking brake operation\u25cfSolenoid \u2013 mechanically sets a limit on the initial lever movement or locks the lever in the up position.The switches and solenoid connect to the BSCU (Brake System Control Unit)s. You must push the brake pedals down to release the solenoid for full lever movement. The switches and solenoid connect to the BSCU (Brake System Control Unit)s. You must push the brake pedals down to release the solenoid for full lever movement. The two-switch actuation tabs are used to operate the two switches and keep them engaged \u2013 one for each switch. One switch is referred to as the \u201cnot released switch,\u201d and is used to indicate Release when not engaged and Not Release when engaged. The second switch is the set switch, used to indicate Not Set when not engaged and Set when engaged. When the lever is down, neither switches are engaged.These switches provide an open/ground (not actuated/actuated) discrete to the BSCU (Brake System Control Unit)s. The unlock solenoid is used to lock the lever in either the down (release) or up (set) position. The power (28V (Volts)DC (Direct Current)) for the solenoid is provided by the left inboard BSCU (Brake System Control Unit) and the return (ground) for the solenoid is provided by the right inboard BSCU (Brake System Control Unit). There are no mechanical connections between the parking brake lever and the brake pedals.There are no mechanical connections between the parking brake lever and the brake pedals.Figure\u00a01\u00a0\u00a0PARKING BRAKE SYSTEM - PARKING BRAKE AND ALTERNATE PITCH TRIM MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PARKING BRAKE SYSTEM - PARKING BRAKE AND ALTERNATE PITCH TRIM MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

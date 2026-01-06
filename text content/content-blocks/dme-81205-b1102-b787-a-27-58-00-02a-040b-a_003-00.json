@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-040b-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication \u2013 General System Description\nSystems Description Section\n787Trailing Edge Flap Position Indication\nGeneral System Description\nDescription1.IntroductionThere are four dual-channel sensors that show the positions of the TE (Trailing Edge) flaps.2.GeneralAll sensors for the TE (Trailing Edge) flaps are RVDT (Rotary Variable Differential Transformer)s, which operate as position transducers.Most sensors get analog excitation voltage from SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s. The SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s get digital command data from the ACE (Actuator Control Electronics) modules.These sensors send analog position data to the SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s. The SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s send digital position data to the ACE (Actuator Control Electronics)s.Some inboard sensors get analog excitation voltage directly from the ACE (Actuator Control Electronics)s. These sensors send analog position data directly back to the ACE (Actuator Control Electronics)s.The ACE (Actuator Control Electronics)s send the position data to the FCM (Flight Control Module)s.TE (Trailing Edge) flap position data shows on the EICAS (Engine Indication and Crew Alerting System) display.3.TE Flap Position SensorsThere are two TE (Trailing Edge) flap position sensors on each wing. Each sensor has two redundant channels.The outboard TE (Trailing Edge) flap position sensors are on the outboard of the TE (Trailing Edge) flap rotary actuators 1 and 8.The inboard TE (Trailing Edge) flap position sensors are on each of the VCTU (Variable Camber Trim Unit); one in each wing.The inboard position sensors are necessary because the inboard TE (Trailing Edge) flaps can be driven independently of the outboard TE (Trailing Edge) flaps during variable camber operation.4.Flap Fault DetectionThese are the non-normal conditions that the FCM (Flight Control Module)s use for flap fault detection:\u25cfFlap asymmetry\u25cfFlap uncommanded movement\u25cfFlap disagree.5.Flap AsymmetryThe FCM (Flight Control Module)s use the data from the outboard TE (Trailing Edge) flap position sensor on each wing to identify a flap asymmetry condition.6.Flap Uncommanded MovementThe FCM (Flight Control Module)s compare the position of the flap lever, and the position of each TE (Trailing Edge) flap through the ACE (Actuator Control Electronics)s. The FCM (Flight Control Module)s identify an uncommanded movement for one of these three conditions:\u25cfTE (Trailing Edge) flaps move away from commanded position\u25cfTE (Trailing Edge) flaps move without command input\u25cfTE (Trailing Edge) flaps move in the direction opposite from the command direction.7.Flap DisagreeThe FCM (Flight Control Module)s identify a flap disagree condition when the TE (Trailing Edge) flaps are not at the commanded position. The flaps either do not move, or move too slowly after the flap position command has been set.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

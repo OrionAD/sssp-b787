@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-05a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing - Service and APU Shutdown Panel \u2013 Component Description\nSystems Description Section\n787APU Fire Extinguishing - Service and APU Shutdown Panel\nComponent Description\nDescription1.GeneralThe P40 service and APU (Auxiliary Power Unit) shutdown panel gives indications outside the airplane of an APU (Auxiliary Power Unit) fire. The panel has APU (Auxiliary Power Unit) fire extinguishing controls for easy access from the outside the airplane. The panel also gives easy access to controls for other service equipment.2.DescriptionControls and indications of the APU (Auxiliary Power Unit) fire protection system are on the P40 panel. These controls are used to shut down the APU (Auxiliary Power Unit) and discharge the APU (Auxiliary Power Unit) fire extinguishing system from outside the airplane.These are the controls on the P40 panel:\u25cfRed APU FIRE SHUTDOWN switch\u25cfBlack APU BOTTLE DISCHARGE switch.These are the indications on the P40 panel:\u25cfRed APU FIRE light\u25cfAmber FIRE BOTTLE ARMED light.When you push the APU FIRE SHUTDOWN switch:\u25cfThe APU (Auxiliary Power Unit) shuts down\u25cfThe APU (Auxiliary Power Unit) fire extinguisher bottle arms\u25cfThe FIRE BOTTLE ARMED light comes on.When you push the APU BOTTLE DISCHARGE switch:\u25cfThe APU (Auxiliary Power Unit) fire extinguishing bottle squib fires\u25cfThe APU (Auxiliary Power Unit) fire extinguishing bottle releases the extinguishing agent into the APU (Auxiliary Power Unit) compartment.The crew call horn is in the nose wheel well.The horn sounds to give indication of an APU (Auxiliary Power Unit) fire.After a manual emergency shutdown, you must reset the APU (Auxiliary Power Unit) fire protection system:\u25cfIf you shut down the APU (Auxiliary Power Unit) from the fire handle on the P5 overhead, push the handle back in to the normal position\u25cfIf you shut down the APU (Auxiliary Power Unit) from the P40 panel, push the FIRE/OVHT TEST on the P5 panel.Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - SERVICE AND APU SHUTDOWN PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - SERVICE AND APU SHUTDOWN PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-02a-034b-a_004-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ADS - Air Data Module \u2013 Component Description\nSystems Description Section\n787ADS - Air Data Module\nComponent Description\nDescription34-12 - Air Data System - Forward Fuselage - Illustration (3D Location Diagram), 3DLD B787-A-34-12-00-01A-911C-T1.PurposeThe ADM (Air Data Module) changes the pitot and static air pressures to ARINC (Aeronautical Radio Incorporated) 429 digital data.2.DescriptionThese are the dimensions and weight of the ADM (Air Data Module):\u25cfLength 6.99\u00a0in. (177.55\u00a0mm) maximum\u25cfWidth 4.42\u00a0in. (112.27\u00a0mm) maximum\u25cfHeight 2.05\u00a0in. (52.07\u00a0mm) maximum\u25cfWeight (maximum) 1.5\u00a0lb (0.7\u00a0kg).The ADM (Air Data Module) has these components:\u25cfPower supply and filter\u25cfPressure sensor\u25cfDual channel A/D (Analog to Digital) converter\u25cfCustom pressure processor\u25cfARINC (Aeronautical Radio Incorporated) 429 output interface.The pneumatic connector is a quick-disconnect fitting that seals when you remove it from the ADM (Air Data Module).The ADM (Air Data Module) is passively cooled.The ADM (Air Data Module) gets +13.5 VDC (Volts Direct Current) and -13.5 VDC (Volts Direct Current) from the PCM (Power Conditioning Module). The PCM (Power Conditioning Module) is in the FCE (Flight Control Electronics) cabinet.The 6 ADM (Air Data Module)s are the same. The program pins tell the system the ADM (Air Data Module) location.34-12-01 AIR DATA MODULE - Illustration (Photographs), MTP B787-A-34-12-01-01A-911E-TFigure\u00a01\u00a0\u00a0AIR DATA SYSTEM - AIR DATA MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - AIR DATA MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

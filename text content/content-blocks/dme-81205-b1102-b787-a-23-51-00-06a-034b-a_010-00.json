@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-06a-034b-a_010-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-06A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Observer Audio Override Control Panel \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Observer Audio Override Control Panel\nComponent Description\nDescription1.GeneralThe observer audio override control panel has a switch that controls the inputs and outputs of the first observer ACP (Audio Control Panel). This connects the captain or first officer inputs and outputs to the first observer ACP (Audio Control Panel) if the applicable ACP (Audio Control Panel) does not operate.The switch has three positions:\u25cfCAPT (Captain)\u25cfNorm\u25cfF/O (First Officer).When the switch is in the CAPT (Captain) position, the captain inputs and outputs connect to the first observer ACP (Audio Control Panel).When the switch is in the NORM position, the first observer inputs and outputs connect to the first observer ACP (Audio Control Panel).When the switch is in the F/O (First Officer) position, the first officer inputs and outputs connect to the first observer ACP (Audio Control Panel).When the OBS (Observer) audio switch is not in the NORM position, the peripherals for the first observer are not connected to the first observer ACP (Audio Control Panel). During this condition, the first observer headset does not operate.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OBSERVER AUDIO OVERRIDE CONTROL PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OBSERVER AUDIO OVERRIDE CONTROL PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

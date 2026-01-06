@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-09-00-11a-055c-a_007-00",
+  "ata": "52",
+  "subAta": "09",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-09-00-11A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Door Seals \u2013 Component Location\nSystems Description Section\n787Door Seals\nComponent Location\nDescription1.Passenger Entry DoorThe passenger entry door has these seals:\u25cfDoor seal around the outer edge of each door\u25cfVent flap seal around the outer edge of each vent flap.2.Forward Cargo DoorThe forward cargo door has these seals:\u25cfDoor seal around the outer edge of the door\u25cfVent flap seal around the outer edge of the vent door.3.Aft Cargo DoorThe aft cargo door has these seals:\u25cfDoor seal around the outer edge of the door\u25cfVent flap seal around the outer edge of the vent door.4.Bulk Cargo DoorThe bulk cargo door has a seal around the outer edge of the door.5.Forward Access Door The forward access door has a seal around the outer edge of the door.6.Forward Electrical Equipment Access DoorThe forward electrical equipment access door has a seal around the outer edge of the door.7.Aft Electrical Equipment Access DoorThe aft electrical equipment access door has a seal around the outer edge of the door.Figure\u00a01\u00a0\u00a0DOOR SEALS - COMPONENT LOCATION - FWD ACCESS DOOR, ELECTRICAL EQUIPMENT ACCESS DOORS, AND BULK CARGO DOOR\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS - COMPONENT LOCATION - FWD ACCESS DOOR, ELECTRICAL EQUIPMENT ACCESS DOORS, AND BULK CARGO DOORFigure\u00a02\u00a0\u00a0DOOR SEALS - COMPONENT LOCATION - PASSENGER ENTRY DOOR AND FORWARD AND AFT CARGO DOORS\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS - COMPONENT LOCATION - PASSENGER ENTRY DOOR AND FORWARD AND AFT CARGO DOORSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

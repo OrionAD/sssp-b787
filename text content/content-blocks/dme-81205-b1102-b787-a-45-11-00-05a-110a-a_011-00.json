@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-05a-110a-a_011-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-05A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Airline Modifiable Information \u2013 Operation\nSystems Description Section\n787CMCF - Airline Modifiable Information\nOperation\nDescription1.GeneralAMI (Airline Modifiable Information) is a LSAP (Loadable Software Airplane Part) that controls some functions and contents of the CMCF (Central Maintenance Computing Function). The airline uses the GBST (Ground Based Software Tool) to change the AMI (Airline Modifiable Information). The CMCF (Central Maintenance Computing Function) system comes with a baseline AMI (Airline Modifiable Information). The baseline AMI (Airline Modifiable Information) has CMCF (Central Maintenance Computing Function) Help pages only.The CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) has these modifiable functions:\u25cfHelp pages\u25cfReports selections\u25cfTail number cross reference table.2.Help PagesThe baseline AMI (Airline Modifiable Information) has Help screens for displays and dialog boxes. The airline can use the GBST (Ground Based Software Tool) to edit the AMI (Airline Modifiable Information) for the CMCF (Central Maintenance Computing Function) Help content and add notes for these items of the CMCF (Central Maintenance Computing Function):\u25cfMaintenance message\u25cfGround test\u25cfSystem configuration.3.Report SelectionsThe airline can use the GBST (Ground Based Software Tool) to modify the AMI (Airline Modifiable Information) so that CMCF (Central Maintenance Computing Function) makes automatic downlinks of CMCF (Central Maintenance Computing Function) reports. These are the types of report selections that can be controlled:\u25cfType of report (data link transmission and/or local storage)\u25cfTrigger for the report\u25cfData link transmission type \u2013ACARS (Aircraft Communications Addressing And Reporting System) or TWLU (Terminal Wireless LAN Unit)\u25cfData link label and sublabel\u25cfLocal storage on FSM (File Server Module) of core network cabinet.4.Tail Number Cross Reference TableThe AMI (Airline Modifiable Information) also has a tail number cross reference table for the airplane tail identification that can be modified with the GBST (Ground Based Software Tool) by the airline when the airplane is purchased and registered. This table correlates to the ICAO (International Civil Aviation Organization) addresses with tail numbers so that the correct identification is sent with downlink messages. The AMI (Airline Modifiable Information) cross reference table can have all the tail numbers for the airplanes of an airline.Figure\u00a01\u00a0\u00a0CMCF - AIRLINE MODIFIABLE INFORMATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - AIRLINE MODIFIABLE INFORMATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

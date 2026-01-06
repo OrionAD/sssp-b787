@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-18a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-18A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Trim Actuator Motor and Brake Assembly \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Trim Actuator Motor and Brake Assembly\nComponent Description\nDescription1.PurposeThe horizontal stabilizer trim actuator motor and brake assembly stops the electric motor from rotating.2.GeneralThe two motor and brake assemblies are attached to the HSTA (Horizontal Stabilizer Trim Actuator) gear train. The DC (Direct Current) motor receives power command from the EMCU (Electric Motor Control Unit) and turns at a commanded speed and direction. The resolver provides commutation for the motor from the EMCU (Electric Motor Control Unit) to control motor speed and establish position control.The two secondary brakes are electro-mechanical brakes on the shaft end of each electric motor assembly. The electro-mechanical brakes disengage with an electrical power command and engage with the absence of electrical power. Each brake locks the motor shaft and prevents rotation of its input gear of the differential gearbox. The two secondary brakes are electrically commanded by the EMCU (Electric Motor Control Unit)s.3.System DescriptionThe FCM (Flight Control Module) stabilizer commands go to FCE (Flight Control Electronics) cabinets L and C2 on intermodule buses. These FCE (Flight Control Electronics) cabinets then transmit the stabilizer commands to the two HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s on the HSTA (Horizontal Stabilizer Trim Actuator) actuation data buses. If the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s do not receive valid commands from the FCE (Flight Control Electronics) cabinets, the EMCU (Electric Motor Control Unit)s monitor and respond to the alternate pitch trim switch signals through the alternate signal path.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER TRIM ACTUATOR MOTOR AND BRAKE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER TRIM ACTUATOR MOTOR AND BRAKE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

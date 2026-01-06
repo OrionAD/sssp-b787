@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-39a-042b-a_007-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-39A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "AFDS - Backdrive Actuator \u2013 Description of Interface\nSystems Description Section\n787AFDS - Backdrive Actuator\nDescription of Interface\nDescription1.Backdrive ActuatorsThe backdrive function operates during these conditions:\u25cfA/P (Autopilot) engaged\u25cfBAP (Bank Angle Protection)\u25cfAutoland.The backdrive function uses the BDA (Backdrive Actuator)s to move these controls:\u25cfControl columns \u2013A/P (Autopilot) engaged\u25cfControl wheels \u2013A/P (Autopilot) engaged, BAP (Bank Angle Protection)\u25cfRudder pedals \u2013 autoland.This gives a visual and a tactile indication to the pilots of the expected airplane response to the automatic control.The AFF (Autoflight Function) gets the BDA (Backdrive Actuator) commands from the PFCF (Primary Flight Control Function). The AFF (Autoflight Function) and PFCF (Primary Flight Control Function) are in the FCM (Flight Control Module)s. The FCM (Flight Control Module)s send the commands to the backdrive servo drive in ACE (Actuator Control Electronics)C (Center)2. The ACE (Actuator Control Electronics)C (Center)2 mid-value selects these signals from the three FCM (Flight Control Module)s:\u25cfMotor control\u25cfClutch engage/disengage commands.The BDA (Backdrive Actuator)s have an interface with the C (Center)2 ACE (Actuator Control Electronics). There are two channels, channel A and channel B. The C (Center)2 ACE (Actuator Control Electronics) send the commands to the BDA (Backdrive Actuator)s. The BDA (Backdrive Actuator)s send TACH (Tachometer) signals to the C (Center)2 ACE (Actuator Control Electronics). The tachometer signals give rate feedback data.An RVDT (Rotary Variable Differential Transformer) on the control sends the position signal to the four ACE (Actuator Control Electronics). The ACE (Actuator Control Electronics) process the RVDT (Rotary Variable Differential Transformer) signals. The ACE (Actuator Control Electronics) send the values to the FCM (Flight Control Module)s for position loop closure. Based on the position command and feedback, the PFCF (Primary Flight Control Function) computes the backdrive commands.The F/O (First Officer)INST (Instrument) bus sends 28V (Volts)DC (Direct Current) power to the C (Center)2 ACE (Actuator Control Electronics) through these ECB (Electronic Circuit Breaker)s in the R (Right)PDP (Power Distribution Panel) (P400):\u25cfBACKDRIVE ACTR-R COLUMN\u25cfBACKDRIVE ACTR-R CTRL WHEEL\u25cfBACKDRIVE ACTR-R PEDAL.Figure\u00a01\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-09a-034b-a_006-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-09A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Hydraulic Power Pack \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Hydraulic Power Pack\nComponent Description\nDescription1.PurposeThe hydraulic power pack for the aft cargo door independently supplies hydraulic pressure for its door system. This system is independent of the airplane hydraulic system. These are the primary parts of the power pack:\u25cfReservoir\u25cfHydraulic gear pump\u25cf115V (Volts)AC (Alternating Current), 3-phase motor\u25cfManual input shaft\u25cfRelief valve\u25cfCheck valve\u25cfPressure filter.2.GeneralThe hydraulic pump supplies pressure to operate the cargo door hydraulic system and can be operated either electrically or manually. The power pack is electrically operated by a three-position external control switch or manually by a manual drive port on the control panel.The pump is a fixed displacement gear pump with an output capacity of 0.5 GPM (Gallons Per Minute) at 3,660 PSI (Pounds per Square Inch).The hydraulic power pack is behind the sidewall panels of the cargo compartment, forward of the cargo door.Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - HYDRAULIC POWER PACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - HYDRAULIC POWER PACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

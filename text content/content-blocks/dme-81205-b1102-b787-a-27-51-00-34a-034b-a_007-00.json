@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-34a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-34A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Variable Camber Trim Unit \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Variable Camber Trim Unit\nComponent Description\nDescription1.IntroductionThe purpose of the TEVC (Trailing Edge Variable Camber) system is to improve wing aerodynamic performance.The TE (Trailing Edge) flap VCTU (Variable Camber Trim Unit) is the main component of the TEVC (Trailing Edge Variable Camber) system.The VCTU (Variable Camber Trim Unit), between the inboard and outboard flaps drive line of each wing, disconnects the outboard flaps of each drive line. The TE (Trailing Edge) flap PDU (Power Drive Unit) then adjusts the position of the inboard flaps.2.DescriptionThe VCTU (Variable Camber Trim Unit) is used to position flaps during variable camber operation. There is one VCTU (Variable Camber Trim Unit) mounted on the drive line between the outboard and inboard flap on each wing.The VCTU (Variable Camber Trim Unit) is an offset gearbox that also contains a mechanical brake on the outboard drive side and a clutch on the inboard side. The brake and clutch are operated hydraulically by a valve in the VCTU (Variable Camber Trim Unit) and controlled electrically by the FCE (Flight Control Electronics) cabinets. In a default state, when there is no electrical command to the solenoid valve or no hydraulic pressure available, the VCTU (Variable Camber Trim Unit) acts like an offset gearbox. The brake on the outboard drive is released and the clutch connects the outboard to the inboard drive system, driving the inboard and outboard sections together.3.Functional DescriptionCenter hydraulic system pressure and 28V (Volts)DC (Direct Current) power from the FCE (Flight Control Electronics) cabinet R PCM (Power Control Module) are needed for VCTU (Variable Camber Trim Unit) brake/clutch control. The TEVC (Trailing Edge Variable Camber) function uses the same electrical motor that is used in the HLF (High Lift Function) secondary and alternate modes because the electric motor's slow operation improves position accuracy and minimizes the possibility of an uncommanded motion.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - VARIABLE CAMBER TRIM UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - VARIABLE CAMBER TRIM UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-00-00-01a-040b-a_006-00",
+  "ata": "56",
+  "subAta": "00",
+  "system": "Windows",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-00-00-01A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Windows \u2013 General System Description\nSystems Description Section\n787Windows\nGeneral System Description\nDescription1.Flight Deck There are two forward windows and two side windows in the flight deck. The forward windows are heated to prevent the buildup of ice. If the anti-ice function fails, the forward windows have a backup function to prevent the buildup of fog. The side windows are heated to remove and prevent the buildup of fog only.The WHCF (Window Heat Control Function) controls the window heat. Switches on the Window Heat panel on the P5 panel control power to the windows. WHPU (Window Heat Protection Unit)s protect the window electrical components from accumulated static electricity. 2.Passenger CompartmentThe passenger compartment windows are electrically dimmable. Passengers and flight attendants can control how much light the windows let in. Passengers use a switch/controller below each window to choose one of five different lighting levels. Flight attendants use the CAP (Cabin Attendant Panel).3.Passenger Entry DoorThe windows in the PED (Passenger Entry Door)s are also electrically dimmable. They have only two lighting levels: full dark and transparent. A switch/controller above the window controls the condition of the window.Figure\u00a01\u00a0\u00a0WINDOWS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOWS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

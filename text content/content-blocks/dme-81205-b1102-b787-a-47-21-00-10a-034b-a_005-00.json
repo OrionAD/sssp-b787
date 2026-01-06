@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-10a-034b-a_005-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-10A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Isolation Valve \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Isolation Valve\nComponent Description\nDescription1.IntroductionThe NGS (Nitrogen Generation System)NEA (Nitrogen Enriched Air) isolation valves are used to control NEA (Nitrogen Enriched Air) flow to the fuel tanks.The isolation valves also help to prevent a backflow of fuel from the airplane fuel system to the NGS (Nitrogen Generation System) pack.Each fuel tank has an isolation valve.2.GeneralThe isolation valves are the ball-type, each driven by a brush type, 28V (Volts)DC (Direct Current) actuator.Each DC (Direct Current) actuator has micro switches that control the valve open and valve closed position limits. The micro switches also give valve position to the NGS (Nitrogen Generation System) hosted application software.The two main fuel tank isolation valves are interchangeable. The center fuel tank isolation valve has different dimensions, and is not interchangeable with the main tank isolation valves.The left main fuel tank isolation valve is on the front spar of the left wing.The center tank and right main tank isolation valves are on the front spar of the right wing.The isolation valves can be manually moved to either the open or closed positions.The isolation valve assemblies for the 787-9 and -10 are different than the assemblies for the 787-8. The actuators connect directly to the isolation valve bodies on the 787-9 and -10. The actuators connect to the valve bodies through driveshafts on the 787-8.The 787-9 and -10 isolation valves are shown in the graphic.3.Functional DescriptionThe NGS (Nitrogen Generation System) hosted application software controls the position of the isolation valves. The control is based on these:\u25cfNGS (Nitrogen Generation System) startup and shutdown\u25cfFlight phase\u25cfMain fuel tank quantity.Each DC (Direct Current) actuator has an internal circuit board that controls the valve to open and close.Micro switches are used for control travel limit and to show current valve position. The limit switches can also show when a valve fails to move to its commanded position or when there is a position disagreement.The isolation valves move 90 degrees from the fully closed position to the fully open position.The isolation valves can be manually moved to either the open or closed positions.NOTE:Functional description of isolation valve operation for NGS (Nitrogen Generation System) startup, shutdown, flight phase, and main tank quantity shows in the NGS (Nitrogen Generation System)NEA (Nitrogen Enriched Air) functional description.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

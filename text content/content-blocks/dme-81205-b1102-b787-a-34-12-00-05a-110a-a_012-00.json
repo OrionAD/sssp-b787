@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-05a-110a-a_012-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-05A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ADS - Normal \u2013 Operation\nSystems Description Section\n787ADS - Normal\nOperation\nDescription1.Electronic Flight Instrument System/Display Select PanelThese are the controls on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) for the air data system:\u25cfMinimums selector\u25cfBarometric reference selector.You use the minimums selector to select and set altitude minimums. The minimums outer switch sets the radio or the barometric reference for the minimums.The barometric reference selector has these controls:\u25cfOuter control\u25cfMiddle control\u25cfInner pushbutton switch.Use the outer control to set the barometric reference to IN (Inch) of HG (Mercury) or HPA (Hectopascal) on the related PFD (Primary Flight Display).Use the middle control to set the barometric correction. If STD (Standard) shows on the PFD (Primary Flight Display) as the current barometric setting, the corrected value shows as a preset value in white below the STD (Standard) indication.Push the inner pushbutton switch to set the standard barometric pressure as the reference. The standard barometric pressure is 29.92 inches of mercury or 1013 HPA (Hectopascal). Push the inner pushbutton switch again to set the preset or uplinked barometric data.2.Multi Function DisplayIf an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel fails, barometric correction input can be from the ALTN (Alternate)EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) on an MFD (Multi Function Display).You can use the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) page on the MFD (Multi Function Display) to do these:\u25cfSelect radio or barometric minimums\u25cfSelect IN or HPA (Hectopascal) as the barometric reference on the related PFD (Primary Flight Display)\u25cfSet the barometric correction\u25cfSelect standard or corrected barometric setting.Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-20-00-00a-055c-a_014-00",
+  "ata": "24",
+  "subAta": "20",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-20-00-00A-055C-A_014-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "AC Generation \u2013 Component Location\nSystems Description Section\n787AC Generation\nComponent Location\nDescription1.Flight DeckThe electrical module assembly (ELECTRICAL control panel) is on the P5 overhead panel.2.Left and Right EngineThese AC (Alternating Current) generation components are on each engine:\u25cfVFSG (Variable Frequency Starter Generator)s (2)\u25cfVFSG (Variable Frequency Starter Generator) oil filters (2)\u25cfVFSG (Variable Frequency Starter Generator) oil level sight glasses (2)\u25cfVFSG (Variable Frequency Starter Generator)ECD (Electronic Chip Detector)s (2)\u25cfVFSG (Variable Frequency Starter Generator) quick attach/detach couplings (2)\u25cfVFSG (Variable Frequency Starter Generator) power feeder cables (2)\u25cfVFSG (Variable Frequency Starter Generator) terminal blocks (2).3.Auxiliary Power Unit These AC (Alternating Current) generation components are on the APU (Auxiliary Power Unit):\u25cfASG (APU Starter Generator)s (2)\u25cfASG (APU Starter Generator) terminal blocks (2).4.Forward Equipment CenterThese AC (Alternating Current) generation components are in the P300 and P400 power panels:\u25cf115V (Volts)AC (Alternating Current)BTB (Bus Tie Breaker)s (2)\u25cfBSB (Bus Source Breaker)s (2).The ATU (Autotransformer Unit)s are in the P500 and P600 power panels.5.Aft Equipment CenterThese AC (Alternating Current) generation components are in the P100 and P200 power panels:\u25cfGCU (Generator Control Unit)s (4)\u25cfVFSG (Variable Frequency Starter Generator) signal conditioning units (4)\u25cf235V (Volts)AC (Alternating Current)BTB (Bus Tie Breaker)s (6)\u25cfGCB (Generator Control Breaker)s (4)\u25cfGNR (Generator Neutral Relay)s (4)\u25cfATRUC (Autotransformer Rectifier Unit Contactor)s (2)\u25cfATUC (Autotransformer Unit Contactor)s (2).These AC (Alternating Current) generation components are in the P150 power panel:\u25cfAPB (Auxiliary Power Breaker)s (2)\u25cfAGCU (APU Generator Control Unit)s (2).6.Aft Cargo CompartmentThe GATU (Galley Auto Transformer Unit) is in the aft cargo compartment left sidewall.Figure\u00a01\u00a0\u00a0AC GENERATION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-05a-034b-a_010-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System - Wing Ice Protection Heater Mat and Erosion Shield \u2013 Component Description\nSystems Description Section\n787Wing Ice Protection System - Wing Ice Protection Heater Mat and Erosion Shield\nComponent Description\nDescription1.PurposeThe wing ice protection heater mat and erosion shield has electrical heaters that keep ice off the wing leading edge slats.2.GeneralThese are the three heater mats on each of four slats on each wing:\u25cfInboard\u25cfCenter\u25cfOutboard.Each mat has two zones of 3-phase electrical heater wires in a multiple-layer contour structure. The structure includes a bus bar, sensor, and ground strap. The slat outer surface is an erosion shield for leading edge protection. The heater control for the mat comes from the zone controller cards in the WIPCU (Wing Ice Protection Controller Unit). The sequencing controller card does these functions:\u25cfMonitors the temperature data\u25cfControls the 24 zone controller cards\u25cfMonitors for faults.The temperature sensors measure the temperature of the heater mats. On the left wing, the sensors are on the center mat of each slat (2, 3, 4, and 5). These are the sensor locations on the right wing:\u25cfSlat 8 \u2013 inboard mat\u25cfSlat 9 \u2013 outboard mat\u25cfSlat 10 \u2013 inboard mat\u25cfSlat 11 \u2013 inboard mat.Figure\u00a01\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION HEATER MAT AND EROSION SHIELD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION HEATER MAT AND EROSION SHIELD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

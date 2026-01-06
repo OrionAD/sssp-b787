@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-00a-042a-a_012-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-00A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Recirculation System \u2013 Description of Function\nSystems Description Section\n787Recirculation System\nDescription of Function\nDescription1.GeneralThere are two recirculation systems, an upper recirculation system and a lower recirculation system. Operations and functions of the two systems are different.The upper recirculation system moves air from the passenger compartment crown area through a HEPA (High Efficiency Particulate Air) filter and sends it to the passenger compartment.The lower recirculation system divides into two parts, left and right. The operation of the left and right parts is the same. The lower recirculation system supplies cool, moist, filtered air to the compact mixers of each pack bay. This helps make conditioned air for the passenger cabin with an increased relative humidity. It also helps to keep the electrical loads of the packs at a minimum.2.PowerThe P100 electrical power panel supplies 235V (Volts)AC (Alternating Current) to the upper recirculation fan through its MC (Motor Controller). The P100 and P200 electrical power panels supply 235V (Volts)AC (Alternating Current) to the lower recirculation fans through the related MC (Motor Controller)s. The CCS (Common Core System) uses sensor data and data from the PCU (Pack Control Unit) to control each of the MC (Motor Controller)s (on/off and speed data). 28V (Volts)DC (Direct Current) comes from a RPDU (Remote Power Distribution Unit) for power to the internal MC (Motor Controller) electronics.3.Upper Recirculation Air Flow and ControlThe source of air for the upper recirculation system is the crown area of the passenger compartment. The upper recirculation fan pulls air in from the crown area through a HEPA (High Efficiency Particulate Air) filter. From the outlet of the fan, the air flows through a distribution duct to each zone air distribution duct system.The air flows through the A1 supplemental in-line heater for A1 distribution. From there, the air flows through the A1 distribution ducts.For zone B1, the air flows to a connection with the main air distribution duct. The recirculation air mixes with the zone distribution air. The air then goes to the inlet of the zone B1 supplemental in-line heater. From the heater, the air flows through the B1 distribution ducts. The CCS (Common Core System) control of the fan is for on/off modes of operation selected at the P5 panel.4.Lower Recirculation Air Flow and ControlThe source of air for the two lower recirculation systems is the air in the mix bay area. The lower recirculation fans pull air in from the mix bay through the HEPA (High Efficiency Particulate Air) filter assemblies. The air then goes through the two bulkhead high flow shutoff check valves on the forward spar of the pack bays to the fans. The usual maximum air flow rate in the lower recirculation systems is 100\u00a0lb (45\u00a0kg)/minute. The bulkhead high flow shutoff check valves close if the rate of air flow through them is too high. A break in the duct in the unpressurized pack bay can be the cause of too much air flow. The bulkhead high flow shutoff check valves fully close if the air flow is 130\u00a0lb (59\u00a0kg)/minute or more. From the fan outlets, air flows through the related lower recirculation HX (Heat Exchanger) and to the compact mixers.Figure\u00a01\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)Figure\u00a02\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

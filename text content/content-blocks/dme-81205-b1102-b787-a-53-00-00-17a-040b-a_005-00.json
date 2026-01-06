@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-17a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-17A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Stringer Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Stringer Structure\nGeneral System Description\nDescription1.Stringer StructureThe primary purpose of the fuselage stringers is to carry the body-bending loads and stabilize the skin. The stringers are constructed primarily of CFRP (Carbon Fiber Reinforced Plastic)BMS (Boeing Material Specification) 8-276 fabric with tape used where necessary for increased axial stiffness. The stringer assemblies are co-cured with the skin in a single autoclave cure cycle.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - STRINGER STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - STRINGER STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

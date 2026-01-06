@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-21a-110a-a_007-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-21A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PFCF - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787PFCF - CMCF Ground Tests - Operational Test\nOperation\nDescription1.GeneralOperational tests are confidence tests used periodically to find if specific components have latent failures or are serviceable and satisfactory.These are the operational tests for the flight control system:\u25cf27 Primary Flight Control System \u2013 OPERATIONAL TEST\u25cf27 Flight Control Electronics \u2013 OPERATIONAL TEST.Figure\u00a01\u00a0\u00a0PFCF - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

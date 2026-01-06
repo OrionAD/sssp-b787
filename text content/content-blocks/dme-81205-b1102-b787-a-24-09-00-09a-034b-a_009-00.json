@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-09a-034b-a_009-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-09A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Distribution System - Overvoltage Transient Protection Unit \u2013 Component Description\nSystems Description Section\n787Power Distribution System - Overvoltage Transient Protection Unit\nComponent Description\nDescription1.GeneralThe OVTPU (Over Voltage Transient Protection Unit) protects the EPS (Electrical Power System) from VFSG (Variable Frequency Starter Generator) overvoltage transients that can occur.There are four OVTPU (Over Voltage Transient Protection Unit)s, one for each VFSG (Variable Frequency Starter Generator).2.Functional DescriptionWhen the OVTPU (Over Voltage Transient Protection Unit) senses 291V (Volts)AC (Alternating Current) or more at the VFSG (Variable Frequency Starter Generator) output, it shorts the three phases together for approximately 200 ms (Millisecond) and the GCB (Generator Control Breaker) stays closed. If two events occur within 1 minute or if three events occur in one flight, the GCU (Generator Control Unit) will open the GCB (Generator Control Breaker).Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - OVERVOLTAGE TRANSIENT PROTECTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - OVERVOLTAGE TRANSIENT PROTECTION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

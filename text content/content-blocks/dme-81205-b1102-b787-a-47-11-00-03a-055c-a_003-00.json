@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-03a-055c-a_003-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-03A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System \u2013 Component Location\nSystems Description Section\n787Nitrogen Generation System\nComponent Location\nDescription1.FuselageThese NGS (Nitrogen Generation System) components are behind access panels in the right forward wing-to-body fairing:\u25cfCabin SOV (Shutoff Valve) valve\u25cfNitrogen generation pack ducting\u25cfNitrogen generation pack insulation\u25cfIntake ducts\u25cfCompressor inlet muffler\u25cfMDC (Motor Driven Compressor)\u25cfHX (Heat Exchanger)\u25cfRam duct check valve\u25cfRam exhaust muffler\u25cfAir filter\u25cfASM (Air Separation Module).NOTE:Most components are enclosed in orange insulation blankets. Insulation blankets must be removed and reinstalled for component removal and replacement. Most components are LRU (Line Replaceable Unit)s.Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

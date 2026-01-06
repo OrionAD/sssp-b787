@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-28-00-00a-042a-a_013-00",
+  "ata": "33",
+  "subAta": "28",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-28-00-00A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Passenger Call Lights \u2013 Description of Function\nSystems Description Section\n787Passenger Call Lights\nDescription of Function\nDescription1.GeneralThe CSS (Cabin Services System) controls the passenger call lights.The PCU (Passenger Control Unit) switch and CAP (Cabin Attendant Panel) send signals to the CSSC (Cabin Services System Controller).2.PowerThe RPDS (Remote Power Distribution System) gives 28V (Volts)DC (Direct Current) power to the call lights.3.Functional DescriptionWhen the call light switch is activated on the PCU (Passenger Control Unit) for an attendant call, the CSS (Cabin Services System) turns on the applicable overhead row call light in the PSU (Passenger Service Unit).4.Passenger Call LightsThe overhead row call light does not give the attendants a clear indication of the passenger(s) that started the call for a seat group. To improve this condition, many airlines also require the illumination of the call switch button on the PCU (Passenger Control Unit) of the passenger that starts an attendant call. Also, the operation of the call switch button on the PCU (Passenger Control Unit) is controlled by the CSS (Cabin Services System) to synchronize its operation with the associated overhead row call light illumination.The CSSC (Cabin Services System Controller) software sends the signal to the appropriate CZU (Cabin Zone Unit). The CZU (Cabin Zone Unit) routes the signal to these:\u25cfCAP (Cabin Attendant Panel)\u25cfMCL (Master Call Light) module\u25cfPSM (Passenger Service Module).The CZU (Cabin Zone Unit) sends a signal to the MCL (Master Call Light) module to turn on the MCL (Master Call Light).The PSM (Passenger Service Module) turns on the call light. Figure\u00a01\u00a0\u00a0PASSENGER CALL LIGHTS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CALL LIGHTS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

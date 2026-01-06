@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-28a-034b-a_007-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-28A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Flush Control Assembly \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Flush Control Assembly\nComponent Description\nDescription1.GeneralThe FCA (Flush Control Assembly) contains the control electronics and the flush valve.The FCA (Flush Control Assembly) interfaces with these components for the flush operation:\u25cfFlush switch\u25cfSeat and lid switches\u25cfRinse valve\u25cfFlush valve\u25cfVacuum blower control module (through the CDN (Common Data Network)) to make the vacuum, if necessary.The FCA (Flush Control Assembly) must get the seat-down and lid-down switch signals to start the flush cycle.\u25cfThe toilet cannot flush if the magnets in the seat and lid are not aligned with their switches\u25cfFor toilets with the secondary flush switch option, and toilets with the bidet option, only the lid switch signal is needed.The FCA (Flush Control Assembly) uses the waste system status data on the CDN (Common Data Network).\u25cfIf the waste tank is full or inoperative, the toilet does not flush.The flush control assembly has a maintenance switch.\u25cfIt is on the opposite end of the flush valve\u25cfIt is used to operate the flush valve and vacuum blower during ground maintenance\u25cfIt is used again at the end of the maintenance to close the flush valve.The flush valve is a reversible, rotating disc gate valve.\u25cfIt is driven by a 28V (Volts)DC (Direct Current) motor through a gear train\u25cfAn air vent in the valve housing lets air enter during the flush cycle. This reduces the accumulation of waste inside the housing.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - FLUSH CONTROL ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - FLUSH CONTROL ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

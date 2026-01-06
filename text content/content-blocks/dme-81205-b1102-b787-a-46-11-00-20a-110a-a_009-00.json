@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-20a-110a-a_009-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-20A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Staging Area Page \u2013 Operation\nSystems Description Section\n787EFB - Staging Area Page\nOperation\nDescription1.GeneralDo this to go to the STAGING AREA page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect STAGING AREA on the EFB MAINTENANCE page.The staging area configuration function gives access to a list of LSAP (Loadable Software Airplane Part)s. You can print the list or delete software part numbers from the list.2.STAGING AREA PageUse the DELETE FROM STAGING selection to remove selected part numbers.Use the PRINT ALL selection to send the list to the flight compartment printer.3.DELETE FROM STAGING PageThe part number selections are toggles and let you make one or more selections to load.Use SELECT ALL or DESELECT ALL to select or remove the selection of all part numbers in the list.Push the DELETE PARTS button to cause the selected LSAP (Loadable Software Airplane Part) to be deleted.Use the SELECT PAGE selection to select all the part numbers on that page only.Figure\u00a01\u00a0\u00a0EFB - STAGING AREA PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - STAGING AREA PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

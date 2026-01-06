@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-10a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Oil Cooler \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Oil Cooler\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil cooler is an air-cooled oil cooler. It uses inlet air to decrease the temperature of the oil that comes from the oil sump.2.GeneralThe oil supply pump pulls the oil from the sump and sends it through the APU (Auxiliary Power Unit) oil cooler. Air goes into the APU (Auxiliary Power Unit) compartment by passing through the air inlet door and then the two APU (Auxiliary Power Unit) air inlet cooling ducts. The air moves through the oil cooler to decrease the temperature of the oil. An eductor system uses the high energy of the APU (Auxiliary Power Unit) exhaust to move the air out of the APU (Auxiliary Power Unit) compartment. The air then goes overboard through the APU (Auxiliary Power Unit) exhaust duct. The eductor system causes suction that helps pull ambient air through the oil cooler.If the APU (Auxiliary Power Unit) oil cooler gets clogged, the oil will increase in temperature and pressure. When the pressure increases to 80\u00a0psid (552\u00a0kPa), a bypass valve opens to let oil go around the oil cooler.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL COOLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL COOLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

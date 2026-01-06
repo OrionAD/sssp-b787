@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-22-00-01a-110a-a_007-00",
+  "ata": "30",
+  "subAta": "22",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-22-00-01A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cabin Air Compressor Inlet Ice Protection \u2013 Operation\nSystems Description Section\n787Cabin Air Compressor Inlet Ice Protection\nOperation\nDescription1.GeneralThe CCS (Common Core System) controls the electrically energized CIPS (CAC Inlet Ice Protection System). There are no manual controls for normal CIPS (CAC Inlet Ice Protection System) operation. The CIPS (CAC Inlet Ice Protection System) normally operates when the ice detector senses ice conditions and sends data to the CCS (Common Core System). As a backup mode of operation, CIPS (CAC Inlet Ice Protection System) uses EAI (Engine Anti-Ice) operation data sent to the CCS (Common Core System). Two temperature sensors are part of the leading edge of the intakes. The sensors give operational data to the CCS (Common Core System).2.Head-Down DisplayWhen one of the CIPS (CAC Inlet Ice Protection System) heaters cannot operate, a status message shows. When both of the CIPS (CAC Inlet Ice Protection System) heaters cannot operate, an air conditioning system advisory message shows. The ICE & RAIN PROTECTION maintenance page shows this CIPS (CAC Inlet Ice Protection System) data:\u25cfHeater command (L/R)\u25cfHeater voltage and current for each phase (L/R)\u25cfHeater temperature (L/R) \u25cfPack status (L/R).Figure\u00a01\u00a0\u00a0Ice and Rain Protection - CIPS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Ice and Rain Protection - CIPSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

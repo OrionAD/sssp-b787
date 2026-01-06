@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-13a-055c-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-13A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Power Plant \u2013 Component Location\nSystems Description Section\n787APU Power Plant\nComponent Location\nDescription1.APU CompartmentThese components of the APU (Auxiliary Power Unit) power plant are in the APU (Auxiliary Power Unit) compartment:\u25cfAPU (Auxiliary Power Unit)\u25cfForward strut mounts (2)\u25cfVertical aft strut mount\u25cfAPU (Auxiliary Power Unit) gearbox mount brackets (2)\u25cfAPU (Auxiliary Power Unit) engine harness\u25cfAPU (Auxiliary Power Unit) air inlet silencer duct\u25cfAPU (Auxiliary Power Unit) air inlet cooling ducts (2)\u25cfAPU (Auxiliary Power Unit) air inlet duct strut mounts (2)\u25cfAPU (Auxiliary Power Unit) air inlet door actuator\u25cfAPU (Auxiliary Power Unit) air inlet door position switch\u25cfAPU (Auxiliary Power Unit) air inlet plenum flange seal\u25cfAPU (Auxiliary Power Unit) combustor drain valve\u25cfAPU (Auxiliary Power Unit) plenum drain tube.These components of the APU (Auxiliary Power Unit) power plant are on the top right side of the tailcone:\u25cfAPU (Auxiliary Power Unit) air inlet door\u25cfAPU (Auxiliary Power Unit) air inlet door seal\u25cfAPU (Auxiliary Power Unit) air inlet door side seals (2).The APS (Auxiliary Power System) doors (2) are on the lower section of the tailcone.Figure\u00a01\u00a0\u00a0APU POWER PLANT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-21-00-00a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "21",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-21-00-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Panel and Lining - Reveal Assembly \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Panel and Lining - Reveal Assembly\nComponent Description\nDescription1.PurposeThe reveal assembly is the trim around a passenger window.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT PANEL AND LINING - REVEAL ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT PANEL AND LINING - REVEAL ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

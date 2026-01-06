@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-21-00-04a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "21",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-21-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Air Distribution - AVS - Check Valve \u2013 Component Description\nSystems Description Section\n787Main Air Distribution - AVS - Check Valve\nComponent Description\nDescription1.PurposeThe AVS (Alternate Ventilation System) check valves make sure that air flows only from the AVS (Alternate Ventilation System) inlet to the main air distribution system and not in the opposite direction.2.GeneralThere are two AVS (Alternate Ventilation System) check valves. One is in the duct system to the plenum/manifold, which sends air through ducts to the passenger cabin. The other is in the duct system that connects to the flight deck conditioned air supply duct. There is no external control for the AVS (Alternate Ventilation System) check valves.Figure\u00a01\u00a0\u00a0MAIN AIR DISTRIBUTION - AVS - CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN AIR DISTRIBUTION - AVS - CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

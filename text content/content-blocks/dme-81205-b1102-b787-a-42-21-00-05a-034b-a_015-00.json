@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-05a-034b-a_015-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-05A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - Fiber Optic Translator Module \u2013 Component Description\nSystems Description Section\n787Common Core System - Fiber Optic Translator Module\nComponent Description\nDescription1.GeneralThere are two FOX (Fiber Optic Translator) modules in the CCR (Common Computing Resource) cabinet. One of the FOX (Fiber Optic Translator) is channel A. One of the FOX (Fiber Optic Translator) is channel B.The FOX (Fiber Optic Translator) modules change signals from electrical signals to optical signals and optical signals to electrical signals. The modules do not contain application software and do not do any data calculations.It has 10 independent channels. Each channel is the interface between one copper wire I/O (Input/Output) and one fiber-optic cable I/O (Input/Output).2.Functional DescriptionThe CCS (Common Core System) uses the function of the FOX (Fiber Optic Translator) because electrical signals that operate at 100 MBPS (Megabits Per Second) on a copper wire make EMI (Electro-Magnetic Interference). The EMI (Electro-Magnetic Interference) can interfere with sensitive systems on the airplane. To operate the ARINC (Aeronautical Radio Incorporated) 664 bus at higher speeds outside the CCR (Common Computing Resource) cabinet, the FOX (Fiber Optic Translator) changes the electrical signals to light signals and operates at 100 MBPS (Megabits Per Second). The light signals do not create EMI (Electro-Magnetic Interference).The power supply and converter changes the +12.5V (Volts)DC (Direct Current) power input to 3.3V (Volts)DC (Direct Current). The FOX (Fiber Optic Translator) module internal circuits use the 3.3V (Volts)DC (Direct Current).There is an EEPROM (Electronically Erasable Programmable Read Only Memory). The EEPROM (Electronically Erasable Programmable Read Only Memory) keeps this data:\u25cfFOX (Fiber Optic Translator) part number\u25cfFOX (Fiber Optic Translator) serial number\u25cfElapsed time\u25cfFault reporting.If the FOX (Fiber Optic Translator) module fails, the applicable status message shows.NOTE: When you work with fiber-optic cables, do these procedures:- Never look into the end of a fiber-optic cable when data is being transmitted. This can damage eyes.- Do not attempt a repair splice of a damaged fiber-optic cable \u2013 replace only- Do not bend cables into a radius smaller than 1.5 inches (3.7 cm). This can damage the glass fibers.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - FIBER OPTIC TRANSLATOR MODULE - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

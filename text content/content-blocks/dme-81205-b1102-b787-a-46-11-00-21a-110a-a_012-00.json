@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-21a-110a-a_012-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-21A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Tail ID Page \u2013 Operation\nSystems Description Section\n787EFB - Tail ID Page\nOperation\nDescription1.GeneralThe TAIL ID ENTRY page records the airplane tail number or registration number in the memory of the DU (Display Unit).Do this to go to the TAIL ID ENTRY page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect TAIL ID on the EFB MAINTENANCE page.\u00a02.Tail ID Entry FunctionsThe TAIL ID ENTRY page has a touch screen-based keyboard with a data field above the keyboard.Use the touch screen to enter the tail ID number. These are the special function keys:\u25cfSYMB \u2013 makes the keyboard show symbols\u25cfSHIFT\u2013 makes the keyboard show capitalized letters\u25cfSP \u2013 space\u25cfBKSP \u2013 backspace\u25cfCLR FLD \u2013 clears the field.3.Tail ID ComparisonWhen you enter the tail ID, the EU (Electronic Unit) compares the tail ID value with the value you enter in the opposite EU (Electronic Unit). If the two values are not the same, the active DU (Display Unit) will show one of these messages:\u25cfUNABLE TO COMPARE \u2013 the opposite DU (Display Unit) must be on and not in LOAD mode\u25cfTAIL ID MISMATCH \u2013 the opposite DU (Display Unit) does not agree with the recorded value.The EFB (Electronic Flight Bag) compares tail ID values automatically every time the system is turned on. The EFB (Electronic Flight Bag) records a fault when the tail IDs do not match.Figure\u00a01\u00a0\u00a0EFB - TAIL ID ENTRY PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TAIL ID ENTRY PAGE - OPERATIONFigure\u00a02\u00a0\u00a0EFB - TAIL ID ENTRY PAGE - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TAIL ID ENTRY PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

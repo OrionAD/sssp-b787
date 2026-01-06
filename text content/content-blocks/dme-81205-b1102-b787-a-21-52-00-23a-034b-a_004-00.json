@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-23a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-23A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Fan Check Valve \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Fan Check Valve\nComponent Description\nDescription1.PurposeThe RAF (Ram Air Fan) check valve prevents the backflow of ram air during RAF (Ram Air Fan) operation on the ground.2.GeneralThe RAF (Ram Air Fan) check valve opens by the air pressure caused by airplane movement in the air. This lets external air go through the inlet and outlet ducts and HX (Heat Exchanger)s for cooling of pack air and cooling fluid.When the airplane is in the air, ram air moves freely through the check valve and out through the ram air outlet door. When the airplane is on the ground, the ram air check valve is closed during RAF (Ram Air Fan) operation.The RAF (Ram Air Fan) check valve is in the ram air outlet duct in parallel with the ram fan. This valve is between the HX (Heat Exchanger)s and the ram air outlet door.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN CHECK VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

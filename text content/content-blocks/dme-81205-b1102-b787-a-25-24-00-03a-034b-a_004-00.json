@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-24-00-03a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "24",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-24-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Closets, Partitions, and Outlets - Class Divider \u2013 Component Description\nSystems Description Section\n787Closets, Partitions, and Outlets - Class Divider\nComponent Description\nDescription1.PurposeClass dividers divide the passenger compartment into different areas.2.GeneralClass dividers are attached to seat tracks in adaptable zones and use PSU (Passenger Service Unit)s for support at the top. Class dividers are nonmetallic.Figure\u00a01\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - CLASS DIVIDER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - CLASS DIVIDER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-13a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-13A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Control Lever \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Control Lever\nComponent Description\nDescription1.IntroductionYou use the flap control module to control the LE (Leading Edge) slats and TE (Trailing Edge) flaps.You can control these HLF (High Lift Function) systems in both primary and secondary modes with the flap lever.2.Flap Control ModuleThese are the components in the flap control module:\u25cfFlap lever \u25cfGates (2)\u25cfRVDT (Rotary Variable Differential Transformer)s (4)\u25cfRVDT (Rotary Variable Differential Transformer) dual gears (2).3.Flap LeverThe flap lever operates the four RVDT (Rotary Variable Differential Transformer)s at the same time.4.GeneralThese are the detent positions: \u25cf0\u25cf1\u25cf5\u25cf15\u25cf20\u25cf25\u25cf30.5.RVDT and Dual-Gear AssemblyMovement of the flap lever drives the four RVDT (Rotary Variable Differential Transformer) resolvers through two dual-gear assemblies. Each RVDT (Rotary Variable Differential Transformer) has an internal shaft that connects to the dual-gear assemblies. If an internal failure of an RVDT (Rotary Variable Differential Transformer) prevents rotation, that internal shaft shears. This lets the flap lever drive the remaining RVDT (Rotary Variable Differential Transformer)s.The flap lever drives two RVDT (Rotary Variable Differential Transformer)s through each dual-gear assembly.6.Functional DescriptionThe four RVDT (Rotary Variable Differential Transformer)s each connect to an ACE (Actuator Control Electronics) module in each of the four FCE (Flight Control Electronics) cabinets.Each ACE (Actuator Control Electronics) sends an excitation reference voltage to the RVDT (Rotary Variable Differential Transformer) it connects to. The flap lever driven position of the resolver inside the RVDT (Rotary Variable Differential Transformer) will change this voltage and send a variable sine/cosine signal back to the ACE (Actuator Control Electronics). The ACE (Actuator Control Electronics) uses calculated angles for the commanded position of the LE (Leading Edge) slats and TE (Trailing Edge) flaps.The ACE (Actuator Control Electronics) sends this commanded position to the three FCM (Flight Control Module)s. Based on the current flight mode, the FCM (Flight Control Module) determines the correct position for the LE (Leading Edge) slats and TE (Trailing Edge) flaps. The FCM (Flight Control Module) sends this data to the ACE (Actuator Control Electronics). The ACE (Actuator Control Electronics) sends commands to operate the slats and flaps.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP CONTROL LEVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP CONTROL LEVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

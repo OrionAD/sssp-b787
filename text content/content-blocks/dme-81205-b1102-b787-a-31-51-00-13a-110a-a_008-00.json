@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-13a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-13A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Stall Warning Function \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Stall Warning Function\nOperation\nDescription1.GeneralThe SWF (Stall Warning Function) calculates the parameters for these indications:\u25cfPLI (Pitch Limit Indication)\u25cfMaximum and minimum speed calculations.2.Pitch Limit IndicationThe PLI (Pitch Limit Indication) shows on the PFD (Primary Flight Display). It shows the approximate pitch angle when the airplane stalls. The SWF (Stall Warning Function) calculates the PLI (Pitch Limit Indication). The DCAF (Display and Crew Alerting Function) sends the indication data to the GG (Graphics Generator). The GG (Graphics Generator) formats the data and sends it to the PFD (Primary Flight Display).3.Maximum and Minimum Speed CalculationsThe SWF (Stall Warning Function) calculates these parameters:\u25cfMaximum speed\u25cfMinimum speed\u25cfMinimum maneuvering speed.The minimum maneuvering speed is the speed at which the airplane can bank up to 40 degrees and stay above the stall speed.These indications show on the speed tape on the PFD (Primary Flight Display):\u25cfMaximum speed \u2013 black and red bar at the top of the speed tape\u25cfMinimum speed \u2013 black and red bar at the bottom of the speed tape\u25cfMinimum maneuvering speed \u2013 amber line above the minimum speed indication.The FMF (Flight Management Function) calculates maximum maneuvering speed.Figure\u00a01\u00a0\u00a0Caution and Warning Systems - Stall Warning Function - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Caution and Warning Systems - Stall Warning Function - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-08a-034b-a_007-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control - 115 VAC Control Bus Tie Breaker \u2013 Component Description\nSystems Description Section\n787AC Generation and Bus Control - 115 VAC Control Bus Tie Breaker\nComponent Description\nDescription1.PurposeThe BTB (Bus Tie Breaker) connects the 115V (Volts)AC (Alternating Current) buses together and 235V (Volts)AC (Alternating Current) buses together as necessary to supply electrical power to the bus when a source is not on.2.GeneralGCU (Generator Control Unit)s operate the 235V (Volts)AC (Alternating Current)BTB (Bus Tie Breaker)s. BPCU (Bus Power Control Unit)s operate the 115V (Volts)AC (Alternating Current)BTB (Bus Tie Breaker)s.Figure\u00a01\u00a0\u00a0AC GENERATION AND BUS CONTROL - 115 VAC CONTROL BUS TIE BREAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - 115 VAC CONTROL BUS TIE BREAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

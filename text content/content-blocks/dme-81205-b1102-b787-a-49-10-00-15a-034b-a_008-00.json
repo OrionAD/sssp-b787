@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-15a-034b-a_008-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-15A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - Auxiliary Power System Doors \u2013 Component Description\nSystems Description Section\n787APU Power Plant - Auxiliary Power System Doors\nComponent Description\nDescription1.PurposeThe APS (Auxiliary Power System) doors give access to the APU (Auxiliary Power Unit) installation for inspection and maintenance.2.Physical DescriptionThere are two APS (Auxiliary Power System) doors (left and right). They are on the lower section of the tailcone. They are clamshell-type doors. The frame structure and the skin of the doors are aluminum. There are three plies of fiberglass bonded to the inner surface of the doors. Flexible insulation blankets are installed on the inner side of the doors. The insulation blankets give fire protection for the doors.There is a fire detector loop attached to the inner surface of the left APS (Auxiliary Power System) door. There are holes in the APS (Auxiliary Power System) doors to drain moisture from the APU (Auxiliary Power Unit) compartment.On each APS (Auxiliary Power System) door, there is a vent door. These vent doors permit equalization of pressure outside the compartment and the safe opening and closing of the main access doors while the APU (Auxiliary Power Unit) is running. Each vent door has one latch and is spring-loaded closed.Figure\u00a01\u00a0\u00a0APU POWER PLANT - AUXILIARY POWER SYSTEM DOORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - AUXILIARY POWER SYSTEM DOORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

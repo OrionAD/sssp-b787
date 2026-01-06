@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-22a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-22A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Fan Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Fan Temperature Sensor\nComponent Description\nDescription1.PurposeThe RAF (Ram Air Fan) temperature sensor senses the air temperature out of the RAF (Ram Air Fan) and sends the data to the PCU (Pack Control Unit).2.General Each RAF (Ram Air Fan) has dual outlet temperature sensors. The sensors are on the outlet end of the RAF (Ram Air Fan). The PCU (Pack Control Unit) uses the temperature data from each temperature sensor to calculate corrected flow of the RAF (Ram Air Fan).Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15;\nLINE 22 POST-001~POST-999 B787-81205-SB210056-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

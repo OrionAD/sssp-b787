@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-11a-055c-a_011-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-11A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System \u2013 Component Location\nSystems Description Section\n787Crew Oxygen System\nComponent Location\nDescription1.Forward EE CompartmentThese components of the crew oxygen system are in the forward EE (Electronic Equipment) compartment:\u25cfCrew oxygen cylinder (2)\u25cfRemote fill panel\u25cfDistribution manifold\u25cfCrew oxygen pressure sensor\u25cfCrew oxygen flow fuse.2.Forward FuselageThe overboard discharge indicator (green disc) is on the lower right side (zone 114) of the forward fuselage.3.Flight CompartmentThese components of the crew oxygen system are in the flight compartment:\u25cfOxygen masks (4)\u25cfOxygen mask stowage boxes (4).Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - FORWARD EE COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - FORWARD EE COMPARTMENT - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0CREW OXYGEN SYSTEM - FORWARD FUSELAGE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - FORWARD FUSELAGE - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0CREW OXYGEN SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

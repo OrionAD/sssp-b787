@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-04a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Engine Harness \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Engine Harness\nComponent Description\nDescription1.PurposeThe engine harnesses supply the electrical interface between electrical components on the APU (Auxiliary Power Unit) and the airplane control and monitoring systems. These are the two engine harnesses for the APU (Auxiliary Power Unit):\u25cfFuel module harness\u25cfAPU (Auxiliary Power Unit) engine harness.2.Physical DescriptionThe fuel module harness gives power connections between the airplane 28V (Volts)DC (Direct Current) power source and the fuel module. It also gives connections between the APU (Auxiliary Power Unit)PMG (Permanent Magnet Generator) and the fuel module. This harness assembly transmits these low voltage input and output electrical signals:\u25cfFuel module power\u25cfMain fuel module unit power.The APU (Auxiliary Power Unit) engine harness gives the connection between the APUC (Auxiliary Power Unit Controller) and all the APU (Auxiliary Power Unit) electrical LRU (Line Replaceable Unit)s. The engine harness assembly transmits low voltage input and output electrical signals to and from these electrical components of the APU (Auxiliary Power Unit):\u25cfInlet sensor module\u25cfOil pump de-prime valve\u25cfScavenge pressure (P3/P4) sensor\u25cfFuel module power\u25cfEngine speed sensor\u25cfExciter\u25cfOil level sensor\u25cfOil temperature sensor\u25cfDual oil pressure (P1/P2) sensor\u25cfEGT (Exhaust Gas Temperature) thermocouple.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU ENGINE HARNESS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU ENGINE HARNESS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

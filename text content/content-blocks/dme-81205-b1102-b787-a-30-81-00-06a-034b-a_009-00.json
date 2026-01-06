@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-81-00-06a-034b-a_009-00",
+  "ata": "30",
+  "subAta": "81",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-81-00-06A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Ice Detection System - Ice Detector \u2013 Component Description\nSystems Description Section\n787Primary Ice Detection System - Ice Detector\nComponent Description\nDescription1.PurposeThe ice detector calculates the relative humidity of the outside air. 2.GeneralThe detector has two assemblies:\u25cfSensor assembly\u25cfElectronics assembly.The two assemblies cannot be separated.The detector weighs 2.6\u00a0lb (1.179\u00a0kg).The sensor assembly is 4.5\u00a0in. (114.3\u00a0mm) high. The sensor assembly is 4.78\u00a0in. (121.4\u00a0mm) in diameter.The electronics assembly is 4.3\u00a0in. (109.22\u00a0mm) high. The electronics assembly is 3.0\u00a0in. (76.2\u00a0mm) in diameter.The sensor assembly has these components:\u25cfAn internal heater\u25cfTwo sensors.The two sensors are platinum resistance thermometers. One is a wet platinum resistance thermometer. One is a dry platinum resistance thermometer.The electronics assembly has three circuit card assemblies and a connector. There is a protective housing around the circuit card assemblies.One circuit card assembly has these functions:\u25cfLightning protection\u25cfEMI (Electro-Magnetic Interference) filter\u25cfHeater control circuit.One circuit card assembly has these functions:\u25cfMicrocontroller\u25cfInput/output\u25cfBIT (Built-In-Test) circuit.One circuit card assembly has these functions:\u25cfPower regulators\u25cfSensor signal conditioning circuits.Figure\u00a01\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - ICE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - ICE DETECTOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - ICE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - ICE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

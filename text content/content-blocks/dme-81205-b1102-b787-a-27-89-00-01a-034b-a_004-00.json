@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-89-00-01a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "89",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-89-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Skew Detection System - Outboard Leading Edge Slat Breakaway Connector \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat Skew Detection System - Outboard Leading Edge Slat Breakaway Connector\nComponent Description\nDescription1.GeneralThe electrical breakaway connectors are used to show an inboard skew condition of either slat 5 or 8.The breakaway connector connects to a cable at slats 5 and 8. The other end of the cable connects to the inboard end of slats 4 and 9.The breakaway connectors are part of a reference electrical circuit. The circuit for the left wing is in the in FCE (Flight Control Electronics) cabinet L. The circuit for the right wing is in FCE (Flight Control Electronics) cabinet C2.2.Component LocationThe electrical breakaway connectors are inboard of the DMA (Detection Mechanism Assembly)s on slats 5 and 8. The breakaway connector cable lanyards connect to the inboard end of slat 4 in the left wing and slat 9 in the right wing.3.Description of FunctionWhen connected to a receptacle, the breakaway connectors complete an electrical circuit to a ground. The completed circuit to a ground shows a normal condition for slats 5 and 8.With slat 5 aligned with slat 4, and slat 8 aligned with slat 9, the breakaway connector remains connected to its receptacle.A skew condition at the inboard end of either slat 5 or 8 causes a breakaway connector to disconnect from its receptacle. This creates a break in an electrical circuit that inputs to the TWB (Translating Wire Bundle) and to the applicable FCE (Flight Control Electronics) cabinet.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT BREAKAWAY CONNECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT BREAKAWAY CONNECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

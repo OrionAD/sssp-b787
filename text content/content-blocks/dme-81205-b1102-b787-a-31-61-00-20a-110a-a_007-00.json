@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-20a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-20A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Primary Flight Display Narrow Format \u2013 Operation\nSystems Description Section\n787Primary Display System - Primary Flight Display Narrow Format\nOperation\nDescription1.Primary Flight Display Narrow Format IndicationsDuring some non-normal operations, the PFD (Primary Flight Display) shows in the narrow format. The narrow format uses half of an HDD (Head-Down Display) screen. This format can show on an outboard HDD (Head-Down Display) or an inboard HDD (Head-Down Display).When the PFD (Primary Flight Display) shows in the narrow format, the auxiliary area goes away. The primary flight display and the mini-map areas are smaller.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY NARROW FORMAT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY NARROW FORMAT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-66-00-01a-055c-a_004-00",
+  "ata": "25",
+  "subAta": "66",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-66-00-01A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Door-Mounted Escape System \u2013 Component Location\nSystems Description Section\n787Door-Mounted Escape System\nComponent Location\nDescription1.Component LocationsThere is a door-mounted escape slide pack and bustle on each of the eight passenger doors. Doors 2L, 2R, 4L, and 4R are Type A and have dual-lane escape slides/rafts. Doors 1L, 1R, 3L, and 3R are Type C and have single-lane slides/rafts.Figure\u00a01\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

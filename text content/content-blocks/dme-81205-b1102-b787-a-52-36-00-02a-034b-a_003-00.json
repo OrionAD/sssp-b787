@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-36-00-02a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "36",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-36-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Bulk Cargo Door System - Bulk Cargo Door \u2013 Component Description\nSystems Description Section\n787Bulk Cargo Door System - Bulk Cargo Door\nComponent Description\nDescription1.PurposeThe BCD (Bulk Cargo Door) gives access to the aft bulk cargo area of the airplane fuselage.2.GeneralThe BCD (Bulk Cargo Door) is on the left side of section 47. It is a plug-type door that has a hinge on the top. The BCD (Bulk Cargo Door) is manually operated (no power assist) to open and close. The BCD (Bulk Cargo Door) opens inward and upward into the bulk cargo compartment. The door opening is 40\u00a0in. (102\u00a0cm) wide and 46\u00a0in. (117\u00a0cm) high.These are the primary components of the BCD (Bulk Cargo Door):\u25cfTwo latch handles (interior and exterior)\u25cfTwo latch pins connected to the handles by an overcenter linkage\u25cfLatch pin sensor on the aft latch pin fitting\u25cfTen door stop pins and pads that react to internal pressure\u25cfTwo hinge arms that the door rotates on\u25cfGas spring (counterbalance mechanism) that helps move the door up\u25cfDamper (snubber) that controls the rate at which the door closes\u25cfCentering rollers that center the door in the cutout.Figure\u00a01\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

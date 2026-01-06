@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-44-00-00a-042a-a_011-00",
+  "ata": "33",
+  "subAta": "44",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-44-00-00A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Anti-Collision Lights \u2013 Description of Function\nSystems Description Section\n787Anti-Collision Lights\nDescription of Function\nDescription1.GeneralThe anti-collision lights show light to make the airplane more visible to others. The anti-collision lights are on the top of the fuselage, the bottom of the fuselage, and the tailcone.2.Anti-Collision LightsThe RPDS (Remote Power Distribution System) gives 115V (Volts)DC (Direct Current) power to the anti-collision lights.The P5 panel has switches for the anti-collision lights:\u25cfThe BEACON switch\u25cfThe STOBE switch.Use the BEACON switch to set the body anti-collision lights. The signal goes to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) software is in the CCR (Common Computing Resource) cabinet. It controls these lights:\u25cfExterior\u25cfCargo\u25cfService.The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) software sends a signal through the CDN (Common Data Network) to the appropriate RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit)s give power to the lights.Use the STROBE switch to set the wing and tailcone anti-collision lights. The signal goes to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The CCR (Common Computing Resource) cabinets send a signal through the CDN (Common Data Network) to the appropriate RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit)s give power to the light assemblies.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)Figure\u00a02\u00a0\u00a0ANTI-COLLISION LIGHTS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ANTI-COLLISION LIGHTS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

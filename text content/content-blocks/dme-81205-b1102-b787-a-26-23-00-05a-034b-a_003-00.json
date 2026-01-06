@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-05a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Filter/Regulator \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Filter/Regulator\nComponent Description\nDescription1.GeneralThe cargo compartment fire extinguishing filter/regulator filters the extinguishing agent and meters the flow from the LRD (Low Rate Discharge) bottles only. LRD (Low Rate Discharge) bottle discharge is achieved by rupturing a burst disc on each bottle and releasing the fire extinguishing agent upstream of the filter/regulator. The filter/regulator controls the flow rate of the fire extinguishing agent to a constant rate to maintain agent concentrations at more than 3 percent.2.DescriptionThe filter/regulator consists of a filter/dryer, pressure regulator, and orifice to control the flow of the fire extinguishing agent.There is an integral dryer within the filter/regulator that uses a desiccant to remove water from the extinguishing agent.There is a desiccant sight glass on the filter regulator that lets you see when the desiccant is contaminated and the filter/regulator needs to be replaced.These are the indications on the desiccant indicator:\u25cfBlue = GOOD\u25cfPink = REPLACEMENT REQUIRED.The filter/regulator also contains a diaphragm (safety relief rupture disc) that will break and release the pressure in the LRD (Low Rate Discharge) manifold if it is too high. If this condition occurs, the agent releases into the area behind the cargo compartment sidewall panel.A label covers the burst fitting. Damage to the label is an indication of damage to the filter regulator from too much pressure.From the inlet port, extinguishing agent goes through the filter/dryer element, then through the regulator to the outlet port. The regulator controls the flow of the agent to keep a 3 percent concentration in the forward/aft cargo compartment. The filter/dryer makes sure that no contamination goes to the regulator. The regulator controls the flow of extinguishing agent to the discharge nozzles.The filter/regulator meters the flow of extinguishing agent into the cargo compartments. The rate of flow makes sure that a minimum concentration of fire extinguishing agent is at 3 percent in the cargo compartment.The safety relief rupture disc will break between 1135\u00a0psig (7826\u00a0kPa) and 1335\u00a0psig (9205\u00a0kPa) at 70\u00b0F (21\u00b0C).Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FILTER/REGULATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FILTER/REGULATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

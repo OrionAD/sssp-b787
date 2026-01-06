@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-45a-034b-a_012-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-45A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Shutoff Module \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Shutoff Module\nComponent Description\nDescription1.PurposeThe FSM (Fuel Shutoff Module) makes sure that the fuel system always has power to close these shutoff valves:\u25cfEngine fuel shutoff valves (2)\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve.2.GeneralThe FSM (Fuel Shutoff Module) provides backup power by storing energy. Sufficient energy is stored to cycle the three valves three times in one hour. The module uses capacitor technology to provide the energy storage.The module does BIT (Built-In-Test) on its internal components and sends BIT (Built-In-Test) information to a CAN (Controller Area Network) bus interface. The CAN (Controller Area Network) bus sends the data to the CCS (Common Core System) through an RDC (Remote Data Concentrator). The information from the module includes these:\u25cfEnergy storage health\u25cfCircuit breaker status\u25cfProcessor core health\u25cfPart number. 3.Physical DescriptionThe module contains the electronics to provide these:\u25cfOne 28V (Volts)DC (Direct Current) input power interface\u25cfOne hour hold-up, using capacitor technology, to supply power for three fuel shutoff valves\u25cfTCB (Thermal Circuit Breaker) to protect valve wiring\u25cfCAN (Controller Area Network) bus interface\u25cfEMI (Electro-Magnetic Interference) protection for all external interfaces.The circuitry uses a DSP (Digital Signal Processor) core.There is one FSM (Fuel Shutoff Module) in the flight deck. The module has an aluminum housing, four mounting feet, a circuit card, and a connector interface. It is an unsealed enclosure with drain holes.The FSM (Fuel Shutoff Module) does not have loadable software. Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SHUTOFF MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SHUTOFF MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

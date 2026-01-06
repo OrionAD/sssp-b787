@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-50a-110a-a_010-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-50A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CCS Displays Maintenance Pages - Page 4 of 11 \u2013 Operation\nSystems Description Section\n787Primary Display System - CCS Displays Maintenance Pages - Page 4 of 11\nOperation\nDescription1.Maintenance Page IndicationsThe CCS (Common Core System)/CDN (Common Data Network) maintenance page 4 of 11 shows the status of these components:\u25cfL and R HUD (Head-Up Display) projectors\u25cfL and R EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s. On this page, these panels are called the L and R DCP (Display Control Panel)\u25cfFive HDD (Head-Down Display)s. On this page, these displays are called AFD (Adaptive Flight Display)s.\u25cfL and R MFK (Multi-Function Keypad)s. On this page, these panels are called MKP (Multi-Function Key Pad)s.\u25cfL and R CCD (Cursor Control Device)s\u25cfFour GG (Graphics Generator) modules.Status data also shows. These are the symbols:\u25cfGreen boxes and messages \u2013 component or interface is active\u25cfWhite boxes and messages \u2013 component or interface is not active\u25cfAmber \u2013 component or interface is failed.2.Page AccessTo get access to this page, do these steps:\u25cfOn the MAINTENANCE DATA PAGES, select ATA (Air Transport Association) 42 CCS (Common Core System)\u25cfOn the CCS (Common Core System)/CDN (Common Data Network) page 1 of 11, select CCS DCA (DCA (Display and Crew Alerting)).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - PAGE 4 OF 11 - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - PAGE 4 OF 11 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

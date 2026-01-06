@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-03a-034b-a_016-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-03A-034B-A_016-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Recorder System - Flight Recorder Independent Power Supply \u2013 Component Description\nSystems Description Section\n787Flight Recorder System - Flight Recorder Independent Power Supply\nComponent Description\nDescription1.PurposeThe flight recorder independent power supply, also known as the RIPS (Recorder Independent Power Supply), gives power to the forward FR (Flight Recorder) for 10 minutes when airplane power is not available. When airplane power shuts down normally, the RIPS (Recorder Independent Power Supply) continues to give power for 10 minutes. The battery has sufficient power to discharge many times. It takes 15 minutes for the RIPS (Recorder Independent Power Supply) to charge to a minimum level from all conditions. If the RIPS (Recorder Independent Power Supply) battery does not have sufficient charge to operate for 10 minutes, the applicable EICAS (Engine Indication and Crew Alerting System) message shows.The RIPS (Recorder Independent Power Supply) does these things:\u25cfMonitors the airplane 28V (Volts)DC (Direct Current) bus voltage\u25cfCharges the battery pack\u25cfSends normal airplane power to the forward FR (Flight Recorder) and flight deck area microphone\u25cfSends battery power to the forward FR (Flight Recorder) and flight deck area microphone when normal power fails.2.Physical DescriptionThese are the dimensions of the RIPS (Recorder Independent Power Supply):\u25cfLength: 4.5\u00a0in. (114.30\u00a0mm)\u25cfDepth: 4\u00a0in. (101.60\u00a0mm)\u25cfHeight: 3.325\u00a0in. (84.46\u00a0mm).The RIPS (Recorder Independent Power Supply) weighs 2.8\u00a0lb (1.27\u00a0kg).The RIPS (Recorder Independent Power Supply) has a charger assembly and a battery pack assembly. They are in an aluminum chassis.The charger assembly has these components:\u25cfThree PCB (Printed Circuit Board) assemblies\u25cfA circular connector for airplane input\u25cfA connector to connect with the battery pack assembly\u25cfTwo alignment pins.The battery pack assembly has these components:\u25cfBattery\u25cfA connector to connect with the charger assembly\u25cfTwo alignment pins.The battery pack assembly has two captive screw hold-down assemblies that hold it in the charger assembly. They are on the front of the case. The RIPS (Recorder Independent Power Supply) has four captive screws that hold it.3.Functional DescriptionThe RIPS (Recorder Independent Power Supply) does these functions:\u25cfMonitors the airplane 28 V (Volts)DC (Direct Current) bus voltage\u25cfCharges and maintains the battery pack\u25cfPowers the recorder equipment.If the airplane bus voltage decreases to 18V (Volts)DC (Direct Current), the power switch closes to discharge emergency battery power at more than 22V (Volts)DC (Direct Current). If the airplane bus voltage increases to more than 18.3V (Volts)DC (Direct Current), the power switch in the RIPS (Recorder Independent Power Supply) opens.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT RECORDER INDEPENDENT POWER SUPPLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT RECORDER INDEPENDENT POWER SUPPLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT RECORDER INDEPENDENT POWER SUPPLY - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT RECORDER INDEPENDENT POWER SUPPLY - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

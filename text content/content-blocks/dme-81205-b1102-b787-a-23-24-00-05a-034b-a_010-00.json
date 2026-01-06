@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-24-00-05a-034b-a_010-00",
+  "ata": "23",
+  "subAta": "24",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-24-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ELT System - ELT Control Panel \u2013 Component Description\nSystems Description Section\n787ELT System - ELT Control Panel\nComponent Description\nDescription1.PurposeThe ELT (Emergency Locator Transmitter) control panel lets you operate, reset, and do a test of the ELT (Emergency Locator Transmitter) system.2.Controls and IndicationsThe ELT (Emergency Locator Transmitter) control panel has a three-position switch with a guard. These are the switch positions:\u25cfRESET \u2013 stops any ELT (Emergency Locator Transmitter) transmission\u25cfARMED \u2013ELT (Emergency Locator Transmitter) is armed and ready to operate\u25cfON \u2013ELT (Emergency Locator Transmitter) transmits until you move the switch to RESET.Figure\u00a01\u00a0\u00a0ELT SYSTEM - ELT CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELT SYSTEM - ELT CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

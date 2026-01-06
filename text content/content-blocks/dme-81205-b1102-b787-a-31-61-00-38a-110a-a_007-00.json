@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-38a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-38A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Synoptic Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Synoptic Overview\nOperation\nDescription1.GeneralSynoptic pages give a graphical representation of airplane systems. The word SYNOPTIC combines the words synopsis (summary) and optics (visual). Synoptic pages are dynamic displays in color of real-time data. Synoptic pages are available for these systems:\u25cfElectrical\u25cfHydraulic\u25cfFuel\u25cfAir\u25cfDoors\u25cfLanding gear\u25cfFlight controls.2.Synoptic ControlUse the SYS (System) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or an MFK (Multi-Function Keypad) to show the SYS (System) menu. A menu bar at the top of the status page gives access to the synoptic pages.When you push the SYS (System) switch on the ground with no engines running, the status page shows. If an engine is running when you push the SYS (System) switch, the FCTL synoptic shows. When you push the SYS (System) switch in the air, the FUEL synoptic normally shows. If there is a problem with a system, the synoptic for that system shows instead of the FUEL synoptic.If a synoptic shows a fault or data that is outside the normal range, the menu selection for that synoptic shows in amber.The same menu bar shows on all the synoptic pages. The current selection has a green highlight. You use the CCD (Cursor Control Device) or the cursor control selector on an MFK (Multi-Function Keypad) to move the cursor and make selections.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - SYNOPTIC OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - SYNOPTIC OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

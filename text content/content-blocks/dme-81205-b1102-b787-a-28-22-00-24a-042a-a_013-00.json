@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-24a-042a-a_013-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-24A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Scavenge \u2013 Description of Function\nSystems Description Section\n787Engine Fuel Feed System - Fuel Scavenge\nDescription of Function\nDescription1.GeneralWhen the center tank has sufficient fuel, it supplies fuel to the two engines. When the fuel level in the center tank is low, the center tank OJ (Override/Jettison) pumps are manually turned off. The remaining fuel is then scavenged to the main tanks.2.PowerPower for the scavenge function is from the left main 28V (Volts)DC (Direct Current) bus and the right main 28V (Volts)DC (Direct Current) bus.3.Fuel Scavenge FunctionThe fuel scavenge system can move fuel at a maximum of 8000\u00a0lb (3629\u00a0kg) per hour. This is equal to the fuel that the engines use. This function operates in the air and on the ground.There are two scavenge jet pumps, one on each side of the center tank. The jet pumps get operation pressure (motive flow) from the engine fuel feed manifold. This comes from the two sides of the crossfeed valve. Two scavenge isolation valves open to let the motive flow go to the jet pumps. The jet pumps operate for these conditions:\u25cfCenter tank OJ (Override/Jettison) pumps are set to the off position\u25cfThere is fuel in the center tank and capacity in the main tanks to receive fuel\u25cfScavenge isolation valves are open\u25cfPressure is in the engine fuel feed manifold.The scavenge function stops for these conditions:\u25cfThe two main tank pumps on the same side are set to the off position\u25cfFuel balance function is in operation\u25cfFuel jettison function is on\u25cfThe main tank that gets the fuel becomes full\u25cfThe engine that is supplied by the main tank is on suction feed. This keeps air out of the engine fuel feed manifold.The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) controls the scavenge function.The FQMS (Fuel Quantity Management System) function gives a signal to an RPDU (Remote Power Distribution Unit) to operate the scavenge isolation valves. The isolation valves move with motor actuators. The RPDU (Remote Power Distribution Unit) gives the left main 28V (Volts)DC (Direct Current) bus (L 28V DC) and right main 28V (Volts)DC (Direct Current) bus (R 28V DC) power to the related valve actuators.Power to operate the actuator goes through limit switches in the actuator. The actuator moves the valve to the set position. When the valve is in the set position, the limit switches remove power from the actuator. Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE - DESCRIPTION OF FUNCTIONFigure\u00a02\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

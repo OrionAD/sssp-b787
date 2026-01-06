@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-00a-040b-a_009-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors \u2013 General System Description\nSystems Description Section\n787Service and Miscellaneous Doors\nGeneral System Description\nDescription1.GeneralThe equipment compartment doors give maintenance access to compartments that contain components and equipment. The service doors give maintenance access to servicing areas.2.Components and Interfaces \u2013 Equipment Compartment DoorsThese are the equipment compartment doors:\u25cfFAD (Forward Access Door)\u25cfFEEAD (Forward Electronic Equipment Access Door)\u25cfAEEAD (Aft Electronic Equipment Access Door)\u25cfAft keel beam fairing door\u25cfECS (Environmental Control System) access doors\u25cfService access door\u25cfControls access door\u25cfAPU (Auxiliary Power Unit) access door.The FAD (Forward Access Door) interfaces with the door warning system. The FEEAD (Forward Electronic Equipment Access Door) and AEEAD (Aft Electronic Equipment Access Door) interface with the door warning system.3.Components and Interfaces \u2013 Service DoorsThese are the service doors:\u25cfExternal ground power supply doors\u25cfPotable water service door\u25cfRefueling station doors\u25cfWaste tank service door.The refueling service door interfaces with the door warning system.4.System DescriptionThe exterior equipment compartment and service doors manually open and close to give access to the related equipment compartments and servicing areas.Figure\u00a01\u00a0\u00a0EMERGENCY EXIT (52-20) - SERVICE AND MISCELLANEOUS DOORS (52-40)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY EXIT (52-20) - SERVICE AND MISCELLANEOUS DOORS (52-40)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

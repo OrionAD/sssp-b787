@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-44-00-01a-034b-a_008-00",
+  "ata": "30",
+  "subAta": "44",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-44-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Windshield Washer System - Windshield Washer Pump/Tank \u2013 Component Description\nSystems Description Section\n787Windshield Washer System - Windshield Washer Pump/Tank\nComponent Description\nDescription1.PurposeThe windshield washer pump/tank assembly contains a reservoir to hold washer fluid and pumps to deliver washer fluid to both outside windshield surfaces.2.Windshield Washer PowerPower to the windshield washer pumps is from a RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) supplies 28V (Volts)DC (Direct Current) power to the two washer pushbutton switches, then directly to the windshield washer pump assembly.3.ReservoirThe reservoir holds 0.36\u00a0gal (1.35\u00a0l) of washer fluid. There is no electronic indication for washer fluid quantity. The tank is translucent for visual verification of fluid quantity.4.Fluid SprayWhen you push a washer switch (L WASHER, R WASHER), the electrical power goes to the related windshield washer assembly to operate the pump assembly. The pump assembly has two pumps. Each pump independently gives a spray of fluid to the associated forward window. The fluid is dispensed on the windows though the washer nozzles. The windshield washer is for ground use only. It can be used during taxi.Figure\u00a01\u00a0\u00a0WINDSHIELD WASHER SYSTEM - WINDSHIELD WASHER PUMP/TANK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WASHER SYSTEM - WINDSHIELD WASHER PUMP/TANK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

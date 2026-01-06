@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-81a-034b-a_015-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-81A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Head-Down Display \u2013 Component Description\nSystems Description Section\n787Primary Display System - Head-Down Display\nComponent Description\nDescription1.PurposeThe PDS (Primary Display System) has five HDD (Head-Down Display)s:\u25cfTwo outboard HDD (Head-Down Display)s\u25cfTwo inboard HDD (Head-Down Display)s\u25cfOne lower HDD (Head-Down Display).The two outboard HDD (Head-Down Display)s usually show the PFD (Primary Flight Display) and AUX (Auxiliary) display.One inboard HDD (Head-Down Display) usually shows the EICAS (Engine Indication and Crew Alerting System).The two inboard HDD (Head-Down Display)s and the lower HDD (Head-Down Display) are MFD (Multi Function Display)s. The MFD (Multi Function Display)s can show many display formats.2.Physical DescriptionThese are the dimensions of each HDD (Head-Down Display):\u25cf13.6\u00a0in. (34.5\u00a0cm) wide\u25cf10.7\u00a0in. (27.2\u00a0cm) high\u25cf6.8\u00a0in. (17.3\u00a0cm) deep.The display area is 12\u00a0in. (30.5\u00a0cm) by 9\u00a0in. (22.9\u00a0cm).The HDD (Head-Down Display) weighs 17\u00a0lb (7.7\u00a0kg).The HDD (Head-Down Display) has an LCD (Liquid Crystal Display). Each HDD (Head-Down Display) has a BLS (Bezel Light Sensor) on the bottom of the faceplate. Each HDD (Head-Down Display) has two front handles to aid with removal and installation.3.Functional DescriptionThese HDD (Head-Down Display)s get power from the captain instrument bus:\u25cfLOB (Left Outboard)\u25cfLIB (Left Inboard)\u25cfLower.The ROB (Right Outboard) and the RIB (Right Inboard)HDD (Head-Down Display)s get power from the 28V (Volts)DC (Direct Current) right main bus. The inboard HDD (Head-Down Display)s send 24V (Volts)DC (Direct Current) and \u20135V (Volts)DC (Direct Current) to the RLS (Remote Light Sensor)s on the glareshield.Each HDD (Head-Down Display) has four fiber-optic pixel bus inputs. One bus comes from each of the four GG (Graphics Generator) modules. The fiber-optic buses send the display and source selection data. One fiber-optic bus operates at a time. Each HDD (Head-Down Display) sends this data to two of the RDC (Remote Data Concentrator)s on an ARINC (Aeronautical Radio Incorporated) 429 data bus:\u25cfBIT (Built-In-Test)\u25cfMonitor\u25cfStatus data.Manual brightness control signals go to the RDC (Remote Data Concentrator)s. The RDC (Remote Data Concentrator)s calculate the positions of the brightness control knobs and send the data to the DCAF (Display and Crew Alerting Function) on the CDN (Common Data Network).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-DOWN DISPLAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-DOWN DISPLAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

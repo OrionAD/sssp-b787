@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-62a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-62A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Return Filter Module Filter Bypass Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Return Filter Module Filter Bypass Valve\nComponent Description\nDescription1.PurposeThe return filter module filter bypass valve lets hydraulic fluid go around the filter element if there is a clogged filter.2.GeneralThe return filter module bypass valve opens when pressure across the filter element is more than 120 PSID (Pounds per Square Inch Differential).Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE FILTER BYPASS VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE FILTER BYPASS VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-71-00-02a-042a-a_010-00",
+  "ata": "21",
+  "subAta": "71",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-71-00-02A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Humidification System \u2013 Description of Function\nSystems Description Section\n787Humidification System\nDescription of Function\nDescription1.GeneralThere is a humidifier in the flight deck conditioned air supply duct in the left sidewall. The humidifier is downstream of the connection of the left and right packs flight deck conditioned air supply ducts. The humidifier adds moisture to the supply air. The moist air goes to all areas in the flight deck.There is a humidifier in the crew rest conditioned air supply ducts. The humidifier increases the relative humidity in the crew rest. The moist air goes to all areas in the crew rest. The humidifier operates when the supply air flows into the crew rest. An EICAS (Engine Indication and Crew Alerting System) status message appears when there is a malfunction in the related zonal dryer that sends control data to the humidifier and can have an effect on it. Maintenance pages show operational and functional data for the zonal dryer and crew rest.2.PowerThe CCS (Common Core System) controls an RPDU (Remote Power Distribution Unit) to supply 28V (Volts)DC (Direct Current) to the humidifier.3.Conditioned Air HumidificationThe humidifier SOV (Shutoff Valve) opens to let potable water go to the humidifier pulse valve. Control data that goes to the pulse valve periodically opens the valve to let a small quantity of water go into the humidifier pad. The evaporative pad must be kept wet. When there is more water than necessary in the pad, it flows out to a tray at the bottom of the humidifier and goes out to the airplane bilge area. There is a water level sensor to sense when the cassette tray is full. When this occurs, the zonal controller sends data to the HIU (Humidifier Interface Unit) to close the potable water SOV (Shutoff Valve). The pulse valve has a spring that causes it to close when there is no power.When conditioned air flows through the pad, water goes from the pad to the air. This makes the air moist. The moist air goes through the ducts of the distribution system to mix with the supply air and increase its relative humidity. The HUMID switch on the P5 panel controls if the humidifier is on or off. There is a manual shutoff handle for the SOV (Shutoff Valve).The CCS (Common Core System) sends data to the zonal dryer controller. The controller sends control data to the HIU (Humidifier Interface Unit) for these operations:\u25cfOpen/close the potable water SOV (Shutoff Valve)\u25cfPower the pulse valve\u25cfPower the water level sensor\u25cfControl the pulse valve to send water to the humidifier pad.The flight deck humidifier HIU (Humidifier Interface Unit) receives control data from the forward zonal dryer controller.The OFCR (Overhead Flight Crew Rest)HIU (Humidifier Interface Unit) receives control data from the forward zonal dryer. The OFAR (Overhead Flight Attendant Rest)HIU (Humidifier Interface Unit) receives control data from the aft zonal dryer.Figure\u00a01\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)Figure\u00a02\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

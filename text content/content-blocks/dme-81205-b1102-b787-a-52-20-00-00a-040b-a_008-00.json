@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-20-00-00a-040b-a_008-00",
+  "ata": "52",
+  "subAta": "20",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-20-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Emergency Exit Doors \u2013 General System Description\nSystems Description Section\n787Emergency Exit Doors\nGeneral System Description\nDescription1.Components and InterfacesEmergency exit doors has one component: the flight deck overhead (crew escape) door.The crew escape door has these interfaces:\u25cfAirplane structure\u25cfDoor indication system.2.System DescriptionThe crew escape door has a handle in the flight compartment. You turn the handle to open or close the door.Figure\u00a01\u00a0\u00a0EMERGENCY EXIT (52-20) - SERVICE AND MISCELLANEOUS DOORS (52-40)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY EXIT (52-20) - SERVICE AND MISCELLANEOUS DOORS (52-40)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

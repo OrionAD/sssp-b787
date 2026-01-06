@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-70a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-70A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reservoir Auto-Bleed Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reservoir Auto-Bleed Valve\nComponent Description\nDescription1.PurposeThe reservoir auto-bleed valve removes air from the reservoir.2.GeneralEach of the three hydraulic system reservoirs has an auto-bleed valve.The auto-bleed valve is normally closed. It operates on the ground. When the HYDIF (Hydraulic Interface Function) senses air in its plenum chamber, it opens the valve to bleed the air. The internal light source/sensor determines if air is in the reservoir. The HYDIF (Hydraulic Interface Function) enables operation of the auto-bleed valves through related RPDU (Remote Power Distribution Unit)s. Related RDC (Remote Data Concentrator)s monitor the auto-bleed command.When the HYDIF (Hydraulic Interface Function) enables an auto-bleed valve, these are true:\u25cfIt can be open for a maximum of 4 minutes\u25cfIt has a minimum of 8 minutes between cycles.There is a maximum fluid release of one drop in five cycles of auto-bleed valve operation.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR AUTO-BLEED VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR AUTO-BLEED VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

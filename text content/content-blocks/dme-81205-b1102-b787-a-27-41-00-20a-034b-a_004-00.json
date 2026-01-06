@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-20a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-20A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Position Sensor \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Position Sensor\nComponent Description\nDescription1.PurposeThe three horizontal stabilizer position sensors on the HSTA (Horizontal Stabilizer Trim Actuator) differential gearbox measure the position of the horizontal stabilizer. The sensors are resolver-type sensors.2.GeneralAll three sensors are on the lower section of the differential gearbox. The three sensors provide redundant stabilizer position. Each position sensor interfaces with the differential gearbox bull gear through an independent gear path. The sensors monitor travel limits and provide position feedback to the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit) and the FCE (Flight Control Electronics) cabinets.Two of the sensors have interface with the EMCU (Electric Motor Control Unit)s and one has interface with an FCE (Flight Control Electronics) cabinet. These are the sensor interfaces:\u25cfSensor 1 \u2013FCE (Flight Control Electronics) L\u25cfSensor 2 \u2013EMCU (Electric Motor Control Unit) L2\u25cfSensor 3 \u2013EMCU (Electric Motor Control Unit) R2.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER POSITION SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER POSITION SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

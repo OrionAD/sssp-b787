@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-03a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Bottle \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Bottle\nComponent Description\nDescription1.PurposeThe cargo compartment fire extinguishing bottles contain pressurized fire extinguishing agent to release into the forward, aft, or bulk cargo compartment if a cargo fire occurs.2.GeneralThere are HRD (High Rate Discharge) and LRD (Low Rate Discharge) fire extinguishing bottles. The bottles contain a Halon fire extinguishing agent.The HRD (High Rate Discharge) bottles release their contents very quickly to make the Halon concentration in the cargo compartment 5 percent. This makes sure that a cargo fire extinguishes quickly.The LRD (Low Rate Discharge) bottles release their contents after 15 minutes to keep the fire stopped. This makes sure that the fire will not reignite.A filter regulator makes the Halon from the LRD (Low Rate Discharge) bottles go into the cargo compartments more slowly than the HRD (High Rate Discharge)s. This makes the Halon concentration a minimum of 3 percent in the cargo compartment.Each bottle has handles and rails that help ease maintenance.When the bottle rails are set on the airplane rails, the mechanic can slide the bottle into position. The rails are indexed and, along with the TCPT (Temperature Compensated Pressure Transducer) part number, provide protection so that the correct bottle is in the correct location.Each bottle has an integrated discharge squib and TCPT (Temperature Compensated Pressure Transducer).The TCPT (Temperature Compensated Pressure Transducer) is welded into each bottle and monitors the pressure of each bottle. The TCPT (Temperature Compensated Pressure Transducer) sends this data to the CFPS (Cargo Fire Protection System):\u25cfBottle pressure\u25cfBottle part number\u25cfTracks the last hydrostatic test date\u25cfTracks the pressure cycles.The fire extinguishing bottles are arranged specifically depending on airplane model and/or configuration. If a fire extinguishing bottle is in the incorrect position, the CFPS (Cargo Fire Protection System) will recognize that the part number output by the TCPT (Temperature Compensated Pressure Transducer) is incorrect. The data shows on the Displays Maintenance Data Page as not supporting the required ETOPS (Extended Twin Operations) configuration.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

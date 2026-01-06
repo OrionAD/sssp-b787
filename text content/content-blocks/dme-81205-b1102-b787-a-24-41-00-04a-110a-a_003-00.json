@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-41-00-04a-110a-a_003-00",
+  "ata": "24",
+  "subAta": "41",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-41-00-04A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AC External Power - Indications \u2013 Operation\nSystems Description Section\n787AC External Power - Indications\nOperation\nDescription1.GeneralThe EP (External Power) indications show on these pages:\u25cfMiscellaneous controls\u25cfElectrical maintenance page 1\u25cfElectrical synoptic\u25cfESIC (Electrical System Indication and Control).2.Miscellaneous System Controls PageThe miscellaneous system controls page lets you optimize the EP (External Power) source. This lets you use the full capacity of the EP (External Power) source.These are the selectable values:\u25cf90 KVA (Kilovolt Amperes)\u25cf120 KVA (Kilovolt Amperes)\u25cf140 KVA (Kilovolt Amperes)\u25cf160 KVA (Kilovolt Amperes)\u25cf180 KVA (Kilovolt Amperes).3.Electrical Maintenance Page 1These EP (External Power) parameters show on maintenance page 1:\u25cfVoltage\u25cfFrequency\u25cfLoad\u25cfSource active power level.4.Electrical Synoptic PageThe synoptic page shows the EP (External Power) connection status and current load shed status.5.Electrical System Indication and Control PageThe ESIC (Electrical System Indication and Control) page shows the status of the EP (External Power) sources and contactor status.Figure\u00a01\u00a0\u00a0AC EXTERNAL POWER - INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC EXTERNAL POWER - INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

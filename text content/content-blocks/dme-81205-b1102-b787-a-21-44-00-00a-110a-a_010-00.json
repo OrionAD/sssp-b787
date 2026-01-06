@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-00a-110a-a_010-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-00A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System \u2013 Operation\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System\nOperation\nDescription1.GeneralThe aft and bulk cargo compartment heating system includes these subsystems:\u25cfAft cargo compartment heating\u25cfBulk cargo compartment heating.2.Aft Cargo Compartment HeatingThe aft cargo compartment heating subsystem uses exhaust air from the aft EE (Electronic Equipment) cooling system to give heat to the aft cargo compartment. Temperature data for the aft cargo compartment comes from the cargo compartment smoke detectors. There are no manual controls for the aft cargo compartment heating system.3.Bulk Cargo Compartment HeatingThe bulk cargo compartment heating subsystem moves air from the right cheek area of the bulk cargo compartment to control the bulk cargo compartment temperature to 70\u00b0F (21\u00b0C). Flight compartment controls let you make the heating system go off. Data from the CARGO TEMP - BULK heater control switch on the P5 panel enables control of the heater by the CCS (Common Core System) through a RPDU (Remote Power Distribution Unit). The CCS (Common Core System) gets overtemperature data from the heater through RDC (Remote Data Concentrator)s. The CCS (Common Core System) uses data from the dual-element area temperature sensor in the cargo compartment and the duct temperature sensor, downstream of the in-line heater, to calculate control the temperature of the forward cargo compartment.4.Cargo Temperature PanelThe CARGO TEMP panel on the P5 panel has a switch for the bulk cargo compartment heater control. The switch shows AUTO when the CCS (Common Core System) controls the heater. The switch shows OFF when the heater receives no power.5.Head-Down DisplayThe HDD (Head-Down Display) shows EICAS (Engine Indication and Crew Alerting System) status messages for malfunction conditions in different cargo compartment heating subsystems. Advisory messages show when all cargo heat temperature sensors in a cargo compartment have malfunction conditions. Maintenance pages show operation and functional data for the aft and bulk cargo compartment heating systems.This is the aft cargo heat data that shows:\u25cfArea temperature\u25cfSupply valve positionThis is the bulk cargo heat data that shows:\u25cfBulk cargo compartment area temperature\u25cfHeater duct temperature\u25cfSupply valve position\u25cfHeater status\u25cfSupply fan status\u25cfSupply fan speed.Cargo smoke detector data also shows for the aft and bulk cargo compartments.Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-15a-034b-a_004-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-15A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Toilet Flush Switch \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Toilet Flush Switch\nComponent Description\nDescription1.PurposeThe toilet flush switch starts the flush sequence.2.GeneralPush or touch the switch to start the flush sequence. The switch has an infrared sensor. The data from the switch goes to the VIU (Valve Interface Unit).Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - TOILET FLUSH SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - TOILET FLUSH SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

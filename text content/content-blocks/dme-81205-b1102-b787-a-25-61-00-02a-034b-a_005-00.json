@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-61-00-02a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "61",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-61-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Escape Devices - Emergency Descent Device \u2013 Component Description\nSystems Description Section\n787Escape Devices - Emergency Descent Device\nComponent Description\nDescription1.PurposeThe members of the flight crew use the emergency descent devices to get out of the airplane when they cannot use the usual procedures.2.GeneralThere are four emergency descent devices, one for each member of the flight crew. Each emergency descent device is attached to the ceiling of the flight deck. It is stowed in a compartment near the flight deck overhead (crew escape) door. The flight crew exits the flight deck through this door. There is a centrifugally operated brake on each emergency descent device that puts a limit on the speed of descent.Figure\u00a01\u00a0\u00a0ESCAPE DEVICES - EMERGENCY DESCENT DEVICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ESCAPE DEVICES - EMERGENCY DESCENT DEVICE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

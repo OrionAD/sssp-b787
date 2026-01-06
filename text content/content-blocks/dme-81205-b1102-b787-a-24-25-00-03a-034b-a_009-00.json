@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-25-00-03a-034b-a_009-00",
+  "ata": "24",
+  "subAta": "25",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-25-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Autotransformer Unit - GATU \u2013 Component Description\nSystems Description Section\n787Autotransformer Unit - GATU\nComponent Description\nDescription1.GeneralThe GATU (Galley Autotransformer Unit) is a transformer that changes 235V (Volts)AC (Alternating Current) variable frequency power to 115V (Volts)AC (Alternating Current) variable frequency power for the aft galleys on the airplane.2.Physical CharacteristicsThese are the properties of the GATU (Galley Autotransformer Unit):\u25cfWeight: 44.0\u00a0lb (20.0\u00a0kg) (approximate)\u25cfLength: 14.5\u00a0in. (36.8\u00a0cm)\u25cfWidth: 6.5\u00a0in. (16.5\u00a0cm)\u25cfHeight: 11.16\u00a0in. (28.35\u00a0cm).There are three high-voltage terminals on the front for the 235V (Volts)AC (Alternating Current) variable frequency 3-phase power.There are three terminals for the low-voltage 115V (Volts)AC (Alternating Current) variable frequency 3-phase power and a neutral terminal.The J1 connector is at the bottom of the GATU (Galley Autotransformer Unit) assembly and is the GATU (Galley Autotransformer Unit) current transformer and temperature sensor data output.Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER UNIT - GATU - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - GATU - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

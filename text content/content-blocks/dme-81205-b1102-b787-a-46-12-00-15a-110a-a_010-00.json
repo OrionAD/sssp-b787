@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-15a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-15A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Core Network System - Displays \u2013 Operation\nSystems Description Section\n787Core Network System - Displays\nOperation\nDescription1.GeneralUse the System Configuration menu in the CMCF (Central Maintenance Computing Function) to find operational data for these:\u25cfCWLU (Crew Wireless LAN Unit) module\u25cfTWLU (Terminal Wireless LAN Unit).If necessary, put a flight plan in the FMF (Flight Management Function).2.CMCF AccessDo this to see the data in the System Configuration menu in the CMCF (Central Maintenance Computing Function):\u25cfGo to the CMCF (Central Maintenance Computing Function) main menu.\u25cfClick LINE MAINTENANCE.\u25cfClick SYSTEM CONFIGURATION.Use these to get access to the CMCF (Central Maintenance Computing Function) main menu:\u25cfMFD (Multi Function Display)\u25cfEFB (Electronic Flight Bag)DU (Display Unit)\u25cfUMD (Universal Maintenance Device).Select ATA (Air Transport Association) system 46 CISS (Crew Information System Services) for data on the operation of the TWLU (Terminal Wireless LAN Unit) and CWLU (Crew Wireless LAN Unit) modules.Use the data to isolate faults in the systems.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - DISPLAYS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - DISPLAYS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

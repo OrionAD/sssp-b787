@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-28-00-01a-034b-a_009-00",
+  "ata": "33",
+  "subAta": "28",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-28-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Call Lights - Passenger Call Light \u2013 Component Description\nSystems Description Section\n787Passenger Call Lights - Passenger Call Light\nComponent Description\nDescription1.PurposeA passenger call light shows a row of seats where a passenger needs assistance. You push the call light switch on the PCU (Passenger Control Unit) to turn on the light.2.Physical DescriptionThe passenger call light is a LED (Light Emitting Diode). It is in the PSU (Passenger Service Unit) above each passenger seating area.The passenger call light is controlled by the CSSC (Cabin Services System Controller) software. You push the call light switch on the PCU (Passenger Control Unit) to turn on the light.You use the CAP (Cabin Attendant Panel) to control all the passenger call lights.Figure\u00a01\u00a0\u00a0PASSENGER CALL LIGHTS - PASSENGER CALL LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CALL LIGHTS - PASSENGER CALL LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

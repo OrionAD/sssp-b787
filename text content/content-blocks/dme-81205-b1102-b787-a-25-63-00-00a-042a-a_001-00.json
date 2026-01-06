@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-63-00-00a-042a-a_001-00",
+  "ata": "25",
+  "subAta": "63",
+  "system": "Equipment & Furnishings",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-63-00-00A-042A-A_001-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Emergency Signaling Equipment \u2013 Description of Function\nSystems Description Section\n787Emergency Signaling Equipment\nDescription of Function\nDescription1.Evacuation Command SwitchThe EES (Emergency Evacuation Signal) system has an EVAC (Evacuation) COMMAND switch on the observer audio override control panel in the flight deck. RDC (Remote Data Concentrator) 11 senses discretes from these EVAC (Evacuation) COMMAND switch positions:\u25cfON\u25cfARM\u25cfOFF.RDC (Remote Data Concentrator) 11 puts this data on the CDN (Common Data Network). The CSSC (Cabin Services System Controller) in the cabin core systems monitors this data. When the CSSC (Cabin Services System Controller) gets data for EVAC (Evacuation) ON, the CSSC (Cabin Services System Controller) causes some SDM (Speaker Drive Module)s to give an audio alert. NOTE:Refer to Cabin Core Systems for more data about the function of the CSSC (Cabin Services System Controller), CZU (Cabin Zone Unit)s, and SDM (Speaker Drive Module)s.The audio alert typically goes to speakers near PED (Passenger Entry Door)s.2.Attendant Switch PanelAn ASP (Attendant Switch Panel) near each PED (Passenger Entry Door) has these switches and indications:\u25cfEVAC (Evacuation) COMMAND switch and indication\u25cfEVAC (Evacuation) indication\u25cfHORN SHUT OFF switch and indication.The switch and indication discretes from each ASP (Attendant Switch Panel) connect to the related CZU (Cabin Zone Unit) in the cabin core systems. The three CZU (Cabin Zone Unit)s in the cabin have an interface with the CSSC (Cabin Services System Controller). If the CSSC (Cabin Services System Controller) gets EVAC (Evacuation) ARM data from the flight deck, pushing the EVAC (Evacuation) COMMAND switch at an ASP (Attendant Switch Panel) can cause the audio alert to come on.3.PowerA RPDU (Remote Power Distribution Unit) connects 28V (Volts)DC (Direct Current) power to operate the decompression warning horn in an overhead crew rest.RPDU (Remote Power Distribution Unit) 72 gives power for the decompression warning horn in the OFCR (Overhead Flight Crew Rest).RPDU (Remote Power Distribution Unit) 82 gives power for the decompression warning horn in the OFAR (Overhead Flight Attendant Rest).4.Decompression Warning HornsThe oxygen function in the CCS (Common Core System) enables a decompression warning command if airspeed is more than 80 KT (Knot)s and the airplane is in the air. The oxygen function then sends the command for each of these conditions:\u25cfCabin altitude is more than 15,000\u00a0ft (4572\u00a0m)\u25cfPASS OXYGEN switch in the flight deck is in the ON position.These conditions cause the RPDU (Remote Power Distribution Unit) to connect power to operate the decompression warning horn. A HORN SHUT OFF switch at the ASP (Attendant Switch Panel) connects a discrete that stops operation of the horn. The discrete goes to an RDC (Remote Data Concentrator) that puts the data on the CDN (Common Data Network).The OFCR (Overhead Flight Crew Rest) discrete goes to RDC (Remote Data Concentrator) 13.The OFAR (Overhead Flight Attendant Rest) discrete goes to RDC (Remote Data Concentrator) 5.The oxygen function then removes RPDU (Remote Power Distribution Unit) power to the decompression warning horn.Figure\u00a01\u00a0\u00a0EMERGENCY SIGNALING EQUIPMENT - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY SIGNALING EQUIPMENT - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

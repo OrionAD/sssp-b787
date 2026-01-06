@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-21a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-21A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Primary Flight Display Fault Indications \u2013 Operation\nSystems Description Section\n787Primary Display System - Primary Flight Display Fault Indications\nOperation\nDescription1.GeneralThe PFD (Primary Flight Display) shows data from many systems. The validity of the data determines what shows on the displays. A NCD (No Computed Data) condition removes the data from the display. An invalid condition removes the data and causes a failure flag to show.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY FAULT INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY FAULT INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

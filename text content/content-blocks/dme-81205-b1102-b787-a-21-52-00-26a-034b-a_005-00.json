@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-26a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-26A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Overheat Detection System Controller \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Overheat Detection System Controller\nComponent Description\nDescription1.PurposeThe ODS (Overheat Detection System) controller receives overheat data from the following:\u25cfTwo ODS (Overheat Detection System) sensor loops for each air conditioning pack\u25cfOne overheat detection temperature sensor loop for the NGS (Nitrogen Generation System) pack\u25cfTwo thermal switches for the NGS (Nitrogen Generation System).The ODS (Overheat Detection System) controller sends the data to the CCS (Common Core System) for display and control of the NGS (Nitrogen Generation System) and air conditioning packs through the PCU (Pack Control Unit).2.GeneralThe ODS (Overheat Detection System) controller has two channels that are the same. When an overheat condition occurs, the related sensor sends data to the ODS (Overheat Detection System) controller. When the two channels receive a valid indication of overheat condition for a pack bay, the controller sends overheat condition data to the CCS (Common Core System). The CCS (Common Core System) uses the data for display and sends the data to the PCU (Pack Control Unit) to cause the air conditioning pack to go off. An air conditioning reset is necessary to cause the pack to start again. The CCS (Common Core System) also shuts down the NGS (Nitrogen Generation System) pack. The controller does BIT (Built-In-Test) of each channel at 15-minute intervals. A BIT (Built-In-Test) response must occur in 2 minutes or all related loops go to a malfunction condition. The test makes sure that the two channels can correctly operate. If a channel has a malfunction, the ODS (Overheat Detection System) controller makes that channel go off. The controller then operates with only one channel. The controller also causes a BIT (Built-In-Test) if only one of the two channels senses an overheat condition. If the test shows that the channel that senses the overheat condition has a malfunction, the controller makes that channel go off and overheat data does not go to the CCS (Common Core System). The controller then operates with only one channel. The controller is aft of the E-10 rack in the right cheek area aft of the aft cargo door.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

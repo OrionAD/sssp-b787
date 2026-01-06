@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-42-00-00a-040b-a_003-00",
+  "ata": "30",
+  "subAta": "42",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-42-00-00A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Windshield Wiper System \u2013 General System Description\nSystems Description Section\n787Windshield Wiper System\nGeneral System Description\nDescription1.GeneralThe windshield wiper system has windshield wipers and a washer system. The windshield washer is for ground use only. The windshield washer system is designed for effective use up to taxi speeds.Windshield wiper control is from switches on the control panel in the flight deck. There is a switch for each windshield wiper. Each switch has four positions. The CCS (Common Core System) gets motor and controller status data from the WWECU (Windshield Wiper Electronic Controller Unit).Figure\u00a01\u00a0\u00a0WINDSHIELD WIPER SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WIPER SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-06a-110a-a_002-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-06A-110A-A_002-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Crown Dehumidification System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThese are the Chapter 21 Humidity Control System - SYSTEM TEST ground tests.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

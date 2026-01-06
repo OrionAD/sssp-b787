@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-11a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-11A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Lavatory Washbasin \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Lavatory Washbasin\nComponent Description\nDescription1.PurposeThe lavatory washbasin supplies wash water for the passengers and crew.2.GeneralThe washbasin has cold water and hot water faucets. The water for the washbasin comes from the potable water system through the lavatory water SOV (Shutoff Valve). The drain connection of the washbasin goes to the waste tank through the GWIV (Gray Water Interface Valve).Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - LAVATORY WASHBASIN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - LAVATORY WASHBASIN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

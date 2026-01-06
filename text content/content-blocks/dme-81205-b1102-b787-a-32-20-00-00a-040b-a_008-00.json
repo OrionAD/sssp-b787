@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-20-00-00a-040b-a_008-00",
+  "ata": "32",
+  "subAta": "20",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-20-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nose Gear and Doors \u2013 General System Description\nSystems Description Section\n787Nose Gear and Doors\nGeneral System Description\nDescription1.Components and InterfacesThese are the NLG (Nose Landing Gear) and gear door components:\u25cfDrag strut assembly\u25cfLock link assembly and lock springs\u25cfTorque links\u25cfTow fitting\u25cfPressure transducer shutoff valve\u25cfShock strut inner and outer cylinders\u25cfShock strut seals\u25cfForward doors (2)\u25cfAft doors (2).2.System DescriptionThe NLG (Nose Landing Gear) has two wheels and a drag brace that folds. The drag brace has a lock link assembly that locks in the up and in the down positions by an overcenter mechanism. Lock springs pull the overcenter mechanism into the lock position. The NLG (Nose Landing Gear) attaches to airplane structure at six locations. The drag brace and outer cylinder trunnions are the primary structural load paths when the gear is down and locked. The other two attach points are for the retract actuator and the lock link.Torque links that connect to the shock strut inner cylinder and a steering collar let the inner cylinder move up and down. NWS (Nose Wheel Steering) can turn the inner cylinder in the outer cylinder through the steering collar.Dry nitrogen is in the top part of the strut, and hydraulic fluid is in the bottom part of the strut. Seals keep the nitrogen and hydraulic fluid in the strut. A shutoff valve at the top of the strut next to the pressure transducer shutoff valve connects strut gas pressure to a manifold.The manifold has these:\u25cfNose wheel pressure transducers (2) (not part of the landing gear system)\u25cfGas servicing port.The hydraulic fluid servicing port is on the right side of the outer cylinder next to the P40 panel.A two-wheel axle assembly attaches at the bottom of the inner cylinder. There is a tow fitting on the front between the nose wheels.The NLG (Nose Landing Gear) also has an aft tow fitting between the nose wheels.The NLG (Nose Landing Gear) forward doors attach to structure with hinges and move by a hydraulic actuator. The NLG (Nose Landing Gear) forward doors open to let the NLG (Nose Landing Gear) extend or retract. In normal operation, when the NLG (Nose Landing Gear) is fully extended or retracted, the NLG (Nose Landing Gear) forward doors close. The NLG (Nose Landing Gear) forward doors make an aerodynamic cover when closed.The NLG (Nose Landing Gear) aft doors attach to structure with hinges and connect with linkages to the NLG (Nose Landing Gear). The NLG (Nose Landing Gear) aft doors open when the NLG (Nose Landing Gear) extends and close when the NLG (Nose Landing Gear) retracts. The NLG (Nose Landing Gear) aft doors make aerodynamic covers when the gear is retracted.The alternate extension system can open the forward doors when the airplane is on the ground.Figure\u00a01\u00a0\u00a0NOSE GEAR AND DOORS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE GEAR AND DOORS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

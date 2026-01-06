@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-10a-110a-a_013-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-10A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Common Core System - CCS/CDN Maintenance Page Menu \u2013 Operation\nSystems Description Section\n787Common Core System - CCS/CDN Maintenance Page Menu\nOperation\nDescription1.GeneralThe CCS (Common Core System) and CDN (Common Data Network) maintenance pages let maintenance personnel review the CCS (Common Core System)/CDN (Common Data Network) operation. There are 11 pages.2.AccessDo this to show the maintenance pages:\u25cfSelect SYS on one of the two EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s\u25cfSelect SYS on one of the two MFK (Multi-Function Keypad)s\u25cfUse the CCD (Cursor Control Device) to select MAINT and then MAINT DATA PGS.From the maintenance page, use the NEXT PAGE/PREV PAGE keys to show other maintenance pages for the CCS (Common Core System) and CDN (Common Data Network) components. These are the selections:\u25cfCCS LEFT CCR (Common Computing Resource)\u25cfCCS RIGHT CCR (Common Computing Resource)\u25cfCCS DCA (Display and Crew Alerting)\u25cfCCS RDC (Remote Data Concentrator)s\u25cfCCS SWITCHES\u25cfCDN LRU (Line Replaceable Unit) (3).NOTE:Maintenance pages 4, 5, and 6 are DCAS (Display Crew Alerting System) pages.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - OPERATION - CCS/CDN MAINTENANCE PAGE MENU\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - OPERATION - CCS/CDN MAINTENANCE PAGE MENULINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

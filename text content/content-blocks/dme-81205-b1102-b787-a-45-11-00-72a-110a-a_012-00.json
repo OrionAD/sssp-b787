@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-72a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-72A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Proximity Sensor Rigging Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Proximity Sensor Rigging Dialog Box\nOperation\nDescription1.GeneralThe proximity sensor rigging function gives you access to ATA (Air Transport Association) systems that use proximity sensing data to operate and monitor operations within the system. The proximity sensing data shows sensor and target relationship. You uses this data to confirm rigging adjustments made to a sensor or target.2.ATA System List BoxThe title of the ATA (Air Transport Association) system list box is Select ATA (Air Transport Association) System. The ATA (Air Transport Association) system list box shows the airplane systems in ATA (Air Transport Association) sequence that use proximity sensor data for operation and monitoring.These are the ATA (Air Transport Association) systems that use proximity sensing data:\u25cf32 proximity sensing system\u25cf52 passenger doors\u25cf52 cargo doors\u25cf71 - 80 left engine\u25cf71 - 80 right engine.Select an ATA (Air Transport Association) system first. This highlights the ATA (Air Transport Association) selection and causes the select sensor list box to show below the ATA (Air Transport Association) system list box.3.Select Sensor List BoxThe title of the select sensor list box is Select Sensor. The select sensor list box shows proximity sensors associated with the ATA (Air Transport Association) system that has rigging data for the CMCF (Central Maintenance Computing Function). Selecting a sensor in the list box causes the text of the sensor to highlight and the CONTINUE button to become active.Push the CONTINUE button to show the proximity sensor rigging data for the selected sensor.Push the HELP button to show the Help dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Push the GO BACK button to show the previous display.Figure\u00a01\u00a0\u00a0CMCF - PROXIMITY SENSOR RIGGING DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - PROXIMITY SENSOR RIGGING DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

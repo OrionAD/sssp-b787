@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-11a-034b-a_014-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-11A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "SATCOM System - Satellite High Gain Antenna \u2013 Component Description\nSystems Description Section\n787SATCOM System - Satellite High Gain Antenna\nComponent Description\nDescription1.GeneralThe satellite HGA (High Gain Antenna) has a narrow beam pattern to receive and transmit the signals between the airplane and the satellite. The HGA (High Gain Antenna) receives signals from the DLNA (Diplexer Low Noise Amplifier) module for transmit and sends signals to the DLNA (Diplexer Low Noise Amplifier) module for receive.The antenna gets power from the 115V (Volts)AC (Alternating Current)L (Left) main bus through RPDU (Remote Power Distribution Unit) 31.These are the properties of the HGA (High Gain Antenna):\u25cfHeight: 2\u00a0in. (51.6\u00a0mm)\u25cfLength: 41\u00a0in. (1050\u00a0mm)\u25cfWidth: 11.8\u00a0in. (299\u00a0mm)\u25cfWeight: 20.5\u00a0lb (9.3\u00a0kg) maximum.Figure\u00a01\u00a0\u00a0SATCOM SYSTEM - SATELLITE HIGH GAIN ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - SATELLITE HIGH GAIN ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SATCOM SYSTEM - SATELLITE HIGH GAIN ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - SATELLITE HIGH GAIN ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

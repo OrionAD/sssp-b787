@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-11-00-00a-042a-a_011-00",
+  "ata": "34",
+  "subAta": "11",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-11-00-00A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Pitot-Static System \u2013 Description of Function\nSystems Description Section\n787Pitot-Static System\nDescription of Function\nDescription1.GeneralThe static ports measure static air pressure external to the airplane. The pitot probes measure air pressure caused by the forward movement of the airplane added with the static pressure.2.System DescriptionThe pitot probes and the static ports connect the air pressures through lines to the ADM (Air Data Module)s. The ADM (Air Data Module)s change the air pressures to ARINC (Aeronautical Radio Incorporated) 429 data. This data goes to the ADRF (Air Data Reference Function) in the FCE (Flight Control Electronics) cabinets.The pitot probes receive heat to prevent ice. The ADRF (Air Data Reference Function) sends heat control commands to the pitot probes on the CDN (Common Data Network).The pitot probes have two heater commands, high and low. If CAS (Computed Airspeed) is more than 50 Kts (Knots), the ADRF (Air Data Reference Function) probe heat command is high. On the ground with an engine in operation, the ADRF (Air Data Reference Function) probe heat command is low. On the ground with no engine in operation, the probe heat is off. On low heat, the heater element receives single-phase 115V (Volts)AC (Alternating Current) power. On high heat, the heater element receives two-phase 115V (Volts)AC (Alternating Current) power.The 115V (Volts)AC (Alternating Current) power for the left probe heat comes from RPDU (Remote Power Distribution Unit) 73. The 115V (Volts)AC (Alternating Current) power for the right probe comes from RPDU (Remote Power Distribution Unit) 74. If an engine is in operation, two 115V (Volts)AC (Alternating Current)CB (Circuit Breaker)s close. A relay in the P300 (left probe) or P400 (right probe) controls the power from the CB (Circuit Breaker)s to the heater. On low power, the relay connects one side of the heater element to 115V (Volts)AC (Alternating Current) power and the other side to ground. On high power, the relay connects one side of the relay to a 115V (Volts)AC (Alternating Current)CB (Circuit Breaker) and the other side of the heater to a 115V (Volts)AC (Alternating Current)CB (Circuit Breaker) of a different phase.The heater power for the center pitot probe comes from the 115V (Volts)AC (Alternating Current), A and C phases of the transformer backup bus in the right ATU (Autotransformer Unit). When a heater is off, relays in the P400 panel disconnect power from the heater. On low heat, a relay in the P400 panel connects phase A to the heater element and a different relay connects the other side of the element to ground. On high heat, the two relays in the P400 panel connect one side of the element to phase A and the other side to phase C.The ADRF (Air Data Reference Function) sends the commands on the CDN (Common Data Network) to the BPCU (Bus Power Control Unit). The BPCU (Bus Power Control Unit) opens and closes the relays and CB (Circuit Breaker)s.Figure\u00a01\u00a0\u00a0PITOT-STATIC SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

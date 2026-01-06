@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-21a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-21A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Door Uplock Assembly \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Door Uplock Assembly\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) has a door uplock assembly. The MLG (Main Landing Gear) door uplock assembly holds the MLG (Main Landing Gear) body door in the closed position.2.GeneralThe MLG (Main Landing Gear) door uplock assembly has these parts:\u25cfDoor uplock actuator\u25cfAlternate extend door release actuator\u25cfMain gear door closed indication proximity sensors (not shown)\u25cfSprings\u25cfDoor uplock hook.The MLG (Main Landing Gear) door uplock actuator is part of the MLG (Main Landing Gear) door uplock assembly. During the MLG (Main Landing Gear) body door close sequence, the door uplock actuators initially hold the door uplock hooks overcenter in the open position. When the MLG (Main Landing Gear) body door engages the door uplock hook, the force pushes against the actuator pressure to close the door uplock hook. The door uplock actuator pressure then holds the door uplock hook closed. The door uplock actuators open the door uplock hooks to open the MLG (Main Landing Gear) body doors.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR UPLOCK ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR UPLOCK ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

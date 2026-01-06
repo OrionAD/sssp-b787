@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-02a-034b-a_012-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-02A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - Fuel Quantity Data Concentrator \u2013 Component Description\nSystems Description Section\n787FQIS - Fuel Quantity Data Concentrator\nComponent Description\nDescription1.PurposeThe FQDC (Fuel Quantity Data Concentrator)s are the interface with the fuel tanks. There is one FQDC (Fuel Quantity Data Concentrator) for each of the three fuel tanks.The FQDC (Fuel Quantity Data Concentrator) gives the excitation signals to the tank sensors, receives the signals back, and processes them.The FQDC (Fuel Quantity Data Concentrator) does these functions:\u25cfIn-tank sensor interface\u25cfProtection of data and power signals against electrical shorts and lightning\u25cfAnalog-to-digital conversion\u25cfGives data to the CCS (Common Core System)FQMS (Fuel Quantity Management System) function.The FQMS (Fuel Quantity Management System) function calculates the fuel quantity and does the refueling and BIT (Built-In-Test) function.2.GeneralThe FQDC (Fuel Quantity Data Concentrator)s are external to each fuel tank. One FQDC (Fuel Quantity Data Concentrator) is on the flap support rib 3 of each wing adjacent to the rear spar. This is between ribs 13 and 14. The center FQDC (Fuel Quantity Data Concentrator) is on the keel beam in the right wheel well near the access door for the tank.3.Physical DescriptionEach FQDC (Fuel Quantity Data Concentrator) has two isolated channels (A and B). Each of the two channels senses A and B channel inputs through a multiplexer.The system keeps full function if there is a fault in one channel. One fault in the FQDC (Fuel Quantity Data Concentrator) will not cause a loss of the two sensor groups in a tank.These are the two channel functions or connections to the FQDC (Fuel Quantity Data Concentrator):\u25cfTwo airplane 28V (Volts)DC (Direct Current) power sources \u25cfAn isolated power supply \u25cfFHS (Fuel Height Sensor)s in each wing tank and in the center tank. The FHS (Fuel Height Sensor)s are dual channel.\u25cfOne RTD (Resistive Temperature Device) to measure fuel temperature in each tank. The fuel temperature sensor RTD (Resistive Temperature Device) is on one FHS (Fuel Height Sensor) in each tank. It is also known as an FHTS (Fuel Height/Temperature Sensor).\u25cfOne FCS (Fuel Compensator Sensor) for the left and right main fuel tanks to one channel only. There are two FCS (Fuel Compensator Sensor)s for the center tank, one to each channel of the center FQDC (Fuel Quantity Data Concentrator).\u25cfOne FDS (Fuel Density Sensor) to one channel only for the left and right main fuel tanks. There is no FDS (Fuel Density Sensor) for the center tank.\u25cfTwo identification discrete inputs\u25cfFailsafe FHS (Fuel Height Sensor) switch network (multiplexer)\u25cfCAN (Controller Area Network) transmitter/receiver\u25cfCBIT (Continuous Built-In-Test)\u25cfTwo I/O (Input/Output) connectors\u25cfEMI (Electro-Magnetic Interference), lightning, and hot short protection.Figure\u00a01\u00a0\u00a0FQIS - FUEL QUANTITY DATA CONCENTRATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL QUANTITY DATA CONCENTRATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

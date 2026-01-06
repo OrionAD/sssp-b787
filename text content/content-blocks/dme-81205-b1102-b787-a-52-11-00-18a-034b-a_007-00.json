@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-18a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-18A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Emergency Power Assist System Actuator \u2013 Component Description\nSystems Description Section\n787PED System - Emergency Power Assist System Actuator\nComponent Description\nDescription1.PurposeThe EPAS (Emergency Power Assist System) actuator assembly is an integrated pneumatic actuator and snubber. It is on the outboard face of the door hinge. In an emergency, the EPAS (Emergency Power Assist System) actuator assembly helps open the PED (Passenger Entry Door) with pressurized nitrogen gas from the EPAS (Emergency Power Assist System) bottle assembly. A built-in hydraulic snubber controls the speed of the PED (Passenger Entry Door) in emergency and non-emergency conditions. The snubber limits the hinge arm during the opening and closing motions of the PED (Passenger Entry Door) for all conditions.Figure\u00a01\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

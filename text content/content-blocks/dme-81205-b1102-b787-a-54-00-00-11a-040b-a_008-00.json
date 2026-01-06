@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-11a-040b-a_008-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-11A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons - Engine Mount Structure \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons - Engine Mount Structure\nGeneral System Description\nDescription1.GeneralThe forward and aft engine mounts carry engine loads and moments to the pylon torque box. Each engine mount is fail-safe designed. The engine mount system permits motion for thermal expansion of the engine. The forward engine mount transmits side and vertical loads to the pylon torque box through four nickel alloy 718 tension bolts and one 15-5PH CRES (Corrosion Resistant Steel) shear pin. The mount fittings and links are made of Ti-6Al-2Sn-4Zr-2Mo. The mount attaches to the engine fan case at three locations with nickel alloy 718 shoulder bolts. The center joint has a pin in an oversized hole that carries load only if there is a failure of one of the two primary links.The aft engine mount transmits thrust, side, vertical and torque loads to the pylon torque box through four nickel alloy 718 tension bolts and two15-5PH CRES (Corrosion Resistant Steel) shear pins. The Ti-6AI-4V titanium matrix composite thrust links are attached to the mount fittings through a 15-5PH evener bar that equalizes the thrust load in the two links. The aft mount fitting is made from Ti-6Al-2Sn-4Zr-2Mo titanium and is connected to the engine turbine case at three locations with nickel alloy 718 links and shoulder bolts. The aft mount uses three single-force links to react side, vertical, and torque loads from the engine case. The center and right links have pegs in oversized holes that carry load only if there is a failure of one of the primary links. The link then becomes a two-force member to let the mount continue to react side, vertical, and torque loads with one link or pin failure. The left link is a single-force member and the right link is a two-force member. The center link and left link peg are in oversized holes that carry load only if there is a failure of one of the primary links. This lets the mount continue to react side, vertical, and torque loads with one link or pin failure.Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - ENGINE MOUNT STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - ENGINE MOUNT STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

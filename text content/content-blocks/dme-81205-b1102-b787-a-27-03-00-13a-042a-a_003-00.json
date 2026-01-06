@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-13a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-13A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Alternate Mode Indication \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Alternate Mode Indication\nDescription of Function\nDescription1.GeneralThe HLF (High Lift Function) alternate mode indication shows below the landing gear indication on the right side of the EICAS (Engine Indication and Crew Alerting System) display. The indications show as four white bars. The LE (Leading Edge) and the TE (Trailing Edge) flaps show surface positions for both wings.The alternate mode indication shows on the EICAS (Engine Indication and Crew Alerting System) display when the alternate flaps arm switch is in the ARM position. There are no magenta or green command bars on the alternate mode indication.2.Functional DescriptionThe HLF (High Lift Function) alternate mode indication is similar to the four tape HLF (High Lift Function) secondary mode display. There is no command bar on the HLF (High Lift Function) alternate display. To give indication for the equal lever detent position, tick marks show on the outboard sides of both the leading and trailing edge tape indications. The flap indications have tick marks at these detents:\u25cfUP\u25cf5\u25cf15\u25cf20\u25cf30.Detent numbers 5 and 20 are next to the tick marks.The slat position display has tick marks at these points:\u25cfUP\u25cfMiddle\u25cfFull Extend.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - ALTERNATE MODE INDICATION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - ALTERNATE MODE INDICATION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

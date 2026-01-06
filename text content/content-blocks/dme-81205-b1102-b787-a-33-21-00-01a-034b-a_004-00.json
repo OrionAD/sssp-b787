@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-01a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Ceiling Lights \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Ceiling Lights\nComponent Description\nDescription1.PurposeThe ceiling lights give indirect light from the ceiling panels and the opposite stowage bins.The ceiling lights are in these areas:\u25cfAbove center stowage bins\u25cfAbove outboard stowage bins\u25cfAbove centerline monuments.2.Physical DescriptionThe ceiling lights have a LED (Light Emitting Diode) module, a power supply, and a lens. If the light fails, you must replace the module. Some light assemblies have the power supply mounted outside the light assembly.The lights are these lengths:\u25cf12\u00a0in. (30\u00a0cm)\u25cf18\u00a0in. (46\u00a0cm)\u25cf24\u00a0in. (61\u00a0cm)\u25cf36\u00a0in. (91\u00a0cm)\u25cf42\u00a0in. (107\u00a0cm)\u25cf48\u00a0in. (122\u00a0cm).Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CEILING LIGHTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CEILING LIGHTS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CEILING LIGHTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CEILING LIGHTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-08a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Shroud Drain Mast \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Shroud Drain Mast\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) shroud drain mast lets fuel out of the APU (Auxiliary Power Unit) fuel line shroud. 2.GeneralThe drain mast is on the bottom of the fuselage forward of the APU (Auxiliary Power Unit) firewall. The mast extends below the fuselage.The mast is open to external air. Airflow on the drain mast does not let fuel go into the airplane during flight.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU SHROUD DRAIN MAST - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU SHROUD DRAIN MAST - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

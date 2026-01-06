@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-24a-018a-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-24A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System \u2013 Introduction\nSystems Description Section\n787Leading Edge Slat System\nIntroduction\nDescription1.IntroductionThe Leading Edge (LE) slat system is part of the High Lift Function (HLF).2.PurposeThe components of the LE slat system help improve the wing camber for increased lift during takeoff and landing. They also help increase lift for slow-speed flight.Each wing has these components of the LE slat system:\u25cfOne inboard LE slat panel\u25cfFive outboard LE slat panels\u25cfOne Krueger flap panel.The components of the LE slat system can operate separately from the Trailing Edge (TE) flaps.3.Abbreviations and Acronyms\u25cfACE (Actuator Control Electronics)\u25cfCFRP (Carbon Fiber Reinforced Plastic)\u25cfEMCU (Electric Motor Control Unit)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfGRA (Geared Rotary Actuator)\u25cfHCM (Hydraulic Control Module)\u25cfHLF (High Lift Function)\u25cfLE (Leading Edge)\u25cfLRU (Line Replaceable Unit)\u25cfPDU (Power Drive Unit)\u25cfRPM (Revolutions Per Minute)\u25cfTE (Trailing Edge)\u25cfWTBF (Wing-to-Body Fairing)Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

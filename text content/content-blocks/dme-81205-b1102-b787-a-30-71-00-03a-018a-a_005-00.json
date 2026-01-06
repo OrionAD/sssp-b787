@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-03a-018a-a_005-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-03A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating \u2013 Introduction\nSystems Description Section\n787Water/Waste Heating\nIntroduction\nDescription1.PurposeThe water/waste heating does not let ice collect in the water lines and waste tank rinse fittings.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfCCS (Common Core System)\u25cfLSAP (Loadable Software Airplane Part)\u25cfPRV (Pressure Regulating Valve)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0WATER/WASTE HEATING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER/WASTE HEATING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

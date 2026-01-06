@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-61-00-00a-040b-a_005-00",
+  "ata": "23",
+  "subAta": "61",
+  "system": "Communications",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-61-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Static Dischargers \u2013 General System Description\nSystems Description Section\n787Static Dischargers\nGeneral System Description\nDescription1.Primary ComponentsThese are the static discharger components:\u25cfHorizontal stabilizer static discharger base\u25cfHorizontal stabilizer static discharger\u25cfVertical stabilizer static discharger base\u25cfVertical stabilizer static discharger\u25cfWing static discharger base\u25cfWing static discharger.2.System DescriptionEach discharger has a carbon fiber tip at the end of a slender rod. The rod is a resistive (conducting) material connected to a metal bottom. The bottom has an electrical connection with the airplane surface and then to the current return network.There are tip and trailing edge dischargers. Tip dischargers are smaller than the trailing edge dischargers.Figure\u00a01\u00a0\u00a0SYNOPTIC - STATIC DISCHARGER SYSTEM (23-61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - STATIC DISCHARGER SYSTEM (23-61)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

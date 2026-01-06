@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-27a-034b-a_008-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-27A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Toilet Assembly \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Vacuum Toilet Assembly\nComponent Description\nDescription1.PurposeThe vacuum toilet assembly holds waste until it is moved by vacuum power of the waste water system to the waste tanks.2.GeneralThe vacuum toilet assembly includes these components:\u25cfToilet\u25cfSeat switch\u25cfRinse valve with vacuum breaker\u25cfVIU (Valve Interface Unit)\u2013 includes electronics and flush valve.The VIU (Valve Interface Unit) controls the operation of the toilet. It has interfaces with these:\u25cfFlush switch\u25cfRinse valve \u2013 opens during flush to rinse the bowl with potable water\u25cfFlush valve \u2013 opens to let the vacuum remove bowl contents\u25cfVacuum blower control module (through the CDN (Common Data Network)).A vacuum breaker does not let water from the bowl go into the potable water system if there is no potable water system pressure.When the toilet flushes, the VIU (Valve Interface Unit) sends a signal to the CDN (Common Data Network) to operate the vacuum blower (if necessary).The VIU (Valve Interface Unit) gets waste system status data on the CDN (Common Data Network). If the onside waste tank is full or inoperative, the toilet will not flushAfter a flush, the VIU (Valve Interface Unit) inhibits flush operation for 15 seconds.3.PowerToilets get 28V (Volts)DC (Direct Current) power from the lavatory 28V (Volts)DC (Direct Current) power supply. The lavatory power supply gets power from a RPDU (Remote Power Distribution Unit). To remove power from a toilet, use the CBIC (Circuit Breaker Indication and Control) function to remove power from the lavatory power supply.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM TOILET ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM TOILET ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

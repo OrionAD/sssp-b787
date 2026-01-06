@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-11a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-11A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer Forward Box Assembly Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer Forward Box Assembly Structure\nGeneral System Description\nDescription1.GeneralThe forward box assembly provides the upper and lower aerodynamic surfaces between the removable LE (Leading Edge) and the front spar of the main torque box. There are six upper and six lower skin panels made from CFRP (Carbon Fiber Reinforced Plastic) with honeycomb core. The panels are attached to the main torque box front spar with aluminum splice plates. Five aluminum truss ribs and an aluminum seal rib are between the main torque box front spar and the forward box auxiliary spar. The forward box auxiliary spar is a monolithic integrally stiffened structure made from aluminum plate.Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER FORWARD BOX ASSEMBLY STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER FORWARD BOX ASSEMBLY STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

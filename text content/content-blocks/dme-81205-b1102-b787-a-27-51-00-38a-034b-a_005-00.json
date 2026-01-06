@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-38a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-38A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Door Assembly \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Door Assembly\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap door assembly opens to allow flap deployment. The door reduces drag and increase aerodynamic efficiency when closed.2.GeneralThere are two inboard TE (Trailing Edge) flap doors. The doors are in the left and right aft wing-to-body fairings.The TE (Trailing Edge) flap door assembly is a translating panel on rollers and a track. When the TE (Trailing Edge) flap extends, it pushes the flap door open. When the TE (Trailing Edge) flap goes to the normal flight position, a gas spring returns the flap door to the closed position and seals the large opening necessary for the flap deployment. The TE (Trailing Edge) flap door has four rollers that go across two shaped guide tracks. They control the path and the timing of the door opening and closing. The TE (Trailing Edge) flap door interfaces with the torque tube with a large roller that follows the relative motion of the torque tube and lets it move the flap door open.The inboard end of the inboard TE (Trailing Edge) flap has a structural torque tube (different than the usual torque tubes). This tube connects the flap surface on the wing to the drive linkage and flap support 4, which is inside the wheel well. This structural torque tube goes through the fuselage and this door helps seal the gap.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP DOOR ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP DOOR ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-03a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Scavenge Jet Pump \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Scavenge Jet Pump\nComponent Description\nDescription1.PurposeThe fuel scavenge jet pumps transfer fuel from the center tank to the main tanks. This transfer of fuel increases usable fuel.2.GeneralThere are two fuel scavenge jet pumps. There is one on each side of the center tank. The jet pumps can transfer fuel at a rate of up to 5,000 pounds per hour for each pump.The jet pumps operate on fuel pump flow and pressure. The fuel pump flow is motive flow. The motive flow comes from the engine fuel feed manifold on each side of the cross feed valve. The motive flow creates suction and pulls fuel from the bottom of the center tank. The jet pumps do not operate until the fuel scavenge isolation valves get set to open.The fuel pulled from the bottom of the center tank is induced flow. The induced flow mixes with the motive flow fuel and goes into the main tank. 3.Physical DescriptionThe fuel scavenge jet pump is a self-priming jet pump. It is constructed primarily of aluminum alloy.The jet pump has a strainer on the inlet to the induced port.There is a check valve at the motive flow input. The check valve makes sure that air is not pulled through the jet pump from an empty center tank during engine suction feed.There are two connections to manifolds and four bolts to hold the pump in position.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE JET PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE JET PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

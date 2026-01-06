@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-48a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-48A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Page Erase Menus \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Page Erase Menus\nOperation\nDescription1.GeneralThe ERASE SELECTION menu lets you erase manual and auto snapshots of the maintenance pages. You can erase snapshots only when the airplane is on the ground.ERASE shows when only one manual or one auto snapshot is in memory.SHOW LIST shows when more than one auto or manual snapshot is in memory.Select SHOW LIST to show the maintenance pages in memory. Use the ERASE prompt to erase the individual pages.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE ERASE MENUS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE ERASE MENUS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-57a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-57A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Manual PFD/MFD Selection \u2013 Operation\nSystems Description Section\n787Primary Display System - Manual PFD/MFD Selection\nOperation\nDescription1.GeneralThe INBD (Inboard) position of the captain or first officer PFD (Primary Flight Display)/MFD (Multi Function Display) selector on the captain or first officer ISSP (Instrument Source Select Panel) moves the PFD (Primary Flight Display) to the outboard side of the inboard HDD (Head-Down Display). The PFD (Primary Flight Display) shows in the narrow format mode. EICAS (Engine Indication and Crew Alerting System) or an MFD (Multi Function Display) shows on the inboard side. The AUX (Auxiliary) area does not show.The outboard HDD (Head-Down Display) blanks when the selector is in the INBD (Inboard) position.The OUTBD (Outboard) position causes an MFD (Multi Function Display) or EICAS (Engine Indication and Crew Alerting System) to show on the inboard side of the outboard HDD (Head-Down Display). The PFD (Primary Flight Display) changes to the narrow format. The AUX (Auxiliary) area does not show. The inboard HDD (Head-Down Display) goes blankThe NORM position returns the displays to the normal configuration.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MANUAL PFD/MFD SELECTION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MANUAL PFD/MFD SELECTION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

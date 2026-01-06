@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-12-00-03a-034b-a_009-00",
+  "ata": "44",
+  "subAta": "12",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-12-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PA System - Speaker \u2013 Component Description\nSystems Description Section\n787PA System - Speaker\nComponent Description\nDescription1.PurposeThe speakers transmit the PA (Passenger Address) audio to the passenger compartment.The speakers also give PA (Passenger Address) audio in the OFCR (Overhead Flight Crew Rest).The speakers also give PA (Passenger Address) audio in the OFAR (Overhead Flight Attendant Rest).Figure\u00a01\u00a0\u00a0PA SYSTEM - SPEAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PA SYSTEM - SPEAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

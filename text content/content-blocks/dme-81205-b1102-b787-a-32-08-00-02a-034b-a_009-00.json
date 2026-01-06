@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-08-00-02a-034b-a_009-00",
+  "ata": "32",
+  "subAta": "08",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-08-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Proximity Sensing System - Proximity Sensing Data Concentrator \u2013 Component Description\nSystems Description Section\n787Proximity Sensing System - Proximity Sensing Data Concentrator\nComponent Description\nDescription1.PurposeThe PSDC (Proximity Sensing Data Concentrator)s monitor the near or far conditions of landing gear sequencing, landing gear doors, air/ground, and airplane doors by various proximity sensors.Sensing is done by proximity sensors that are inductive metal detectors. When a metal target enters the sensing range, the associated PSDC (Proximity Sensing Data Concentrator) detects the change in inductance and reports it as a target near condition.2.GeneralGear, door, and truck control position data are provided by PSDC (Proximity Sensing Data Concentrator)s that monitor proximity sensors that determine the gear, door, and truck positions.There are six PSDC (Proximity Sensing Data Concentrator)s:\u25cfTwo in the cabin crown area (number 1 and number 6) that are dedicated to PED (Passenger Entry Door)s, EE (Electronic Equipment) bay doors, cargo doors, and access doors\u25cfTwo in the left MLG (Main Landing Gear) keel beam (number 2 and number 3) that are dedicated to NLG (Nose Landing Gear) and MLG (Main Landing Gear) control and indication\u25cfTwo in the right MLG (Main Landing Gear) keel beam (number 4 and number 5) that are dedicated to NLG (Nose Landing Gear) and MLG (Main Landing Gear) control and indicationFor the MLG (Main Landing Gear), there is a PSDC (Proximity Sensing Data Concentrator) for indication proximity sensors and a separate one for control proximity sensors for each side of the airplane.Indication sensors sense MLG (Main Landing Gear) uplock, downlock, and door closed for flight deck indication. Control sensors sense gear uplock, downlock, and door open for gear sequencing.The PSDC (Proximity Sensing Data Concentrator)s have internal software that you can load.3.LocationThere are two PSDC (Proximity Sensing Data Concentrator)s in the left MWW (Main Wheel Well) on the forward keel beam.There are two PSDC (Proximity Sensing Data Concentrator)s in the right MWW (Main Wheel Well) on the aft keel beam.There is one PSDC (Proximity Sensing Data Concentrator) in the forward cabin above the ceiling and one PSDC (Proximity Sensing Data Concentrator) in the aft cabin above the ceiling.Figure\u00a01\u00a0\u00a0PROXIMITY SENSING SYSTEM - PROXIMITY SENSING DATA CONCENTRATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PROXIMITY SENSING SYSTEM - PROXIMITY SENSING DATA CONCENTRATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

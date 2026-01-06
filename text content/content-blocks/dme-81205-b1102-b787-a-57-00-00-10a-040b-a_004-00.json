@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-10a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-10A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Center Section Structure \u2013 General System Description\nSystems Description Section\n787Wings - Center Section Structure\nGeneral System Description\nDescription1.GeneralThe wing center section is the wing box carry through structure. Like the outboard wing box, the upper and lower surfaces are one-piece skin panels stiffened with longitudinal stringers. The upper panel, lower panel, and front and rear spars are spliced to the outboard wing box at the side-of-body. In addition to front and rear spars, the center section has 3 full depth spanwise beams parallel to each other. The front spar also is a pressure bulkhead. A system of over-wing floor beams and lower beams oriented parallel to body buttock lines redistribute these loads to the spanwise beams, spars, and side-of-body ribs.\u25cfFuselage internal pressure loads\u25cfPassenger and cargo loads\u25cfPanel crushing loads\u25cfFuel loads.Like the outboard wing box, the primary difference between the 787 center section and previous Boeing wide body wings is the extensive use of carbon reinforced epoxy laminated materials. The center section is constructed mostly with carbon fiber reinforced plastic (CFRP) material. The skin panels, stringers, spars, and spanwise beams are made with BMS 8-276, form 3, grade 190 tape.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - CENTER SECTION STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - CENTER SECTION STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

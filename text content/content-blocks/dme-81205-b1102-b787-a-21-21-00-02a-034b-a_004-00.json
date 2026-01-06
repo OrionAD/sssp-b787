@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-21-00-02a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "21",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-21-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Air Distribution - AVS - Inlet Door Actuator \u2013 Component Description\nSystems Description Section\n787Main Air Distribution - AVS - Inlet Door Actuator\nComponent Description\nDescription1.PurposeThe AVS (Alternate Ventilation System) inlet door actuator opens or closes the AVS (Alternate Ventilation System) inlet door.2.GeneralThe AVS (Alternate Ventilation System) inlet door actuator is an electrically operated device. It uses a 28V (Volts)DC (Direct Current) motor. If an engine fails during takeoff and the two packs have a complete malfunction, the CCS (Common Core System) opens the door. All other operations are manual by selection at the P5 panel.Control of the AVS (Alternate Ventilation System) inlet door actuator is from the CCS (Common Core System) through a RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0MAIN AIR DISTRIBUTION - AVS - INLET DOOR ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN AIR DISTRIBUTION - AVS - INLET DOOR ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

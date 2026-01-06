@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-86a-034b-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-86A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Clock/Mic Control panel \u2013 Component Description\nSystems Description Section\n787Primary Display System - Clock/Mic Control panel\nComponent Description\nDescription1.PurposeThe clock and microphone control panel has these controls:\u25cfMIC switch \u2013 operates as a push-to-talk switch for the boom microphone or oxygen mask microphone\u25cfCLOCK switch \u2013 starts, stops, or removes the ELAPSED TIME display\u25cfMAP light control \u2013 turns the onside map light on and off and controls its brightness.2.GeneralThere are two clock and microphone control panels, one for the captain and one for the first officer. The panels do not have the same part number.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CLOCK/MIC CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CLOCK/MIC CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

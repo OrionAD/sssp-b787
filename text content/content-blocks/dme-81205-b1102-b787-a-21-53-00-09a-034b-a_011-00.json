@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-09a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-09A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Galley Cooling Unit Fan Module \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Galley Cooling Unit Fan Module\nComponent Description\nDescription1.PurposeThe GCU (Galley Cooling Unit) fan module removes warm return air from the galley food carts and sends it to the GCU (Galley Cooling Unit)HX (Heat Exchanger) assembly. The air becomes colder. The fan modules send the cold air to the galley food carts to keep food and beverages cold. This makes a full cycle.2.GeneralThe fan module is one of two parts of the large GCU (Galley Cooling Unit). It is a removable module that operates with the GCU (Galley Cooling Unit)HX (Heat Exchanger) assembly for food cooling.The variable-speed fan pulls a necessary quantity of air from the food carts and sends it through the HX (Heat Exchanger) module and back to the food carts. The fan speed changes to help control the temperature reduction of the air as the air flows through the HX (Heat Exchanger) assembly.The CCS (Common Core System) controls the fan speed through a MC (Motor Controller) in the fan module. The CCS (Common Core System) uses temperature sensors in the GCU (Galley Cooling Unit)HX (Heat Exchanger) assembly to calculate the airflow rate of the fan.Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - GALLEY COOLING UNIT FAN MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - GALLEY COOLING UNIT FAN MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

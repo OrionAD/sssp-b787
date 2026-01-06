@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-94-00-04a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "94",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-94-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Oil Indicating System - APU Oil Level Sight Glass \u2013 Component Description\nSystems Description Section\n787APU Oil Indicating System - APU Oil Level Sight Glass\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil level sight glass supplies an indication of the oil quantity to maintenance personnel.2.GeneralThe sight glass is on the front face of the gearbox, adjacent to the gravity oil fill port. It has marks for the FULL and ADD levels for APU ON and APU OFF. When the APU (Auxiliary Power Unit) operates, oil is removed from the gearbox sump and goes into the APU (Auxiliary Power Unit). Thus, there is a difference between the APU ON and the APU OFF marks on the sight glass.Figure\u00a01\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL LEVEL SIGHT GLASS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL LEVEL SIGHT GLASS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

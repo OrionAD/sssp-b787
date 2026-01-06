@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-20a-034b-a_009-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-20A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Main Control Panel \u2013 Component Description\nSystems Description Section\n787CHS - Main Control Panel\nComponent Description\nDescription1.PurposeThe MCP (Main Control Panel) lets the cargo loading personnel control the movement of ULD (Unit Loading Devices) (containers) and pallets in the cargo compartment. The MCP (Main Control Panel) is external and is forward of the door of the cargo compartment that it controls.2.GeneralThe MCP (Main Control Panel) has five switches:\u25cfON/OFF power switch\u25cfSide select switch (left/right/both)\u25cfBay select switch (forward or aft)\u25cfJoystick\u25cfEmergency shutoff (Drive System Stop) switch.The power switch controls electrical power to the CMDU (Cargo Maintenance Display Unit) and the CHS (Cargo Handling System)PDU (Power Drive Unit)s.The side select switch controls which rows of PDU (Power Drive Unit)s operate.The bay select switch controls whether the PDU (Power Drive Unit)s forward of the ball mats or aft of the ball mats operate.The joystick is a large, five-position control switch. It is spring-loaded to the center (neutral) position. The cargo loading personnel move the joystick in the IN/OUT positions for lateral movement of the ULD (Unit Loading Devices) and pallets in the ball mat area. Movement of the joystick in the FWD/AFT positions is for longitudinal movement of the ULD (Unit Loading Devices) and pallets in the cargo compartment. The joystick sends movement data to the CMDU (Cargo Maintenance Display Unit) to cause the correct PDU (Power Drive Unit) to operate.Figure\u00a01\u00a0\u00a0CHS - MAIN CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - MAIN CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

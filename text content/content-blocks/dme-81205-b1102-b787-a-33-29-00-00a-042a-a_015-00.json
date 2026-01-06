@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-00a-042a-a_015-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-00A-042A-A_015-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights \u2013 Description of Function\nSystems Description Section\n787Attendant and Crew Rest Lights\nDescription of Function\nDescription1.GeneralThe CSSC (Cabin Services System Controller) controls the attendant and crew rest lights system.2.PowerThe RPDS (Remote Power Distribution System) gives 115V (Volts)AC (Alternating Current) power to the area and reading lights.The RPDS (Remote Power Distribution System) gives 28V (Volts)DC (Direct Current) power to the information signs. The WELS (Wireless Emergency Lighting System)WCU (WELS Control Unit) gives power to the backup lights. The WELS (Wireless Emergency Lighting System) controls the backup lights.3.Functional DescriptionThe OFAR (Overhead Flight Attendant Rest) and OFCR (Overhead Flight Crew Rest) area light switch panels send signals through the RDC (Remote Data Concentrator) and the CDN (Common Data Network) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a signal through the CZU (Cabin Zone Unit) to the appropriate PSM (Passenger Service Module) to set the light.The lavatory-occupied signs are set with the CSSC (Cabin Services System Controller) software with the nearby lavatory doors locked.You troubleshoot the CSSC (Cabin Services System Controller) with the CAP (Cabin Attendant Panel).Figure\u00a01\u00a0\u00a0SYNOPTIC - CREW REST LIGHTS (33-29)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CREW REST LIGHTS (33-29)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

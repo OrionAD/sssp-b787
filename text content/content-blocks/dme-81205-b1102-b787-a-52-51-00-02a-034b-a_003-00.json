@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-51-00-02a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "51",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-51-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Security Door \u2013 Component Description\nSystems Description Section\n787Flight Deck Security Door\nComponent Description\nDescription1.PurposeThe flight deck security door gives access to the flight deck. The door is a part of the ballistic and intrusion protection for the flight deck.2.GeneralThe flight deck security door has hinges on the left side. It opens in the aft direction. It has a viewer for the flight crew to see into the passenger compartment.The flight deck security door is made of multiple laminated honeycomb sandwich panels with a layer of ballistic-resistant material between them. It weighs 350\u00a0lb (159\u00a0kg).These are the primary components of the flight deck security door:\u25cfFlight deck security door\u25cfFlight deck door strike (electric strike mechanism)\u25cfFlight deck door deadbolt\u25cfFlight deck door keypad\u25cfFlight deck door module\u25cfFlight deck door decompression panel\u25cfFlight deck door power switch.Figure\u00a01\u00a0\u00a0FLIGHT DECK SECURITY DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SECURITY DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

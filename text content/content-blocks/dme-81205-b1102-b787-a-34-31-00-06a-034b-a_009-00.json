@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-06a-034b-a_009-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-06A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - Global Navigation Satellite System/Global Positioning System Antenna \u2013 Component Description\nSystems Description Section\n787INR System - Global Navigation Satellite System/Global Positioning System Antenna\nComponent Description\nDescription1.PurposeThe GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) gives the GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) signal to the INR (Integrated Navigation Radio) receiver.2.Physical DescriptionThese are the dimensions and weight of the GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) antenna:\u25cfLength (maximum): 4.7\u00a0in. (11.9\u00a0cm)\u25cfWidth (maximum): 3\u00a0in. (7.6\u00a0cm)\u25cfHeight (maximum): 0.75\u00a0in. (1.90\u00a0cm)\u25cfWeight (maximum): 8\u00a0oz (227\u00a0g).The antenna has one TNC (Threaded Neill-Concelman) connector. A TNC (Threaded Neill-Concelman) is a threaded version of the BNC (Bayonet Neill-Concelman) connector.3.Functional DescriptionThe GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) antenna has these internal components:\u25cfElement\u25cfBandpass filters\u25cfPower limiter\u25cfLow noise amplifier\u25cfVoltage regulator\u25cfVoltage suppressor\u25cfESD (Electrostatic Discharge) protection device.The antenna gets DC (Direct Current) power through the TNC (Threaded Neill-Concelman) connector. The DC (Direct Current) power is filtered and regulated to 3.4V (Volts). DC (Direct Current) power comes from the INR (Integrated Navigation Radio) receiver.The antenna element converts the RF (Radio Frequency) electromagnetic field to RF (Radio Frequency) power.The GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) bandpass filters the RF (Radio Frequency) signal. The low noise amplifier amplifies the RF (Radio Frequency) signal.The power limiter and bandpass filters give protection from high power RF (Radio Frequency) transmitters.The bandpass filters give protection from high-power RF (Radio Frequency) transmitters and reject out-of-band interfering signals.The voltage suppressor give protection from lightning and voltage surge.The ESD (Electrostatic Discharge) protection device prevents ESD (Electrostatic Discharge) damage to the transistors and voltage regulator.Figure\u00a01\u00a0\u00a0INR SYSTEM - GLOBAL NAVIGATION SATELLITE SYSTEM/GLOBAL POSITIONING SYSTEM ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - GLOBAL NAVIGATION SATELLITE SYSTEM/GLOBAL POSITIONING SYSTEM ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - GLOBAL NAVIGATION SATELLITE SYSTEM/GLOBAL POSITIONING SYSTEM ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - GLOBAL NAVIGATION SATELLITE SYSTEM/GLOBAL POSITIONING SYSTEM ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

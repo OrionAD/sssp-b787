@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-02a-042a-a_005-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-02A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing \u2013 Description of Function\nSystems Description Section\n787APU Fire Extinguishing\nDescription of Function\nDescription1.GeneralThere is one fire extinguishing bottle for the APU (Auxiliary Power Unit) fire extinguishing system. The bottle has an explosive squib and related tubing to release the extinguishing agent into the APU (Auxiliary Power Unit) compartment. There is a fire switch in the flight deck. Pull the fire switch out to arm the squib. Turn the switch to the left or right to send power to the squib.There is also a remote APU FIRE SHUTDOWN switch on the P40 panel on the NLG (Nose Landing Gear) strut. Push the APU FIRE SHUTDOWN switch to shut down the APU (Auxiliary Power Unit) and arm the APU BOTTLE DISCHARGE switch on the P40 panel.2.PowerThe APU (Auxiliary Power Unit) fire extinguishing system gets power from the HBB (Hot Battery Bus).3.OperationThe following events occur when the APU (Auxiliary Power Unit) fire switch or the APU (Auxiliary Power Unit) FIRE SHUTDOWN switch is activated:\u25cfArms the APU (Auxiliary Power Unit) fire extinguishing bottle squib\u25cfCloses the APU (Auxiliary Power Unit) fuel SOV (Shutoff Valve)\u25cfCloses the APU (Auxiliary Power Unit) inlet door\u25cfOpens the ASG (APU Starter Generator) field and breaker\u25cfShuts down the APU (Auxiliary Power Unit).When the APU (Auxiliary Power Unit) fire switch is pulled and rotated to the left or right, it sends 28V (Volts)DC (Direct Current) power from the HBB (Hot Battery Bus) to the squib. The squib makes a hole in a disc in the bottle discharge port. The fire extinguishing bottle contents then release into the APU (Auxiliary Power Unit) compartment. After discharge, an EICAS (Engine Indication and Crew Alerting System) advisory shows and the APU (Auxiliary Power Unit) bottle discharge light comes on. An EICAS (Engine Indication and Crew Alerting System) advisory message shows and the APU (Auxiliary Power Unit) bottle discharge light comes on when pressure in the bottle is low.The APU (Auxiliary Power Unit) fire extinguishing bottle can also be discharged from the P40 panel. After you push the APU FIRE SHUTDOWN switch, you push the APU BOTTLE DISCHARGE switch. This sends 28V (Volts)DC (Direct Current) power from the HBB (Hot Battery Bus) to the squib. The sequence is the same as discharging the fire extinguishing bottle from the APU (Auxiliary Power Unit) fire switch in the flight deck.In the attended or unattended mode, the APU (Auxiliary Power Unit) automatically shuts down when an APU (Auxiliary Power Unit) fire is detected. If the APU (Auxiliary Power Unit) fire bottle is not manually discharged within 15 seconds of fire detection, the APU (Auxiliary Power Unit) fire bottle discharges automatically.Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

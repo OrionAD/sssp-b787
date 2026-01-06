@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-17a-110a-a_006-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-17A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Flare and Retard \u2013 Operation\nSystems Description Section\n787Thrust Management System - Flare and Retard\nOperation\nDescription1.GeneralDuring a landing, the TMS (Thrust Management System) will command the A/T (Auto throttle) servo control motors to move the TL (Thrust Lever) to the idle stops. During an autoland, the AFDS (Autopilot Flight Director System) sends the retard command to the TMS (Thrust Management System). For a manual landing, the TMS (Thrust Management System) uses radio altimeter data.2.Mode SelectionThe TMS (Thrust Management System) commands the TL (Thrust Lever)s to move aft during these conditions:\u25cfFlare retard command from the AFDS (Autopilot Flight Director System)\u25cfA/T (Auto Throttle) arm (A/T ARM) switches on\u25cfLess than or equal to 25 feet RA (Radio Altitude) in a landing configuration.3.OperationThe TMS (Thrust Management System) sends a command to the A/T (Auto throttle) servo control motors to make the TL (Thrust Lever)s move to the aft position. The retard effect of the TL (Thrust Lever) starts at 25 feet RA (Radio Altitude). The A/T (Auto throttle) mode annunciation on the FMA (Flight Mode Annunciator) will show IDLE when flare retard starts.The A/T (Auto throttle) disconnects when you apply reverse thrust. The landing phase inhibit logic prevents the display of the applicable caution message on the EICAS (Engine Indication and Crew Alerting System) display.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - FLARE AND RETARD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - FLARE AND RETARD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-03a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System - NLG Indication Proximity Sensors \u2013 Component Description\nSystems Description Section\n787Landing Gear Position Indicating and Warning System - NLG Indication Proximity Sensors\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) indication proximity sensors sense positions at different parts of the NLG (Nose Landing Gear) for flight deck indications.2.GeneralThe NLG (Nose Landing Gear) indication proximity sensors sense these conditions on the NLG (Nose Landing Gear):\u25cfNLG (Nose Landing Gear) down or not down\u25cfNLG (Nose Landing Gear) locked or not locked.There is an NLG (Nose Landing Gear) indication proximity sensor above each NLG (Nose Landing Gear) drag strut trunnion. Targets on the NLG (Nose Landing Gear) drag strut move to sensor near positions when the NLG (Nose Landing Gear) is in the extended position.There are two NLG (Nose Landing Gear) indication proximity sensors on the NLG (Nose Landing Gear) lock link. Targets on the NLG (Nose Landing Gear) lock link move to a sensor near position when the lock link is locked up or locked down.3.Physical DescriptionThe NLG (Nose Landing Gear) indication proximity sensors at the NLG (Nose Landing Gear) drag strut trunnion are rectangular sensors. The NLG (Nose Landing Gear) indication proximity sensors on the NLG (Nose Landing Gear) lock link are round sensors.Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - NLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - NLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

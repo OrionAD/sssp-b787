@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-02a-055c-a_008-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-02A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System \u2013 Component Location\nSystems Description Section\n787Crew Rest Area Heating System\nComponent Location\nDescription1.Overhead Crew RestThese components are in the overhead crew rest:\u25cfOverhead flight crew rest duct heater\u25cfOverhead flight attendant rest duct heater\u25cfOverhead flight crew rest supply duct temperature sensor\u25cfOverhead flight attendant rest supply duct temperature sensor\u25cfOverhead flight crew rest ambient temperature sensor\u25cfOverhead flight attendant rest ambient temperature sensor\u25cfOverhead flight crew rest temperature selector control panel\u25cfOverhead flight attendant rest temperature selector control panel.Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - COMPONENT LOCATION - OVERHEAD FLIGHT ATTENDANT REST\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - COMPONENT LOCATION - OVERHEAD FLIGHT ATTENDANT RESTFigure\u00a02\u00a0\u00a0CREW REST AREA HEATING SYSTEM - COMPONENT LOCATION - OVERHEAD FLIGHT CREW REST\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - COMPONENT LOCATION - OVERHEAD FLIGHT CREW RESTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-41-00-01a-034b-a_007-00",
+  "ata": "47",
+  "subAta": "41",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-41-00-01A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flow Sensing - Flow Sensor \u2013 Component Description\nSystems Description Section\n787Flow Sensing - Flow Sensor\nComponent Description\nDescription1.PurposeThe NGS (Nitrogen Generation System) software uses the NEA (Nitrogen Enriched Air) flow sensor for control and monitoring of NEA (Nitrogen Enriched Air) that goes from the ASM (Air Separation Module) to the distribution system. The flow of air is used to control the flow control valve. Flow rates are based on the flight phase.The NEA (Nitrogen Enriched Air) flow gives these functions:\u25cfMeasures the performance of the NGS (Nitrogen Generation System) pack\u25cfIs a control input for the NGS (Nitrogen Generation System) pack operation.2.GeneralThe sensor has a hermetically sealed, hot wire anemometer that changes the mass flow rate of the NEA (Nitrogen Enriched Air) to a voltage. This signal goes to the NGS (Nitrogen Generation System) control software in the CCS (Common Core System). The flow sensor also has an unheated temperature sensor for system control and operation. The sensor gives two voltage outputs that range from 0.5V (Volts)DC (Direct Current) to 9.5V (Volts)DC (Direct Current). Both voltages are used to calculate NEA (Nitrogen Enriched Air) temperature and the flow rate. An output of less than 0.4V (Volts)DC (Direct Current) or more than 9.6V (Volts)DC (Direct Current) is an indication of a failed sensor. If either voltage is out of range, the temperature and flow data is considered invalid and the sensor is failed.The NGS (Nitrogen Generation System) function in the CCS (Common Core System) and the CMSC (Common Motor Start Controller) software in the CMSC (Common Motor Start Controller) use the temperature data for over-temperature control of the NGS (Nitrogen Generation System). The RPDU (Remote Power Distribution Unit) 22 supplies 28V (Volts)DC (Direct Current) excitation to the sensor. The sensor output goes to RDC (Remote Data Concentrator) 21. The flow sensor shares the RPDU (Remote Power Distribution Unit) power with the ASM (Air Separation Module) inlet pressure sensor.When the pack is started, the flow control valve opens to 23 degrees to purge the NEA (Nitrogen Enriched Air) for 30 seconds. After 30 seconds, the flow sensor and oxygen sensor get power. Because the pressure sensor shares input power with the flow sensor, the pressure sensor gets power at this time.The flow sensor is mounted in the NEA (Nitrogen Enriched Air) outlet duct, at the lower aft end of the ASM (Air Separation Module), downstream of the O2 (Oxygen) sensor.Figure\u00a01\u00a0\u00a0FLOW SENSING - FLOW SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLOW SENSING - FLOW SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLOW SENSING - FLOW SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLOW SENSING - FLOW SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

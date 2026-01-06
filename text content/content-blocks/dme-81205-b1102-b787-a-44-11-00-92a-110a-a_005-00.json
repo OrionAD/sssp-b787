@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-92a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-92A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Configuration Database Reports - EDW \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Configuration Database Reports - EDW\nOperation\nDescription1.GeneralTo see a report for EDW (Electrically Dimmable Window)s, select the ELECTRONIC DIMMABLE WINDOW button from the CONFIGURATION DATABASE REPORTS menu. The CONFIGURATION DATABASE REPORT FOR ELECTRONIC DIMMABLE WINDOW (EDW) screen shows. The screen shows this data for the EDW (Electrically Dimmable Window)s:\u25cfAddress\u25cfLocation\u25cfPorts associated with the EDW.NOTE:The correct term is Electrically Dimmable Window, not Electronic Dimmable Window.NOTE:Use the CONFIGURATION DATABASE REPORTS menu to find the address for the COMMANDED OUTPUT functions.2.Scroll OperationThe list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - EDW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - EDW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

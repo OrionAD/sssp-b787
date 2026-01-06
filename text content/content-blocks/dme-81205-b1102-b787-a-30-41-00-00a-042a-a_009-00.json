@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-00a-042a-a_009-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-00A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Window Heat System \u2013 Description of Function\nSystems Description Section\n787Window Heat System\nDescription of Function\nDescription1.GeneralThe window heat system uses electrical heaters to prevent ice and fog on the window surfaces.2.PowerThe control is from the CCS (Common Core System) software. SPDU (Secondary Power Distribution Unit) circuit cards supply power. The circuit cards give 115V (Volts)AC (Alternating Current), two-phase power for the anti-ice function on the windshields. The circuit cards also give 115V (Volts)AC (Alternating Current), single-phase power to the defog functions of the windshields and side windows. There are four RPDU (Remote Power Distribution Unit)s. They supply 28V (Volts)DC (Direct Current) for relay electrical power for defog power connection to the related forward windshields and side windows. Two RPDU (Remote Power Distribution Unit)s are for the P300 and two are for the P400.3.Windshield Anti-IceThere is one primary heat control switch for each windshield. The switches are part of the window heat/emergency lights power module. These switches send control data to the CCS (Common Core System) for the left and right windshield anti-ice heat. The switch positions are ON and OFF. The CCS (Common Core System) causes the BPCU (Bus Power Control Unit) to connect two phases of 115V (Volts)AC (Alternating Current) electrical power to the related windshield anti-ice heaters. The power is connected from the P300 and P400 panels. The high temperature from the windshield heater prevents ice on the windshield.4.Windshield and Side Window DefogThere is one primary heat control switch for each flight deck side window. The switches are part of the window heat/emergency lights power module. These switches send control data to the CCS (Common Core System) for the left and right windshield and window defog heat. The switch positions are ON and OFF. These switches cause the CCS (Common Core System) to send data to the related RPDU (Remote Power Distribution Unit)s. This action connects 28V (Volts)DC (Direct Current) electrical power to the related side window relays in the P300 and P400 panels. When these relays close, 115V (Volts)AC (Alternating Current), single-phase electrical power connects to the related side window defog heaters. The heat of the window prevents fog on it.There are two backup window heat control switches for the windshields. The switch positions are ON and OFF. These switches cause the CCS (Common Core System) to send data to the related RPDU (Remote Power Distribution Unit)s. This action connects 28V (Volts)DC (Direct Current) electrical power to the related relays in the P300 and P400 panels when the primary heat system fails. When these relays close, 115V (Volts)AC (Alternating Current), single-phase electrical power connects to the windshield defog heater. The heat of the windshield prevents fog on it.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDOW HEAT SYSTEM (30-41)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDOW HEAT SYSTEM (30-41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

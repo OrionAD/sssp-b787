@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-33-00-02a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "33",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-33-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Waste Tank Quantity Indication System - Waste Tank Continuous Level Sensor \u2013 Component Description\nSystems Description Section\n787Waste Tank Quantity Indication System - Waste Tank Continuous Level Sensor\nComponent Description\nDescription1.PurposeThe waste tank continuous level sensor senses the quantity of waste material in the waste tank.2.GeneralThe continuous level sensor of each waste tank senses the quantity level in the waste tank and sends the quantity data to the CCS (Common Core System) for display on the CSS (Cabin Services System) display system. Each waste tank system has two waste tank continuous level sensors. One is attached to the waste tank liquid separator above the waste tank. The other is attached to the waste tank drain line.Figure\u00a01\u00a0\u00a0WASTE TANK QUANTITY INDICATION SYSTEM - WASTE TANK CONTINUOUS LEVEL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WASTE TANK QUANTITY INDICATION SYSTEM - WASTE TANK CONTINUOUS LEVEL SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

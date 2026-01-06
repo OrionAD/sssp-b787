@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-41-00-02a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "41",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-41-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AC External Power - External Power Receptacle \u2013 Component Description\nSystems Description Section\n787AC External Power - External Power Receptacle\nComponent Description\nDescription1.PurposeThe external power receptacles connect 3-phase, 115V (Volts)AC (Alternating Current), 400 Hz (Hertz) power from an external power source to the airplane electrical system.2.GeneralThe three external power receptacles are the same. The two forward receptacles connect external power for normal ground operations. The aft receptacle connects external power for engine start and limited hydraulic and air conditioning operation.Each external power receptacle has six pins. Four pins are for AC (Alternating Current) power, and two pins are for a DC (Direct Current) interlock.The two BPCU (Bus Power Control Unit)s monitor the forward external power receptacles. The L (Left) 2 GCU (Generator Control Unit) monitors the aft external power receptacle.Figure\u00a01\u00a0\u00a0AC EXTERNAL POWER - EXTERNAL POWER RECEPTACLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC EXTERNAL POWER - EXTERNAL POWER RECEPTACLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

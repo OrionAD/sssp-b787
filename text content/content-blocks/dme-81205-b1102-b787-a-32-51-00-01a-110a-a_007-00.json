@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-01a-110a-a_007-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-01A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System \u2013 Operation\nSystems Description Section\n787Nose Wheel Steering System\nOperation\nDescription1.Tillers and Rudder PedalsThe captain and first officer tillers give low-speed control to turn the nose wheel:\u25cfThe tiller can turn up to \u00b170 degrees\u25cfThe tiller turn angle decreases as speed increases\u25cfThe tiller turn angle decreases to \u00b18 degrees at 100 KTS (Knots).The captain and first officer rudder pedals give high-speed control to turn the nose wheel:\u25cfRudder pedals can turn up to \u00b18 degrees at all speeds\u25cfRudder pedals are used for high speeds.A rudder pedal disconnect switch on each tiller disconnects flight control inputs to the NWS (Nose Wheel Steering) system.2.TowingA towing disconnect lever on the NWS (Nose Wheel Steering) valve module lets the nose wheel turn freely for towing up to \u00b170 degrees. A pin holds the towing disconnect lever in the towing position. For full-circle towing, you must release the quick-disconnect on the torque links. Before you release the quick-disconnect, you must disconnect the electrical cable and connect it to the stowage connectors on the torque links. The cable connects to the NLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator)s.3.Landing Gear Indication and Steering Maintenance PageThe landing gear indication and steering maintenance page shows this steering data:\u25cfTiller positions\u25cfRudder pedal disconnect switch positions\u25cfNWS (Nose Wheel Steering) angle\u25cfTowing disconnect lever position.Related auto-event messages can appear at the bottom of the page.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATIONFigure\u00a03\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-69a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-69A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Hydraulic Control Panel \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Hydraulic Control Panel\nComponent Description\nDescription1.GeneralThe controls for the hydraulic system pumps and the RAT (Ram Air Turbine) manual deployment are on the HYDRAULIC control panel on the P5 panel.The engine fire switches on the P8 panel control the EDP (Engine Driven Pump) operation.2.Primary and Demand Pump ControlsThe left and right primary pumps have an alternate action switch to select pump ON or OFF. The left and right demand pumps and the center EMP (Electric Motor Pump) have rotary selectors to select pump OFF, AUTO, or ON. You select the pump OFF, AUTO, or ON. When you select AUTO, the pump is in the demand mode and the HYDIF (Hydraulic Interface Function) controls the operation. AUTO is the usual position when in flight. When you select ON, the pump operates continuously. Fault lights for each pump show if there is a pump overheat or a pump LP (Low-Pressure) condition.3.RAT Deploy SwitchA RAT (Ram Air Turbine) deploy switch at the top of the panel lets you manually deploy the RAT (Ram Air Turbine). The RAT (Ram Air Turbine) deploy switch is a guarded momentary switch. This switch has an amber unlocked light and a white pressure light. The unlocked light comes on when the RAT (Ram Air Turbine) is not up and locked. The pressure light comes on when the RAT (Ram Air Turbine) supplies sufficient hydraulic pressure.4.Engine Fire SwitchesThe engine fire switches affect the air, hydraulic, ignition, electrical, and fuel systems to the engine if there is an engine fire. These are the effects to the hydraulic system when a fire switch is pulled:\u25cfThe hydraulic fluid supply to the related pump shuts off\u25cfThe pump depressurizes.5.OperationThe EDP (Engine Driven Pump) switch is usually in the ON position. This is because the depressurization solenoid for the EDP (Engine Driven Pump) gets electrical power when the switch is OFF. If the switch is in the OFF position for a long time, open the circuit breaker for the EDP (Engine Driven Pump) solenoid. If the circuit breaker is not open, the solenoid will become hot.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - HYDRAULIC CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - HYDRAULIC CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

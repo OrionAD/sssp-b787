@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-08a-110a-a_011-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-08A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Air Data System - Displays - PFD/HUD Flags \u2013 Operation\nSystems Description Section\n787Air Data System - Displays - PFD/HUD Flags\nOperation\nDescription1.DescriptionThese are the air data flags that show on the PFD (Primary Flight Display) and the HUD (Head-Up Display):\u25cfAirspeed \u2013 SPD\u25cfBarometric altitude \u2013 ALT.When voted air data is not available, and AOA (Angle of Attack) is valid or the AIR DATA/ATT (Attitude) switch is in the ALT (Altitude) position, these labels show on the PFD (Primary Flight Display):\u25cfAOA (Angle of Attack)SPD (Speed)\u25cfGPS (Global Positioning System)ALT (Altitude).When the ISFD (Integrated Standby Flight Display) is the display source, these labels show on the PFD (Primary Flight Display):\u25cfISFD (Integrated Standby Flight Display)SPD (Speed)\u25cfISFD (Integrated Standby Flight Display)ALT (Altitude).Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PFD FLAGS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PFD FLAGS - OPERATIONFigure\u00a02\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - HUD FLAGS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - HUD FLAGS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

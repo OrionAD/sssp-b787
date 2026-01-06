@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-19a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-19A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Trim Actuator Electric Motor Control Unit \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Trim Actuator Electric Motor Control Unit\nComponent Description\nDescription1.PurposeThere are two EMCU (Electric Motor Control Unit)s to control motor and brake assembly for trim rate control of the horizontal stabilizer.2.GeneralThe FCE (Flight Control Electronics) cabinets provide the direction and rate commands to the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s. The FCE (Flight Control Electronics) cabinets can disable the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit) and remove power if an uncommanded stabilizer movement is sensed. The HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s disengage the secondary brakes and operate the HSTA (Horizontal Stabilizer Trim Actuator) motors. The HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s monitor for internal EMCU (Electric Motor Control Unit) and actuator-related failures.The two EMCU (Electric Motor Control Unit)s are in the stabilizer compartment, section 48. Each EMCU (Electric Motor Control Unit) controls and monitors one electric motor and these associated components:\u25cfBrake\u25cfResolvers\u25cfLVDT (Linear Variable Differential Transformer).Control for EMCU (Electric Motor Control Unit) L2 is from FCE (Flight Control Electronics) cabinets L and C1. EMCU (Electric Motor Control Unit) L2 controls the left electric motor and brake.Control for EMCU (Electric Motor Control Unit) R2 is from FCE (Flight Control Electronics) cabinets R and C2.EMCU (Electric Motor Control Unit) R2 controls the right electric motor and brake.If the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s do not receive valid commands from the FCE (Flight Control Electronics) cabinets, they will receive commands directly from the alternate pitch trim switches.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER TRIM ACTUATOR ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER TRIM ACTUATOR ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

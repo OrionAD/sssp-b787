@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-07a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel Control Panel \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel Control Panel\nComponent Description\nDescription1.PurposeThe RCP (Refuel Control Panel) controls refuel, defuel, and fuel transfer operations.2.General The RCP (Refuel Control Panel) gives input for control to the FQMS (Fuel Quantity Management System) function in the CCS (Common Core System). The RCP (Refuel Control Panel) gives status messages and the fuel quantity indication for each fuel tank. The RCP (Refuel Control Panel) also gives status messages for fueling system modes, such as REFUELING or DEFUELING. The RCP (Refuel Control Panel) uses LED (Light Emitting Diode)s for all lights and displays. There is no overfill protection override.3.Physical DescriptionThe RCP (Refuel Control Panel) has these components:\u25cfFuel quantity indicators (QTY X 1000) (3)\u25cfLoad select displays (2)\u25cfMANUAL FUELING VALVES switches (RIGHT, CENTER, and LEFT tanks) (3)\u25cfFuel VALVES lights (outboard and inboard for left and right tanks, left and right for the center tank) (6)\u25cfALL VALVES switch\u25cfLOAD SELECT QTY switch\u25cfTEST switch\u25cfDISPLAY SELECT switches (2)\u25cfPOWER switch\u25cfDEFUEL VALVES switch\u25cfOVERFILL light.Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

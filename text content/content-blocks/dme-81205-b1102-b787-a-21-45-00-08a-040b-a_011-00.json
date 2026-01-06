@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-00-08a-040b-a_011-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-00-08A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Supplemental Heating System \u2013 General System Description\nSystems Description Section\n787Supplemental Heating System\nGeneral System Description\nDescription1.GeneralThe supplemental heating system gives temperature control for small locations where it is necessary for special control of the local temperature. In some installations, the supplemental heating system has manual control. In other installations, the control is automatic only.These are the subsystems of the supplemental heating system:\u25cfZonal duct heaters\u25cfFootrest surface heaters in the flight deck\u25cfShoulder heaters in the flight deckLINE 15, 22 PRE B787-81205-SB530081-00 AND PRE B787-81205-SB530087-00;\n\u25cfPED (Passenger Entry Door) area heatersLINE 15, 22;\n\u25cfGalley heaters. 2.System DescriptionSome of these subsystems use in-line heaters to increase the temperature of air supplied to the location. Other subsystems use radiant heaters in the areas where more heat is necessary.The zonal duct heaters are in-line heaters in the air distribution for passenger zones A1 and B1. The passenger density in these zones are generally less. The zonal duct heaters give supplemental heat to increase the air temperature in the related zones for passenger comfort.The flight deck uses two types of heating systems, foot rest surface heaters and a shoulder heater for each flight crew member. The foot rest surface heaters for the captain and first officer use radiant heat. These heaters are on the floor below the rudder pedals. They increase the temperature of the area near the flight crew feet. The in-line shoulder heaters for the captain and first officer are in the flight deck air distribution duct. They increase the temperature of the air that comes out of the forward area of the side windows.LINE 15, 22 PRE B787-81205-SB530081-00 AND PRE B787-81205-SB530087-00;\nThe heaters for the PED (Passenger Entry Door)s use radiant heat. These heaters are on the floor in the entry area of the door. They increase the temperature by a fixed quantity with no manual control.LINE 15, 22;\nThe galley heaters are in-line heaters in the air distribution duct that comes from the adjacent zone air distribution ducts. They increase the temperature of the air that goes to the galley area.Figure\u00a01\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - CABIN 787-8 (21-45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - CABIN 787-8 (21-45)Figure\u00a02\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - FLT DECK (21-45)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - FLT DECK (21-45)LINE 15, 22;LINE 15, 22 PRE B787-81205-SB530081-00 AND PRE B787-81205-SB530087-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

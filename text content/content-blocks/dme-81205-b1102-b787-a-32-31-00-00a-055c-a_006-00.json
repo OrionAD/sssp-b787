@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-00a-055c-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System \u2013 Component Location\nSystems Description Section\n787Landing Gear Control System\nComponent Location\nDescription1.Flight DeckThe landing gear control lever module is between the inboard displays on the flight deck.2.Left Main Wheel Well Keel BeamThese landing gear control system components are in the left MWW (Main Wheel Well) on the forward keel beam:\u25cfMLG (Main Landing Gear) bypass/auto-off valve module\u25cfMLG (Main Landing Gear) hydraulic pressure transducer.3.Left and Right Main Wheel WellsThese landing gear control system components are in each MWW (Main Wheel Well):\u25cfMLG (Main Landing Gear) up control proximity sensors 1 and 2 \u2013 part of the MLG (Main Landing Gear) uplock assembly\u25cfMLG (Main Landing Gear) door open proximity sensors 1 and 2 \u2013 part of the MLG (Main Landing Gear) door open proximity sensor assembly\u25cfMLG (Main Landing Gear) door open proximity sensor assembly \u2013 aft of the MLG (Main Landing Gear) door actuator.4.Left and Right MLG TrunnionsThese landing gear control system components are on the aft trunnions of each MLG (Main Landing Gear):\u25cfMLG (Main Landing Gear) down control proximity sensors 1 and 2 \u2013 part of the MLG (Main Landing Gear) down control proximity sensor assembly\u25cfMLG (Main Landing Gear) down control proximity sensor assembly \u2013 access is through a panel in the bottom of the wing.5.Left and Right MLG TrucksAn MLG (Main Landing Gear) truck stowed proximity sensor is a landing gear control system component that is part of each proximity sensor truck position assembly. There is a proximity sensor truck position assembly on each side of the left and right MLG (Main Landing Gear) trucks.6.Nose Wheel WellThese landing gear control system components are in the NWW (Nose Wheel Well):\u25cfNLG (Nose Landing Gear) bypass/auto-off valve module \u2013 aft left bulkhead\u25cfNLG (Nose Landing Gear) hydraulic pressure transducer \u2013 aft left bulkhead\u25cfNLG (Nose Landing Gear) down control proximity sensors 1 and 2 \u2013 each sensor is part of an NLG (Nose Landing Gear) down control proximity sensor assembly\u25cfNLG (Nose Landing Gear) down control proximity sensor assembly \u2013 one on each side at the drag strut trunnions\u25cfNLG (Nose Landing Gear) up control proximity sensors 1 and 2 \u2013 part of the NLG (Nose Landing Gear) up control proximity sensor assembly\u25cfNLG (Nose Landing Gear) up control proximity sensor assembly \u2013 center aft ceiling\u25cfNLG (Nose Landing Gear) door open proximity sensors 1 and 2 \u2013 part of the NLG (Nose Landing Gear) door open proximity sensor assembly\u25cfNLG (Nose Landing Gear) door open proximity sensor assembly \u2013 at the forward hinge of the left NLG (Nose Landing Gear) forward door.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

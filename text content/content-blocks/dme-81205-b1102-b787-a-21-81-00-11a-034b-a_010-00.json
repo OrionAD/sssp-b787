@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-11a-034b-a_010-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-11A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid ICS and SCU Supply Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid ICS and SCU Supply Pressure Sensor\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) supply pressure sensor in each system measures the pressure of the PECS (Power Electronics Cooling System) cooling fluid in the supply line to the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit)s. The sensor sends the pressure data to the CCS (Common Core System).2.General The pressure sensor is downstream of the connection line that divides these two parallel PECS (Power Electronics Cooling System) cooling loops:\u25cfSupply flow to the HVDC (High Voltage DC) rack (E5/E6)\u25cfSupply flow to the ICS (Integrated Cooling System) devices.The sensor is in the supply flow line upstream of the PECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) supply SOV (Shutoff Valve). The CCS (Common Core System) uses the data from the pressure sensor to calculate control of the related SOV (Shutoff Valve). Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU SUPPLY PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU SUPPLY PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

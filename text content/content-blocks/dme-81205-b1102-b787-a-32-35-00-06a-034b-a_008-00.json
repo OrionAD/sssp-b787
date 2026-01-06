@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-06a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Extend NLG Release Actuator \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Extend NLG Release Actuator\nComponent Description\nDescription1.GeneralThe NLG (Nose Landing Gear) alternate release actuator uses alternate extend hydraulic pressure to mechanically release the NLG (Nose Landing Gear) lock link. The actuator releases the lock link only with the NLG (Nose Landing Gear) retracted.The alternate extend hydraulic pressure comes from the NLG (Nose Landing Gear) door alternate release actuator.2.DescriptionThe alternate release actuator has a piston that moves in two directions. The piston moves in one direction with alternate extend hydraulic pressure. After alternate extension, the piston moves in the other direction with the mechanical force of the NLG (Nose Landing Gear) retracting to the up position.The usual position of the alternate release actuator piston is retracted for normal landing gear operation.3.Functional DescriptionDuring landing gear alternate extension, alternate extend hydraulic pressure comes from the NLG (Nose Landing Gear) door alternate release actuator. The hydraulic pressure goes to the gear unlock hydraulic port of the NLG (Nose Landing Gear) alternate release actuator.Alternate extend hydraulic pressure pushes the actuator piston to extend from the cylinder body. This releases the NLG (Nose Landing Gear), which extends by gravity and air load forces.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND NLG RELEASE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND NLG RELEASE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

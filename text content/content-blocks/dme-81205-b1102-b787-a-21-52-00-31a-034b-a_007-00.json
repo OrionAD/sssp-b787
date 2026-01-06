@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-31a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-31A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Lower Recirculation Heat Exchanger \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Lower Recirculation Heat Exchanger\nComponent Description\nDescription1.PurposeThe lower recirculation HX (Heat Exchanger) decreases the temperature of the lower recirculation air to decrease the pack electrical loads.2.GeneralThere is a lower recirculation HX (Heat Exchanger) in each air conditioning pack bay near the compact mixer. The cold ICS (Integrated Cooling System) cooling fluid flows through the core of the HX (Heat Exchanger) when the ICS (Integrated Cooling System) diverter valve opens. Recirculation air from the lower recirculation fan flows through the HX (Heat Exchanger) and becomes cool. The cool recirculation air then goes to the compact mixer.There is a port in the HX (Heat Exchanger) that sends cooling air to the PCU (Pack Control Unit). There is no external control of the HX (Heat Exchanger). The CCS (Common Core System) controls the quantity of ICS (Integrated Cooling System) cooling fluid that flows through the HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - LOWER RECIRCULATION HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - LOWER RECIRCULATION HEAT EXCHANGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

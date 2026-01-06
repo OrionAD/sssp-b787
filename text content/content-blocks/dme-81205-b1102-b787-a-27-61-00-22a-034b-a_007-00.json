@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-22a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-22A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Speedbrake and Stabilizer Cutout Control Module \u2013 Component Description\nSystems Description Section\n787Spoiler and Speedbrake Control System - Speedbrake and Stabilizer Cutout Control Module\nComponent Description\nDescription1.PurposeThe speedbrake control assembly provides manual control of the spoilers for speedbrake operation in the air and on the ground, and automatic speedbrake operation on the ground.2.GeneralThe speedbrake control assembly has these parts:\u25cfHousing\u25cfSpeedbrake lever\u25cfLever lock\u25cfLever lock solenoid\u25cfSolenoid control electronics\u25cfFour position sensors (RVDT (Rotary Variable Differential Transformer)s) and associated gears\u25cfServo motor\u25cfElectronics\u25cfClutch\u25cfDetent mechanism.The speedbrake lever moves either manually or automatically. Automatic speedbrake control is provided by commanding the speedbrake motor and solenoid. A motor is connected to the lever with a drive link and a clutch. The motor allows the lever to move.In the DOWN position, the speedbrake lever is locked in a detent to prevent accidental movement. The speedbrake lever has two detent positions:\u25cfDOWN\u25cfARMED.When the lever moves forward to the DOWN position, a locking lever, forced by a spring, locks the lever in place and prevents its accidental handle motion. The pilot must lift the speedbrake lever out of the locking lever reach in order to move the speedbrake lever aft.The ARMED detent provides a feel for the pilot that the lever is in the ARMED position. In the ARMED position, there is no command to move the speedbrakes. In the UP position, the speedbrake lever commands full speedbrake deployment.During manual operation, the pilot causes the clutch to slip in order to move the lever. The clutch also provides a means for the pilot to override the auto speedbrake function. The pilot can move the lever to any position by slipping the clutch even if the motor is running. Calculations for speedbrake operation are in the FCM (Flight Control Module)s. A motor moves the speedbrake lever based on commands from the FCE (Flight Control Electronics).During landing, the automatic speedbrakes operate if the lever is set in the ARMED detent or when reverse thrust is activated. For RTO (Rejected Take-Off), putting the lever in the ARMED detent is not required. In both cases, a solenoid unlocks the lock lever so the motor can move the speedbrake lever.For a bounced landing, speedbrakes are automatically retracted at ground-air transition, if they are not already retracted. Speedbrakes are also automatically retracted on the ground when the thrust lever is moved forward or in the air at high speeds.The speedbrake lever position is measured by four RVDT (Rotary Variable Differential Transformer)s on the base of the lever. Two RVDT (Rotary Variable Differential Transformer)s move by a gear on the left side and two RVDT (Rotary Variable Differential Transformer)s move by a gear on the right side. Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPEEDBRAKE AND STABILIZER CUTOUT CONTROL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPEEDBRAKE AND STABILIZER CUTOUT CONTROL MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

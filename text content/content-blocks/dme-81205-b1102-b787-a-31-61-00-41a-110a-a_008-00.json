@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-41a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-41A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Circuit Breaker Indication Control Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Circuit Breaker Indication Control Overview\nOperation\nDescription1.GeneralThe CBIC (Circuit Breaker Indication and Control) function gives control and indications for ECB (Electronic Circuit Breaker)s and indications for TCB (Thermal Circuit Breaker)s. You can get access to CBIC (Circuit Breaker Indication and Control) for control and indications in the air and on the ground.2.CBIC ControlUse the SYS (system) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or MFK (Multi-Function Keypad) to show the menu at the top of the status page or a synoptic page. Use an MFK (Multi-Function Keypad) cursor control selector or a CCD (Cursor Control Device) to navigate to and select the CBIC (Circuit Breaker Indication and Control) key. The CBIC (Circuit Breaker Indication and Control) menu shows at the top of a page that shows OPEN/TRIP CB. The OPEN/TRIP CB shows all CB (Circuit Breaker)s that are not closed. The menu also has these selections:\u25cfSYS MENU \u2013 returns to the previous menu\u25cfFLIGHT DECK CB \u2013 shows CB (Circuit Breaker)s for equipment in the flight compartment\u25cfCB BY STATE \u2013 lets you look at CB (Circuit Breaker)s by OPEN, LOCKED, TRIPPED, or UNKNOWN\u25cfCB SEARCH \u2013 lets you use an MFK (Multi-Function Keypad) to look for any CB (Circuit Breaker)\u25cfCB BY ATA \u2013 shows CB (Circuit Breaker)s by ATA (Air Transport Association) groups or subgroups\u25cfCB BY LOCATION \u2013 lets you look at CB (Circuit Breaker)s by power panel groups, flight controls, or remote power distribution groupings\u25cfRECENT USED CB \u2013 shows a list of the most recent CB (Circuit Breaker) changes with the most recent change on top\u25cfCB CUSTOM LIST \u2013 lets you look at airline-defined groups of CB (Circuit Breaker)s.You use an MFK (Multi-Function Keypad) cursor control selector or a CCD (Cursor Control Device) to navigate to and make the CB (Circuit Breaker) selections.3.CB IndicationsCBIC (Circuit Breaker Indication and Control) uses icons to show the condition of the circuit breakers. These are the icons:\u25cfClosed\u25cfOpen \u2013 all CB (Circuit Breaker)s except thermal\u25cfOpen \u2013 thermal only\u25cfLocked DO NOT CLOSE\u25cfLocked INOP\u25cfTRIPPED\u25cfUNKNOWN.Refer to ATA (Air Transport Association) 24 Electrical Power to learn more about the CBIC (Circuit Breaker Indication and Control) function.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CIRCUIT BREAKER INDICATION CONTROL OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CIRCUIT BREAKER INDICATION CONTROL OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

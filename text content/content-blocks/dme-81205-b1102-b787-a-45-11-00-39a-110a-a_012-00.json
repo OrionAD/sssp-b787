@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-39a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-39A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Central Maintenance Computer Switch Control Inhibit Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Central Maintenance Computer Switch Control Inhibit Dialog Box\nOperation\nDescription1.GeneralThe central maintenance computer switch control inhibit dialog box shows if a condition exists that affects the ability of the CMCF (Central Maintenance Computing Function) to change sources.The inhibit dialog box also warns you if these maintenance conditions are in progress:\u25cfInput Monitoring\u25cfSpecial Functions\u25cfReports\u25cfProximity Sensor Rigging.In these conditions, you still have the option to switch CMCF (Central Maintenance Computing Function) control.2.Display CharacteristicsThe dialog box has these features:\u25cfTitle\u25cfMessage field\u25cfButtons.3.Message FieldThe CMCF (Central Maintenance Computing Function) shows one or more messages that relate to inhibits.4.ButtonsSelect HELP to show the Help dialog box for the CMC (Central Maintenance Computer) switch control dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Select GO BACK to remove the dialog box to return to the previous display.Figure\u00a01\u00a0\u00a0CMCF - CENTRAL MAINTENANCE COMPUTER SWITCH CONTROL INHIBIT DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - CENTRAL MAINTENANCE COMPUTER SWITCH CONTROL INHIBIT DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

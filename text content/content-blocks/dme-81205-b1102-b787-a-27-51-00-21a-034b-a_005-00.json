@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-21a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-21A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Torque Tube Coupling \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Torque Tube Coupling\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap torque tube couplings connect the torque tube segments. The couplings also give more flexibility to the torque tubes while they are turning.There are two types of couplings:\u25cfDiaphragm\u25cfUniversal.The diaphragm couplings remove small amounts of angular misalignment and wing deflection.The universal joint couplings remove larger angular misalignment and wing deflection.2.GeneralThe two types of couplings are not interchangeable.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE COUPLING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE COUPLING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

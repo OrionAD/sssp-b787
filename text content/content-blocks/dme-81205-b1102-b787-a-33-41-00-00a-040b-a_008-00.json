@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-41-00-00a-040b-a_008-00",
+  "ata": "33",
+  "subAta": "41",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-41-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wing Illumination Light System \u2013 General System Description\nSystems Description Section\n787Wing Illumination Light System\nGeneral System Description\nDescription1.GeneralThe wing illumination light system has these components:\u25cfA light on the right side of the fuselage forward of the wing strakelet\u25cfA light on the left side of the fuselage forward of the wing strakelet.2.Components and InterfacesThe wing illumination light system has these components:\u25cfWing illumination light\u25cfWing illumination light lamp.Each of the lights has interfaces with these:\u25cfThe lighting panel on the P5 overhead panel\u25cfRDC (Remote Data Concentrator)s\u25cfRPDU (Remote Power Distribution Unit).The wing lights have an interface with the CCS (Common Core System) for the exterior lighting function.3.System DescriptionYou use the WING switch on P5 to control the wing illumination lights.Signals from each of the switches go through an RDC (Remote Data Concentrator) to the CDN (Common Data Network). The CDN (Common Data Network) and the CCR (Common Computing Resource) external lighting software sends the signal to an RPDU (Remote Power Distribution Unit), which gives power to the light.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

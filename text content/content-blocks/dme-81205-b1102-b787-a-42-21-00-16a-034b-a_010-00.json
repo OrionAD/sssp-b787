@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-16a-034b-a_010-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-16A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - ARINC 664 Network Remote Switch \u2013 Component Description\nSystems Description Section\n787Common Core System - ARINC 664 Network Remote Switch\nComponent Description\nDescription1.GeneralThe CCS (Common Core System) has six ARS (ARINC 664 Network Remote Switch). Three of the ARS (ARINC 664 Network Remote Switch)s are channel A. Three of the ARS (ARINC 664 Network Remote Switch)s are channel B.The ARS (ARINC 664 Network Remote Switch)s are the interface between these components:\u25cfFOX (Fiber Optic Translator) modules in the CCR (Common Computing Resource) cabinets\u25cfRDC (Remote Data Concentrator)s\u25cfAirplane systems.Each ARS (ARINC 664 Network Remote Switch) has 24 ports. Twenty of the ports are copper. They operate at 10 MBPS (Megabits Per Second). They are for direct inputs from the RDC (Remote Data Concentrator)s and from external LRU (Line Replaceable Unit)s. Four of the ports are fiber-optic ports. They operate at 100 MBPS (Megabits Per Second). They have an interface with the CDN (Common Data Network).If an ARS (ARINC 664 Network Remote Switch) fails, the applicable status message shows.The ARS (ARINC 664 Network Remote Switch)s are part of the CDN (Common Data Network).2.Physical DescriptionEach ARS (ARINC 664 Network Remote Switch) has these dimensions:\u25cfWidth: 16.2\u00a0in. (41.1\u00a0cm)\u25cfDepth: 11.8\u00a0in. (30.0\u00a0cm)\u25cfHeight: 4.4\u00a0in. (11.2\u00a0cm).The ARS (ARINC 664 Network Remote Switch) weighs 8.0\u00a0lb (3.6\u00a0kg).There are five external connectors on the ARS (ARINC 664 Network Remote Switch).3.Functional DescriptionThe switch function in each ARS (ARINC 664 Network Remote Switch) receives ARINC (Aeronautical Radio Incorporated) 664 data frames and keeps them in the buffer memory. The buffer memory keeps data frames that come into and out of the ARS (ARINC 664 Network Remote Switch).It makes sure that the data frames are valid and then transmits them to one of the 24 ports. The switch function uses configuration tables to send the data frames to the correct port.These are the operations of the switch management function:\u25cfManages the modes of operation\u25cfMonitors the operation\u25cfControls the switch area hardware components.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK REMOTE SWITCH - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-15a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-15A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Spoiler Remote Electronics Unit \u2013 Component Description\nSystems Description Section\n787Spoiler and Speedbrake Control System - Spoiler Remote Electronics Unit\nComponent Description\nDescription1.PurposeThe SREU (Spoiler Remote Electronics Unit)s supply the command and control for the 10 spoilers (1 through 3, 6 through 9, and 12 through 14) that are moved by hydraulic PCU (Power Control Unit)s.2.GeneralThere is an SREU (Spoiler Remote Electronics Unit) at each hydraulically operated spoiler.The SREU (Spoiler Remote Electronics Unit) controls its assigned PCU (Power Control Unit). The SREU (Spoiler Remote Electronics Unit) also monitors and manages failures in the actuation system to make sure of safe operation, serves as a data concentrator to reduce airplane wiring by interfacing with high lift system position sensors, and communicates with the FCE (Flight Control Electronics) cabinets over a bi-directional digital data bus.The SREU (Spoiler Remote Electronics Unit) is not attached to the PCU (Power Control Unit). It is near the actuator.Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

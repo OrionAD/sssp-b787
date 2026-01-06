@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-03a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Mounts \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Mounts\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) attaches to the airplane tailcone through the APU (Auxiliary Power Unit) mounts.2.Physical DescriptionThe APU (Auxiliary Power Unit) has three mount points. There is one mount bracket on each side of the gearbox and one mount bracket on the aft part of the APU (Auxiliary Power Unit).Six struts connect the mount brackets to the tailcone structure. One end of the strut connects to a mount bracket on the APU (Auxiliary Power Unit). The other end of the strut connects to a clevis fitting on the structure of the APU (Auxiliary Power Unit) compartment. The right forward mount bracket connects to two struts. The left forward mount bracket connects three struts. The vertical aft mount bracket connects to one strut. Each of the forward mount brackets attaches to an APU (Auxiliary Power Unit) gearbox mount bracket with cone bolts. The vertical aft mount strut attaches to the APU (Auxiliary Power Unit) with a bolt through a clevis fitting.Elastomeric rod ends on the struts isolate vibrations. 3.ComponentsThese are the components of the APU (Auxiliary Power Unit) mounts:\u25cfRight forward strut mount\u25cfLeft forward strut mount\u25cfVertical aft strut mount\u25cfAPU (Auxiliary Power Unit) gearbox mount brackets (2).Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU MOUNTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU MOUNTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

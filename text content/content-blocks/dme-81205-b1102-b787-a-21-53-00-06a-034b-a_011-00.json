@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-06a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-06A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - SCU Compressor Motor Controller \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - SCU Compressor Motor Controller\nComponent Description\nDescription1.PurposeThe SCU (Supplemental Cooling Unit) compressor MC (Motor Controller) controls power to the SCU (Supplemental Cooling Unit) compressor motor.2.GeneralThe SCU (Supplemental Cooling Unit) compressor MC (Motor Controller) is in the bulk cargo area. The MC (Motor Controller) uses 235 V (Volts)AC (Alternating Current) power to control the speed and operation of the SCU (Supplemental Cooling Unit). It also gives protection to the SCU (Supplemental Cooling Unit). Each SCU (Supplemental Cooling Unit) has an MC (Motor Controller). The MC (Motor Controller) gets cooling from the PECS (Power Electronics Cooling System).The MC (Motor Controller) gives protection to the SCU (Supplemental Cooling Unit) compressor motor for these conditions:\u25cfOverspeed\u25cfOver-temperature\u25cfInternal malfunctions.PECS (Power Electronics Cooling System) cooling fluid flows through the SCU (Supplemental Cooling Unit) compressor MC (Motor Controller)s to decrease their temperature. The PECS (Power Electronics Cooling System) fluid goes through a MC (Motor Controller) first and then to the related SCU (Supplemental Cooling Unit).Control of the SCU (Supplemental Cooling Unit) compressor MC (Motor Controller) is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - SCU COMPRESSOR MOTOR CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - SCU COMPRESSOR MOTOR CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

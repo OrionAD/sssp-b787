@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-07a-110a-a_003-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-07A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Ground Door Controls \u2013 Operation\nSystems Description Section\n787Landing Gear Alternate Extension System - Ground Door Controls\nOperation\nDescription1.GeneralThe ground door operation controls are on these panels on the outside of the airplane:\u25cfP56 panel\u25cfP40 panel.2.DescriptionARM DOORS and ALL DOORS OPEN/MLG DOORS CLOSE switches on the P56 panel open the MLG (Main Landing Gear) and NLG (Nose Landing Gear) doors on the ground. The ARM DOORS and ALL DOORS OPEN positions of these switches connect the main battery through the ATLN GEAR switch to the alternate extend power pack. The power pack supplies pressure to the alternate extend actuators that release the MLG (Main Landing Gear) and NLG (Nose Landing Gear) doors.When a landing gear door moves away from the closed position, a door closed microswitch connects the main battery to the related door safety valve module. Switch contacts in the door safety valve module connect power to the door unsafe light in the related wheel well. After the doors are open, you must manually move each MLG (Main Landing Gear) and NLG (Nose Landing Gear) door safety valve module handle to the SAFE position to prevent accidental door operation. The NLG (Nose Landing Gear) doors will not close if the safety valve handle is in the SAFE position. This mechanically locks the valve modules in the open position and disconnects the main battery from the door unsafe light. The P56, P57, and P40 panels each have a switch that lets you momentarily connect the main battery to the related unsafe light for a check of its operation.Ground door operation is an alternate extension condition. This causes the normal landing gear indication of one box on EICAS (Engine Indication and Crew Alerting System) to change to three boxes: one box for each gear. The landing gear door symbol shows the door position on landing gear synoptic page.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - GROUND DOOR CONTROLS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - GROUND DOOR CONTROLS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

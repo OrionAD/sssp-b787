@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-44-00-02a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "44",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-44-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Parking Brake System - Parking Brake Indication Module \u2013 Component Description\nSystems Description Section\n787Parking Brake System - Parking Brake Indication Module\nComponent Description\nDescription1.PurposeThe brake status indication lights are used by the ground/towing crew. The lights give the crew a visual indication of the status of the brakes.2.GeneralThere are three press-to-test lights just under the NLG (Nose Landing Gear) lights.A blue light labeled BRAKE OFF is used to indicate that there are no clamping forces on the brakes.A red light labeled BRAKE ON is used to indicate that there are clamping forces on the brakes.An amber light labeled BRAKE SET is used to indicate that the parking brake is set.The lights are intended to function while the airplane is on the ground. When the parking brakes are set, the BRAKE SET light will be illuminated. It is possible for the BRAKE ON and the BRAKE SET lights to be on at the same time.The right outboard BSCU (Brake System Control Unit) channel uses air/ground logic to provide 28V (Volts)DC (Direct Current) power to the lights. The lights should not turn on unless all four BSCU (Brake System Control Unit) channels (left outboard, left inboard, right inboard, right outboard) agree.Figure\u00a01\u00a0\u00a0PARKING BRAKE SYSTEM - PARKING BRAKE INDICATION MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PARKING BRAKE SYSTEM - PARKING BRAKE INDICATION MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

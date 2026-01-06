@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-00a-042a-a_015-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-00A-042A-A_015-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function \u2013 Description of Function\nSystems Description Section\n787Airplane Condition Monitoring Function\nDescription of Function\nDescription1.GeneralThe ACMF (Airplane Condition Monitoring Function) main menu shows on the UMD (Universal Maintenance Device) and the EFB (Electronic Flight Bag)DU (Display Unit). The standard ACMF (Airplane Condition Monitoring Function) menu lets you do these functions:\u25cfModify constants\u25cfSet triggers for manual reports\u25cfSee reports\u25cfSet the destination for reports\u25cfSee real time data.The airline can modify the baseline software of the ACMF (Airplane Condition Monitoring Function) and make an AMI (Airline Modifiable Information) file for the ACMF (Airplane Condition Monitoring Function). Use the GBST (Ground Based Software Tool) to make the AMI (Airline Modifiable Information). The ACMF (Airplane Condition Monitoring Function) uses the AMI (Airline Modifiable Information) to control these ACMF (Airplane Condition Monitoring Function) operations:\u25cfData to record\u25cfReport format\u25cfReport and data routing to output devices\u25cfACMF (Airplane Condition Monitoring Function) menu and display pages\u25cfTrigger logic\u25cfCPL (Continuous Parameter Logging).Airlines can use the GBST (Ground Based Software Tool) to change the following:\u25cfMenu selections\u25cfReport definitions\u25cfReport outputs\u25cfData collected.The ACMF (Airplane Condition Monitoring Function) application permits only one user session at a time.You must connect the UMD (Universal Maintenance Device) with a wired connection or wireless full connection to operate the ACMF (Airplane Condition Monitoring Function). Log on to the UMD (Universal Maintenance Device) and use the MCDF (Maintenance Control Display Function) to show the ACMF (Airplane Condition Monitoring Function) on the UMD (Universal Maintenance Device).Do these steps to show the ACMF (Airplane Condition Monitoring Function) on the UMD (Universal Maintenance Device):\u25cfSelect the MCDF (Maintenance Control Display Function) icon on the UMD (Universal Maintenance Device) desktop\u25cfSelect AIRPLANE FUNCTIONS on the MCDF (Maintenance Control Display Function)\u25cfSelect the ACMF (Airplane Condition Monitoring Function) link in the Airplane Functions Menu window.Do these steps to show the ACMF (Airplane Condition Monitoring Function) on the EFB (Electronic Flight Bag)DU (Display Unit):\u25cfSelect SYSTEM PAGE from the main menu\u25cfSelect AIRPLANE MAINTENANCE from the system page\u25cfSelect ACMF (Airplane Condition Monitoring Function) from the airplane maintenance page.Figure\u00a01\u00a0\u00a0SYNOPTIC - CENTRAL MAINTENANCE COMPUTING FUNCTION (45-11)/AIRPLANE CONDITION MONITORING FUNCTION (45-12)/ONBOARD DATA LOAD FUNCTION (45-13)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CENTRAL MAINTENANCE COMPUTING FUNCTION (45-11)/AIRPLANE CONDITION MONITORING FUNCTION (45-12)/ONBOARD DATA LOAD FUNCTION (45-13)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

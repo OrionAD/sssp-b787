@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-15-00-01a-034b-a_009-00",
+  "ata": "38",
+  "subAta": "15",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-15-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Potable Water System Pressurization - Water Pump \u2013 Component Description\nSystems Description Section\n787Potable Water System Pressurization - Water Pump\nComponent Description\nDescription1.PurposeThe two water pumps supply pressure to the water in the potable water system.2.GeneralThere is a forward water pump and an aft water pump. The pumps are gravity-fed from the water tanks. They are centrifugal-type water pumps. Normally, one pump operates continuously to move the water through the distribution lines of the system. The pump that operates changes when the system goes from the FILL mode to the FLIGHT mode or from the FILL mode to the DRAIN mode. The two pumps operate during system drain operations to help drain the tanks.A pump operates to provide system pressure if these two conditions exist:\u25cfThe airplane has normal power\u25cfThe potable water system is in the FLIGHT mode.During times of high electrical load, the pump can be load shed.Normal pump output pressure is 35 PSI (Pounds per Square Inch). Pressure can increase to 40 PSI (Pounds per Square Inch) if there is no flow in the system. Maximum pump flow rate is 4.5 GPM (Gallons Per Minute). The water/waste control function monitors system pressure. If the pressure is less than 25 PSI (Pounds per Square Inch) for more than 20 seconds, the function stops the pump that is on and starts the other pump.The pump can run dry with no damage to the pump. Thermal cutouts in the motor winding protect the pump from overheat damage. Freezing does not damage the pump.3.PowerThe pumps operate on single-phase 115V (Volts)AC (Alternating Current), 360 to 800 Hz (Hertz) power. The water/waste control function in the CCR (Common Computing Resource) cabinets controls ECB (Electronic Circuit Breaker)s in RPDU (Remote Power Distribution Unit)s to send power to operate the pumps. RPDU (Remote Power Distribution Unit) 42 sends power to the forward pump. RPDU (Remote Power Distribution Unit) 41 sends power to the aft pump.Figure\u00a01\u00a0\u00a0POTABLE WATER SYSTEM PRESSURIZATION - WATER PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POTABLE WATER SYSTEM PRESSURIZATION - WATER PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

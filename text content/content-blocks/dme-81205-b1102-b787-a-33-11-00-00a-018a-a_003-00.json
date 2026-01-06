@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-00a-018a-a_003-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-00A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination \u2013 Introduction\nSystems Description Section\n787Flight Compartment Illumination\nIntroduction\nDescription1.PurposeThe flight compartment illumination system gives light to these for the flight crew:\u25cfControls\u25cfIndications\u25cfWork areas.The flight compartment illumination system has these kinds of lights:\u25cfFloor lights to help the pilots find objects and get in and out of their seats\u25cfLights for illumination of the pilot and observer work areas\u25cfFloodlights for illumination of the aisle stand, glareshield, and forward instrument panels.All the lights for the flight compartment illumination system are LED (Light Emitting Diode)s.2.Abbreviations and Acronyms\u25cfA/D (Analog to Digital)\u25cfABC (Automatic Brightness Control)\u25cfAudio Control Panel (ACP)\u25cfBLS (Bezel Light Sensor)\u25cfCAN (Controller Area Network)\u25cfCANBUS (Controller Area Network Bus)\u25cfCAPT (Captain)\u25cfCCD (Cursor Control Device)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDU (Control Display Unit)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDCP (Display Control Panel)\u25cfDU (Display Unit)\u25cfEFB (Electronic Flight Bag)\u25cfF/O (First Officer)\u25cfFLT (Flight)\u25cfFWD (Forward)\u25cfGPM (General Processor Module)\u25cfGPM (General Processing Module)\u25cfHA (Hosted Application)\u25cfHBB (Hot Battery Bus)\u25cfHDD (Head-Down Display)\u25cfHUD (Head-Up Display)\u25cfINSTR (Instrument)\u25cfL (Left)\u25cfLCD (Liquid Crystal Display)\u25cfLED (Light Emitting Diode)\u25cfMBC (Master Brightness Control)\u25cfMCDF (Maintenance Control Display Function)\u25cfMCP (Mode Control Panel)\u25cfMD&T (Master Dim And Test)\u25cfMFK (Multi-Function Keypad)\u25cfMIC (Microphone)\u25cfOBS (Observer)\u25cfOVHD (Overhead)\u25cfPCU (Power Control Unit)\u25cfPulse-Width Modulation (PWM)\u25cfPWR (Power)\u25cfR (Right)\u25cfRDC (Remote Data Concentrator)\u25cfRLS (Remote Light Sensor)\u25cfRPDU (Remote Power Distribution Unit)\u25cfTCP (Tuning Control Panel)\u25cfV (Volts)\u25cfWELS (Wireless Emergency Lighting System)Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

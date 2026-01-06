@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-02a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - NWS Tiller Module \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - NWS Tiller Module\nComponent Description\nDescription1.PurposeThe NWS (Nose Wheel Steering) tiller module gives manual control of the NWS (Nose Wheel Steering) from the flight deck.2.ControlsThese controls are on each NWS (Nose Wheel Steering) tiller module:\u25cfSteering tiller handle\u25cfRudder pedal disconnect switch.3.GeneralEach steering tiller handle turns three internal potentiometers that give analog outputs in relation to tiller handle position. Each output connects through a different RDC (Remote Data Concentrator) to the CDN (Common Data Network). The captain and first officer steering tiller handles do not mechanically connect together. These are the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control functions:\u25cfAdds the tiller handle positions together if the tillers turn in the same direction\u25cfSubtracts the tiller handle positions together if the tillers turn in opposite directions.The controls are steer-by-wire technology and use the summing units to supply the input to the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering).The rudder pedal disconnect switches on each NWS (Nose Wheel Steering) tiller module remove the rudder pedal position input in the calculation of the steering command. This permits a test of rudder movement without nose wheel movement.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS TILLER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS TILLER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

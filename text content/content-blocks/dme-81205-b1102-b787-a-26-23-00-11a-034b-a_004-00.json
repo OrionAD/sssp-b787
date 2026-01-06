@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-11a-034b-a_004-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-11A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Discharge Nozzles \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Discharge Nozzles\nComponent Description\nDescription1.GeneralThe distribution plumbing runs from the bottles to the flow valves. The distribution plumbing from the LRD (Low Rate Discharge) bottles to the flow valves contains the filter/regulator, which is below the first LRD (Low Rate Discharge) bottle. From the FWD (Forward) flow valve, the tubing runs inboard toward the center of the forward cargo compartment and then forward/aft to the distribution nozzles.2.DescriptionAgent discharge nozzles are in the ceiling of the cargo compartments.The agent discharge nozzles are in the recessed system trays in the respective forward, aft, or bulk cargo compartment. The bottom of the nozzle is even with the cargo ceiling.The recessed systems tray provides an additional protection feature in addition to the traditional stay-out zone that helps prevent the nozzles from being blocked by cargo or baggage.Each nozzle has four discharge holes for distributing the agent.There are four discharge nozzles in the forward and aft cargo compartments, and one in the bulk cargo bay.Figure\u00a01\u00a0\u00a0EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING DISCHARGE NOZZLES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING DISCHARGE NOZZLES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

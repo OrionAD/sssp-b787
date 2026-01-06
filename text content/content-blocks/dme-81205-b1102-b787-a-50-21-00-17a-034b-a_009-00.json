@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-17a-034b-a_009-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-17A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Braking Caster \u2013 Component Description\nSystems Description Section\n787CHS - Braking Caster\nComponent Description\nDescription1.PurposeThe braking caster prevents unwanted movement of the ULD (Unit Loading Devices) (containers) and pallets on the ball mats during cargo handling operations.2.GeneralThe braking casters are only in the ball mats. They are necessary because the self-lift CHS (Cargo Handling System)PDU (Power Drive Unit)s, which are in the ball mat areas, do not have a braking system. When a self-lift PDU (Power Drive Unit) stops moving the ULD (Unit Loading Devices) and pallets, the PDU (Power Drive Unit) goes down and cannot stop the ULD (Unit Loading Devices) and pallets. The braking caster stops the remaining movement of the ULD (Unit Loading Devices) and pallets. There is no external control of the braking caster.Figure\u00a01\u00a0\u00a0CHS - BRAKING CASTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - BRAKING CASTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

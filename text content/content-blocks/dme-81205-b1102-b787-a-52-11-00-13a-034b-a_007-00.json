@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-13a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-13A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Cable \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Cable\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) cables operate the disarm and girt bar mechanisms. There are two cables in the PED (Passenger Entry Door). One is a pull cable. It connects the disarm crank on the external handle to the mode select mechanism. When the PED (Passenger Entry Door) external handle is pulled out of the external fairing, it moves the disarm crank. The crank pulls on the cable, which moves the mode select mechanism to the disarm mode.The other cable is the push and pull cable. It arms and disarms the girt bar mechanism when the mode select mechanism operates. Moving the mode select handle to the DISARMED position pulls the push and pull cable up. The push and pull cable pulls a bellcrank to turn the girt bar and release it from the doorway threshold floor fittings. Movement of the mode select handle to the ARMED position pushes the push and pull cable down. The push and pull cable pushes the bellcrank to turn the girt bar and capture the doorway threshold floor fittings.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR CABLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR CABLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-05a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Air Inlet Ducts \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Air Inlet Ducts\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) air inlet ducts supply air to the APU (Auxiliary Power Unit) engine. When the APU (Auxiliary Power Unit) operates, the APU (Auxiliary Power Unit) air inlet door on the top right side of the tailcone opens. Air goes through the inlet door and into the air inlet ducts. The APU (Auxiliary Power Unit) air inlet silencer duct has acoustic properties and flow splitters to decrease engine noise. The air goes from the air inlet silencer duct into an inlet plenum and then through a drum with holes. The drum is a structural support and is also a screen to keep large objects out of the compressor. The air then goes into the compressor through a housing that gets heat to prevent ice in the inlet. The APU (Auxiliary Power Unit) air inlet system also supplies air to decrease the temperature of the APU (Auxiliary Power Unit) oil. This air goes into the APU (Auxiliary Power Unit) compartment through the two APU (Auxiliary Power Unit) air inlet cooling ducts on each side of the air inlet silencer duct. The air goes through an air-cooled oil cooler to decrease the temperature of the oil. An eductor system uses the high energy of the APU (Auxiliary Power Unit) exhaust to move the air out of the APU (Auxiliary Power Unit) compartment. The air goes through the oil cooler and overboard through the APU (Auxiliary Power Unit) exhaust duct. 2.ComponentsThese are the APU (Auxiliary Power Unit) air inlet ducts:\u25cfAPU (Auxiliary Power Unit) air inlet silencer duct\u25cfAPU (Auxiliary Power Unit) air inlet cooling ducts (2).The APU (Auxiliary Power Unit) air inlet silencer duct is a composite duct. It has an outer wall and three internal splitters that move the airflow in the correct direction. The silencer duct also prevents unwanted noise at the APU (Auxiliary Power Unit) inlet door. It has an acoustic lining bonded to the internal wall surfaces.The two APU (Auxiliary Power Unit) air inlet cooling ducts are composite ducts. One is attached to each side of the air inlet silencer duct.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU AIR INLET DUCTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU AIR INLET DUCTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

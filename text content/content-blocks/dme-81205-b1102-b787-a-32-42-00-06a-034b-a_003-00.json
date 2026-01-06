@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-06a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Brake Pedal Sensor \u2013 Component Description\nSystems Description Section\n787Electro-Mechanical Brake Control System - Brake Pedal Sensor\nComponent Description\nDescription1.PurposeThe brake pedal sensors supply analog signals in proportion to brake pedal position.2.GeneralEach brake pedal (left and right) has a brake pedal sensor and load feel spring. Each brake pedal sensor contains two LVDT (Linear Variable Differential Transformer)s. Each LVDT (Linear Variable Differential Transformer) connects to the related BSCU (Brake System Control Unit). This gives differential brake operation with the pedals.The left captain\u2019s and left first officer\u2019s brake pedal sensors are connected to the left BSCU (Brake System Control Unit), which provides the brake actuation command to the EBAC (Electric Brake Actuator Controller)s controlling the left inboard and left outboard brakes.The right captain\u2019s and right first officer\u2019s brake pedal sensors are connected to the right BSCU (Brake System Control Unit), which provides the brake actuation command to the EBAC (Electric Brake Actuator Controller)s controlling the right inboard and right outboard brakes.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - BRAKE PEDAL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - BRAKE PEDAL SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-49a-110a-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-49A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CCS Displays Maintenance Pages - Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - CCS Displays Maintenance Pages - Overview\nOperation\nDescription1.GeneralChapter 42 CCS (Common Core System) of the maintenance pages gives access to the CCS (Common Core System)DCAS (Display Crew Alerting System) selection. The CCS (Common Core System)DCAS (Display Crew Alerting System) selection gives access to three pages that show data about primary display system components. These are the three pages:\u25cfPage 4 of 11 (Displays) \u2013 shows display system component status and interface data\u25cfPage 5 of 11 (Display Control Panels) \u2013 shows the status of the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) switches\u25cfPage 6 of 11 (Displays) \u2013 shows the status of the MFK (Multi-Function Keypad) switches and brightness data.The chapter 42 CCS (Common Core System) maintenance page selection gives access to other maintenance data that is not part of the PDS (Primary Display System). Refer to ATA (Air Transport Association) chapter 42, CCS (Common Core System), for more information about this selection.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

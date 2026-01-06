@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-15-00-00a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "15",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-15-00-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Air Filtration System - Air Filter \u2013 Component Description\nSystems Description Section\n787Air Filtration System - Air Filter\nComponent Description\nDescription1.PurposeThe air filter removes ozone and unwanted material in the NGS (Nitrogen Generation System) compressed air before it can go into the ASM (Air Separation Module).2.GeneralThe air filter removes particulates and ozone from the compressed inlet air and increases the life of the ASM (Air Separation Module) fiber. It is 17.5\u00a0in. (44.5\u00a0cm) long and 6\u00a0in. (15\u00a0cm) in diameter, and is on the NGS (Nitrogen Generation System) pack assembly between the HX (Heat Exchanger) and the ASM (Air Separation Module).The air filter has two stages:\u25cfThe first stage decreases the ozone to a satisfactory limit\u25cfThe second stage removes unwanted material from the air before it goes to the ASM (Air Separation Module).The ozone converter is a ceramic monolith assembly impregnated with an ozone catalyst that decreases the ozone concentration. It does these things:\u25cfConverts ozone molecules to oxygen molecules\u25cfReduces the percentage of ozone gas that enters the ASM (Air Separation Module).Ozone gas can damage air separation material in the ASM (Air Separation Module).The filter element is an ultra high efficiency particulate filter that removes a minimum of 99.9 percent of particulates that are 0.14 microns or larger.The air filter has these characteristics:\u25cfIs a HEPA (High Efficiency Particulate Air)-type filter\u25cfRemoves particulates from the air.Particulates can damage air separation material in the ASM (Air Separation Module).NOTE:The air filter assembly can be removed with the ASM (Air Separation Module).Figure\u00a01\u00a0\u00a0AIR FILTRATION SYSTEM - AIR FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR FILTRATION SYSTEM - AIR FILTER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AIR FILTRATION SYSTEM - AIR FILTER - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR FILTRATION SYSTEM - AIR FILTER - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-11-00-04a-034b-a_005-00",
+  "ata": "24",
+  "subAta": "11",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-11-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Generator Drive System - VFSG Oil Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Generator Drive System - VFSG Oil Temperature Sensor\nComponent Description\nDescription1.PurposeThe VFSG (Variable Frequency Starter Generator) oil temperature sensors sense the temperature of the oil at the inlet of the VFSG (Variable Frequency Starter Generator).2.GeneralThe sensors send signals to the EEC (Engine Electronic Controller).Figure\u00a01\u00a0\u00a0GENERATOR DRIVE SYSTEM - VFSG OIL TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GENERATOR DRIVE SYSTEM - VFSG OIL TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

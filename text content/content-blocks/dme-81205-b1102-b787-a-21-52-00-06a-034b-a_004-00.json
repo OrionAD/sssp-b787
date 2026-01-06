@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-06a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-06A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Air Cycle Machine Speed Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Air Cycle Machine Speed Sensor\nComponent Description\nDescription1.PurposeThe ACM (Air Cycle Machine) speed sensor senses the speed of the ACM (Air Cycle Machine) and sends the data to the PCU (Pack Control Unit).2.GeneralThe PCU (Pack Control Unit) continuously compares the ACM (Air Cycle Machine) speed to the minimum ACM (Air Cycle Machine) reference speed of 6,000 RPM (Revolutions Per Minute). The PCU (Pack Control Unit) uses this data to calculate control of the open position of the ABV (Air Cycle Machine Bypass Valve). The effect of the control is to increase the ACM (Air Cycle Machine) speed, as necessary. The PCU (Pack Control Unit) does not correct high ACM (Air Cycle Machine) speed, only low ACM (Air Cycle Machine) speed. If the ACM (Air Cycle Machine) speed stays below the 6,000 RPM (Revolutions Per Minute) reference, the PCU (Pack Control Unit) causes the pack to go off. This is an ACM (Air Cycle Machine) protective function. If the PCU (Pack Control Unit) senses a complete malfunction of the ACM (Air Cycle Machine), and the airplane is above 29,000\u00a0ft (8839\u00a0m) altitude, the PCU (Pack Control Unit) can cause the standby cooling mode to occur.The ACM (Air Cycle Machine) speed sensor is on the ACM (Air Cycle Machine) and senses shaft speed.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CYCLE MACHINE SPEED SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CYCLE MACHINE SPEED SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-96a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-96A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - CSSC - CDN \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - CSSC - CDN\nOperation\nDescription1.GeneralUse the INPUT/OUTPUT MONITOR - CSS CONTROLLER (CSSC) - CDN function to show the condition of CDN (Common Data Network) data.A list of the available CDN (Common Data Network) categories shows when you push the CDN button. The HMD (Health Management Database) has the list of the available categories. The previously selected category is highlighted.These are examples of the typical data that shows:\u25cfAudio Control\u25cfHealth Management/Maintenance\u25cfChillers/Heaters\u25cfWater/Waste\u25cfAirplane Status\u25cfNavigation\u25cfFlight Deck\u25cfRDC (Remote Data Concentrator) Discretes\u25cfSmoke Alert\u25cfPower\u25cfCSS (Cabin Services System) Circuit Breakers.The CONTINUE button operates.These buttons do not operate:\u25cfSAVE\u25cfPRINT.To show the condition of the data for a CDN (Common Data Network) category, do these steps:\u25cfSelect the applicable category.\u25cfPush the CONTINUE button.The Warning - Function in Progress pop-up window shows if you push the CONTINUE button and a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.The example screen is for the Water/Waste selection. The data for other screens is defined by the HMD (Health Management Database).Push the BACK TO SELECTION SCREEN button to go back to the category selection screen.The function starts in the RUN mode.2.Run ModeThese are the indications when the RUN mode starts:\u25cfThe data updates.\u25cfThe FREEZE button operates.\u25cfThe status indicator is green.These buttons do not operate during the RUN mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.The Warning - Function in Progress pop-up window shows if you start the RUN mode and if a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.Push the FREEZE button to start the FREEZE mode.3.Freeze ModeThese are the indications when the FREEZE mode starts:\u25cfThe data does not update.\u25cfThe FREEZE button does not operate.\u25cfThe status indicator is gray.These buttons operate during the FREEZE mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.4.Scroll OperationThe list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - CSSC - CDN - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - CSSC - CDN - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-03a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing - APU Fire Extinguishing Bottle \u2013 Component Description\nSystems Description Section\n787APU Fire Extinguishing - APU Fire Extinguishing Bottle\nComponent Description\nDescription1.General The APU (Auxiliary Power Unit) fire extinguishing bottle contains pressurized agent to release into the APU (Auxiliary Power Unit) compartment if an APU (Auxiliary Power Unit) fire occurs.2.DescriptionThe bottle has these components:\u25cfOne squib-operated outlet\u25cfSafety relief and fill port\u25cfPressure transducer.There is one 630\u00a0in3 (10\u00a0l) stainless steel APU (Auxiliary Power Unit) fire extinguishing bottle. The bottle contains Halon 1301 fire extinguishing agent, pressurized with dry nitrogen from 625\u00a0psig (4309\u00a0kPa) to 650\u00a0psig (4482\u00a0kPa) at 70\u00b0F (21\u00b0C).The APU (Auxiliary Power Unit) fire extinguishing bottle weighs 35.64\u00a0lb (16.17\u00a0kg).Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

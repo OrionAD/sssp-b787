@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-14-00-04a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "14",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-14-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NGS Air Conditioning - Ram Exhaust Muffler \u2013 Component Description\nSystems Description Section\n787NGS Air Conditioning - Ram Exhaust Muffler\nComponent Description\nDescription1.PurposeThe ram exhaust muffler decreases the noise from the ram air exhaust.2.GeneralThe exhaust muffler is on the outlet of the ram air exhaust that flows through the HX (Heat Exchanger). The muffler is part of an assembly that includes the ram outlet duct. The ram outlet duct attaches to the NGS (Nitrogen Generation System) exhaust external panel. The ram exhaust muffler inlet connects to the HX (Heat Exchanger) outlet, downstream of the ejector.NOTE:The ram air exhaust muffler is similar to the compressor inlet muffler.The ram outlet duct has three ports:\u25cfThe ram air exhaust\u25cfOne for the oxygen from the ASM (Air Separation Module)\u25cfOne for the MDC (Motor Driven Compressor) cooling exhaust.Figure\u00a01\u00a0\u00a0NGS AIR CONDITIONING - RAM EXHAUST MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - RAM EXHAUST MUFFLER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NGS AIR CONDITIONING - RAM EXHAUST MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - RAM EXHAUST MUFFLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

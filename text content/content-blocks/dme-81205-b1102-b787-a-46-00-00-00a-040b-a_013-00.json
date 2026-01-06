@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-00-00-00a-040b-a_013-00",
+  "ata": "46",
+  "subAta": "00",
+  "system": "Information Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-00-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Information Systems \u2013 General System Description\nSystems Description Section\n787Information Systems\nGeneral System Description\nDescription1.GeneralThe CIS (Crew Information System) reads and writes to onboard databases and transmits high-speed information on and off the airplane.These are the functions of the CIS (Crew Information System):\u25cfStorage of software applications and data\u25cfEFB (Electronic Flight Bag) function\u25cfAccess with wired connection to data and maintenance functions\u25cfAccess with wireless connection to data and maintenance functions\u25cfData transfer with the airport terminal.2.Components and InterfacesThe core network is part of the CIS (Crew Information System).The CIS (Crew Information System) has interfaces with these other components or systems:\u25cfCCR (Common Computing Resource) cabinets\u25cfERS (Earth Reference System)\u25cfFDEVSS (Flight Deck Entry Video Surveillance System)\u25cfCCD (Cursor Control Device)\u25cfKeyboards\u25cfFR (Flight Recorder)s\u25cfCSS (Cabin Services System)\u25cfSATCOM (Satellite Communications System)\u25cfIFE (In-Flight Entertainment) system\u25cfFlight deck printer\u25cfUMD (Universal Maintenance Device).3.System DescriptionThe CIS (Crew Information System) functions are the EFB (Electronic Flight Bag) and the core network.You use the EFB (Electronic Flight Bag) to get electronic access to charts, manuals, and regulations related to flight operations. These are some examples of the EFB (Electronic Flight Bag) displays:\u25cfAirport moving map display that shows the airplane location on the airport surface\u25cfOnboard performance tool to calculate airplane performance and analysis\u25cfGovernment regulations and airline policies\u25cfSurveillance video from special cameras in the airplane\u25cfTerminal charts that show charts in the electronic database.You use the EFB (Electronic Flight Bag) to control maintenance functions on the airplane and load software into onboard systems. You use the UMD (Universal Maintenance Device) to connect to the airplane with a wired or wireless connection, to load software to the airplane, to do system tests, and to get the status of airplane systems.The CIS (Crew Information System) uses the core network for these functions:\u25cfSoftware storage\u25cfData load\u25cfNetwork security\u25cfOn the ground, wired connections with the UMD (Universal Maintenance Device)\u25cfOn the ground, wireless connections with the UMD (Universal Maintenance Device)\u25cfOn the ground, wireless connections with the airport terminal\u25cfMaintenance access to data in the FR (Flight Recorder).Figure\u00a01\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

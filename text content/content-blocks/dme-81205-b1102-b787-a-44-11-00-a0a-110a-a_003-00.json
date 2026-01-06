@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-a0a-110a-a_003-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-A0A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - Universal Maintenance Device \u2013 Operation\nSystems Description Section\n787CSS - Universal Maintenance Device\nOperation\nDescription1.GeneralThe UMD (Universal Maintenance Device) can be used to access the CSS (Cabin Services System) maintenance menu.2.Cabin Maintenance MenuThe UMD (Universal Maintenance Device) has a CABIN MAINTENANCE screen that lets you do the same functions as the CAP (Cabin Attendant Panel) screens.To get access to the CABIN MAINTENANCE menu from a UMD (Universal Maintenance Device), do these steps:\u25cfSelect the MCDF icon to launch the MCDF (Maintenance Control Display Function).\u25cfSelect the AIRPLANE FUNCTIONS button.\u25cfFrom the menu, select the CSS (Cabin Services System) link.The CABIN MAINTENANCE menu shows. Use the UMD (Universal Maintenance Device) to navigate through the menu selections.Figure\u00a01\u00a0\u00a0CSS - UNIVERSAL MAINTENANCE DEVICE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - UNIVERSAL MAINTENANCE DEVICE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

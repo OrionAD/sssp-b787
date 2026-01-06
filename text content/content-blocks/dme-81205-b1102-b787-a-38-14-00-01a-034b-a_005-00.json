@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-14-00-01a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "14",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-14-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water Quantity Indication - Water Service Panel Module \u2013 Component Description\nSystems Description Section\n787Water Quantity Indication - Water Service Panel Module\nComponent Description\nDescription1.PurposeThe water service panel module has the controls and indications for ground service operations of the potable water system.2.GeneralThe MSQI (Mode Select Quantity Indicator) is on the water service panel module. It is a LED (Light Emitting Diode) indication device with these ground service control switches:\u25cfFILL\u25cfDRAIN\u25cfFLIGHT\u25cfMAINT\u25cfLAMP TEST.The module interfaces with the water/waste control function for control and indications.Selecting FILL causes the valves that are necessary to fill the tanks. The pumps do not operate when filling the tanks. The FILL indication goes away and the FLIGHT indication comes on when the quantity in the tanks increases to the FILL TO level. Select MAINT and FILL at the same time to flush the potable water system. Water flows through the system and out of the drains and vent/overflow valve.Selecting DRAIN causes the fill/drain and the other three drain valves to open. The two pumps operate to remove all water from the system. The pumps stop and the DRAIN indications go away 5 minutes after the tank level sensors sense the empty tanks.Selecting FLIGHT sets the system to the normal operation mode. During the FILL operation, the FLIGHT indication comes on when the quantity in the tanks gets to the FILL TO level.Select LAMP TEST to do a test of the module LED (Light Emitting Diode)s.The water quantity data comes from the water/waste control function.The module receives an analog discrete signal from the water/waste control function to control the UV DELAY indication.Figure\u00a01\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

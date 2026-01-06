@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-15a-034b-a_009-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-15A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Emergency Power Assist System \u2013 Component Description\nSystems Description Section\n787PED System - Emergency Power Assist System\nComponent Description\nDescription1.PurposeThe primary function of the EPAS (Emergency Power Assist System) is to help in the emergency evacuation of the aircraft. The EPAS (Emergency Power Assist System) module is also a data concentrator in the PSS (Proximity Sensing System). Each PED (Passenger Entry Door) has an EPAS (Emergency Power Assist System) module mounted to the door structure behind the door hinge arm. Each door has an EPAS (Emergency Power Assist System) maintenance safety switch behind the movable hinge cover. This safety switch prevents the EPAS (Emergency Power Assist System) squib from firing when the switch is in the maintenance position2.GeneralThe EPAS (Emergency Power Assist System) module has capacitors that provide firing current for a squib that is part of the EPAS (Emergency Power Assist System) pressure bottle assembly. The EPAS (Emergency Power Assist System) module supplies the interface for the EPAS (Emergency Power Assist System) functional sensors, the passenger door proximity sensors, and the flight-lock position sensors. The EPAS (Emergency Power Assist System) module supplies data to the CCS (Common Core System) on the CAN (Controller Area Network) bus, including this data:\u25cfThe position of the passenger door\u25cfThe position of the flight lock\u25cfThe status and health of the EPAS (Emergency Power Assist System)\u25cfThe status and health of the proximity sensor\u25cfThe status and health of the pressure/temperature sensor\u25cfThe status and health of the maintenance safety switch\u25cfThe status and health of the 28 V (Volts)DC (Direct Current) power bus\u25cfThe status and health of the indication lights.Figure\u00a01\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-09a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-09A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Air Cycle Machine Bypass Valve \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Air Cycle Machine Bypass Valve\nComponent Description\nDescription1.PurposeThe ABV (Air Cycle Machine Bypass Valve) controls the temperature of the air at the ACM (Air Cycle Machine) outlet during normal operation.2.GeneralThe ABV (Air Cycle Machine Bypass Valve) is downstream of the outlet of the primary HX (Heat Exchanger). The inlet to the ABV (Air Cycle Machine Bypass Valve) (and the inlet duct to the ACM (Air Cycle Machine)) is the duct connection at the outlet of the primary HX (Heat Exchanger).The outlet of the ABV (Air Cycle Machine Bypass Valve) (and the outlet of the ACM (Air Cycle Machine) T2 turbine) is the duct connection to the inlet to the compact mixer.Modulation of the ABV (Air Cycle Machine Bypass Valve) controls the temperature of the pack outlet air. While the ABV (Air Cycle Machine Bypass Valve) goes open, warm air from the primary HX (Heat Exchanger) mixes with the ACM (Air Cycle Machine) outlet air from T2. The ABV (Air Cycle Machine Bypass Valve) goes to fully open during the HX (Heat Exchanger) only mode.The HX (Heat Exchanger) only mode is a special cooling mode for one of two pack malfunctions. For the HX (Heat Exchanger) only mode to occur, one of these two operational conditions must occur:\u25cfAirplane altitude versus external temperature conditions must be correct (there is a software temperature versus altitude table in the PCU (Pack Control Unit))\u25cfOpposite pack is off.If one of these two operational conditions does not occur when the pack malfunctions, the pack is shut down (the CAC (Cabin Air Compressor)s go off).These are the two pack malfunction conditions:\u25cfMalfunction of the ACM (Air Cycle Machine)\u25cfMalfunction of the two ACM (Air Cycle Machine) compressor outlet temperature sensors at the same time.During the HX (Heat Exchanger) only mode, the LLV (Low Limit Valve) and the ECV (Economy Cooling Valve) also go fully open. This makes sure that the pack gives a minimum of airflow resistance. When the ABV (Air Cycle Machine Bypass Valve) is fully open, pack air goes from the primary HX (Heat Exchanger) to the compact mixer. This mode of operation bypasses these parts of the air conditioning pack:\u25cfACM (Air Cycle Machine) compressor\u25cfSecondary HX (Heat Exchanger)\u25cfECV (Economy Cooling Valve)\u25cfCondenser\u25cfWater extractor\u25cfLLV (Low Limit Valve)\u25cfACM (Air Cycle Machine) first stage turbine\u25cfACM (Air Cycle Machine) second stage turbine.In the bypass condition, there is no moisture removal or second stage cooling. Modulation of the RAI (Ram Air Inlet) and outlet doors controls the pack outlet temperature.The ABV (Air Cycle Machine Bypass Valve) goes to the fully closed position for one of these conditions:\u25cfThe ACM (Air Cycle Machine) speed is less than 6,000 RPM (Revolutions Per Minute).\u25cfThe pack over-temperature bias is more than 160\u00b0F (71\u00b0C).Control of the ABV (Air Cycle Machine Bypass Valve) is from the PCU (Pack Control Unit).Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CYCLE MACHINE BYPASS VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CYCLE MACHINE BYPASS VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

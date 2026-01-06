@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-09a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-09A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Oil Pressure Regulator Valve \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Oil Pressure Regulator Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil pressure regulator valve controls the oil system pressure.2.GeneralThe APU (Auxiliary Power Unit) oil pressure regulator valve senses system pressure downstream of the APU (Auxiliary Power Unit) oil cooler and APU (Auxiliary Power Unit) oil supply filter. Thus, the condition of the cooler and filter does not have an effect on the system pressure reading. The unwanted quantity of oil goes through the oil pressure regulator valve, bypassing the ASG (APU Starter Generator)s, bearings, and gears, and then goes to the oil sump through channels in the gearbox.The valve is a spool-and-sleeve type of valve. The normal regulated oil system pressure is 72.5\u00a0psid (500\u00a0kPa). You cannot adjust the valve.The valve is on the lower left front of the gearbox.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PRESSURE REGULATOR VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PRESSURE REGULATOR VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

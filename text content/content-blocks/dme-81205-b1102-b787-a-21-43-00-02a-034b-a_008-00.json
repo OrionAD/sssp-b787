@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-02a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Electric Heater \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Electric Heater\nComponent Description\nDescription1.PurposeThe forward cargo heat electric heater increases the temperature of the air that goes to the forward cargo compartment.2.GeneralThe electric heater is a 3-phase, dual-element, in-line heater in the forward cargo heat duct. The control for the heater is from the flight compartment control panel. The control panel connects to the CCS (Common Core System). The CCS (Common Core System) controls the power from a different RPDU (Remote Power Distribution Unit) for each heater element. The CCS (Common Core System) receives overheat data from the heater through a RDC (Remote Data Concentrator).The CCS (Common Core System) uses the forward cargo duct temperature sensor and the two cargo compartment temperature sensors to calculate control of the heater. The CCS (Common Core System) controls the heater through an RPDU (Remote Power Distribution Unit) to control the temperature of the cargo compartment. The CCS (Common Core System) limits the heating supply duct temperature to 160\u00b0F (71\u00b0C) in normal operations. The heater has an internal thermostat that gives a limit to the heater housing surface temperature of 300\u00b0F (149\u00b0C). The CCS (Common Core System) causes the heater to go off for these conditions:\u25cfAVS (Alternate Ventilation System) on\u25cfForward cargo fire alarm\u25cfForward EE (Electronic Equipment) cooling system in override/overboard or overboard mode of operation\u25cfLOCI (Loss Of Conditioned Inflow)\u25cfSmoke detection in forward EE (Electronic Equipment) cooling system\u25cfForward EE (Electronic Equipment) cooling switch selected to OVRD\u25cfForward cargo door open\u25cfForward cargo zone temperature sensor more than 141\u00b0F (61\u00b0C)\u25cfHeater malfunctions.The heater is below the forward cargo compartment floor.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT ELECTRIC HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT ELECTRIC HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

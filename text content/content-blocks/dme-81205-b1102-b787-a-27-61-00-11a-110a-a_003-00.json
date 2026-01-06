@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-11a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-11A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Spoiler Indication \u2013 Operation\nSystems Description Section\n787Spoiler and Speedbrake Control System - Spoiler Indication\nOperation\nDescription1.GeneralThe flight controls (FCTL) synoptic page shows primary control surface positions.Each spoiler actuator piston has an LVDT (Linear Variable Differential Transformer) that sends actuator position feedback signals to the SREU (Spoiler Remote Electronics Unit) or the EMCU (Electric Motor Control Unit) and then to the FCE (Flight Control Electronics) cabinets.Spoiler extension is shown by a white filled box. The more the box is filled with white, the more the spoilers have extended upward. A black box indicates no spoiler movement.Spoiler droop is not shown on the flight control synoptic page. If there is a failure in the spoiler droop system, there will be an EICAS (Engine Indication and Crew Alerting System) message.Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-00a-018a-a_003-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-00A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination \u2013 Introduction\nSystems Description Section\n787Passenger Compartment Illumination\nIntroduction\nDescription1.PurposeThe passenger compartment illumination system gives light to these areas:\u25cfCabin seating\u25cfAisles\u25cfWork areas.The passenger compartment illumination system uses LED (Light Emitting Diode) lights in the ceiling, sidewall, and galley areas. The LED (Light Emitting Diode)s give light for passenger entry, comfort, convenience, and safety.You control the passenger compartment lighting from the CAP (Cabin Attendant Panel)s. The cabin lighting is controlled by CSS (Cabin Services System) software. Software control can change the lighting for non-normal conditions.The passenger compartment lighting can show full color.An emergency escape lighting system gives light to aisles and doors when normal power is lost.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfASP (Attendant Switch Panel)\u25cfBITE (Built-In-Test Equipment)\u25cfCAN (Controller Area Network)\u25cfCAP (Cabin Attendant Panel)\u25cfCCA (Circuit Card Assembly)\u25cfCCR (Common Computing Resource)\u25cfCDB (Configuration Database)\u25cfCDN (Common Data Network)\u25cfCLS (Cabin Lighting System)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfDC (Direct Current)\u25cfECS (Environmental Control System)\u25cfFCE (Flight Control Electronics)\u25cfHA (Hosted Application)\u25cfIFE (In-Flight Entertainment)\u25cfLCD (Liquid Crystal Display)\u25cfLDB (Lighting Database)\u25cfLED (Light Emitting Diode)\u25cfLRU (Line Replaceable Unit)\u25cfMBC (Master Brightness Control)\u25cfMIC (Microphone)\u25cfOVHD (Overhead)\u25cfPED (Passenger Entry Door)\u25cfPES (Passenger Entertainment System)\u25cfPIP (Panel Interface Pod)\u25cfPSM (Passenger Service Module)\u25cfRDC (Remote Data Concentrator)\u25cfRPDS (Remote Power Distribution System)\u25cfRPS (Remote Power Supply)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

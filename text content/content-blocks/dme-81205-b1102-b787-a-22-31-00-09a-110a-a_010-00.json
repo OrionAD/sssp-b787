@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-09a-110a-a_010-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-09A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Overview \u2013 Operation\nSystems Description Section\n787Thrust Management System - Overview\nOperation\nDescription1.GeneralThe TMS (Thrust Management System) operates on the ground for a takeoff and during flight. The TMS (Thrust Management System) controls engine thrust during these flight phases:\u25cfTakeoff\u25cfClimb\u25cfCruise\u25cfDescent\u25cfApproach\u25cfFlare retard\u25cfG/A (Go-Around).2.TakeoffIn a takeoff, the TMS (Thrust Management System) controls thrust to the takeoff thrust limit. The A/T (Auto throttle) mode annunciation on the PFD (Primary Flight Display) and the HUD (Head-Up Display) is THR REF (Thrust Reference). At 80 KTS (Knots)CAS (Computed Airspeed), the A/T (Auto throttle) mode annunciation on the PFD (Primary Flight Display) and the HUD (Head-Up Display) changes to HOLD.3.ClimbIf VNAV (Vertical Navigation)SPD (Speed) is the active pitch climb mode, the A/T (Auto throttle) mode will be THR REF (Thrust Reference).If FLCH (Flight Level Change)SPD (Speed) is the active pitch mode, the A/T (Auto throttle) mode will be THR (Thrust).If V/S (Vertical Speed) or FPA (Flight Path Angle) is the active pitch mode, the A/T (Auto throttle) mode will be SPD (Speed).4.CruiseIn cruise, with VNAV (Vertical Navigation) PATH or ALT HOLD (Altitude Hold) as the active pitch mode, the A/T (Auto throttle) mode is always SPD (Speed).5.Descent If VNAV (Vertical Navigation)PTH (Path) is the active pitch descent mode, the A/T (Auto throttle) mode will initially be IDLE and will then change to HOLD when the TL (Thrust Lever)s are at the idle stops.If VNAV (Vertical Navigation)SPD (Speed) is the active pitch descent mode, the A/T (Auto throttle) mode will be THR (Thrust). If the TL (Thrust Lever)s are at the idle stops, the annunciation will change to HOLD.If FLCH (Flight Level Change)SPD (Speed) is the active pitch mode in a descent, the A/T (Auto throttle) mode will be THR (Thrust). If the throttles are at the idle stops, the annunciation will change to HOLD.If V/S (Vertical Speed) or FPA (Flight Path Angle) is the active pitch mode in a descent, the A/T (Auto throttle) mode will be SPD (Speed).6.ApproachIn an approach, SPD (Speed) is the A/T (Auto throttle) mode with G/S (Glideslope) captured or in a manual approach.7.Go-AroundIn a G/A (Go-Around), the A/T (Auto throttle) mode will initially be THR (Thrust). A second G/A (Go-Around) push on the TO/GA (Takeoff/Go-Around) switches causes the A/T (Auto throttle) mode to change to THR REF (Thrust Reference).8.Flare RetardThe flare retard occurs at 25 feet RA (Radio Altitude) during an approach with a command from the AFDS (Autopilot Flight Director System). The A/T (Auto throttle) mode changes to IDLE during a flare retard.9.Auto Throttle DisconnectThe A/T (Auto throttle) disconnects when there is a manual A/T (Auto throttle) disconnect or when there is a T/R (Thrust Reverser) application. This occurs after the initial touchdown during a rollout.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

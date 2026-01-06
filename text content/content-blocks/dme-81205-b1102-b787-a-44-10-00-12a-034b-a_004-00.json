@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-12a-034b-a_004-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Attendant Switch Panel \u2013 Component Description\nSystems Description Section\n787Cabin Core Systems - Attendant Switch Panel\nComponent Description\nDescription1.GeneralThe ASP (Attendant Switch Panel)s have an interface with the CCS (Cabin Core System)s.These are the two types of ASP (Attendant Switch Panel):\u25cfMaster\u25cfStandard.The master ASP (Attendant Switch Panel) has these switches:\u25cfGround service power switch\u25cfEmergency lights test switch\u25cfEmergency lights switch.The standard ASP (Attendant Switch Panel) has any combination of these switches:\u25cfEvacuation horn switch\u25cfEvacuation switch\u25cfWork light switches.Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - ATTENDANT SWITCH PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - ATTENDANT SWITCH PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

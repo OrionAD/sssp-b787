@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-09a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-09A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Hinge Mechanism \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Hinge Mechanism\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) hinge mechanism connects the PED (Passenger Entry Door) to the airplane structure. The hinge mechanism controls the movement of the PED (Passenger Entry Door) for normal and emergency operation for these operations:\u25cfLatching\u25cfUnlatching\u25cfOpening\u25cfClosing.The hinge mechanism provides attach points for other door components.52-11-06 PASSENGER ENTRY DOOR HINGE MECHANISM - Illustration (Photographs), MTP B787-A-52-11-06-01A-911E-T2.GeneralThe hinge mechanism consists of these:\u25cfHinge arm and rack and pinion system\u25cfLinear lift\u25cfGust lock.During latching and unlatching, the linear lift mechanism lets the PED (Passenger Entry Door) move up or down. The rack and pinion controls the movement into and out of the door cutout. The hold-open mechanism holds the PED (Passenger Entry Door) stationary in its fully open position.A counterbalance spring in the column helps the lift mechanism lift and lower the PED (Passenger Entry Door). The spring is attached to the bottom of the main shaft at one end and pushes upward on the piston at the other end. The spring makes the force to counterbalance the door weight during door lifting and when the PED (Passenger Entry Door) is in the lifted position. At the end of the lift movement, the hold-up mechanism keeps the PED (Passenger Entry Door) in the upper position. When the hinge turns, the programming mechanism keeps the PED (Passenger Entry Door) parallel to the fuselage and adjusts the opening and closing speed.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HINGE MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HINGE MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

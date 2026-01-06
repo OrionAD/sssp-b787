@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-26a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-26A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Pitch Introduction \u2013 Operation\nSystems Description Section\n787AFDS - Pitch Introduction\nOperation\nDescription1.GeneralThese AFDS (Autopilot Flight Director System) pitch modes are available during climb, cruise, and descent:\u25cfVNAV (Vertical Navigation)\u25cfVS/FPA (Vertical Speed/Flight Path Angle)\u25cfFLCH (Flight Level Change)\u25cfALT HOLD (Altitude Hold).The AFF (Autoflight Function) pitch control laws calculate the part of the pitch command signal that goes to the PFCF (Primary Flight Control Function). They also calculate the FD (Flight Director) data.The AFF (Autoflight Function)s calculate a vertical speed command during these modes:\u25cfV/S (Vertical Speed)\u25cfFPA (Flight Path Angle).The AFF (Autoflight Function)s calculate a speed command during these modes:\u25cfT/O (Take Off)\u25cfG/A (Go-Around)\u25cfFLCH (Flight Level Change).The AFF (Autoflight Function)s calculate a position command during these modes:\u25cfALT (Altitude)\u25cfAltitude select\u25cfG/S (Glideslope) or G/P (Glide Path)\u25cfFlare.These commands go to the FD (Flight Director) and the PFCF (Primary Flight Control Function)s.2.Vertical NavigationThe VNAV (Vertical Navigation) mode is a mixture of throttle and elevator commands that control the vertical flight path.The vertical steering commands come from the master FMF (Flight Management Function) from navigation data and from the active flight plan.3.Vertical Speed/Flight Path AngleThe V/S (Vertical Speed) or FPA (Flight Path Angle) mode is an elevator command. You use this mode to change flight levels. You or the TMF (Thrust Management Function) must set the engine thrust necessary to control airspeed during the change.When the VS/FPA (Vertical Speed/Flight Path Angle) window shows V/S (Vertical Speed), the airplane holds the vertical speed that shows in the window.When the VS/FPA (Vertical Speed/Flight Path Angle) window shows the FPA (Flight Path Angle), the airplane holds the flight path angle that shows in the window.4.Flight Level ChangeThe FLCH (Flight Level Change) mode is a mixture of thrust and elevator commands to change flight levels.When the IAS (Indicated Airspeed)/Mach window shows IAS (Indicated Airspeed), the elevator command holds the speed that shows in the window.When the IAS (Indicated Airspeed)/Mach window shows MACH, the elevator command holds the Mach that shows in the window.The TMF (Thrust Management Function) controls the engine thrust.5.Altitude HoldIn this mode, the airplane holds the barometric altitude when you push the altitude hold mode select switch (HOLD switch).6.Pitch CMD LimitThe AFF (Autoflight Function) limits the rate and angle of the pitch command signal that goes to the PFCF (Primary Flight Control Function)s.Figure\u00a01\u00a0\u00a0AFDS - PITCH INTRODUCTION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - PITCH INTRODUCTION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

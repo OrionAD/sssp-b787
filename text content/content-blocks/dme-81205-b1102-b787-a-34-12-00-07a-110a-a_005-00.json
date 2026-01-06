@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-07a-110a-a_005-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-07A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Air Data System - Displays - PFD/HUD \u2013 Operation\nSystems Description Section\n787Air Data System - Displays - PFD/HUD\nOperation\nDescription1.PurposeThis air data shows on the PFD (Primary Flight Display) and the HUD (Head-Up Display):\u25cfAirspeed\u25cfMach \u2013 shows for Mach speeds of more than 0.4\u25cfBarometric minimums \u2013 shows as a pointer and as a digital value\u25cfBarometric setting\u25cfBarometric altitude.Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PFD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PFD - OPERATIONFigure\u00a02\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - HUD - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - HUD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

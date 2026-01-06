@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-22-00-00a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "22",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-22-00-00A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Boost Fan Isolation Valve \u2013 Component Description\nSystems Description Section\n787Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Boost Fan Isolation Valve\nComponent Description\nDescription1.PurposeThe flight deck air supply boost fan isolation valve opens to let the boost fan pull air from passenger zone A and send it to the flight deck during specified conditions.2.GeneralThe IV (Isolation Valve) in the left sidewall of the forward cargo compartment opens for one of these conditions:\u25cf Airplane on the ground and no CAC (Cabin Air Compressor) operating\u25cfAirplane on the ground and flight deck temperature selector set to full \"C\" or \"W\" selection\u25cfForward equipment cooling system detects smoke and both upper and lower recirculation fan switches selected off\u25cfForward equipment cooling system in override position and both upper and lower recirculation fan switches selected offThe valve must open so that the boost fan can operate. The valve uses a 28V (Volts)DC (Direct Current) motor. The 28V (Volts)DC (Direct Current) power comes from a RPDU (Remote Power Distribution Unit). The CCS (Common Core System) controls the RPDU (Remote Power Distribution Unit) to open or close the valve.Figure\u00a01\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY BOOST FAN ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY BOOST FAN ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

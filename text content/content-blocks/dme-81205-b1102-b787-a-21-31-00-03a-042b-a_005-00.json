@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-03a-042b-a_005-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-03A-042B-A_005-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System \u2013 Description of Interface\nSystems Description Section\n787Cabin Pressure Control System\nDescription of Interface\nDescription1.GeneralThe VCC (Valve Control Channel)s in each VCU (Valve Control Unit) perform the control, indication, and test functions of the cabin pressurization system.2.DescriptionThe VCC (Valve Control Channel) has an interface with the CACTCS (Cabin Air Conditioning and Temperature Control System) function in the CCR (Common Computing Resource) cabinets. The VCC (Valve Control Channel) collects input data from CACTCS (Cabin Air Conditioning and Temperature Control System) and the other airplane systems through the CDN (Common Data Network) to calculate outflow valve control. The VCC (Valve Control Channel)s provide power to the automatic motors on the OFV (Outflow Valve) and receive position feedback from the motors.The RPDU (Remote Power Distribution Unit)s supply 28V (Volts)DC (Direct Current) power to each VCC (Valve Control Channel), the P5 pressurization panel, and the RSU (Remote Sensor Unit)s. The RDC (Remote Data Concentrator)s receive feedback from these:\u25cfVCC (Valve Control Channel)s\u25cfRSU (Remote Sensor Unit)s\u25cfManual control motors on the OFV (Outflow Valve)s.The VCC (Valve Control Channel) sends output signals to the DCAF (Display and Crew Alerting Function) for these functions:\u25cfFlight deck displays\u25cfP5 pressurization panel MAN (Manual) lights.The VCC (Valve Control Channel) does automatic or maintenance crew initiated tests to make sure that the OFV (Outflow Valve)s and VCC (Valve Control Channel) are operational.Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

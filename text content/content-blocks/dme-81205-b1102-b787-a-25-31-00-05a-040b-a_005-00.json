@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-31-00-05a-040b-a_005-00",
+  "ata": "25",
+  "subAta": "31",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-31-00-05A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Galley Systems \u2013 General System Description\nSystems Description Section\n787Galley Systems\nGeneral System Description\nDescription1.Components and InterfacesThese are the components of the galley systems:\u25cfAft fixed galley\u25cfBar unit\u25cfCenter flexible galley (customer configuration)\u25cfForward fixed galley\u25cfOutboard flexible galley (customer configuration).Each galley has these standard interfaces:\u25cfConditioned air\u25cfElectrical power\u25cfVentilation\u25cfWaste\u25cfWater.2.System DescriptionGalleys receive 115V (Volts)AC (Alternating Current), 3-phase, variable frequency power from electrical power distribution panels and 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit)s. These electrical power sources are near the PED (Passenger Entry Door)s. These are the panels and the RPDU (Remote Power Distribution Unit)s:\u25cfPED (Passenger Entry Door) 1: P400 and RPDU (Remote Power Distribution Unit) 76\u25cfPED (Passenger Entry Door) 2: P300 and RPDU (Remote Power Distribution Unit) 21\u25cfPED (Passenger Entry Door) 3: galley unit at PED (Passenger Entry Door) 4 and RPDU (Remote Power Distribution Unit) 33\u25cfPED (Passenger Entry Door) 4: P100 through a GATU (Galley Auto Transformer Unit) and RPDU (Remote Power Distribution Unit) 41.The total electrical power for galleys is 110 KVA (Kilovolt Amperes). This is the electrical power available at each door:\u25cfPED (Passenger Entry Door) 1: 25 KVA (Kilovolt Amperes)\u25cfPED (Passenger Entry Door) 2: 35 KVA (Kilovolt Amperes)\u25cfPED (Passenger Entry Door) 3: up to 29 KVA (Kilovolt Amperes)\u25cfPED (Passenger Entry Door) 3 and 4: not more than 50 KVA (Kilovolt Amperes).Bar units receive 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit)s.Galley refrigeration uses GCU (Galley Cooling Unit)s that are part of the ICS (Integrated Cooling System). The GCU (Galley Cooling Unit)s help control the temperature of the galley carts. Temperature control is automatic. The temperature ON/OFF selection is at the CAP (Cabin Attendant Panel) or at each galley panel. An emergency OFF switch at each galley panel disconnects the electrical power to the components of the galley.NOTE:For more information on ICS, refer to 21\u201353\u201300.Liquid from the sink goes to the vacuum waste system.NOTE:For more information on vacuum waste system, refer to 38\u201332\u201300Each galley has standard inserts that hold galley equipment. There are four sizes of inserts. Size 1 inserts typically hold these types of galley equipment:\u25cfBeverage makers\u25cfCoffee makers\u25cfEspresso makers\u25cfWater boilers.Size 2 inserts typically hold these types of galley equipment:\u25cfChillers\u25cfConvection ovens\u25cfFreezers\u25cfInduction ovens\u25cfRefrigerators\u25cfSteam ovens.Size 3 inserts typically hold trash compactors.Size 4 inserts typically hold these types of galley equipment:\u25cfBun warmers\u25cfInduction ovens.Figure\u00a01\u00a0\u00a0GALLEY SYSTEMS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

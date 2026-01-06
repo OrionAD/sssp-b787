@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-00a-055c-a_011-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-00A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Common Motor Start Controller System \u2013 Component Location\nSystems Description Section\n787Common Motor Start Controller System\nComponent Location\nDescription1.General \u2013 P700The CMSC (Common Motor Start Controller) system has these components in the P700 power distribution panel:\u25cfL1 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller)\u25cfL2 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller)\u25cfL1 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller)\u25cfL2 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller)\u25cfOJMC (Override/Jettison Pump Motor Controller)\u25cfRFMC (Ram Fan Motor Controller)\u25cfAEPC (Aft External Power Contactor)\u25cfSSRM (Soft Start Relay Module)\u25cfL1 CAC (Cabin Air Compressor) contactor (L1 CC (CAC Contactor))\u25cfL2 CC (CAC Contactor)\u25cfR1 RFC (Ram Fan Contactor)\u25cfRFCL (Ram Fan Contactor Left)\u25cfL2 RFCL (Ram Fan Contactor Left)\u25cfWIM (Warning Indicator Module).2.General \u2013 P800 The CMSC (Common Motor Start Controller) system has these components in the P800 power distribution panel:\u25cfR1 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller)\u25cfR2 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller)\u25cfR1 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller)\u25cfR2 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller)\u25cfOJMC (Override/Jettison Pump Motor Controller)\u25cfRFMC (Ram Fan Motor Controller)\u25cfSPUB (Start Power Unit Breaker)\u25cfR1 CAC (Cabin Air Compressor) contactor (R1 CC (CAC Contactor))\u25cfR2 CC (CAC Contactor)\u25cfR2 RFC (Ram Fan Contactor)\u25cfRFC (Ram Fan Contactor) right RFCR (Ram Fan Contactor Right) contactor\u25cfL2 RFCR (Ram Fan Contactor Right)\u25cfNGC (Nitrogen Generation Contactor)\u25cfHNGC (Hydraulic Nitrogen Generation Contactor)\u25cfCNGC (CAC Nitrogen Generation Contactor)\u25cfR2 HD (Hydraulic Demand) contactor\u25cfWIM (Warning Indicator Module).Figure\u00a01\u00a0\u00a0CMSC SYSTEM - COMPONENT LOCATION - P700\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - COMPONENT LOCATION - P700Figure\u00a02\u00a0\u00a0CMSC SYSTEM - COMPONENT LOCATION - P800\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - COMPONENT LOCATION - P800LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

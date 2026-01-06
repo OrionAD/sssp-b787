@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-00a-018a-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System \u2013 Introduction\nSystems Description Section\n787Landing Gear Control System\nIntroduction\nDescription1.PurposeThe landing gear control system senses the Main Landing Gear (MLG) and Nose Landing Gear (NLG) positions and controls hydraulic pressure for extension and retraction.2.Abbreviations and Acronyms\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCAN (Controller Area Network)\u25cfDC (Direct Current)\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering)\u25cfMLG (Main Landing Gear)\u25cfMWW (Main Wheel Well)\u25cfNLG (Nose Landing Gear)\u25cfNWS (Nose Wheel Steering)\u25cfNWW (Nose Wheel Well)\u25cfPSDC (Proximity Sensing Data Concentrator)\u25cfRTO (Rejected Take-Off)\u25cfRDC (Remote Data Concentrator)\u25cfREU (Remote Electronics Unit)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

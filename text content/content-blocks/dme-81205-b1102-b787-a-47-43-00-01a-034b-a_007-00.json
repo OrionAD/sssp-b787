@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-43-00-01a-034b-a_007-00",
+  "ata": "47",
+  "subAta": "43",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-43-00-01A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Sensing - ASM Inlet Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Pressure Sensing - ASM Inlet Pressure Sensor\nComponent Description\nDescription1.PurposeThe ASM (Air Separation Module) inlet pressure sensor measures the pressure of the airflow into the ASM (Air Separation Module).2.GeneralThe ASM (Air Separation Module) inlet pressure sensor is a single-element strain gauge, absolute pressure sensor. It has a range of 0 to 75 PSIA (Pounds Per Square Inch Ambient). It senses pressure between the air filter and the ASM (Air Separation Module). It is a hermetically sealed unit.The sensor changes pressure to a current signal that is used by the NGS (Nitrogen Generation System) function in the CCS (Common Core System). The output current range for the sensor is 4 to 22 mA (milliamperes), based on the pressure reading. An output of 20 to 22 mA (milliamperes) is an indication that the sensor has failed.The pressure data is used to monitor the ASM (Air Separation Module) filter and ejector clogging. If the ASM (Air Separation Module) inlet pressure is less than the minimum expected pressure for a flight phase, the ASM (Air Separation Module) filter is determined to be clogged.The pressure data is also used to detect a pack leak. If there is a pack leak of more than 10 lb/min, the ASM (Air Separation Module) inlet pressure will be less than the minimum expected pressure for the flight phase.The sensor gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 22. This power input is shared with the flow sensor. The pressure output goes to RDC (Remote Data Concentrator) 21.When the pack is started, the flow control valve is partially open to purge the NEA (Nitrogen Enriched Air) for 30 seconds. After 30 seconds, the flow sensor and oxygen sensor get power. Because the pressure sensor shares input power with the flow sensor, the pressure sensor gets power at this time.The sensor is between the air filter and the ASM (Air Separation Module) inlet.Figure\u00a01\u00a0\u00a0PRESSURE SENSING - ASM INLET PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE SENSING - ASM INLET PRESSURE SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PRESSURE SENSING - ASM INLET PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE SENSING - ASM INLET PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

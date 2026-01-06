@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-14-00-00a-034b-a_009-00",
+  "ata": "38",
+  "subAta": "14",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-14-00-00A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water Quantity Indication - Water Tank Level Sensor \u2013 Component Description\nSystems Description Section\n787Water Quantity Indication - Water Tank Level Sensor\nComponent Description\nDescription1.PurposeThe water tank level sensor senses the quantity of water in the water tank and sends the data to the water/waste control function in the CCR (Common Computing Resource) cabinets.2.GeneralThere is a water tank level sensor on each tank. It is a capacitance-type rod that extends from the top of the tank to 1/2 inch from the bottom of the tank. The sensor attaches to the top of the tank with a V-band clamp.The sensor sends water-level data to the CCR (Common Computing Resource) cabinet through a CAN (Controller Area Network) digital bus. The HA (Hosted Application) combines sensor data with airplane acceleration data to calculate tank quantity. Water quantity data shows at the CAP (Cabin Attendant Panel) and the potable water service panel. If one tank level sensor fails, the operating level sensor value will be doubled and water quantity will still be shown. 3.PowerThe sensors get 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 41.Figure\u00a01\u00a0\u00a0WATER QUANTITY INDICATION - WATER TANK LEVEL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER QUANTITY INDICATION - WATER TANK LEVEL SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0WATER QUANTITY INDICATION - WATER TANK LEVEL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WATER QUANTITY INDICATION - WATER TANK LEVEL SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

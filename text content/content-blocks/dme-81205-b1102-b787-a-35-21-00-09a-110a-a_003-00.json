@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-09a-110a-a_003-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-09A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System - Display \u2013 Operation\nSystems Description Section\n787Passenger Oxygen System - Display\nOperation\nDescription1.P5 Control PanelThe PASS OXYGEN is a guarded pushbutton switch on the P5 panel. The flight crew can use this switch to manually deploy the passenger oxygen masks. An amber ON light on the PASS OXYGEN switch illuminates when oxygen masks are deployed.2.Head-Down DisplayAn EICAS (Engine Indication and Crew Alerting System) advisory message shows when oxygen masks are deployed. This message goes away after the airplane lands.3.Passenger Service UnitGreen LED (Light Emitting Diode) indicators under the PSU (Passenger Service Unit) door illuminate when oxygen is flowing.There is one LED (Light Emitting Diode) for each mask.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

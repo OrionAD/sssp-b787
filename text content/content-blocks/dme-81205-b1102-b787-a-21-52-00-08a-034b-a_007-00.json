@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-08a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Low Limit Valve \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Low Limit Valve\nComponent Description\nDescription1.PurposeThe LLV (Low Limit Valve) opens to give low temperature protection to the condenser to prevent the formation of ice. A secondary purpose for the LLV (Low Limit Valve) is to help keep the pack safe during changes of air movement because of changes of cooling modes.2.GeneralThe LLV (Low Limit Valve) is downstream of the water extractor. It is in a parallel connection with the T1 turbine. The inlet to the LLV (Low Limit Valve) (and the inlet to the ACM (Air Cycle Machine) T1) is the duct connection at the outlet of the water extractor. The outlet of the LLV (Low Limit Valve) (and the outlet of the T1) is the duct connection to the cooling air inlet of the condenser. Air that goes through the T1 becomes colder and of a lower pressure.As the LLV (Low Limit Valve) goes open, some warm air bypasses the first stage turbine (T1) and mixes with the air that goes through T1 at its outlet. The more the LLV (Low Limit Valve) opens, the more warm air out of the water extractor bypasses the first stage turbine (T1) of the ACM (Air Cycle Machine). This controls the temperature in the condenser. This is necessary to prevent ice in the condenser.The LLV (Low Limit Valve) goes to full open for these conditions:\u25cfAltitude above 25,000\u00a0ft (7620\u00a0m)\u25cfECV (Economy Cooling Valve) failed closed (less than 30 percent open) \u25cfDuring change to economy cooling mode until 15 seconds after the ECV (Economy Cooling Valve) gets to full open\u25cfHX (Heat Exchanger) only cooling mode\u25cfThe external air temperature is less than 35\u00b0F (2\u00b0C) and the two secondary HX (Heat Exchanger) inlet temperature sensors have malfunctions.The LLV (Low Limit Valve) goes to full closed for these conditions (if the ACM (Air Cycle Machine) does not have malfunction):\u25cfCompact mixer outlet temperature is more than 85\u00b0F (29\u00b0C) \u25cfCondenser bypass mode (above 29,000\u00a0ft (8839\u00a0m) and either ECV (Economy Cooling Valve) failed open or both condenser inlet temperature sensors have malfunction)\u25cf15 seconds after the ECV (Economy Cooling Valve) is fully open (protection of T1).\u00a0The LLV (Low Limit Valve) control is from the PCU (Pack Control Unit).Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - LOW LIMIT VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - LOW LIMIT VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-99a-110a-a_003-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-99A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Controls - Temperature - Galley Heaters \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Controls - Temperature - Galley Heaters\nOperation\nDescription1.PurposeThe galley area duct heater controls the temperature of the galley supply air to control the temperature in the galley.2.GeneralThe galley area duct heater is an in-line electric heater. The inlet to the duct heater is the conditioned zone air supply to the galley. The outlet of the duct heater goes to the galley outlets. The control for the heater is from the power level selector switch on the galley heaters screen of the CAP (Cabin Attendant Panel). It goes through the CCS (Common Core System) and RPDU (Remote Power Distribution Unit). The CCS (Common Core System) receives temperature and overheat data from the heater through a RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN CONTROLS - TEMPERATURE - GALLEY HEATERS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN CONTROLS - TEMPERATURE - GALLEY HEATERS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

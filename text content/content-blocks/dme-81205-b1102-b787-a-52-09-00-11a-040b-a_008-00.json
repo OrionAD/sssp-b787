@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-09-00-11a-040b-a_008-00",
+  "ata": "52",
+  "subAta": "09",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-09-00-11A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Door Seals \u2013 General System Description\nSystems Description Section\n787Door Seals\nGeneral System Description\nDescriptionDoor Seals - Illustration (Synoptic), SYN B787-A-52-09-00-00A-911B-T1.ComponentsThese are the airplane door seals:\u25cfPassenger entry door seals (8)\u25cfPassenger entry door vent flap seals (8)\u25cfForward cargo door seal\u25cfForward cargo door vent door seal\u25cfAft cargo door seal\u25cfAft cargo door vent door seal\u25cfBulk cargo door seal \u25cfForward access door seal\u25cfForward electrical equipment access door seal\u25cfAft electrical equipment access door seal.Figure\u00a01\u00a0\u00a0DOOR SEALS (52-09)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS (52-09)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

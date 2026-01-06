@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-00a-055c-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cabin Services System \u2013 Component Location\nSystems Description Section\n787Cabin Services System\nComponent Location\nDescription1.Forward Equipment CenterThe CSSC (Cabin Services System Controller) is in the forward EE (Electronic Equipment) bay. It is on the E2-2 shelf.2.Passenger CompartmentThe three CAP (Cabin Attendant Panel)s are in the passenger compartment by these doors:\u25cf1L\u25cf2L\u25cf4L.3.Crown AreaThe three CZU (Cabin Zone Unit)s are in the crown of the airplane in these sections:\u25cfCZU (Cabin Zone Unit) 1 \u2013 section 41\u25cfCZU (Cabin Zone Unit) 2 \u2013 section 43\u25cfCZU (Cabin Zone Unit) 3 \u2013 section 46.Figure\u00a01\u00a0\u00a0CABIN SERVICES SYSTEM - COMPONENT LOCATION - CABIN\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN SERVICES SYSTEM - COMPONENT LOCATION - CABINFigure\u00a02\u00a0\u00a0CABIN SERVICES SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN SERVICES SYSTEM - COMPONENT LOCATION - FORWARD EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

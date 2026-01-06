@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-11-00-00a-040b-a_005-00",
+  "ata": "26",
+  "subAta": "11",
+  "system": "Fire Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-11-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Engine Fire Detection System \u2013 General System Description\nSystems Description Section\n787Engine Fire Detection System\nGeneral System Description\nDescription1.GeneralThe engine fire detection system uses fire detectors to detect fire and overheat conditions in the engine.2.MonitoringEach engine has two fire detection loops (channels): channel 1 and channel 2. The PFPS (Propulsion Fire Protection System) function in the CCS (Common Core System) monitors the channels for the following:\u25cfFires\u25cfOverheat\u25cfFaults.3.Detector ElementsEach engine has fire detector elements that send signals to a MEDC (Main Engine Data Concentrator).The MEDC (Main Engine Data Concentrator) sends the data to a RDC (Remote Data Concentrator)The RDC (Remote Data Concentrator) sends the data to the PFPS (Propulsion Fire Protection System) function. The engine fire detector assembly has two elements that can detect fire or overheat conditions when the resistance between the two elements change. The rate of the change in resistance determines an overheat or fire condition. There are two preset levels:\u25cfOverheat\u25cfFire.The PFPS (Propulsion Fire Protection System) function controls the fire indications in the flight deck.The PFPS (Propulsion Fire Protection System) function unlocks the engine fire switch. 4.DisplayFor a fire condition, these indications show in the flight deck:\u25cfFire bell aural sounds.\u25cfMaster warning lights come on.\u25cfEICAS (Engine Indication and Crew Alerting System) warning message shows.\u25cfFuel control switch (associated engine) light comes on.\u25cfEngine fire switch (associated engine) light comes on.When the fire is extinguished, the indications go away.For an overheat condition, these indications show in the flight deck:\u25cfMaster caution lights come on.\u25cfEICAS (Engine Indication and Crew Alerting System) caution message shows.\u25cfCaution message aural sounds.Figure\u00a01\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

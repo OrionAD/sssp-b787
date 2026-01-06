@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-04a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Task Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Task Light\nComponent Description\nDescription1.PurposeThe task lights give light for the sill chart and work table.There are two task light assemblies:\u25cfCAPT (Captain)\u25cfF/O (First Officer).Each task light assembly gives light to the chart and work table on the sill.2.Physical DescriptionThe task lights are LED (Light Emitting Diode) assemblies. The CAPT (Captain) and F/O (First Officer) task lights are above the left- and right-side upper sill liners.The task lights get analog control from the Miscellaneous Light PCU (Power Control Unit).3.ControlsThere are rotary controls for the task lights on these panels:\u25cfThe CAPT (Captain) HEATERS/FWD PANEL BRIGHTNESS panel (P13)\u25cfThe F/O (First Officer) HEATERS/FWD PANEL BRIGHTNESS panel (P14).Each panel has a CHART light control and a WORK TABLE light control. Pull the control to make the associated light come on. Turn the control to adjust the amount of light that comes from the light.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - TASK LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - TASK LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

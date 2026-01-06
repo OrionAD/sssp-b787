@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-12a-042a-a_009-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-12A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Air Data System - Outputs \u2013 Description of Function\nSystems Description Section\n787Air Data System - Outputs\nDescription of Function\nDescription1.General The three ADRF (Air Data Reference Function)s are independent. The three ADRF (Air Data Reference Function)s receive the same data and calculate the same data. The three ADRF (Air Data Reference Function)s are not synchronized.These are the voted air data parameters that the ADRF (Air Data Reference Function) transmits:\u25cfPt(v) (Voted Total Pressure) (mBars)\u25cfIP (Impact Pressure) (Qc mBars)\u25cfCAS (Computed Airspeed) (KTS (Knots))\u25cfMach number (Ma Mach) \u25cfTAS (True Airspeed) (KTS (Knots))\u25cfSAT (Static Air Temperature) (DEG (Degree)C (Celsius))\u25cfTAT (Total Air Temperature) (DEG (Degree)C (Celsius))\u25cfHp (Pressure Altitude) (feet) \u25cfPs(v) (Voted Static Pressure) (mBars).2.Impact PressureThe impact pressure function uses voted pitot pressure and Ps(v) (Voted Static Pressure). The ADRF (Air Data Reference Function) sends the impact pressure to the airplane systems.3.Computed Airspeed FunctionThe CAS (Computed Airspeed) function uses the impact pressure. The ADRF (Air Data Reference Function) sends the CAS (Computed Airspeed) to the airplane systems.4.Mach FunctionThe Mach function use impact pressure and Ps(v) (Voted Static Pressure). The Mach number goes to these functions:\u25cfSAT (Static Air Temperature)\u25cfTAS (True Airspeed)\u25cfAdjusted Mach.The adjusted Mach function uses the MACH and tMd (Delta Mach) to calculate the adjusted Mach. The ADRF (Air Data Reference Function) sends the adjusted Mach to the airplane systems.5.True Airspeed FunctionThe TAS (True Airspeed) function uses SAT (Static Air Temperature) and Mach. The ADRF (Air Data Reference Function) sends the TAS (True Airspeed) to the airplane systems.6.Static Air Temperature FunctionThe SAT (Static Air Temperature) function uses TAT (Total Air Temperature) and Mach. The ADRF (Air Data Reference Function) sends the SAT (Static Air Temperature) to the airplane systems.7.Total Air Temperature Correction FunctionWhen the ADRF (Air Data Reference Function) calculates the TAT (Total Air Temperature), it adjusts for these:\u25cfAirplane wiring\u25cfSensor self-heating\u25cfAnti-ice heating.Mach is an input to the TAT (Total Air Temperature) function.8.AltitudeThe ALT (Altitude) function uses Ps(v) (Voted Static Pressure). The ADRF (Air Data Reference Function) sends the ALT (Altitude) and A/R (Altitude Rate) to the airplane systems.Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - OUTPUTS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - OUTPUTS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

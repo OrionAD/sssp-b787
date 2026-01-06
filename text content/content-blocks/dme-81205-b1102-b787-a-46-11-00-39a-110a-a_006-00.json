@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-39a-110a-a_006-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-39A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Video Page \u2013 Operation\nSystems Description Section\n787EFB - Video Page\nOperation\nDescription1.General The VIDEO SURVEILLANCE screen is the primary screen in the VSS (Video Surveillance System) application. It lets you see and manipulate camera inputs.The core network cabinet NIM (Network Interface Module) sends the SCIU (Surveillance Camera Interface Unit) digital video data to the EFBEU (Electronic Flight Bag Electronic Unit). The EFBEU (Electronic Flight Bag Electronic Unit) sends the digital video data to the EFBDU (Electronic Flight Bag Display Unit).The largest image in the application is the primary image. A default thumbnail shows as the primary image until a different thumbnail is selected. To select a thumbnail for a primary image, touch it on the screen.When you select SHOW MENU on the VIDEO SURVEILLANCE screen, options are available to change the display. These buttons show when the menu shows:\u25cfFREEZE/UNFREEZE \u2013 pauses the primary image or removes the pause\u25cfBRIGHT + \u2013 increases the brightness of the primary image\u25cfBRIGHT - \u2013 decreases the brightness of the primary image\u25cfSHOW/HIDE MENU \u2013 shows or hides additional menu buttons\u25cfDEFAULT \u2013 changes the brightness and contrast to the default settings\u25cfCONTRAST + \u2013 increases the contrast of the primary image\u25cfCONTRAST - \u2013 decreases the contrast of the primary image.After you make changes to the display, select HIDE MENU to remove the menu from the display.Figure\u00a01\u00a0\u00a0EFB - VIDEO PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - VIDEO PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

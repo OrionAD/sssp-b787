@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-09a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-09A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System - OFAR Temperature Selector Control Panel \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Heating System - OFAR Temperature Selector Control Panel\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) temperature selector control panel controls the air temperature in the OFAR (Overhead Flight Attendant Rest) through the CCS (Common Core System).2.GeneralThe OFAR (Overhead Flight Attendant Rest) temperature selector control panel has temperature indication and controls for the OFAR (Overhead Flight Attendant Rest) air temperature. The temperature selection data goes to the CCS (Common Core System) for control of the in-line heater that controls the temperature in the OFAR (Overhead Flight Attendant Rest).The temperature selection range is 60\u00b0F (16\u00b0C) to 80\u00b0F (27\u00b0C).Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR TEMPERATURE SELECTOR CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR TEMPERATURE SELECTOR CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

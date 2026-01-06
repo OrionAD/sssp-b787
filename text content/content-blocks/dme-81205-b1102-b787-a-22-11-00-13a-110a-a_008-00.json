@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-13a-110a-a_008-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-13A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Indications - Navigation Display \u2013 Operation\nSystems Description Section\n787AFDS - Indications - Navigation Display\nOperation\nDescription1.GeneralThe track or heading selected on the MCP (Mode Control Panel) shows on the compass rose on the ND (Navigation Display).This AFDS (Autopilot Flight Director System) data shows in magenta on the VSD (Vertical Situation Display):\u25cfMCP (Mode Control Panel)-selected altitude\u25cfMCP (Mode Control Panel)-selected altitude reference\u25cfMCP (Mode Control Panel)-selected altitude line.The range to altitude arc is green. The arc shows the range where the airplane will be at the MCP (Mode Control Panel)-selected altitude.Figure\u00a01\u00a0\u00a0AFDS - INDICATIONS - NAVIGATION DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - INDICATIONS - NAVIGATION DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

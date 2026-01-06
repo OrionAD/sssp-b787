@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-18a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-18A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Bulk Cargo Compartment Aft Endwall \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Bulk Cargo Compartment Aft Endwall\nComponent Description\nDescription1.PurposeThe bulk cargo compartment aft endwall closes the aft limit of the bulk cargo compartment. Along with the cargo compartment linings and other panels, the endwall supplies Class C fire protection and is part of the cargo compartment isolation system.2.GeneralThe potable water and waste tanks are behind the bulk cargo compartment aft endwall. The endwall panels are made of rigid composite honeycomb. They are attached with quick-release fasteners and contain a decompression panel. Maintenance personnel can open the endwall for access to the systems behind it.Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT AFT ENDWALL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT AFT ENDWALL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

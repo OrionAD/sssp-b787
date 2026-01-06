@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-06a-034b-a_008-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Auxiliary Power System Access Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Auxiliary Power System Access Door\nComponent Description\nDescription1.PurposeThe APS (Auxiliary Power System) access doors give access to the APU (Auxiliary Power Unit) compartment for servicing and maintenance.2.GeneralThese doors are at the bottom of the tailcone (section 48) under the horizontal stabilizer. They are opened manually from outside the airplane. The doors latch together with five latches. Each door has one hold-open rod and five hinges. On each APS (Auxiliary Power System) access door, there is a vent door to release compartment pressure before the access door is opened. The vent doors have one latch and are spring-loaded open.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AUXILIARY POWER SYSTEM ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AUXILIARY POWER SYSTEM ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

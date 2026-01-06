@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-20-00-17a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "20",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-20-00-17A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Extinguishing - APU and Cargo Fire Control Panel \u2013 Operation\nSystems Description Section\n787Extinguishing - APU and Cargo Fire Control Panel\nOperation\nDescription1.GeneralThe fire extinguishing system has a fire extinguishing bottle to extinguish a fire in the APU (Auxiliary Power Unit) compartment. The APU (Auxiliary Power Unit) fire extinguishing bottle has automatic and manual operation. You manually operate the APU (Auxiliary Power Unit) fire extinguishing bottle with a fire switch in the flight deck or with a discharge switch on the P40 panel. Power for the two fire extinguishing switches is from the HBB (Hot Battery Bus).2.APU and Cargo Fire PanelThe APU (Auxiliary Power Unit) and cargo fire panel on the P5 panel has these APU (Auxiliary Power Unit) fire controls:\u25cfFire switch\u25cfFire switch unlocking solenoid\u25cfFire switch override button.The APU (Auxiliary Power Unit) and cargo fire panel on the P5 panel has these APU (Auxiliary Power Unit) fire indications:\u25cfFire switch warning light (red)\u25cfAPU BTL DISCH light (amber).The APU (Auxiliary Power Unit) fire switch is normally locked by a solenoid. When an APU (Auxiliary Power Unit) fire condition is detected, a solenoid energizes to unlock the fire switch. The red warning light also comes on in the fire switch handle. If the solenoid does not unlock the fire switch, use the override button to unlock it. When the fire switch is unlocked, pull the fire switch to arm the fire extinguishing bottle squib. After the fire switch is pulled, turn it left or right to activate the bottle squib. The fire extinguishing bottle then releases the extinguishing agent into the APU (Auxiliary Power Unit) compartment.These flight deck indications and advisories show when the extinguishing agent is released or when the pressure is too low:\u25cfAPU BTL DISCH light \u25cfBTL DISCH APU on EICAS (Engine Indication and Crew Alerting System).Figure\u00a01\u00a0\u00a0EXTINGUISHING - APU AND CARGO FIRE CONTROL PANEL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - APU AND CARGO FIRE CONTROL PANEL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

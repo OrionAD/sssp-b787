@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-00a-018a-a_006-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System \u2013 Introduction\nSystems Description Section\n787APU Fuel Feed System\nIntroduction\nDescription1.PurposeThe Auxiliary Power Unit (APU) fuel feed system supplies fuel to the APU.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAPU (Auxiliary Power Unit)\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfATA (Air Transport Association)\u25cfCCS (Common Core System)\u25cfDC (Direct Current)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFQMS (Fuel Quantity Management System)\u25cfFSM (Fuel Shutoff Module)\u25cfHBB (Hot Battery Bus)\u25cfMLG (Main Landing Gear)\u25cfOJ (Override/Jettison)\u25cfRDC (Remote Data Concentrator)\u25cfSOB (Side of Body)\u25cfSOV (Shutoff Valve)\u25cfV (Volts)\u25cfWTBF (Wing-to-Body Fairing)Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

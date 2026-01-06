@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-23a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-23A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Normal and Secondary \u2013 Description of Function\nSystems Description Section\n787Horizontal Stabilizer Control System - Normal and Secondary\nDescription of Function\nDescription1.GeneralPitch trim commands (or pitch trim reference speed commands) are sent from the pitch trim switches and the alternate pitch trim switches to the FCE (Flight Control Electronics) cabinets.2.Trim Reference SpeedThe trim reference speed is the speed at which the airplane will become stable if there are no control inputs. In the air during manual flight, the pitch trim switches send inputs to the pitch control law in the FCM (Flight Control Module)s. This changes the trim reference speed and causes movement of the horizontal stabilizer position. If the captain and first officer pitch trim switches are in opposite positions, the FCM (Flight Control Module)s do not use the inputs. During autopilot operation, the FCM (Flight Control Module)s do not use the pitch trim switch inputs, and the autopilot stays engaged. On the ground, the primary and alternate pitch trim switches are used to control the horizontal stabilizer position.3.Functional DescriptionManual pitch trim is available through the pitch trim switches during these conditions:\u25cfThe airplane is on the ground.\u25cfThe airplane is in the air and the PFCF (Primary Flight Control Function) is in secondary or direct mode.In these conditions, the pitch trim switches command stabilizer movement. They do not control the trim reference speed because the speed stability function is not active at that time.In PFCF (Primary Flight Control Function) normal mode when the airplane is in the air, the input signals from the pitch trim switches on the control wheels are processed in the FCE (Flight Control Electronics) cabinets to generate the trim reference speed adjustments. The trim reference speed, in combination with the control column position, is used to calculate elevator commands which in turn are used to move the elevators to change the airplane pitch to reach the new trim reference speed. The pitch control laws in the FCE (Flight Control Electronics) automatically send the command to move the stabilizer to fair the elevators for the new trim reference speed.In PFCF (Primary Flight Control Function) secondary mode, the input signals from the pitch trim switches command the stabilizer to travel directly at high rate.In secondary mode, fewer flight control law functions are available.In both modes, signals from the pitch trim switches go into the ACE (Actuator Control Electronics) module. The analog signals are converted to digital and travel on the FCE (Flight Control Electronics) intercabinet bus to the FCM (Flight Control Module). The FCM (Flight Control Module) then calculates the travel and speed for the horizontal stabilizer and sends this command back to the ACE (Actuator Control Electronics), which convert this signal to analog and sends both analog and digital signals to the stabilizer.Feedback from the stabilizer goes to the ACE (Actuator Control Electronics). The feedback is converted to a digital signal and goes to the FCM (Flight Control Module) on the FCE (Flight Control Electronics) intercabinet bus.Both arm and control switches must be moved to the same direction to make command to move the stabilizer.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - NORMAL AND SECONDARY - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - NORMAL AND SECONDARY - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-01a-110a-a_009-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-01A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - ACARS Manager \u2013 Operation\nSystems Description Section\n787DCMF - Manager - ACARS Manager\nOperation\nDescription1.GeneralThe ACARS (Aircraft Communications Addressing And Reporting System) Manager shows the NESB (Non Exclusive Selector Button)s that you use to disable ACARS (Aircraft Communications Addressing And Reporting System) links. The default state will be the current condition of the system.2.Status Message FieldThe ACARS (Aircraft Communications Addressing And Reporting System) Manager status field shows the most recent 21 ACARS (Aircraft Communications Addressing And Reporting System) Manager status messages.Each status message shows this data:\u25cfThe time that the message was generated\u25cfThe message text.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - ACARS MANAGER - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - ACARS MANAGER - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

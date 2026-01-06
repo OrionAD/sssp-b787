@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-05a-110a-a_009-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-05A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Data Communication Management Function \u2013 Operation\nSystems Description Section\n787Data Communication Management Function\nOperation\nDescription1.AccessTo get access to the DCMF (Data Communication Management Function), select COMM on one of the MFD (Multi Function Display)s.Select a menu item to open the submenu. The selected item changes to green. Cyan menu items are unavailable.The MFD COMM pages have a scratchpad for text entry.2.DisplaysThe ATC (Air Traffic Control) and the FLIGHT INFO messages show on the DLDB (Data Link Data Block). The DLDB (Data Link Data Block) is on the lower outboard portions of the outboard displays. The ATC (Air Traffic Control) uplink messages show if no other messages show. The uplink messages show on the MFD (Multi Function Display)s. Downlink message pages and system management functions show only on the MFD COMM pages.The uplink ATC (Air Traffic Control) clearances can have data that shows on this display and panels:\u25cfPFD (Primary Flight Display)\u25cfTCP (Tuning Control Panels)\u25cfMCP (Mode Control Panel).The arriving ATC (Air Traffic Control) uplinks show an EICAS (Engine Indication and Crew Alerting System) message and cause a chime. Use the ACCEPT/REJECT/CANCEL switches on the glareshield or a display to respond.The COMPANY messages do not show on the DLDB (Data Link Data Block)s. Select a MFD COMM menu to see AOC (Airline Operational Communications) or COMPANY messages. The COMPANY messages can show an EICAS (Engine Indication and Crew Alerting System) message and sound a chime. Use the GBST (Ground Based Software Tool) to configure the COMPANY uplinks and show an EICAS (Engine Indication and Crew Alerting System) message and chime.The MANAGER status reports show on the DLDB (Data Link Data Block)s. Select a MFD (Multi Function Display) to see ADS (Automatic Dependent Surveillance) MANAGER messages.3.Main MenuThese are the six selections on the main menu:\u25cfATC\u25cfFLIGHT INFORMATION\u25cfCOMPANY\u25cfREVIEW\u25cfMANAGER\u25cfNEW MESSAGES.The menu selection for ATC (Air Traffic Control) is available when the ATS (Air Traffic Services) is in operation.The menu selection for FLIGHT INFORMATION is available when the FIS (Flight Information Services) is in operation.The menu selection for the COMPANY menu item is available when you install a valid AMI (Airline Modifiable Information) file.The menu selection for the REVIEW menu item is available when there are one or more messages in one or more of the REVIEW categories.The menu selection for the MANAGER menu item is available when one or more MANAGER submenu items are available.The menu selection for the NEW MESSAGES menu item is available when there are one or more new messages available for display. If there is more than one new message available when you select the NEW MESSAGES menu item, the New Messages page shows. If there is one new message available when you select the NEW MESSAGES menu item, that message shows.If a menu is not available, it shows in cyan.Figure\u00a01\u00a0\u00a0DCMF - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - OPERATIONFigure\u00a02\u00a0\u00a0Data Communication Management Function - Operation - Main Menu\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0Data Communication Management Function - Operation - Main MenuLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

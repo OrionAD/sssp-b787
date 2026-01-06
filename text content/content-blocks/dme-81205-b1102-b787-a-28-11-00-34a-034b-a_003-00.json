@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-34a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-34A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Main Tank Access Panel \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Main Tank Access Panel\nComponent Description\nDescription1.GeneralThe fuel tanks are sealed parts of the wing structure. Access panels let you get access to different sections of the wing tanks. Wing ribs or other structures divide the sections.2.Main Tank Access PanelsThe main tanks are between rib 9 and rib 32 in each wing. Wing ribs divide each main tank into 24 fuel bays. Panels give access to the fuel bays. Some of the bays do not have an access panel. Access openings in wing ribs allow you to go in from an adjacent bay.A clamp ring and rubber door seal attach to the access panel from outside the airplane. This holds the access panel in its position. Thus, no bolt holes are in the skin. The rubber door seal prevents fuel leaks.The inboard access panels of each wing are impact-resistant.Figure\u00a01\u00a0\u00a0FUEL TANKS - MAIN TANK ACCESS PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - MAIN TANK ACCESS PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

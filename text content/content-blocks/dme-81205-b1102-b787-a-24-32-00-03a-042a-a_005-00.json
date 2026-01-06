@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-32-00-03a-042a-a_005-00",
+  "ata": "24",
+  "subAta": "32",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-32-00-03A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "DC Power - Instrument Tie Relay \u2013 Description of Function\nSystems Description Section\n787DC Power - Instrument Tie Relay\nDescription of Function\nDescription1.GeneralThe CIT (Captain Instrument Tie) and the FIT (First Officer Instrument Tie) relays connect the instrument buses together during the applicable modes of airplane operation.The CIT (Captain Instrument Tie) and FIT (First Officer Instrument Tie) relays are normally closed relays. They energize to open. The default state for the CIT (Captain Instrument Tie) is closed. The default state for the FIT (First Officer Instrument Tie) is open.The BPCU (Bus Power Control Unit)s control the CIT (Captain Instrument Tie) relay and FIT (First Officer Instrument Tie) relays. The BPCU (Bus Power Control Unit)s monitor voltages on these buses:\u25cfCaptain instrument bus\u25cfFirst officer instrument bus\u25cfInstrument tie bus.There is a HES (Hall Effect Sense) on the output of the C1 and C2 TRU (Transformer Rectifier Unit). It measures the DC (Direct Current) current.2.CIT OperationThe default state for the CIT (Captain Instrument Tie) relay is closed and the captain instrument bus is connected to the instrument tie bus.The left BPCU (Bus Power Control Unit) is primary control for the CIT (Captain Instrument Tie) relay. The right BPCU (Bus Power Control Unit) is secondary control.The CIT (Captain Instrument Tie) energizes and opens for a protective trip or if it is opened with the ESIC (Electrical System Indication and Control) function.3.FIT OperationThe default state for the FIT (First Officer Instrument Tie) relay is open and the first officer instrument bus is isolated from the instrument tie bus.The right BPCU (Bus Power Control Unit) is primary control for the FIT (First Officer Instrument Tie) relay. The left BPCU (Bus Power Control Unit) is secondary control.The FIT (First Officer Instrument Tie) is energized and open for these conditions when the outputs of the C (Center) 1 TRU (Transformer Rectifier Unit) and the C (Center)2 TRU (Transformer Rectifier Unit) are less than 360 AMP (Ampere):\u25cfCaptain instrument bus voltage less than 24V (Volts)\u25cfFirst officer instrument bus voltage less than 24V (Volts)\u25cfMBR (Main Battery Relay) is closed.NOTE:The FIT (First Officer Instrument Tie) relay is open for using the ESIC (Electrical System Indication and Control) function or when the airplane is in the battery refuel mode.Figure\u00a01\u00a0\u00a0DC POWER - INSTRUMENT TIE RELAY - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DC POWER - INSTRUMENT TIE RELAY - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-19a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-19A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - Marker Beacon - Displays \u2013 Operation\nSystems Description Section\n787INR System - Marker Beacon - Displays\nOperation\nDescription1.GeneralMB (Marker Beacon) data shows on the PFD (Primary Flight Display) and HUD (Head-Up Display).MB (Marker Beacon) data shows in the upper right corner of the attitude display.These are the MB (Marker Beacon) symbols that show on the PFD (Primary Flight Display) and HUD (Head-Up Display):\u25cfOM (Outer Marker)\u25cfMM (Middle Marker)\u25cfIM (Inner Marker).The OM (Outer Marker) shows when the airplane flies over an OM (Outer Marker). On the PFD (Primary Flight Display), the letters OM (Outer Marker) and the circle around them are cyan.The MM (Middle Marker) shows when the airplane flies over an MM (Middle Marker). On the PFD (Primary Flight Display), the letters MM (Middle Marker) and the circle around them are amber.The IM (Inner Marker) shows when the airplane flies over one of these:\u25cfIM (Inner Marker)\u25cfBackcourse marker\u25cfAirways marker.On the PFD (Primary Flight Display), the letters IM (Inner Marker) and the circle around them are white.All indications on the HUD (Head-Up Display) are green.Figure\u00a01\u00a0\u00a0INR SYSTEM - MARKER BEACON - PFD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - MARKER BEACON - PFD - OPERATIONFigure\u00a02\u00a0\u00a0INR SYSTEM - MARKER BEACON - HUD - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - MARKER BEACON - HUD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

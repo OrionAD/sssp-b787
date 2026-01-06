@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-05a-042a-a_008-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-05A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Data Communication Management Function \u2013 Description of Function\nSystems Description Section\n787Data Communication Management Function\nDescription of Function\nDescription1.GeneralThe DCMF (Data Communication Management Function) lets systems communicate with the airplane and is a data link for systems to communicate with the ground.The DCMF (Data Communication Management Function) automatically downloads and uploads messages from systems to the ground stations. You can do these operations manually from the DCMF (Data Communication Management Function) menu. \u25cfSend\u25cfView\u25cfPrint.The AMI (Airline Modifiable Information) software sets the data in the messages. It uses the GBST (Ground Based Software Tool) to change the data in the AMI (Airline Modifiable Information).Control and indication of the DCMF (Data Communication Management Function) is from the MFD (Multi Function Display) COMM menu.2.Functional DescriptionThe DCMF (Data Communication Management Function) supplies the air-to-ground communications between the aircraft and the airline center. These messages are ACARS (Aircraft Communications Addressing And Reporting System) messages. The DCMF (Data Communication Management Function) supplies the ACARS (Aircraft Communications Addressing And Reporting System) data link service.The DCMF (Data Communication Management Function) also supplies ATS (Air Traffic Services) messages using ATN (Aeronautical Telecommunications Network) standards and FIS (Flight Information Services) messages.DCMF (Data Communication Management Function) is an HA (Hosted Application). It is in the two CCR (Common Computing Resource) cabinets. One DCMF (Data Communication Management Function) application operates at a time. The other DCMF (Data Communication Management Function) application is a backup. The DCMF (Data Communication Management Function) applications switch automatically.The DCMF (Data Communication Management Function) operates automatically with software that the airline can change. For data link functions, the DCMF (Data Communication Management Function) usually uses the VHF (Very High Frequency) communication system when it is available. When the VHF (Very High Frequency) communication system is not available or when the flight crew is in control of the VHF (Very High Frequency) data radio, the DCMF (Data Communication Management Function) uses a long-range communication system to send and receive data.The ACMF (Airplane Condition Monitoring Function) automatically sends and receives data from some systems. You can send data from the ACMF (Airplane Condition Monitoring Function). The ACMF (Airplane Condition Monitoring Function) automatically receives data sent from the ground and shows the data.Figure\u00a01\u00a0\u00a0SYNOPTIC - DATA COMMUNICATION MANAGEMENT FUNCTION (23-27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - DATA COMMUNICATION MANAGEMENT FUNCTION (23-27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

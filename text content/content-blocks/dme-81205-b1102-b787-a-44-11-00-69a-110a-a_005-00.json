@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-69a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-69A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - System Log/LRU Reset \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - System Log/LRU Reset\nOperation\nDescription1.GeneralThe SYSTEM LOG/LRU RESET screen lets you do a cold start of the system LRU (Line Replaceable Unit)s.When you select SYSTEM LOG/LRU RESET from the SOFTWARE MANAGEMENT menu, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.The screen has these indications when you select this function during normal system operation:\u25cfBlank in the Zone, Column, Drop, and 5th Address boxes\u25cfUp and down arrows for the Zone, Column, Drop, and 5th Address boxes\u25cfRESET button \u2013 white\u25cfBlank status bar\u25cfLOGGING START button \u2013 white\u25cfLOGGING STOP button \u2013 white.2.ResetSelecting the RESET button causes the applicable LRU (Line Replaceable Unit) to do a cold start.3.LoggingSelecting the LOGGING START button causes the logging operation to start if there is a USB (Universal Serial Bus) memory device in the USB (Universal Serial Bus) port. These indications show during the logging operation:\u25cfThe LOGGING STOP button operates.\u25cf\u201cSystem Logging is operating\u201d shows in the status bar.Selecting the LOGGING START button causes the status bar to show \u201cSystem Logging is failed\u201d if there is not a USB (Universal Serial Bus) memory device in the USB (Universal Serial Bus) port.These indications show when the logging operation completes:\u25cfThe LOGGING STOP button does not operate.\u25cfThe LOGGING START button operates.\u25cf\u201cSystem Logging is complete\u201d shows in the status bar.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - SYSTEM LOG/LRU RESET - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - SYSTEM LOG/LRU RESET - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

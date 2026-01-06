@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-00a-110a-a_007-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-00A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System \u2013 Operation\nSystems Description Section\n787Passenger Compartment Window System\nOperation\nDescription1.OperationPassengers and flight attendants can control the quantity of light that comes through the EDW (Electrically Dimmable Window)s in the passenger compartment. Passengers use the switch/controller below each window. Flight attendants use the CAP (Cabin Attendant Panel).2.Passenger ControlEach EDW (Electrically Dimmable Window) in the passenger compartment has five light settings, from clear to dark. A passenger uses a switch/controller below the window to choose the light setting. The switch/controller has an upper half, a lower half, and five blue LED (Light Emitting Diode)s. The upper half of the switch is for increasing the quantity of light that the window lets in, and the lower half is for decreasing the quantity of light.The first time the passenger pushes either half of the switch, one of the LED (Light Emitting Diode)s comes on to indicate the current light setting. After that, each time the passenger pushes the switch, the light setting is changed and a different LED (Light Emitting Diode) comes on. When the switch is not used, the LED (Light Emitting Diode)s are off.3.Flight Attendant ControlFlight attendants can use the CAP (Cabin Attendant Panel)s to control the light levels of the EDW (Electrically Dimmable Window)s. The CAP (Cabin Attendant Panel) has priority over the passenger switches/controllers.On the CAP (Cabin Attendant Panel) main menu, flight attendants select Dimmable Windows from the main menu and then select Window Control by Area, Window Status, or Window Range by Area. Window Control by Area lets flight attendants change and lock and unlock the light settings for windows in part or all of the cabin. Window Status lets them see and lock and unlock the light settings of individual windows. Window Range by Area lets them set the range of light settings available for selection at the passenger switches/controllers in part or all of the cabin.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

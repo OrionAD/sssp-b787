@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-66-00-01a-018a-a_004-00",
+  "ata": "25",
+  "subAta": "66",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-66-00-01A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Door-Mounted Escape System \u2013 Introduction\nSystems Description Section\n787Door-Mounted Escape System\nIntroduction\nDescription1.PurposeThe door-mounted escape system gives the passengers and crew a way to get out of the airplane in an emergency.2.GeneralThe door-mounted escape slide pack and the bustle are components of the door-mounted escape system. There is a slide pack and bustle on each of the eight passenger doors.3.Abbreviations and Acronyms\u25cfPED (Passenger Entry Door)Figure\u00a01\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-21-00-05a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "21",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-21-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fire Extinguishing System - Engine Fire Extinguishing Bottle \u2013 Component Description\nSystems Description Section\n787Engine Fire Extinguishing System - Engine Fire Extinguishing Bottle\nComponent Description\nDescription1.PurposeThe engine fire extinguishing bottles contain pressurized fire extinguishing agent to release into the engine nacelles if an engine fire occurs.2.GeneralEach bottle has the following:\u25cfTwo squib-actuated outlets (one for each engine)\u25cfSafety relief and fill port\u25cfPressure transducer (TCPT (Temperature Compensated Pressure Transducer)).The fire extinguishing agent is directed aft through the fuselage before branching out to the left and right engines. From the fuselage, the extinguishing agent is directed out through the wings and into the strut.Each bottle is equipped with two discharge outlets. Each of these outlets mounts to an electrically activated explosive cartridge (squib).A TCPT (Temperature Compensated Pressure Transducer) monitors the pressure in each bottle and provides an indication to the flight deck if the bottle has discharged or develops a leak that causes the bottle pressure to go below a predetermined value.3.LocationThe bottles are in the forward cargo compartment, right cheek area (section 43).Figure\u00a01\u00a0\u00a0ENGINE FIRE EXTINGUISHING SYSTEM - ENGINE FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE EXTINGUISHING SYSTEM - ENGINE FIRE EXTINGUISHING BOTTLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

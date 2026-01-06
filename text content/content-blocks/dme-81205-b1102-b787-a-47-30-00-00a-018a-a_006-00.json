@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-30-00-00a-018a-a_006-00",
+  "ata": "47",
+  "subAta": "30",
+  "system": "Nitrogen Generation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-30-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "NGS Controlling \u2013 Introduction\nSystems Description Section\n787NGS Controlling\nIntroduction\nDescription1.PurposeThe NGS (Nitrogen Generation System) control system has components that control the operation of the NGS (Nitrogen Generation System) pack and the NEA (Nitrogen Enriched Air) production.2.Abbreviations and Acronyms\u25cfASM (Air Separation Module)\u25cfAMM (Aircraft Maintenance Manual)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfECS (Environmental Control System)\u25cfFCV (Flow Control Valve)\u25cfGPM (General Processor Module)\u25cfHX (Heat Exchanger)\u25cfKW (Kilowatt)\u25cfMCDF (Maintenance Control Display Function)\u25cfMC (Motor Controller)\u25cfMDC (Motor Driven Compressor)\u25cfNEA (Nitrogen Enriched Air)\u25cfNGS (Nitrogen Generation System)\u25cfO2 (Oxygen)\u25cfLB (Pound)\u25cfRACV (Ram Air Control Valve)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfTAT (Total Air Temperature)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0NGS CONTROLLING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS CONTROLLING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

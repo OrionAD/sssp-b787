@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-00a-055c-a_004-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-00A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System \u2013 Component Location\nSystems Description Section\n787Zone Temperature Control System\nComponent Location\nDescription1.Pack BayThese components of the zone temperature control system are in each pack bay:\u25cfTrim valves\u25cfTrim air mufflers.2.Mix BayThese components are in the mix bay:\u25cfTrim air ducts.3.Crown AreaThese components are in the crown area:\u25cfZone air temperature sensors\u25cfZone duct temperature sensors for passenger zones.4.Forward Cargo AreaZone duct temperature sensor A2 is in the forward cargo area.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - PACK BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - PACK BAYFigure\u00a02\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - MIX BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - MIX BAYFigure\u00a03\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - CROWN AREA\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - CROWN AREAFigure\u00a04\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD CARGO AREA\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD CARGO AREALINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

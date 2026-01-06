@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-12-00-01a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "12",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-12-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear Doors - MLG Drag Brace Door \u2013 Component Description\nSystems Description Section\n787Main Landing Gear Doors - MLG Drag Brace Door\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) drag brace door closes as an aerodynamic cover for the drag brace area of the MLG (Main Landing Gear) when the MLG (Main Landing Gear) is fully retracted.2.GeneralThe MLG (Main Landing Gear) drag brace door attaches with a hinge at the bottom of the wing. A linkage connects the MLG (Main Landing Gear) drag brace door to the MLG (Main Landing Gear) drag brace.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR DOORS - MLG DRAG BRACE DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR DOORS - MLG DRAG BRACE DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

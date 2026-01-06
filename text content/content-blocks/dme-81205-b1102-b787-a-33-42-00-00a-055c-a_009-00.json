@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-00a-055c-a_009-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights \u2013 Component Location\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights\nComponent Location\nDescription1.Left WingThese components are on the left wing:\u25cfRunway turnoff light\u25cfWing landing lights (2)\u25cfWing landing and runway turnoff light triple power supply.2.Right WingThese components are on the right wing:\u25cfRunway turnoff light\u25cfWing landing lights (2)\u25cfWing landing and runway turnoff light triple power supply.3.Nose Landing GearThese components are on the nose landing gear:\u25cfNose landing lights (2)\u25cfTaxi lights (2).4.Forward Electronic Equipment CompartmentThese components are in the forward EE (Electronic Equipment) compartment:\u25cfNose landing light double power supply\u25cfTaxi light double power supply.Figure\u00a01\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

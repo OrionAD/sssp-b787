@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-37a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-37A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Engine Balancing System Main Menu Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Engine Balancing System Main Menu Dialog Box\nOperation\nDescription1.GeneralThe CMCF (Central Maintenance Computing Function) and the left and right EMU (Engine Monitor Unit)s supply inputs to the EBS (Engine Balancing System). The EMU (Engine Monitor Unit)s supply the data for the EBS (Engine Balancing System) displays that show on the CMCF (Central Maintenance Computing Function) displays.The ENGINE BALANCING MAIN MENU is not available on the MFD (Multi Function Display).The ENGINE BALANCING MAIN MENU dialog box has these features:\u25cfTwo groups of two exclusive selections\u25cfButtons.These are in the first group of exclusive selections:\u25cfLEFT ENGINE\u25cfRIGHT ENGINE.These are in the second group of exclusive selections:\u25cfPERFORM BALANCE\u25cfCALCULATE SPECIFIC BALANCE COEFFICIENTS/GROUND RUN.After you select PERFORM BALANCE (with one of the two engines), select CONTINUE to show these:\u25cfEngine balancing\u25cfPerform balance\u25cfExisting balance weights display.After you select CALCULATE SPECIFIC BALANCE COEFFICIENTS/GROUND RUN (with one of the two engines), select CONTINUE to show these:\u25cfEngine balancing\u25cfCalculate coefficients\u25cfN1 vibration flight history display.Select HELP to show the Help dialog box for the ENGINE BALANCING MAIN MENU dialog box. Help text must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Select GO BACK to remove the ENGINE BALANCING MAIN MENU dialog box.Figure\u00a01\u00a0\u00a0CMCF - ENGINE BALANCING SYSTEM MAIN MENU DIALOG BOX - OPERATION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - ENGINE BALANCING SYSTEM MAIN MENU DIALOG BOX - OPERATION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

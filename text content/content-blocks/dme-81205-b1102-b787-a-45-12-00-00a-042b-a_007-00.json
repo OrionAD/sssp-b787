@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-00a-042b-a_007-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-00A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function \u2013 Description of Interface\nSystems Description Section\n787Airplane Condition Monitoring Function\nDescription of Interface\nDescription1.GeneralThe PCM (Power Conditioning Module) is the power supply for the GPM (General Processing Module). The ACMF (Airplane Condition Monitoring Function) has interfaces with these systems:\u25cfDatabases in the GPM (General Processing Module)\u25cfHosted functions in the GPM (General Processing Module)\u25cfCore network\u25cfGG (Graphics Generator) module.2.DatabasesThe ACMF (Airplane Condition Monitoring Function) has interfaces with these applications in the GPM (General Processing Module):\u25cfPMT (Port Mapping Table)\u25cfAMI (Airline Modifiable Information)\u25cfDGA (Data Gathering Application).3.Hosted FunctionsThe ACMF (Airplane Condition Monitoring Function) has interfaces with these hosted functions in the GPM (General Processing Module):\u25cfCMF (Communication Management Function)\u25cfCMCF (Central Maintenance Computing Function).The CMF (Communication Management Function) gives ARINC (Aeronautical Radio Incorporated)ACARS (Aircraft Communications Addressing And Reporting System) uplink and downlink services.The ACMF (Airplane Condition Monitoring Function) makes reports that are related with system reports. The MSD (Mass Storage Device) keeps the reports. ACMF (Airplane Condition Monitoring Function) shows these reports.The ACMF (Airplane Condition Monitoring Function) receives data from the DGA (Data Gathering Application). There is a DGA (Data Gathering Application) server on each GPM (General Processing Module). The DGA (Data Gathering Application) server gives the interface to the DGA (Data Gathering Application) client that has the interface to the ACMF (Airplane Condition Monitoring Function).4.Core NetworkThe ACMF (Airplane Condition Monitoring Function) interface with the core network is with the NIM (Network Interface Module). The NIM (Network Interface Module) has these interfaces:\u25cfCDN (Common Data Network)\u25cfEthernet.The NIM (Network Interface Module) interfaces with these components through Ethernet:\u25cfEFB (Electronic Flight Bag)EU (Electronic Unit)\u25cfEthernet ports\u25cfFlight deck printer.The CWLU (Crew Wireless LAN Unit) and Ethernet ports give the interface for the UMD (Universal Maintenance Device). The UMD (Universal Maintenance Device) gives the ACMF (Airplane Condition Monitoring Function) the GUI (Graphical User Interface).The core network gives access to these components and functions for ACMF (Airplane Condition Monitoring Function) using the FTS (File Transfer System) protocol:\u25cfMSD (Mass Storage Device)\u25cfBroadband data link\u25cfFlight compartment printer.The MSD (Mass Storage Device) is a hard drive in the core network. The ACMF (Airplane Condition Monitoring Function) uses the MSD (Mass Storage Device) to keep report data and to access parametric data files.The core network controls the broadband uplink and downlink.The flight compartment printer prints ACMF (Airplane Condition Monitoring Function) reports.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

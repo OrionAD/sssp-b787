@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-00a-055c-a_005-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System \u2013 Component Location\nSystems Description Section\n787Passenger Compartment Window System\nComponent Location\nDescription1.GeneralThe number of passenger compartment windows is different on each model. Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

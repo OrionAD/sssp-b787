@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-00a-018a-a_011-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-00A-018A-A_011-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "High Frequency Communication System \u2013 Introduction\nSystems Description Section\n787High Frequency Communication System\nIntroduction\nDescription1.GeneralThe High Frequency (HF) communication system does these functions:\u25cfLong-range voice communication\u25cfAnalog data communication\u25cfHigh Frequency Data Link (HFDL) operation.The HF system reflects radio waves between the Earth's surface and layers of the ionosphere to send voice and data communication over long distances. These HF radio waves go beyond the horizon, go around the curve of the Earth, and are received at intercontinental distances.2.Abbreviations and Acronyms\u25cfATC (Air Traffic Control)\u25cfATP (Alerting and Transponder Panel)\u25cfACP (Audio Control Panel)\u25cfAGU (Audio Gateway Unit)\u25cfADF (Automatic Direction Finder)\u25cfCAB (cabin)INTPH (Interphone)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCMF (Communication Management Function)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMC (Central Maintenance Computer)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDCMF (Data Communication Management Function)\u25cfDFDAF (Digital Flight Data Acquisition Function)\u25cfDME (Distance Measuring Equipment)\u25cfERS (Earth Reference System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFLT (Flight)INTPH (Interphone)\u25cfGNSS (Global Navigation Satellite System)\u25cfGPWS (Ground Proximity Warning System)\u25cfHA (Hosted Application)\u25cfHDD (Head-Down Display)\u25cfHF (High Frequency)\u25cfHFDL (High Frequency Data Link)\u25cfINST (Instrument)\u25cfINR (Integrated Navigation Radio)\u25cfISSPU (Integrated Surveillance System Processor Unit)\u25cfkHz (kilohertz)\u25cfL (Left)\u25cfLED (Light Emitting Diode)\u25cfLRU (Line Replaceable Unit)\u25cfLSK (Line Select Key)\u25cfMHz (Megahertz)\u25cfMIC (Microphone)\u25cfMON (Monitor)\u25cfMFD (Multi Function Display)\u25cfOMS (Onboard Maintenance System)\u25cfPNL (Panel)\u25cfPA (Passenger Address)\u25cfPTT (Push-To-Talk)\u25cfPFD (Primary Flight Display)\u25cfRDC (Remote Data Concentrator)\u25cfRF (Radio Frequency)\u25cfRPDU (Remote Power Distribution Unit)\u25cfR (Right)\u25cfSATCOM (Satellite Communication)\u25cfSELCAL (Selective Call System)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfTCP (Tuning Control Panel)\u25cfVHF (Very High Frequency)\u25cfVDL (VHF Data Link)\u25cfVSWR (Voltage Standing Wave Ratio)\u25cfXFER (Transfer)\u25cfXPDR (Transponder)Figure\u00a01\u00a0\u00a0High Frequency Communication System - Introduction\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0High Frequency Communication System - IntroductionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

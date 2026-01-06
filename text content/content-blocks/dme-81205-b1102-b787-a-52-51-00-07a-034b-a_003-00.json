@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-51-00-07a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "51",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-51-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Security Door - Flight Deck Door Decompression Panel \u2013 Component Description\nSystems Description Section\n787Flight Deck Security Door - Flight Deck Door Decompression Panel\nComponent Description\nDescription1.PurposeThe flight deck door decompression panel prevents damage to the airplane structure and partitioning devices during a rapid decompression.2.GeneralThe flight deck door decompression panel separates the passenger compartment from the flight deck.A mechanical decompression latch assembly senses differential pressure between the flight deck and passenger cabin. The mechanical latch opens the decompression panel if there is a decompression from the flight deck.The wishbone escape release mechanism lets the crew open the inset panel if the flight deck door has a jam. It is part of the mechanical decompression latch.A shear pin in the door strike mechanism lets the flight deck security door open during a cabin decompression event.Figure\u00a01\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR DECOMPRESSION PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR DECOMPRESSION PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

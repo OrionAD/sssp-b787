@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-00a-018a-a_008-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-00A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Integrated Navigation Radio System \u2013 Introduction\nSystems Description Section\n787Integrated Navigation Radio System\nIntroduction\nDescription1.PurposeThe Integrated Navigation Radio (INR) system supplies navigation radio data. The crew and systems use the data to calculate the airplane position.The INR combines the functions of these navigation systems in one unit:\u25cfGlobal Navigation Satellite System (GNSS)/Global Positioning System (GPS)\u25cfInstrument Landing System (ILS)/GNSS Landing System (GLS) approach and landing guidance\u25cfVHF Omindirectional Range (VOR)\u25cfMArker Beacon (MB).A GNSS is a satellite navigation system with global coverage. The GNSSs that the INR can operate with are the GPS and the Global'naya Navigastsionnaya Sputnikovaya Sistema (GLONASS). The GPS is the United States constellation of satellites. The GLONASS is a Russian constellation of satellites.This lesson uses the term GNSS/GPS.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfAFF (Autoflight Function)\u25cfAGU (Audio Gateway Unit)\u25cfAHRU (Attitude and Heading Reference Unit)\u25cfATC (Air Traffic Control)\u25cfBNC (Bayonet Neill-Concelman)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDU (Control Display Unit)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDCAF (Display and Crew Alerting Function)\u25cfECB (Electronic Circuit Breaker)\u25cfEE (Electronic Equipment)\u25cfERS (Earth Reference System)\u25cfESD (Electrostatic Discharge)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFMF (Flight Management Function)\u25cfG/S (Glideslope)\u25cfGBAS (Ground Based Augmentation System)\u25cfGLONASS (Global\u2019naya Navigatsionnaya Sputnikovaya Sistema)\u25cfGLS (GNSS Landing System)\u25cfGNSS (Global Navigation Satellite System)\u25cfGPS (Global Positioning System)\u25cfHUD (Head-Up Display)\u25cfIAN (Integrated Approach Navigation)\u25cfILS (Instrument Landing System)\u25cfINR (Integrated Navigation Radio)\u25cfIRU (Inertial Reference Unit)\u25cfISFD (Integrated Standby Flight Display)\u25cfISS (Integrated Surveillance System)\u25cfISSPU (Integrated Surveillance System Processor Unit)\u25cfLED (Light Emitting Diode)\u25cfLOC (Localizer)\u25cfMB (Marker Beacon)\u25cfND (Navigation Display)\u25cfNPS (Navigation Performance Scales)\u25cfNCD (No Computed Data)\u25cfPCM (Power Control Module)\u25cfPDS (Primary Display System)\u25cfPFD (Primary Flight Display)\u25cfRAIM (Receiver Autonomous Integrity Monitor)\u25cfRDC (Remote Data Concentrator)\u25cfRF (Radio Frequency)\u25cfRCVR (Receiver)\u25cfSDI (Source Destination Identifier)\u25cfTAWS (Terrain Awareness Warning System)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfTCP (Tuning Control Panel)\u25cfTNC (Threaded Neill-Concelman)\u25cfXMTR (Transmitter)\u25cfVDB (VHF Data Broadcast)\u25cfVOR (VHF Omnidirectional Range)\u25cfWRAU (Weather Radar Antenna Unit)Figure\u00a01\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-15-00-02a-034b-a_006-00",
+  "ata": "38",
+  "subAta": "15",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-15-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Potable Water System Pressurization - Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Potable Water System Pressurization - Pressure Sensor\nComponent Description\nDescription1.PurposeThe pressure sensor senses the pressure in the distribution line to the water tanks.2.GeneralThe pressure sensor operates only in the FLIGHT mode. It sends the pressure data to the water/waste control function in the CCR (Common Computing Resource) cabinets.Figure\u00a01\u00a0\u00a0POTABLE WATER SYSTEM PRESSURIZATION - PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POTABLE WATER SYSTEM PRESSURIZATION - PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

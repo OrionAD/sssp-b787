@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-22a-110a-a_012-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-22A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - EICAS Display Format \u2013 Operation\nSystems Description Section\n787Primary Display System - EICAS Display Format\nOperation\nDescription1.GeneralThe EICAS (Engine Indication and Crew Alerting System) display normally shows on the inboard side of the LIB (Left Inboard)HDD (Head-Down Display). You can transfer the EICAS (Engine Indication and Crew Alerting System) to the inboard side of the RIB (Right Inboard)HDD (Head-Down Display). During non-normal conditions, you can show the EICAS (Engine Indication and Crew Alerting System) on the inboard side of the outboard HDD (Head-Down Display)s. The EICAS (Engine Indication and Crew Alerting System) cannot show on the lower HDD (Head-Down Display). One EICAS (Engine Indication and Crew Alerting System) display shows at a time.The EICAS (Engine Indication and Crew Alerting System) display shows engine operation and fuel data. It also shows other airplane data such as flaps and gear indications.2.IndicationsThe EICAS (Engine Indication and Crew Alerting System) display continuously shows data for flight safety. Operational requirements and system operations control which data shows. The EICAS (Engine Indication and Crew Alerting System) display shows this data:\u25cfPrimary engine parameters\u25cfSecondary engine parameters\u25cfEICAS (Engine Indication and Crew Alerting System) messages\u25cfIn-flight restart data\u25cfLanding gear indications\u25cfFlap indications\u25cfStabilizer greenband indications\u25cfRudder trim indications\u25cfECS (Environmental Control System) data\u25cfFuel data.The EICAS (Engine Indication and Crew Alerting System) display shows these types of crew alert messages:\u25cfWarnings\u25cfCautions\u25cfAdvisory\u25cfCOMM (Communication)\u25cfMemo.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EICAS DISPLAY FORMAT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EICAS DISPLAY FORMAT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

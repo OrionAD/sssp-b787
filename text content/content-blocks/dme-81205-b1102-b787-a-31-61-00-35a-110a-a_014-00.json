@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-35a-110a-a_014-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-35A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Information Display Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Information Display Overview\nOperation\nDescription1.GeneralThe airport map database is stored in the EFB (Electronic Flight Bag)EU (Electronic Unit). There is one copy of the database in each EU (Electronic Unit). Map data goes through the core network to an airport map application in the CCR (Common Computing Resource) cabinets. The airport map application is part of the DCAF (Display and Crew Alerting Function).2.INFO ControlsUse the information (INFO) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or an MFK (Multi-Function Keypad) to show the INFO display.3.INFO IndicationsThe INFO display shows the AIRPORT MAP DATABASE page. Select the current database to make it ACTIVE.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - INFORMATION DISPLAY OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - INFORMATION DISPLAY OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

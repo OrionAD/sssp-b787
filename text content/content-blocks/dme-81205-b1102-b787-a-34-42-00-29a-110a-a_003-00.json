@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-29a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-29A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - TCAS Operational Test - Displays \u2013 Operation\nSystems Description Section\n787ISS - TCAS Operational Test - Displays\nOperation\nDescription1.GeneralWhen you do a CMCF (Central Maintenance Computing Function) ground test, or operational test for the Left or Right TCAS (Traffic Alert and Collision Avoidance System) and Transponder, these test indications show on the PFD (Primary Flight Display):\u25cfUp and down pitch areas to avoid show in red on the attitude display\u25cfUp and down vertical speed areas to avoid show in red on the VSI (Vertical Speed Indicator).When you do a CMCF (Central Maintenance Computing Function) ground test, or operational test for the Left or Right TCAS (Traffic Alert and Collision Avoidance System) and Transponder, these test indications show on the ND (Navigation Display):\u25cfTCAS TEST in cyan\u25cfOther traffic symbol shows as a white open diamond\u25cfProximate traffic symbol shows as a solid white diamond\u25cfTA (Traffic Advisory) symbol shows as a solid amber circle\u25cfRA (Resolution Advisory) symbol shows threat traffic as a red square\u25cfTRAFFIC message shows in red.Figure\u00a01\u00a0\u00a0ISS - TCAS OPERATIONAL TEST - DISPLAYS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TCAS OPERATIONAL TEST - DISPLAYS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

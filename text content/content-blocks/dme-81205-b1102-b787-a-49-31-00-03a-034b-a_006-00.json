@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-03a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System - APU Fuel Filter Element \u2013 Component Description\nSystems Description Section\n787APU Engine Fuel System - APU Fuel Filter Element\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel filter element cleans the fuel. The filter is between the booster section and the gear section of the fuel pump.2.GeneralThe APU (Auxiliary Power Unit) fuel filter assembly has a filter element and a differential pressure sensor. The pressure sensor measures the differential pressure across the fuel filter. The sensor gives an indication when the filter is dirty. The filter assembly also has a bypass valve that lets fuel go around the filter if it is clogged. It is a spring/poppet type of valve that opens at 10.0 PSID (Pounds per Square Inch Differential).You cannot clean the filter element. You must replace it when it is dirty.Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

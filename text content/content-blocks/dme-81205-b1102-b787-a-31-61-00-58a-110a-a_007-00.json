@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-58a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-58A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Brightness Controls \u2013 Operation\nSystems Description Section\n787Primary Display System - Brightness Controls\nOperation\nDescription1.Brightness Controls and IndicationsEach HDD (Head-Down Display) has a manual brightness control. The controls for the captain left outboard and the left inboard HDD (Head-Down Display)s are on the captain sidewall panel. The controls for the first officer right outboard and right inboard HDD (Head-Down Display)s are on the first officer sidewall panel. The control for the lower HDD (Head-Down Display) is on the captain windshield wiper panel.The controls are labeled OUTBD DSPL/CONTRAST, INBD DSPL/CONTRAST, and LOWER DSPL/CONTRAST. The outer DSPL knob adjusts the brightness level of the corresponding display. The inner CONTRAST knob adjusts the intensity of the corresponding display.The MASTER BRIGHT control on the P5 panel gives brightness control input to all the HDD (Head-Down Display)s. When the MASTER BRIGHT control is on, the display brightness settings from the manual brightness controls are limited to 20 percent above or below the master brightness setting.Both HUD (Head-Up Display) systems have a manual brightness control. The control for the captain HUD (Head-Up Display) is on the captain windshield wiper panel. The control for the first officer HUD (Head-Up Display) is on the first officer windshield wiper panel.There are two RLS (Remote Light Sensor)s that give automatic brightness inputs to the display system. The sensors are on the forward part of the glareshield. They sense the ambient light in that area of the flight compartment.The reference level setting values of the manual controls for each of the HDD (Head-Down Display)s and the HUD (Head-Up Display) projector show on the DISPLAY maintenance page. The HDD (Head-Down Display)s are shown here as AFDs, and the HUD (Head-Up Display)s are shown as HPUs. When you turn the manual brightness control for a display, the value on the DISPLAY maintenance page will change to the new reference level.The ambient light value from the RLS (Remote Light Sensor)s also shows on the DISPLAY maintenance page. The BLS (Bezel Light Sensor) and RLS (Remote Light Sensor) inputs automatically adjust the brightness of the display by sensing changes in the ambient light in the flight deck. Changes in ambient light cause an increase or decrease in the level of display brightness. This keeps the display reference level set by the manual controls.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - BRIGHTNESS CONTROLS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - BRIGHTNESS CONTROLS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

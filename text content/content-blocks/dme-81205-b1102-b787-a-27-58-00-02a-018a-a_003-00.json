@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-018a-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication \u2013 Introduction\nSystems Description Section\n787Trailing Edge Flap Position Indication\nIntroduction\nDescription1.IntroductionTrailing Edge (TE) flap position sensors monitor the flap drive position.2.PurposeThe flap position sensors monitor the position of each flap for position indication and fault reporting. They send signals to the Flight Control Electronics (FCE) cabinets for indication and asymmetry detection.3.Abbreviations and Acronyms\u25cfACE (Actuator Control Electronics)\u25cfCCR (Common Computing Resource)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEMCU (Electric Motor Control Unit)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfHCM (Hydraulic Control Module)\u25cfHLF (High Lift Function)\u25cfLRU (Line Replaceable Unit)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfRVDT (Rotary Variable Differential Transducer)\u25cfSREU (Spoiler Remote Electronics Unit)\u25cfTE (Trailing Edge)\u25cfTEVC (Trailing Edge Variable Camber)\u25cfVCTU (Variable Camber Trim Unit)Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

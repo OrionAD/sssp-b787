@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-14a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-14A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Main Landing Gear Axle RDC \u2013 Component Description\nSystems Description Section\n787Electro-Mechanical Brake Control System - Main Landing Gear Axle RDC\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator)s do these operations:\u25cfMonitor magnet ring pulses to calculate wheel speed\u25cfCalculate an antiskid command\u25cfMonitor brake temperature from a brake temperature sensor\u25cfMonitor tire pressure from a wireless tire pressure sensor.2.GeneralEach MLG (Main Landing Gear) axle has a data connection to a BSCU (Brake System Control Unit). Each MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator) calculates the release force necessary to prevent a wheel skid. The related BSCU (Brake System Control Unit) uses this data to decrease the brake force command to the EBAC (Electric Brake Actuation Controller).The MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator)s have internal software that you can load. Each MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator) has a mount that attaches to the axle hub.Wheel speed is calculated by monitoring the rotation of a magnetic ring attached to the hubcap. The magnetic ring has 16 magnets and is attached to the axle flange of the wheel. When the magnetic ring is rotating, sensors sense change in the magnetic fields and give a signal that is proportional to the speed of the rotating ring. The flux link is attached to the tire pressure sensor to improve the reading of the wireless signal by the ARDC (Axle Remote Data Concentrator). The flux link is made from aluminum alloy and nickel alloy.The ARDC (Axle Remote Data Concentrator) software converts the wheel rotation measurement into a digital signal and computes reference velocity and velocity error. This error feeds into a control algorithm that determines the antiskid control command needed to control wheel slip.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - MAIN LANDING GEAR AXLE RDC - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - MAIN LANDING GEAR AXLE RDC - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-00-00-00a-040b-a_017-00",
+  "ata": "38",
+  "subAta": "00",
+  "system": "Water/Waste",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-00-00-00A-040B-A_017-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Water/Waste \u2013 General System Description\nSystems Description Section\n787Water/Waste\nGeneral System Description\nDescription1.Primary SubsystemsThese are the primary subsystems for water and waste management:\u25cfPotable water system\u25cfVacuum waste system.2.System Description \u2013 Potable Water SystemThe potable water system supplies water to the lavatories and galleys. The lavatories use the water for the toilet rinse system and for hot and cold water supply for the sink. The galleys use the water for hot and cold water supply for different devices used in food preparation. The source of the water is the two unpressurized potable water tanks in the area aft of the bulk cargo compartment.The potable water system supplies water to the flight deck humidifier to keep the humidification pad wet so that the conditioned air that flows through it becomes moist.The potable water system supplies water to the overhead crew rest humidifier to keep the humidification pad wet so that the conditioned air that flows through it becomes moist.The potable water system uses a pump to cause a continuous flow of water in the main supply lines to prevent bacterial growth and supply the correct water pressure at each location.3.System Description \u2013 Vacuum Waste SystemThe vacuum waste system has two independent subsystems. The two systems have the same functions. Each vacuum waste system drains gray water from sinks and removes waste material from toilets and galleys through a line to a tank in the bulk cargo compartment area. Each system has an electric vacuum generator to make the low pressure to use at low altitudes when differential pressure is not sufficient to move the material to the tanks. The tanks hold the waste materials until serviced on the ground.Figure\u00a01\u00a0\u00a0SYNOPTIC - WATER/WASTE (38-00)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WATER/WASTE (38-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

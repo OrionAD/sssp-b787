@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-05a-034b-a_010-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ISS - Traffic Alert and Collision Avoidance System/Air Traffic Control Antenna Relay \u2013 Component Description\nSystems Description Section\n787ISS - Traffic Alert and Collision Avoidance System/Air Traffic Control Antenna Relay\nComponent Description\nDescription1.PurposeThere are eight ATC (Air Traffic Control)/TCAS (Traffic Alert and Collision Avoidance System) antenna switching relays. The relays connect either the left or right ISSPU (Integrated Surveillance System Processor Unit) to the TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas.The top TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antenna is connected to four of the relays and the bottom TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antenna is connected to the other four relays.Each relay connects one antenna element to either the left or right ISSPU (Integrated Surveillance System Processor Unit).The right ISSPU (Integrated Surveillance System Processor Unit) sends commands to RPDU (Remote Power Distribution Unit) 73 (using RPDU (Remote Power Distribution Unit) 71) to switch the relay position and connect the antenna element to the correct ISSPU (Integrated Surveillance System Processor Unit).Figure\u00a01\u00a0\u00a0ISS - TCAS/ATC ANTENNA RELAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TCAS/ATC ANTENNA RELAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-10a-018a-a_006-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-10A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System \u2013 Introduction\nSystems Description Section\n787Landing Gear Position Indicating and Warning System\nIntroduction\nDescription1.PurposeThe landing gear position indicating and warning system gives position indications for the main and nose landing gears and doors for flight deck indications.2.Abbreviations and Acronyms\u25cfCMCF (Central Maintenance Computing Function)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCAN (Controller Area Network)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfHA (Hosted Application)\u25cfHBB (Hot Battery Bus)\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering)\u25cfMLG (Main Landing Gear)\u25cfMWW (Main Wheel Well)\u25cfNLG (Nose Landing Gear)\u25cfNWW (Nose Wheel Well)\u25cfPSDC (Proximity Sensing Data Concentrator)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSLG (Semi-Levered Gear)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

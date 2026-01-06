@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-03a-055c-a_007-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-03A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Air/Ground System \u2013 Component Location\nSystems Description Section\n787Air/Ground System\nComponent Location\nDescription1.Main Landing GearMLG (Main Landing Gear) strut compression sensor targets move with the MLG (Main Landing Gear) torsion links to the sensor near position when the landing gear strut compresses (the airplane weight is on the wheels) (slow air/ground).Targets for each strut compressed proximity sensor are at the top of both MLG (Main Landing Gear) torsion links. These targets move to a sensor near position when weight on the shock strut pushes the MLG (Main Landing Gear) torsion links together.The truck tilt proximity sensors (fast air/ground), on each forward side of both MLG (Main Landing Gear) gear truck assemblies, give indications for these conditions:\u25cfMLG (Main Landing Gear) truck is in a tilt position\u25cfMLG (Main Landing Gear) truck is not in a tilt position.Input from each of these sensors goes to various PSDC (Proximity Sensing Data Concentrator)s:\u25cfTwo in the left MLG (Main Landing Gear) keel beam (number 2 and number 3)\u25cfTwo in the right MLG (Main Landing Gear) keel beam (number 4 and number 5)Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-18a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-18A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787ISS - CMCF Ground Tests - Operational Test\nOperation\nDescription1.GeneralThese are the operational tests for the ISS (Integrated Surveillance System):\u25cfLeft GPWS (Ground Proximity Warning System)\u25cfRight GPWS (Ground Proximity Warning System)\u25cfLeft TCAS (Traffic Alert and Collision Avoidance System) and Transponder\u25cfRight TCAS (Traffic Alert and Collision Avoidance System) and Transponder\u25cfLeft Weather Radar\u25cfRight Weather Radar.Figure\u00a01\u00a0\u00a0ISS - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

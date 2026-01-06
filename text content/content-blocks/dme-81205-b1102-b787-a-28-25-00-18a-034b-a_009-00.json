@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-18a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-18A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Fuel Shutoff Valve Adapter \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Fuel Shutoff Valve Adapter\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel shutoff valve adapter connects a 28V (Volts)DC (Direct Current) motor-operated actuator to the APU (Auxiliary Power Unit) fuel shutoff valve. This lets the actuator turn the valve.2.GeneralThe adapter is on the rear spar of the center fuel tank, in the left main landing gear wheel well. It is external to the fuel tank. You must remove the actuator before you can remove the adapter.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE ADAPTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE ADAPTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

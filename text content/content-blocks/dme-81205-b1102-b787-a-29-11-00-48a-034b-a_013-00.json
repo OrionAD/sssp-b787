@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-48a-034b-a_013-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-48A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Engine Supply Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Engine Supply Shutoff Valve\nComponent Description\nDescription1.GeneralThe ESSOV (Engine Supply Shutoff Valve) stops hydraulic supply from the reservoir to the EDP (Engine Driven Pump) when the engine fire switch is pulled. The supply shutoff valve is a two-position valve operated by a 28V (Volts)DC (Direct Current) motor. A position indicator on the valve shows the valve position. Valve position is sensed by HYDIF (Hydraulic Interface Function) using two limit switches.Because the supply of hydraulic fluid to the pump stops when the fire switch is up, there is no pump CD (Case Drain) flow.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ENGINE SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ENGINE SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

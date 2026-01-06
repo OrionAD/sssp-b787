@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-11a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-11A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Zone Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Zone Temperature Sensor\nComponent Description\nDescription1.PurposeThe bulk cargo heat supply zone temperature sensor senses the temperature of the air in the bulk cargo compartment.2.GeneralThe bulk cargo heat supply zone temperature sensor is a dual-element sensor. It is in the sidewall of the bulk cargo compartment. The LGV (Lavatory/Galley Ventilation) system pulls air across the temperature sensor to make sure that temperature data is correct. It sends the air temperature data to the CCS (Common Core System). The CCS (Common Core System) uses the data to calculate control of the bulk cargo heat system to a temperature of 70\u00b0F (21\u00b0C).Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY ZONE TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY ZONE TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-01a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Map Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Map Light\nComponent Description\nDescription1.PurposeThe map lights give adjustable light for the CAPT (Captain), F/O (First Officer), and OBS (Observer)s.There are four map lights:\u25cfCAPT (Captain)\u25cfF/O (First Officer)\u25cfFirst OBS (Observer)\u25cfSecond OBS (Observer).2.Physical DescriptionThe map lights are LED (Light Emitting Diode) assemblies. The CAPT (Captain) and F/O (First Officer) map lights are above the left and right window post liner. The OBS (Observer)s map lights are under the center instrument panel liner aft of the overhead P5 panel.The map lights get analog control from the Miscellaneous Light PCU (Power Control Unit).3.ControlsThere are rotary-type controls for the map lights on these panels:\u25cfP7 glareshield panel\u25cfP17 first OBS (Observer) panel\u25cfP18 second OBS (Observer) panel.Pull the control to make the map light come on. Turn the control to adjust the amount of light that comes from the map light.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MAP LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MAP LIGHT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MAP LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MAP LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

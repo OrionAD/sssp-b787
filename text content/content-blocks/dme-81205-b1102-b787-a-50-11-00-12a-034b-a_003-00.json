@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-12a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-12A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Bulk Cargo Compartment \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Bulk Cargo Compartment\nComponent Description\nDescription1.GeneralThe bulk cargo compartment is for loose baggage and other individual articles of cargo.The bulk cargo compartment contains the E12 rack and gives access to the SCU (Supplemental Cooling Unit)s.The bulk cargo compartment contains no powered ground handling equipment.The cargo door is on the aft left side of fuselage. Its dimensions are 40\u00a0in. (102\u00a0cm) x 45\u00a0in. (114\u00a0cm).Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

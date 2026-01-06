@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-61-00-00a-040b-a_005-00",
+  "ata": "25",
+  "subAta": "61",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-61-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Escape Devices \u2013 General System Description\nSystems Description Section\n787Escape Devices\nGeneral System Description\nDescription1.GeneralThe members of the flight crew use the escape devices to exit the flight deck when they cannot use usual emergency procedures.2.System DescriptionThere are four escape devices. They are attached to the ceiling of the flight deck. Each member of the flight crew exits the flight deck through the flight deck overhead (crew escape) door.Figure\u00a01\u00a0\u00a0SYNOPTIC - EMERGENCY (787-8) (25-60)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - EMERGENCY (787-8) (25-60)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

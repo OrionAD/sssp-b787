@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-71-00-00a-055c-a_009-00",
+  "ata": "52",
+  "subAta": "71",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-71-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Door Warning System \u2013 Component Location\nSystems Description Section\n787Door Warning System\nComponent Location\nDescription1.Passenger Entry DoorsThese components of the door warning system are on each of the eight PED (Passenger Entry Door)s:\u25cfPED (Passenger Entry Door) closed and latched proximity sensor\u25cfPED (Passenger Entry Door) locked proximity sensor\u25cfPED (Passenger Entry Door) flight lock engaged proximity sensor\u25cfPED (Passenger Entry Door) flight lock disengaged proximity sensor\u25cfPED (Passenger Entry Door) handle open sensor\u25cfPED (Passenger Entry Door) girt bar engaged sensor\u25cfPED (Passenger Entry Door) mode select sensor.2.Forward Cargo DoorsThese components of the door warning system are on the forward cargo door:\u25cfForward cargo door closed indication proximity sensor\u25cfForward cargo door latched indication proximity sensor\u25cfForward cargo door locked indication proximity sensor.3.Aft Cargo DoorThese components of the door warning system are on the aft cargo door:\u25cfAft cargo door closed indication proximity sensor\u25cfAft cargo door latched indication proximity sensor\u25cfAft cargo door locked indication proximity sensor.4.Bulk Cargo DoorThe bulk cargo door has a bulk cargo door closed and latched indication proximity sensor.5.Forward Access DoorThe forward access door has a forward access door closed and latched indication proximity sensor.6.Forward Electrical Equipment Access DoorThe FEEAD (Forward Electronic Equipment Access Door) has a FEEAD (Forward Electronic Equipment Access Door) closed and latched indication proximity sensor.7.Aft Electrical Equipment Access DoorThe AEEAD (Aft Electronic Equipment Access Door) has an AEEAD (Aft Electronic Equipment Access Door) closed and latched indication proximity sensor.8.Flight Deck Overhead (Crew Escape) DoorThe flight deck overhead (crew escape) door has a flight deck overhead crew escape door closed and latched indication proximity sensor.Figure\u00a01\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - CARGO DOORS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - CARGO DOORSFigure\u00a02\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - FORWARD ACCESS DOOR AND ELECTRONIC EQUIPMENT ACCESS DOORS\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - FORWARD ACCESS DOOR AND ELECTRONIC EQUIPMENT ACCESS DOORSFigure\u00a03\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - FLIGHT DECK OVERHEAD (CREW ESCAPE) DOOR\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - FLIGHT DECK OVERHEAD (CREW ESCAPE) DOORFigure\u00a04\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - PASSENGER ENTRY DOOR\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - COMPONENT LOCATION - PASSENGER ENTRY DOORLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

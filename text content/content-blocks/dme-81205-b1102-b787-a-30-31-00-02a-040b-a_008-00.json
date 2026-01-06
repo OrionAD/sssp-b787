@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-31-00-02a-040b-a_008-00",
+  "ata": "30",
+  "subAta": "31",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-31-00-02A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pitot-Static Anti-Ice System \u2013 General System Description\nSystems Description Section\n787Pitot-Static Anti-Ice System\nGeneral System Description\nDescription1.GeneralThe pitot-static anti-ice system uses electrical heaters in each of the air data probes:\u25cfPitot probes (3)\u25cfAOA (Angle of Attack) sensors (2)\u25cfP20T20 probes (2)\u25cfTAT (Total Air Temperature) probe.The static sensor ports do not have ice protection.The pitot-static anti-ice system operates automatically.Control data comes from the CCS (Common Core System)CCR (Common Computing Resource). The CCS (Common Core System) calculates control data for this ice protection system for the airplane operation conditions.2.Components and InterfacesThe components of the pitot-static anti-ice system are a part of each air data component. These parts are electrical resistance heater wires.There are interfaces with the CCS (Common Core System) for control of the heaters and display of data.3.System DescriptionThe CCS (Common Core System) senses engine and airplane operational conditions and sends data to the RPDU (Remote Power Distribution Unit)s to send electrical power to the electrical heaters of the air data probes and sensors. The heat to the pitot probes and AOA (Angle of Attack) sensor is available when any of these conditions are true:\u25cfAt least one engine is running\u25cfAirplane is in the air\u25cfAirspeed is greater than 50 KTS (Knots).The heaters of the pitot probes use two levels of heat. When the airplane is on the ground and airspeed is less than 50 KTS (Knots), 115V (Volts)AC (Alternating Current) power goes to the pitot probe heater. That is a decreased level of heat until the airspeed is more than 50 KTS (Knots). When the airspeed is more than 50 KTS (Knots), 200V (Volts)AC (Alternating Current) power goes to the pitot probe heater. The TAT (Total Air Temperature) heater is on when the airplane is in the air or airspeed is greater than 50 KTS (Knots).Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - AIR DATA SENSOR ICE PROTECTION SYSTEM (RR) (30-30)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - AIR DATA SENSOR ICE PROTECTION SYSTEM (RR) (30-30)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

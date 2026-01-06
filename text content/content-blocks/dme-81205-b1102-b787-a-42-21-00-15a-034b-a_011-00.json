@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-15a-034b-a_011-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-15A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - ARINC 664 Network Cabinet Switch \u2013 Component Description\nSystems Description Section\n787Common Core System - ARINC 664 Network Cabinet Switch\nComponent Description\nDescription1.GeneralThere are two ACS (ARINC 664 Network Cabinet Switch)s in the CCR (Common Computing Resource) cabinet. One ACS (ARINC 664 Network Cabinet Switch) is channel A and one ACS (ARINC 664 Network Cabinet Switch) is channel B. This gives two independent paths for the CDN (Common Data Network).The ACS (ARINC 664 Network Cabinet Switch)s are the interface between these components and systems:\u25cfThe GPM (General Processor Module)s in the CCR (Common Computing Resource) cabinet\u25cfThe GPM (General Processor Module)s and the RDC (Remote Data Concentrator)s\u25cfThe GPM (General Processor Module)s and some airplane systems\u25cfThe GPM (General Processor Module)s and the FOX (Fiber Optic Translator) modules.If an ACS (ARINC 664 Network Cabinet Switch) fails, the applicable status message shows.The ACS (ARINC 664 Network Cabinet Switch)s are part of the CDN (Common Data Network).2.Functional DescriptionThe switch function in the ACS (ARINC 664 Network Cabinet Switch) receives ARINC (Aeronautical Radio Incorporated) 664 data frames and does a filter function and checks the data frames. The switch uses a configuration table to move the data frames to the applicable location.The switch management does these functions:\u25cfManages the modes of operation\u25cfMonitors the operation\u25cfControls the switch area hardware components.Each ACS (ARINC 664 Network Cabinet Switch) has 24 ports. Twenty of the copper ports operate at 100 MBPS (Megabits Per Second). They are for direct inputs from inside the CCR (Common Computing Resource) cabinet. Four of the copper ports operate at 10 MBPS (Megabits Per Second). They are for direct inputs from the external LRU (Line Replaceable Unit)s.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - ARINC 664 NETWORK CABINET SWITCH - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

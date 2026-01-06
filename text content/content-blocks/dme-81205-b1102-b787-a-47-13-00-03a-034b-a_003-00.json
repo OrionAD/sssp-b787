@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-13-00-03a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "13",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-13-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Air Compression - Motor Driven Compressor Thermal Switch \u2013 Component Description\nSystems Description Section\n787Air Compression - Motor Driven Compressor Thermal Switch\nComponent Description\nDescription1.IntroductionThe NGS (Nitrogen Generation System) hosted application software uses the MDC (Motor Driven Compressor) thermal switch to monitor for MDC (Motor Driven Compressor) overheat conditions.2.GeneralAn MDC (Motor Driven Compressor) overheat can cause an autoignition condition. The MDC (Motor Driven Compressor) is in an airplane fluid leakage zone.An overheat fault of the MDC (Motor Driven Compressor) will cause the NGS (Nitrogen Generation System) to do a protective shutdown.The MDC (Motor Driven Compressor) can overheat caused by bearing failure or loss of the cooling air supply. The primary purpose of the MDC (Motor Driven Compressor) is to make sure that the MDC (Motor Driven Compressor) housing temperature does not exceed autoignition temperatures. The MDC (Motor Driven Compressor) and the NGS (Nitrogen Generation System) pack are in a flammable leakage zone.3.DescriptionThere are two thermal switches, which are hermetically sealed and nonadjustable.The thermal switches are integral to a wire harness.The wire harness connects to the top of the MDC (Motor Driven Compressor) housing with clamps. The wire harness is next to the MDC (Motor Driven Compressor) terminal box.4.OperationThe NGS (Nitrogen Generation System) hosted application software monitors the resistance between two wires in the cable. The two wires connect to the integrated thermal switches.When the MDC (Motor Driven Compressor) gets to the high set temperature, there is a large increase in resistance between the two wires in the cable. The high resistance, measured by the hosted application software, will cause the software to command the MDC (Motor Driven Compressor) to shut down.When the MDC (Motor Driven Compressor) temperature goes down to the reset temperature, the switches reset. The resistance between the two wires in the cable will go back to normal.Figure\u00a01\u00a0\u00a0AIR COMPRESSION - MOTOR DRIVEN COMPRESSOR THERMAL SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR COMPRESSION - MOTOR DRIVEN COMPRESSOR THERMAL SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

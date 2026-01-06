@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-04a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System - Nose Gear Door Closed Indication Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Position Indicating and Warning System - Nose Gear Door Closed Indication Proximity Sensor\nComponent Description\nDescription1.PurposeThe nose gear door closed indication proximity sensors sense when the NLG (Nose Landing Gear) forward doors are closed for flight deck indications.2.GeneralThere are two nose gear door closed indication proximity sensors on the forward bulkhead of the NWW (Nose Wheel Well). Targets on each NLG (Nose Landing Gear) forward door move to a sensor near position when the doors are in the closed position.3.Physical DescriptionThe nose gear door closed indication proximity sensors are rectangular sensors.Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - NOSE GEAR DOOR CLOSED INDICATION PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - NOSE GEAR DOOR CLOSED INDICATION PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-14a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-14A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Inboard and Outboard Spoilers \u2013 Component Description\nSystems Description Section\n787Spoiler and Speedbrake Control System - Inboard and Outboard Spoilers\nComponent Description\nDescription1.PurposeThe spoilers help roll control and supply the speedbrake function.2.GeneralThere are seven spoilers on each wing, four outboard and three inboard.Each spoiler has one of these actuator types:\u25cfHydraulic PCU (Power Control Unit)s\u25cfEMA (Electro-Mechanical Actuator)s.Spoiler panels 1 through 3, 6 through 9, and 12 through 14 operate hydraulically by PCU (Power Control Unit)s. Control of each PCU (Power Control Unit) is by a SREU (Spoiler Remote Electronics Unit).Spoiler panels 4, 5, 10, and 11 operate electrically by spoiler EMA (Electro-Mechanical Actuator)s. Control of each EMA (Electro-Mechanical Actuator) is by an EMCU (Electric Motor Control Unit).During roll control, the spoilers on one wing move up, and the spoilers on the other wing stay down. During speedbrake operation, all spoilers come up at the same time. A failure of a spoiler on one wing does not prevent operation of the symmetrical spoiler on the other wing.The spoilers also have a droop function. Spoiler droop closes the gap between the wing surface and flaps as the flaps are extended.3.Physical DescriptionThe spoilers are composite material structures. These are the weights of the spoilers:\u25cfSpoilers 1 and 14 \u2013 20\u00a0lb (9\u00a0kg)\u25cfSpoilers 2 and 13 \u2013 26\u00a0lb (12\u00a0kg)\u25cfSpoilers 3 and 12 \u2013 26\u00a0lb (12\u00a0kg)\u25cfSpoilers 4 and 11 \u2013 31\u00a0lb (14\u00a0kg)\u25cfSpoilers 5 and 10 \u2013 49\u00a0lb (22\u00a0kg)\u25cfSpoilers 6 and 9 \u2013 51\u00a0lb (23\u00a0kg)\u25cfSpoilers 7 and 8 \u2013 47\u00a0lb (21\u00a0kg).Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - INBOARD AND OUTBOARD SPOILERS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - INBOARD AND OUTBOARD SPOILERS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

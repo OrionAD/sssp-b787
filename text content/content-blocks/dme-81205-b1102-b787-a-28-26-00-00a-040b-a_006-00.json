@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-26-00-00a-040b-a_006-00",
+  "ata": "28",
+  "subAta": "26",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-26-00-00A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Defueling \u2013 General System Description\nSystems Description Section\n787Defueling\nGeneral System Description\nDescription1.Components and InterfacesThe defueling system has these components:\u25cfDefuel/isolation valves (2)\u25cfDefuel/isolation valve actuators (2).The defueling system interfaces with these components:\u25cfRCP (Refuel Control Panel) through the CCS (Common Core System)\u25cfFCP (Fuel Control Panel) through the CCS (Common Core System)\u25cfRefuel adapters.2.System DescriptionThere are two procedures for removing fuel from the fuel tanks: \u25cfSuction defuel\u25cfPressure defuel.To start the suction defuel procedure, connect defuel hoses to the refuel adapters. On the RCP (Refuel Control Panel), set the defuel/isolation valves to the open position. The RCP (Refuel Control Panel) selection gives the inputs to the FQMS (Fuel Quantity Management System) function in the CCS (Common Core System). The FQMS (Fuel Quantity Management System) sends signals to RPDU (Remote Power Distribution Unit)s to set the defuel/isolation valve actuators to open the defuel/isolation valves. When the valves are open, defuel hose pressure pulls fuel from the main tanks through the suction bypass valves. You use the RCP (Refuel Control Panel) and FCP (Fuel Control Panel) for the pressure defuel procedure. On the RCP (Refuel Control Panel), set the defuel/isolation valves to the open position. On the FCP (Fuel Control Panel), set the necessary fuel pump to ON. Pressurized fuel goes from the fuel pump, through the defuel/isolation valve, and to the refuel adapters.For maintenance, you can transfer fuel from one tank to a different tank. You use the RCP (Refuel Control Panel) and the FCP (Fuel Control Panel) for control. To transfer the fuel, operate the RCP (Refuel Control Panel) to open the defuel/isolation valves and a refuel valve. On the FCP (Fuel Control Panel), set the necessary fuel pump to ON. Pressurized fuel goes from the fuel pump, through the defuel/isolation valve, and into the refuel manifold. Pressurized fuel goes through the open refuel valve and into the tank.Figure\u00a01\u00a0\u00a0DEFUELING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

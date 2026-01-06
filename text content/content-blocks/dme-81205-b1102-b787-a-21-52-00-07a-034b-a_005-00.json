@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-07a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-07A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Economy Cooling Valve \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Economy Cooling Valve\nComponent Description\nDescription1.PurposeThe ECV (Economy Cooling Valve) opens to help control air conditioning airflow in special atmospheric and system conditions.2.GeneralThe ECV (Economy Cooling Valve) has these components:\u25cfRotary actuator\u25cf5\u00a0in. (13\u00a0cm) diameter butterfly-type valve\u25cfPosition indicator\u25cfOverride handle.The actuator connects to the valve body with a V-band clamp.The ECV (Economy Cooling Valve) is downstream of the outlet of the secondary HX (Heat Exchanger). The ECV (Economy Cooling Valve) inlet connects to the secondary HX (Heat Exchanger) outlet at the same location as the inlet of the condenser. The outlet of the ECV (Economy Cooling Valve) connects to the ACM (Air Cycle Machine) turbine T2 at the same location as the cool air outlet of the condenser. The installation of the ECV (Economy Cooling Valve) makes it in parallel with these devices:\u25cfCondenser\u25cfWater extractor\u25cfACM (Air Cycle Machine) T1 turbine \u25cfLLV (Low Limit Valve).The PCU (Pack Control Unit) controls the ECV (Economy Cooling Valve).When the ECV (Economy Cooling Valve) is open, the air conditioning pack operates without a water extraction function.The ECV (Economy Cooling Valve) goes to full open for one of these conditions:\u25cfEconomy cooling mode\u25cfHX (Heat Exchanger) only cooling\u25cfCondenser bypass mode.The economy cooling mode occurs during normal operations when the airplane altitude is more than 29,000\u00a0ft (8839\u00a0m) and the ACM (Air Cycle Machine) speed is more than 6,000 RPM (Revolutions Per Minute).In the HX (Heat Exchanger) only cooling mode, the PCU (Pack Control Unit) opens the ECV (Economy Cooling Valve) and ACM (Air Cycle Machine) bypass valve. This causes the ACM (Air Cycle Machine) to stop. The PCU (Pack Control Unit) will modulate pack temperature by controlling the position of the ram air doors.The HX (Heat Exchanger) only mode occurs if either the altitude-temperature conditions are correct (there is a PCU (Pack Control Unit) software table) or if the other pack is off and one of these conditions occurs:\u25cfThere is an ACM (Air Cycle Machine) malfunction\u25cfThe two elements of the ACM (Air Cycle Machine) outlet temperature sensor have failed.In the condenser bypass mode, the PCU (Pack Control Unit) opens the ECV (Economy Cooling Valve) and closes the LLV (Low Limit Valve). Pack temperature is controlled by the position of the ACM (Air Cycle Machine) bypass valve and ram air doors.The condenser bypass mode occurs above 29,000\u00a0ft (8839\u00a0m) and the two elements of the condenser inlet temperature sensor fail.The ECV (Economy Cooling Valve) goes to full closed for one of these conditions:\u25cfThe two secondary HX (Heat Exchanger) outlet temperature sensors fail\u25cfThe flow sensor shows 10 pounds per minute more than calculated sufficient flow\u25cfAirplane altitude is less than 29,000\u00a0ft (8839\u00a0m)\u25cfThe ACM (Air Cycle Machine) speed is less than 6,000 RPM (Revolutions Per Minute) for 60 seconds.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - ECONOMY COOLING VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - ECONOMY COOLING VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-07a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Door Safety Valve Module \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Door Safety Valve Module\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) door safety valve module does these things:\u25cfGives hydraulic pressure to open or close the NLG (Nose Landing Gear) door actuator for normal operation\u25cfLocks open the NLG (Nose Landing Gear) door actuator for safe ground access to the forward NWW (Nose Wheel Well)\u25cfGives hydraulic pressure to slow-close the NLG (Nose Landing Gear) door actuator during ground operation.2.GeneralInternal solenoids move the NLG (Nose Landing Gear) door safety valve module to the normal close position or the slow-close position. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the NLG (Nose Landing Gear) door safety valve module for normal close for the NLG (Nose Landing Gear) forward doors. The slow-close position has a restrictor that decreases the hydraulic flow rate to the NLG (Nose Landing Gear) door actuator. Internal springs hold the NLG (Nose Landing Gear) door safety valve modules in the open position when there is no close command.A handle on the NLG (Nose Landing Gear) door safety valve module has these positions:\u25cfSTOW \u2013 normal operation\u25cfSAFE \u2013 mechanically holds the valve module in the open position.The handle also controls internal switches that are part of these external circuits:\u25cfUnsafe light\u25cfHandle position status\u25cfInhibit reset.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR SAFETY VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR SAFETY VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

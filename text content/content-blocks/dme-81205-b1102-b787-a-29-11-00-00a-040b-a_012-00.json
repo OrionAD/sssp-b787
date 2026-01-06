@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-00a-040b-a_012-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Hydraulic System \u2013 General System Description\nSystems Description Section\n787Hydraulic System\nGeneral System Description\nDescription1.GeneralThe left, center, and right hydraulic systems operate independently to supply hydraulic power to the airplane systems. All three hydraulic systems operate at 5,000 PSI (Pounds per Square Inch) nominal pressure.2.DescriptionThe hydraulic systems use HyJet V hydraulic fluid. The hydraulic system lines have a blue, yellow, and white colored tape band to show that they are hydraulic system lines. The components and hydraulic tubing of the three hydraulic systems are color coded. The left hydraulic system is red, the center hydraulic system is blue, and the right hydraulic system is green. The left and right hydraulic systems have one primary and one demand pump. The center hydraulic system has two EMP (Electric Motor Pump)s: C (Center)1 and C (Center)2. One EMP (Electric Motor Pump) is the primary pump and the other is the demand pump based on the day of the month.3.Left and Right Hydraulic SystemThe left and right hydraulic systems are similar. These hydraulic systems each have an EDP (Engine Driven Pump) as the primary pump and an EMP (Electric Motor Pump) as the demand pump.The left hydraulic system supplies power for these systems:\u25cfPFC (Primary Flight Control)\u25cfLeft T/R (Thrust Reverser).The right hydraulic system supplies power for these systems:\u25cfPFC (Primary Flight Control)\u25cfRight T/R (Thrust Reverser).4.Center Hydraulic SystemThe center hydraulic system has two EMP (Electric Motor Pump)s. These pumps alternately operate as the primary or demand pump. The RAT (Ram Air Turbine) supplies an alternate source of hydraulic power to the flight controls in the center hydraulic system. The center hydraulic system includes isolation valves for the NLG (Nose Landing Gear), reserve steering, and landing gear alternate extend.The center hydraulic system supplies hydraulic power for these systems:\u25cfPFC (Primary Flight Control)\u25cfNWS (Nose Wheel Steering)\u25cfLanding gear actuation\u25cfHigh lift devices.LINE 15, 22 PRE B787-81205-SB290032-00;\nFigure\u00a01\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)LINE 15, 22 POST-001~POST-999 B787-81205-SB290032-00;\nFigure\u00a02\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)LINE 15, 22;\nFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB290032-00;LINE 15, 22 PRE B787-81205-SB290032-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

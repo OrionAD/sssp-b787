@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-41-00-04a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "41",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-41-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Ignition System - APU Ignition Lead \u2013 Component Description\nSystems Description Section\n787APU Ignition System - APU Ignition Lead\nComponent Description\nDescription1.PurposeEach APU (Auxiliary Power Unit) ignition lead transmits the energy output from the APU (Auxiliary Power Unit) ignition exciter to an APU (Auxiliary Power Unit) igniter plug.2.GeneralThere are two ignition leads, one for each igniter plug. Insulation on the leads gives protection against radio interference. Each ignition lead has a connector nut at each end. One end connects to the ignition exciter and the other end connects to an igniter plug.Figure\u00a01\u00a0\u00a0APU IGNITION SYSTEM - APU IGNITION LEAD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU IGNITION SYSTEM - APU IGNITION LEAD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

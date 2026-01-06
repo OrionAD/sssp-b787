@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-07a-034b-a_005-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-07A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Squib Monitor and Control Unit \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Squib Monitor and Control Unit\nComponent Description\nDescription1.GeneralThe SMCU (Squib Monitor and Control Unit) monitors the squib wire circuit integrity of the cargo compartment fire bottles. The SMCU (Squib Monitor and Control Unit) also supplies the discharge current to the cargo compartment fire bottle squibs.2.DescriptionThe SMCU (Squib Monitor and Control Unit) has two channels. Each channel has the same software. The CFPS (Cargo Fire Protection System) function connects to each channel through an isolated CAN (Controller Area Network) bus.The CFPS (Cargo Fire Protection System) sends commands to the SMCU (Squib Monitor and Control Unit) to discharge the squibs on the flow valves and the cargo fire extinguishing bottles.The SMCU (Squib Monitor and Control Unit)BIT (Built-In-Test) monitors these features at power-up, during initiated BIT (Built-In-Test), and during periodic BIT (Built-In-Test) (5-minute intervals):\u25cfSoftware program integrity\u25cfSquib resistance (monitored continuously)\u25cfPower supply input line resistance\u25cfDischarge circuit functionality\u25cfMonitor circuit functionality.NOTE:The number and location of bottles varies with configuration.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - SQUIB MONITOR AND CONTROL UNIT COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - SQUIB MONITOR AND CONTROL UNIT COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

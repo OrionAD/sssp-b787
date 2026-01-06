@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-73a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-73A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Tube Isolators \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Tube Isolators\nComponent Description\nDescription1.PurposeIsolators provide a method to bleed off or dissipate static electricity.2.DescriptionThe hydraulic distribution system inside the fuel tanks consists of HP (High-Pressure) and LP (Low-Pressure) titanium tubes. To prevent significant induced electrical current from flowing on the tubing during a lightning strike, static-dissipating isolator fittings are installed at all locations where a tube run penetrates the fuel tank.3.Functional DescriptionThe static-dissipating isolators consist of two types: bulkhead isolators and in-line isolators. The bulkhead isolators are installed where the hydraulic line enters the fuel tank. The in-line isolators are installed between ground points in the hydraulic tube runs inside the fuel tanks. The bulkhead isolators incorporate a thermal insulator to protect the airplane structure from hot hydraulic fluid transmitted through the fitting.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - TUBE ISOLATORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - TUBE ISOLATORS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - TUBE ISOLATORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - TUBE ISOLATORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

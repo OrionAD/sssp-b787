@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-11a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-11A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Primary Mode Indication \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Primary Mode Indication\nDescription of Function\nDescription1.GeneralThe HLF (High Lift Function) primary mode indication shows below the landing gear indication on the right side of the EICAS (Engine Indication and Crew Alerting System) display. Both the LE (Leading Edge) devices and the TE (Trailing Edge) flaps show on the same display.Movement is shown as a single white tape.2.Functional DescriptionThe HLF (High Lift Function) primary mode indication shows when the flaps and slats are in the HLF (High Lift Function) primary mode and the flap lever is not in UP position. The indication is removed when the flaps and slats are fully retracted. When the flaps or slats extend, one white tape fills the display from the top down. A command bar and detent number show the selected flap lever position. When you move the flap lever, the flap lever detent number and command bar show. While the flaps and slats are moving, the command bar and detent number are magenta. When the flaps and slats are at the commanded position, the command bar and detent number are green. The primary mode indication is removed 10 seconds after the flaps and slats fully retract.The ACE (Actuator Control Electronics)s in the four FCE (Flight Control Electronics) cabinets send excitation power to the four flap lever position sensors. The flap lever position sensors send an analog signal of flap lever position to the four ACE (Actuator Control Electronics)s. The ACE (Actuator Control Electronics)s convert this analog signal to digital and send it to the three FCM (Flight Control Module)s. The FCM (Flight Control Module)s send the flap command position data to the DCAF (Display and Crew Alerting Function). The FCM (Flight Control Module)s use this data to calculate flap position commands and send the data to the ACE (Actuator Control Electronics)s to control the high lift devices.The TE (Trailing Edge) flaps on each wing have two position sensor modules:\u25cfThe inboard position sensors are on the VCTU (Variable Camber Trim Unit) and monitor inboard flap position independently from the outboard flap position for VCS (Variable Camber System)\u25cfThe outboard position sensors are outboard of flap drive units #1 and #8.A Load Relief message shows to the right of the flap indication when airspeed is too high for the current flap position. The TE (Trailing Edge) flaps move from the current commanded position to a more retracted position. The Load Relief message is removed when the airspeed is correct for the current TE (Trailing Edge) flap position.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - PRIMARY MODE INDICATION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - PRIMARY MODE INDICATION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

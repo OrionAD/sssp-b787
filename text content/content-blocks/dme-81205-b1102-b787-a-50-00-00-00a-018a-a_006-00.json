@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-00-00-00a-018a-a_006-00",
+  "ata": "50",
+  "subAta": "00",
+  "system": "Cargo/Accessory",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-00-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Cargo and Accessory Compartments \u2013 Introduction\nSystems Description Section\n787Cargo and Accessory Compartments\nIntroduction\nDescription1.PurposeThe cargo and accessory compartment systems do these things:\u25cfLoad and unload cargo\u25cfProtect loaded cargo\u25cfIsolate the loaded cargo from other airplane systems.The airplane has three lower lobe cargo compartments:\u25cfForward cargo compartment\u25cfAft cargo compartment\u25cfBulk cargo compartment. The forward and aft cargo compartments have almost the same dimensions. They use electrical cargo handling systems. The bulk cargo compartment is smaller. It is aft of the aft cargo compartment. The bulk cargo compartment has no electrical cargo handling equipment.You get access to the forward cargo compartment and the aft cargo compartment through large, hydraulically operated cargo doors on the right side of the airplane. You get access to the bulk cargo compartment through a smaller door on the left aft side of the airplane. This entry door is manually operated. The bulk cargo compartment and aft cargo compartment are divided by a barrier net.The cargo compartments also give access to equipment racks. The forward cargo compartment contains the E8 and E9 equipment racks. The aft cargo compartment contains the E10 and E11 equipment racks. The bulk cargo compartment contains the E12 rack.Heating and ventilating systems control the temperature and air quality in the cargo compartments. The airplane can transport live animals in the forward cargo compartment and the bulk cargo compartment.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfBIT (Built-In-Test)\u25cfCHS (Cargo Handling System)\u25cfCMDU (Cargo Maintenance Display Unit)\u25cfCAN (Controller Area Network)\u25cfCCS (Common Core System)\u25cfDC (Direct Current)\u25cfLED (Light Emitting Diode)\u25cfLD (Loading Device)\u25cfMCP (Main Control Panel)\u25cfPDU (Power Drive Unit)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSCU (Supplemental Cooling Unit)\u25cfULD (Unit Loading Devices)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0CARGO AND ACCESSORY COMPARTMENTS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO AND ACCESSORY COMPARTMENTS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

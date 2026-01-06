@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-00a-018a-a_018-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-00A-018A-A_018-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Thrust Management System \u2013 Introduction\nSystems Description Section\n787Thrust Management System\nIntroduction\nDescription1.PurposeThe Thrust Management System (TMS) can control engine thrust in all phases of flight.2.Abbreviations and Acronyms\u25cfARINC (Aeronautical Radio Incorporated)\u25cfADRF (Air Data Reference Function)\u25cfAMI (Airline Modifiable Information)\u25cfAOA (Angle of Attack)\u25cfA/T (Auto throttle)\u25cfAHRU (Attitude and Heading Reference Unit)\u25cfAFDS (Autopilot Flight Director System)\u25cfBITE (Built-In-Test Equipment)\u25cfCLB (Climb)\u25cfCLIMB/CON (Climb/Continuous)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCAS (Computed Airspeed)\u25cfCON (Continuous)\u25cfCDU (Control Display Unit)\u25cfCRZ (Cruise)\u25cfCCD (Cursor Control Device)\u25cfDCAF (Display and Crew Alerting Function)\u25cfE/D (End of Descent)\u25cfERS (Earth Reference System)\u25cfEEC (Engine Electronic Controller)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfECS (Environmental Control System)\u25cfFCE (Flight Control Electronics)\u25cfFLCH (Flight Level Change)\u25cfFMF (Flight Management Function)\u25cfFMA (Flight Mode Annunciator)\u25cfFPA (Flight Path Angle)\u25cfG/A (Go-Around)\u25cfGPM (General Processing Module)\u25cfGW (Gross Weight)\u25cfHDD (Head-Down Display)\u25cfHUD (Head-Up Display)\u25cfIAS (Indicated Airspeed)\u25cfIRU (Inertial Reference Unit)\u25cfKTS (Knots)\u25cfLRU (Line Replaceable Unit)\u25cfLRRA (Low Range Radio Altimeter)\u25cfMEDC (Main Engine Data Concentrator)\u25cfMCP (Mode Control Panel)\u25cfMFK (Multi-Function Keypad)\u25cfOAT (Outside Air Temperature)\u25cfOHMF (On-Board Health Management Function)\u25cfOHMS (Onboard Health Management System)\u25cfPDB (Performance Data Base)\u25cfPFD (Primary Flight Display)\u25cfRA (Radio Altimeter)\u25cfSAT (Static Air Temperature)\u25cfSPD (Speed)\u25cfT/D (Top of Descent)\u25cfTAT (Total Air Temperature)\u25cfTL (Thrust Lever)\u25cfT/O (Take Off)\u25cfTO/GA (Takeoff/Go-Around)\u25cfTCM (Thrust Control Module)\u25cfTHR (Thrust)\u25cfTHR REF (Thrust Reference)\u25cfTAS (True Airspeed)\u25cfTMF (Thrust Management Function)\u25cfTMS (Thrust Management System)\u25cfTAT (Total Air Temperature)\u25cfVNAV (Vertical Navigation)\u25cfV/S (Vertical Speed)Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

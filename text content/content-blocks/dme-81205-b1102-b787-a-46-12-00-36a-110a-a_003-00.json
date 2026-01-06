@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-36a-110a-a_003-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-36A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Core Network System - OBEDS - Onboard Storage Management \u2013 Operation\nSystems Description Section\n787Core Network System - OBEDS - Onboard Storage Management\nOperation\nDescription1.OSM Manual Transactions The OSM (Onboard Storage Management) function is used to control the storage and retrieval of data on the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module)MSD (Mass Storage Device). Access to the OSM (Onboard Storage Management) is from the Airplane Operations menu of the MCDF (Maintenance Control Display Function) on the UMD (Universal Maintenance Device). You can also get access to the OSM (Onboard Storage Management) on the EFB (Electronic Flight Bag).The OSM (Onboard Storage Management) function is used to do these functions:\u25cfStore ARINC (Aeronautical Radio Incorporated) 665 LSAP (Loadable Software Airplane Part)s from OBEDS (Onboard Boeing Electronic Distribution of Software)\u25cfGet non-LSAP (Loadable Software Airplane Part) files from the MSD (Mass Storage Device) with the CIS (Crew Information System)FTS (File Transfer System) data downlink\u25cfStore other files transferred to the airplane for use by various systems.2.OSM Automatic CommunicationsThe OSM (Onboard Storage Management) application protocol is used by the network manager function to exchange information with the CMCF (Central Maintenance Computing Function) on the core network to do these functions:\u25cfReceive requests to send configuration data \u25cfSend fault data to the CMCF (Central Maintenance Computing Function)\u25cfReceive certain flight parameter data \u25cfReceive requests to do initiated tests. This automatic function lets you see the contents of the FSM (File Server Module)MSD (Mass Storage Device) to do these operations:\u25cfDelete a file\u25cfSave a file\u25cfDownlink a file.Save and downlink operations for LSAP (Loadable Software Airplane Part)s cannot be done in this function.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - OBEDS - ONBOARD STORAGE MANAGEMENT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - OBEDS - ONBOARD STORAGE MANAGEMENT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

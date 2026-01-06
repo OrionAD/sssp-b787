@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-41-00-02a-110a-a_003-00",
+  "ata": "32",
+  "subAta": "41",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-41-00-02A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Brake Actuation System - Special Functions \u2013 Operation\nSystems Description Section\n787Brake Actuation System - Special Functions\nOperation\nDescription1.GeneralThe electric brake actuation control system has these special functions:\u25cfFull Brake Retract\u25cfBrake/EBA (Electric Brake Actuator) Deactivation.You cannot deactivate a brake and an EBA (Electric Brake Actuator) at the same time.The autobrake function will continue to operate normally with a deactivated brake on one truck or one brake on each truck if the deactivation was done with the related CMCF (Central Maintenance Computing Function) (CENTRAL MAINT) special function. This gives the BSCU (Brake System Control Unit) the necessary inputs to permit autobrake operation. The AMM (Airplane Maintenance Manual) also gives a manual deactivation procedure for the brake, but the autobrake function will then not operate.2.OperationYou can use the Brake/EBA (Electric Brake Actuator) Deactivation function for airplane dispatch with an EBA (Electric Brake Actuator) or brake malfunction.3.Full Brake RetractThis maintenance function positions all four EBA (Electric Brake Actuator)s on the brake at their backstop. This is normally done before a brake replacement.4.Brake/EBA DeactivationThis maintenance function deactivates a brake or an EBA (Electric Brake Actuator) to allow dispatch relief. Deactivation of a brake positions all four EBA (Electric Brake Actuator)s at their backstops and powers them off.5.Brake DeactivationBrake deactivation is done during the Brake/EBA (Electric Brake Actuator) Deactivation Special Function by selecting BRAKE from the options provided on the EBA (Electric Brake Actuator)/Brake Deactivation screen. The BRAKE DEAC placard shows on the LANDING GEAR BRAKES m page next to a brake when it has been successfully deactivated through the Brake/EBA (Electric Brake Actuator) Deactivation initiated test. When a brake has been deactivated, the LANDING GEAR Synoptic Page will show BRAKE next to the affected position.6.EBA DeactivationEBA (Electric Brake Actuator) deactivation is done during the Brake/EBA (Electric Brake Actuator) Deactivation Special Function by selecting the appropriate EBA (Electric Brake Actuator) from the options provided on the EBA (Electric Brake Actuator)/Brake Deactivation screen. The DEAC placard shows on the LANDING GEAR BRAKES maintenance page in place of the reported clamping force on the EBA (Electric Brake Actuator)s that have been successfully deactivated through the deactivation initiated test.7.Brake/EBA ReactivationBrake and EBA (Electric Brake Actuator) reactivations are done by running the Brake/EBA (Electric Brake Actuator) Deactivation Special Function on a brake or the EBA (Electric Brake Actuator) that is already deactivated. You have the options to reactivate whatever has been previously deactivated, or to leave the brake or EBA (Electric Brake Actuator) deactivated. All indication of the deactivation will be cleared when the brake or EBA (Electric Brake Actuator) has been successfully reactivated through the Brake/EBA (Electric Brake Actuator) Deactivation initiated test.Figure\u00a01\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATIONFigure\u00a02\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATIONFigure\u00a03\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

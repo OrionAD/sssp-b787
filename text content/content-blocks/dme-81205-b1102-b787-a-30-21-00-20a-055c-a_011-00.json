@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-20a-055c-a_011-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-20A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice \u2013 Component Location\nSystems Description Section\n787Engine Anti-Ice\nComponent Location\nDescription1.EnginesThe EAI (Engine Anti-Ice) system installation on each engine is the same. These are the components of the EAI (Engine Anti-Ice) system on each engine:\u25cfEAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve)\u25cfEAI (Engine Anti-Ice)PRV (Pressure Regulating Valve)\u25cfEAI (Engine Anti-Ice) valve controller\u25cfEAI (Engine Anti-Ice) controller air cooler\u25cfEAI (Engine Anti-Ice) pressure sensors (2)\u25cfEAI (Engine Anti-Ice) duct.Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0ENGINE ANTI-ICE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

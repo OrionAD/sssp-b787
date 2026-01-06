@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-30-00-45a-110a-a_008-00",
+  "ata": "38",
+  "subAta": "30",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-30-00-45A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Waste Water System - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787Waste Water System - CMCF Ground Tests - Operational Test\nOperation\nDescription1.GeneralThese are the CMCF OPERATIONAL TESTS for the waste water system:\u25cfWaste System\u25cfGray Water Valve purge command\u25cfMechanical lav/galley verification function.The Gray Water Valve purge command causes all the GWIV (Gray Water Interface Valve) reservoirs on the airplane to empty. Normally, a small amount of water stays in each reservoir. This small amount of water decreases noise when the reservoir drain valve opens. The test prepares the airplane for storage in freezing conditions.The mechanical lav/galley verification function makes sure that all lavatory and galley software, electrical, and plumbing connections to the waste tanks are correct. This test is normally done only after lavatory/galley factory installation or re-configuration after entry into service.Figure\u00a01\u00a0\u00a0WASTE WATER SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WASTE WATER SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-08a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Potable Water Service Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Potable Water Service Door\nComponent Description\nDescription1.PurposeThe potable water service door gives access to the water service panel. 2.GeneralThis door has five quick-release latches and two spring hinges on the forward side of the door. The spring hinges hold the door over center in the open position.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - POTABLE WATER SERVICE DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - POTABLE WATER SERVICE DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

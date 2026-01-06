@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-01a-034b-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-01A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft Cargo Heat Valve \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft Cargo Heat Valve\nComponent Description\nDescription1.PurposeThe aft cargo heat valve sends warm air to the aft cargo compartment through a piccolo duct below the floor.2.GeneralThe cargo heat valve is below the aft cargo compartment floor. The inlet to the valve is the aft equipment cooling exhaust duct. The outlet of the valve is the piccolo duct. The control of the valve is from the CCS (Common Core System) through a RPDU (Remote Power Distribution Unit). The CCS (Common Core System) receives open and close data through a RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT CARGO HEAT VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT CARGO HEAT VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

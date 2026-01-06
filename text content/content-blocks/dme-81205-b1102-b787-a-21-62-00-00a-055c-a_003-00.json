@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-00a-055c-a_003-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Zone Trim System \u2013 Component Location\nSystems Description Section\n787Zone Trim System\nComponent Location\nDescription1.Pack BayThese components are in each pack bay:\u25cfTrim air pressure regulator valve\u25cfTrim air pressure sensor.Figure\u00a01\u00a0\u00a0ZONE TRIM SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TRIM SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

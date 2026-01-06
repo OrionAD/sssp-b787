@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-24a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-24A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Indication \u2013 Operation\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Indication\nOperation\nDescription1.GeneralThe horizontal stabilizer indication is shown on the EICAS (Engine Indication and Crew Alerting System) to show that the airplane is within the center of gravity range.2.IndicationsThese stabilizer greenband indications show:\u25cfStabilizer trim position\u25cfFMF (Flight Management Function)-calculated stabilizer trim target\u25cfGreenband.The stabilizer trim position indication shows in 0.25-unit increments on a range from 0.25 to 16.75 units.These are white if the trim pointer is not in the greenband:\u25cfBox\u25cfDigital display\u25cfPointer.These are green if the pointer is in the greenband:\u25cfBox\u25cfDigital display\u25cfPointer.A magenta number above the current stabilizer trim position box indicates the FMF (Flight Management Function)-calculated stabilizer position for takeoff.If stabilizer position data is not valid or if the stabilizer does not operate, an amber box and an amber X shows. An amber pointer shows the last known stabilizer position.The FMF (Flight Management Function)-calculated stabilizer trim target shows as a magenta number. If this data is not available or not valid, the indication does not show.The greenband shows the allowable takeoff trim range based on airplane gross weight and CG (Center of Gravity). Any stabilizer setting in the greenband is safe for takeoff. The greenband can show from 0 to 13.75 units. At a power-up, the default greenband shows (4 to 9 units). When the FMF (Flight Management Function) data is entered, the takeoff stabilizer setting and the actual greenband are shown. The DCAF (Display and Crew Alerting Function) uses the weight and CG (Center of Gravity) to calculate the actual greenband. As a crosscheck, data from the nose gear pressure transducer is used to compute an estimated CG (Center of Gravity) and a validation greenband. This is compared to the actual greenband. A disagreement will generate the STAB GREENBAND EICAS (Engine Indication and Crew Alerting System) message.After a takeoff, the stabilizer trim indication does not show when one of these occurs:\u25cf60 seconds after the takeoff\u25cfGear up for 10 seconds.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER INDICATION - OPERATIONFigure\u00a02\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER INDICATION - OPERATION- STABILIZER GREENBAND\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER INDICATION - OPERATION- STABILIZER GREENBANDLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

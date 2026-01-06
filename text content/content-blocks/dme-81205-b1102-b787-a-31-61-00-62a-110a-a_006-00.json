@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-62a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-62A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Multifunction Displays \u2013 Operation\nSystems Description Section\n787Primary Display System - Multifunction Displays\nOperation\nDescription1.GeneralThe inboard HDD (Head-Down Display) and lower HDD (Head-Down Display) normally operate as MFD (Multi Function Display).Use switches on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panels or the MFK (Multi-Function Keypad) to select display formats on the MFD (Multi Function Display)s.The MFD (Multi Function Display) switches on the DSP (Display Select Panel) select the left or right side of the inboard HDD (Head-Down Display) for display. A green light shows which side responds to the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) switch selections.The DSP (Display Select Panel)s control only the onside MFD (Multi Function Display).The MFK (Multi-Function Keypad)s control only their side of the lower HDD (Head-Down Display).A white box on a display switch shows the normal MFD (Multi Function Display) power-up format CDU (Control Display Unit) or ND (Navigation Display).There are six display switches on each DSP (Display Select Panel) and MFK (Multi-Function Keypad). Use these switches to select any of these MFD (Multi Function Display) formats:\u25cfSYS (System)\u25cfCDU (Control Display Unit)\u25cfInfo (Information)\u25cfCHKL (Checklist)\u25cfCOMM (Communication)\u25cfND (Navigation Display).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIFUNCTION DISPLAYS - OPERATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIFUNCTION DISPLAYS - OPERATION - 1Figure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIFUNCTION DISPLAYS - OPERATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIFUNCTION DISPLAYS - OPERATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

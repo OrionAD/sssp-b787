@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-09a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-09A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Exhaust Duct Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Exhaust Duct Temperature Sensor\nComponent Description\nDescription1.PurposeThe bulk cargo heat exhaust duct temperature sensor senses the air temperature in the duct from the bulk cargo heat in-line heater.2.GeneralThe bulk cargo heat exhaust duct temperature sensor is a dual-element sensor. It is in the duct, downstream of the in-line heater. It sends air temperature data to the CCS (Common Core System). The CCS (Common Core System) uses the data to calculate control of the bulk cargo heat system. Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT EXHAUST DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT EXHAUST DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

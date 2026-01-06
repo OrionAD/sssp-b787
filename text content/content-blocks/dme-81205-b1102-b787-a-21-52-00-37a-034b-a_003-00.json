@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-37a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-37A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Bulkhead High Flow Shutoff Check Valve \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Bulkhead High Flow Shutoff Check Valve\nComponent Description\nDescription1.PurposeThe bulkhead high flow shutoff check valve prevents cabin depressurization if a duct breaks in the pack bay.2.GeneralThe bulkhead high flow shutoff check valve closes to stop airflow from the forward cargo compartment mix bay area into the pack bay when too much air starts to flow.The bulkhead high flow shutoff check valve is in the recirculation air duct between the air purification system HEPA (High Efficiency Particulate Air) filters in the mix bay area and the lower recirculation fan in the pack bay. During normal conditions, it is open to let air flow from the mix bay area into the fan. If the airflow is more than the design limit of the valve, it closes to stop the airflow. It is a self-controlled valve. Differential pressure makes the valve stay closed. Too much airflow can occur when the duct downstream of the valve becomes open because of a break in it.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - BULKHEAD HIGH FLOW SHUTOFF CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - BULKHEAD HIGH FLOW SHUTOFF CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

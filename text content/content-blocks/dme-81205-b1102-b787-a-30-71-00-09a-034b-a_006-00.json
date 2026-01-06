@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-09a-034b-a_006-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-09A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating - Water Supply In-Line Heater \u2013 Component Description\nSystems Description Section\n787Water/Waste Heating - Water Supply In-Line Heater\nComponent Description\nDescription1.PurposeThe water supply in-line heater prevents ice in the potable water distribution system.2.GeneralThe water supply in-line heater are in the water recirculation lines from the water pump. They increase the temperature of the water as the water goes through the line. This makes sure that the potable water in the distribution systems does not freeze. The water heaters are electrical devices that are installed at various locations in the potable water supply lines. The heater element is inside a sealed Teflon tubing that is inserted into the water line.The Water-Waste System Control LSAP (Loadable Software Airplane Part) uses data from temperature sensors to control the water supply in-line heaters. In-line heaters do not have a built-in thermostat..Figure\u00a01\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY IN-LINE HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY IN-LINE HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

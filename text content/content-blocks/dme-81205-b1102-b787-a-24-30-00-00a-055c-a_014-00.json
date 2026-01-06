@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-30-00-00a-055c-a_014-00",
+  "ata": "24",
+  "subAta": "30",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-30-00-00A-055C-A_014-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "DC Generation \u2013 Component Location\nSystems Description Section\n787DC Generation\nComponent Location\nDescription1.Forward EE BayThe BDM (Battery Diode Module) is near the P300 power panel. It is on a beam on the bottom left side adjacent to the P500 power conversion panel.The RAT (Ram Air Turbine)GCU (Generator Control Unit) is near the P400 power panel. It is on a beam on the bottom right side adjacent to the P600 power conversion panel.These DC (Direct Current) generation system components are in the P300 and P400 power panels:\u25cfCaptain and first officer instrument tie relays (2)\u25cfDCTR (DC Tie Relay)s (2)\u25cfTRU (Transformer Rectifier Unit) relays (4)\u25cfMBR (Main Battery Relay) (P300)\u25cfBackup bus isolation relay (P400)\u25cfRCB (RAT Control Breaker) (P400).These DC (Direct Current) generation system components are in the P500 and P600 power panels:\u25cfTRU (Transformer Rectifier Unit)s (4)\u25cfEBPSU (Electric Brake Power Supply Unit)s (4).These DC (Direct Current) generation system components are on the E2 rack:\u25cfMain battery\u25cfMain battery pressure burst discLINE 15, 22 PRE B787-81205-SB240064-00;\n\u25cfMain battery pressure BDI (Burst Disk Indicator)LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfMain battery pressure E-BDI (Electric Burst Disk Indicator)LINE 15, 22;\n\u25cfMain battery vent tube assembly\u25cfMain battery enclosure door\u25cfMain battery charger.2.Aft EE BayThese DC (Direct Current) generation system components are in the aft EE (Electronic Equipment) bay below the P150 power panel:\u25cfAPU (Auxiliary Power Unit) battery\u25cfAPU (Auxiliary Power Unit) battery charger\u25cfAPU (Auxiliary Power Unit) battery pressure burst discLINE 15, 22 PRE B787-81205-SB240064-00;\n\u25cfAPU (Auxiliary Power Unit) battery pressure BDI (Burst Disk Indicator)LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfAPU (Auxiliary Power Unit) battery pressure E-BDI (Electric Burst Disk Indicator)LINE 15, 22;\n\u25cfAPU (Auxiliary Power Unit) battery vent tube assembly\u25cfAPU (Auxiliary Power Unit) battery enclosure door\u25cfSPU (Start Power Unit).The four ATRU (Auto Transformer Rectifier Unit)s are in the P700 and P800 power panels.Figure\u00a01\u00a0\u00a0DC GENERATION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DC GENERATION - COMPONENT LOCATIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;LINE 15, 22 PRE B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-03a-034b-a_015-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-03A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Ethernet Gateway Module \u2013 Component Description\nSystems Description Section\n787Core Network System - Ethernet Gateway Module\nComponent Description\nDescription1.GeneralThe EGM (Ethernet Gateway Module) is an Ethernet switch/router. It has 24 Ethernet ports. Eighteen of the Ethernet ports are on the front of the EGM (Ethernet Gateway Module). Six of the Ethernet ports connect to the core network cabinet. The speed of the Ethernet ports is 10/100 MBPS (Megabits Per Second). It connects the ODN (Open Data Network) with the IDN (Isolated Data Network) boundary router.The EGM (Ethernet Gateway Module) has interfaces with these components and systems:\u25cfTWLU (Terminal Wireless LAN Unit)\u25cfCWLU (Crew Wireless LAN Unit)\u2013 optional\u25cfSDU (Satellite Data Unit)\u2013 optional\u25cfTCU (Terminal Cellular Unit)\u2013 optional\u25cfPES (Passenger Entertainment System).The EGT (Ethernet Gateway Transition) circuit card supplies the interface between the Ethernet switch/router and the other LRM (Line Replaceable Module)s of the network and the node slots of the core network cabinet. It has an internal temperature sensor. At more than 135.5\u00b0F (57.5\u00b0C) or less than 0.5\u00b0F (-17.5\u00b0C), the EGM (Ethernet Gateway Module) will stop operations and data communication over the ODN (Open Data Network) will stop. The IDN (Isolated Data Network) continues to operate.2.Physical DescriptionThe EGM (Ethernet Gateway Module) has two captive screws that hold it in the core network cabinet.It has two external connectors (J1, J2) and one internal connector (P19).These are the dimensions of the EGM (Ethernet Gateway Module):\u25cf13.0\u00a0in. (33.0\u00a0cm) high\u25cf1.26\u00a0in. (3.2\u00a0cm) wide\u25cf15.4\u00a0in. (39.1\u00a0cm) long.The EGM (Ethernet Gateway Module) weighs 3.0\u00a0lb (1.4\u00a0kg).The EGM (Ethernet Gateway Module) has these three functional CCA (Circuit Card Assembly)s:\u25cfEGT (Ethernet Gateway Transition) circuit card\u25cfEGM (Ethernet Gateway Module)I/O (Input/Output) circuit card\u25cfEthernet switch router assembly.The EGM (Ethernet Gateway Module)I/O (Input/Output) circuit card has 18 ARINC (Aeronautical Radio Incorporated) 664 connectors on the front of the EGM (Ethernet Gateway Module).The Ethernet switch router assembly is a wired network connection with security features.An Ethernet magnetics circuit supplies common mode choke filtering for the 18 Ethernet ports. The Ethernet magnetics circuits are transformers. Common mode chokes filter common mode EMI (Electro-Magnetic Interference) currents without signal degradation.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

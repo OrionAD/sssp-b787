@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-11-00-01a-034b-a_007-00",
+  "ata": "56",
+  "subAta": "11",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-11-00-01A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment No. 2 Window \u2013 Component Description\nSystems Description Section\n787Flight Compartment No. 2 Window\nComponent Description\nDescription1.PurposeThe flight compartment No. (Number) 2 windows are to the left of the captain and to the right of the first officer and give them an outboard view out of the airplane.2.GeneralEach No. (Number) 2 window is made of laminated glass and acrylic. It also has an anti-fog heating film, which has a temperature sensor that gives feedback to the window heat system. A wire bundle and electrical connectors connect the heater and the temperature sensor to the WHPU (Window Heat Protection Unit)s.Each No. (Number) 2 window has retainer rings, moisture seals, and a nylon cord. A pressure gasket and aluminium bearing strip are between the window and the window frame. The sealant holds the rings, seals, and window together as an assembly. Screws go through the retainer rings and windows to attach the assembly to the airplane structure.The No. (Number) 2 windows are installed from outside the airplane. They are heavy. Always use the correct window sling and lift crane when you remove or install them.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT NO. 2 WINDOW - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT NO. 2 WINDOW - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT NO. 2 WINDOW - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT NO. 2 WINDOW - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

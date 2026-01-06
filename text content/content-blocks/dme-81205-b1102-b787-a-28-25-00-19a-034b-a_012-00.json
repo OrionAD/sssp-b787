@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-19a-034b-a_012-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-19A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU DC Fuel Pump Housing \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU DC Fuel Pump Housing\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)DC (Direct Current) fuel pump housing holds the APU (Auxiliary Power Unit)DC (Direct Current) fuel pump. The housing is on the rear spar of the left center fuel tank. When you remove the pump for maintenance, the housing prevents fuel leakage.2.GeneralThe APU (Auxiliary Power Unit)DC (Direct Current) fuel pump housing has these components:\u25cfInlet port plunger valve\u25cfOutlet port discharge valve.When you install the pump in the housing, it pushes on the plunger valve. This compresses a spring and opens the valve. Then fuel can enter the pump through the inlet port.The pump pressurizes the fuel. The pressure of the fuel at the pump outlet opens the discharge valve. The pump output goes to the APU (Auxiliary Power Unit) check valve and to the APU (Auxiliary Power Unit) fuel SOV (Shutoff Valve). The discharge valve in the outlet port closes when the pump does not operate. When the pump does not operate, there is no fuel pressure to open the valve. A spring pushes the valve closed to close the outlet port.When you remove the pump from the housing, it releases the plunger. Then the spring closes the plunger in the inlet port.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU DC FUEL PUMP HOUSING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU DC FUEL PUMP HOUSING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

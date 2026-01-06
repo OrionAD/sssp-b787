@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-12-00-03a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "12",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-12-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Air Intake System - Compressor Inlet Muffler \u2013 Component Description\nSystems Description Section\n787Air Intake System - Compressor Inlet Muffler\nComponent Description\nDescription1.PurposeThe compressor inlet muffler decreases NGS (Nitrogen Generation System) inlet noise.2.GeneralAir for the NGS (Nitrogen Generation System) goes through the muffler, into the inlet duct, and then to the cabin SOV (Shutoff Valve) in the NGS (Nitrogen Generation System) pack assembly.The compressor inlet muffler is a perforated aluminum duct covered with polyimide foam for acoustic insulation. The compressor inlet muffler reduces the sound from the MDC (Motor Driven Compressor) inlet.The compressor inlet muffler dimensions are 14.5\u00a0in. (36.8\u00a0cm) by 9\u00a0in. (23\u00a0cm).Access to the compressor inlet muffler is under the forward cargo compartment floor panel 122SF on the right aft side.Figure\u00a01\u00a0\u00a0AIR INTAKE SYSTEM - COMPRESSOR INLET MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR INTAKE SYSTEM - COMPRESSOR INLET MUFFLER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AIR INTAKE SYSTEM - COMPRESSOR INLET MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR INTAKE SYSTEM - COMPRESSOR INLET MUFFLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

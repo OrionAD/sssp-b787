@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-44-00-02a-034b-a_007-00",
+  "ata": "47",
+  "subAta": "44",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-44-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Temperature Sensing - ASM Inlet Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Temperature Sensing - ASM Inlet Temperature Sensor\nComponent Description\nDescription1.PurposeThe ASM (Air Separation Module) inlet temperature sensor does these things:\u25cfMonitors air temperature coming from the HX (Heat Exchanger)\u25cfIs monitored by NGS (Nitrogen Generation System) hosted application software\u25cfIs used to control the modulation of the ram air control valve\u25cfRegulates temperature of air going to the ASM (Air Separation Module) at 185\u00b0F (85\u00b0C). (The ASM (Air Separation Module) air separation function is most efficient at this temperature.)\u25cfProtects the ASM (Air Separation Module) from high air temperature damage through the ram air control valve being full open or not controllable.The NGS (Nitrogen Generation System)MDC (Motor Driven Compressor) speed decreases to limit temperature. The inlet temperature sensor controls the motor to limit temperature and shuts down altogether for ASM (Air Separation Module) over-temperature situations.2.GeneralThe sensor is a dual-element, platinum resistance temperature detector.The ASM (Air Separation Module) inlet temperature sensor gives temperature information to the NGS (Nitrogen Generation System) function in the CCS (Common Core System). The temperature data is used to maintain and limit the ASM (Air Separation Module) inlet temperature.For normal operations, the ASM (Air Separation Module) inlet temperature is 175\u00b0F (79\u00b0C) to 185\u00b0F (85\u00b0C).These are the maximum ASM (Air Separation Module) inlet temperatures: \u25cf220\u00b0F (104\u00b0C) for 10 minutes\u25cf235\u00b0F (113\u00b0C) for 60 seconds\u25cf245\u00b0F (118\u00b0C) for 5 seconds.The temperature sensor is on the inlet header of the air filter/ozone converter assembly and next to the ASM (Air Separation Module) inlet pressure sensor.Figure\u00a01\u00a0\u00a0TEMPERATURE SENSING - ASM INLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - ASM INLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0TEMPERATURE SENSING - ASM INLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - ASM INLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

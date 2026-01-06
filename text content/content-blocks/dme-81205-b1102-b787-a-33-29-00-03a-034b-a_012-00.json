@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-03a-034b-a_012-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-03A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFCR Area Light \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFCR Area Light\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) area lights give light to the bunk and entry areas of the OFCR (Overhead Flight Crew Rest).2.Physical DescriptionYou set the area light with the control switches on the OFCR (Overhead Flight Crew Rest) area light switch panel.The area light has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the assembly.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFCR AREA LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFCR AREA LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

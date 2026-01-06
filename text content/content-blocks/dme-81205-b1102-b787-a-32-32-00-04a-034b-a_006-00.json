@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-04a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Uplock Actuator \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Uplock Actuator\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) has an uplock actuator that locks or releases the uplock hook.2.GeneralThe MLG (Main Landing Gear) uplock actuator is part of the MLG (Main Landing Gear) uplock assembly. During MLG (Main Landing Gear) retraction, the uplock actuators initially hold the uplock hooks overcenter in the OPEN position. When the MLG (Main Landing Gear) engages the uplock hook, the force pushes against the actuator pressure to close the uplock hook. The uplock actuator pressure then holds the uplock hook closed. For extension, the uplock actuators open the uplock hooks.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG UPLOCK ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG UPLOCK ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

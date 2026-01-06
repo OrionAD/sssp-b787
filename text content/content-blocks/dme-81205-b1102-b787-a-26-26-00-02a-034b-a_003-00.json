@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-26-00-02a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "26",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-26-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Portable Fire Extinguishers - Water Fire Extinguisher \u2013 Component Description\nSystems Description Section\n787Portable Fire Extinguishers - Water Fire Extinguisher\nComponent Description\nDescription1.PurposeThe portable water fire extinguishers are used to manually extinguish non-electrical fires.2.LocationWater fire extinguishers can be in these locations in the passenger compartment:\u25cfAMOD (Attendant Module)s\u25cfClosets\u25cfGalley storage compartments\u25cfStowage boxes.Placards identify all the portable fire extinguisher locations.3.Physical DescriptionThe water fire extinguishers contain a water and antifreeze mixture. Each water fire extinguisher has these components:\u25cfHandle\u25cfMounting bracket with quick-release strap (not shown)\u25cfNozzle\u25cfTrigger\u25cfValve assembly with internal cartridge.4.OperationTo operate the water fire extinguisher, the handle must be turned and the trigger must be pushed.Turning the handle engages the cartridge in the valve assembly. Pushing the trigger opens the valve assembly and lets the water/antifreeze mixture to be released through the nozzle to extinguish the fire.NOTE:The water fire extinguisher can be used only once before the cartridge must be replaced.Figure\u00a01\u00a0\u00a0PORTABLE FIRE EXTINGUISHERS - WATER FIRE EXTINGUISHER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE FIRE EXTINGUISHERS - WATER FIRE EXTINGUISHER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

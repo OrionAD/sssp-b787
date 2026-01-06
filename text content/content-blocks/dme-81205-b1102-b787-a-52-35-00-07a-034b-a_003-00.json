@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-07a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Aft Cargo Door Vent Door \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Aft Cargo Door Vent Door\nComponent Description\nDescription1.PurposeThe aft cargo door vent door has two functions:\u25cfReleasing the pressure in the airplane before the cargo door opens\u25cfKeeping the cargo door locked if there is too much pressure in the airplane to open the door safely.2.GeneralThe vent door assembly includes a hinge to let the vent door close. When the vent door is closed, it is flush with the surrounding door skin. The seal on the vent door is a pressure seal and structural stop for the vent door. The vent door is spring-loaded toward the open position by a torsion spring. If the fuselage is pressurized and unsafe for door opening, the cabin pressure load on the vent door prevents operation of the lock handle. Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR VENT DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR VENT DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

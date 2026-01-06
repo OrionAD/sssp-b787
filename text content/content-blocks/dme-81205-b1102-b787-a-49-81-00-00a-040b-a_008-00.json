@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-81-00-00a-040b-a_008-00",
+  "ata": "49",
+  "subAta": "81",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-81-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Exhaust System \u2013 General System Description\nSystems Description Section\n787APU Exhaust System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) exhaust system has these components:\u25cfAPU (Auxiliary Power Unit) exhaust duct acoustic liner\u25cfAPU (Auxiliary Power Unit) exhaust bellows\u25cfAPU (Auxiliary Power Unit) exhaust duct insulation blankets (2)\u25cfAPU (Auxiliary Power Unit) exhaust muffler bulkhead insulation blankets (2).The APU (Auxiliary Power Unit) exhaust system has these interfaces:\u25cfAPU (Auxiliary Power Unit) air inlet\u25cfOil cooler\u25cfAPU (Auxiliary Power Unit) muffler fluid shield.2.System DescriptionThe exhaust gas goes into the primary section of an eductor. Secondary air comes into the APU (Auxiliary Power Unit) compartment through two cooling ducts. The cooling ducts are attached to each side of the inlet duct. When the exhaust moves through the eductor, the pressure of the exhaust gas changes. This change in pressure pulls the cooling air into the exhaust duct where it mixes with the hot exhaust gas. The exhaust gas and the cooling air then go out of the exhaust duct.The secondary air decreases the temperature of the air in the APU (Auxiliary Power Unit) compartment and the exhaust. The secondary air also decreases the temperature of the APU (Auxiliary Power Unit) gearbox oil. The hot oil moves through the oil cooler. The oil cooler is an air/oil heat exchanger. The cooling air blows on the oil cooler to decrease the temperature of the oil.There is an APU (Auxiliary Power Unit) muffler fluid shield on the aft lower end of the APU (Auxiliary Power Unit) tailcone. The fluid shield is a structural part that points drained fluids aft. This keeps them out of the APU (Auxiliary Power Unit) exhaust system opening.The APU (Auxiliary Power Unit) exhaust bellows isolates the vibration and movement of the APU (Auxiliary Power Unit) from the airplane structure.The APU (Auxiliary Power Unit) exhaust duct acoustic liner decreases the noise from the APU (Auxiliary Power Unit) exhaust system.The APU (Auxiliary Power Unit) exhaust duct insulation blankets give the exhaust duct protection from high-temperature damage. The APU (Auxiliary Power Unit) exhaust muffler bulkhead insulation blankets give the exhaust muffler bulkhead protection from high-temperature damage.Figure\u00a01\u00a0\u00a0APU EXHAUST SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0APU EXHAUST SYSTEM (49-81)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM (49-81)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

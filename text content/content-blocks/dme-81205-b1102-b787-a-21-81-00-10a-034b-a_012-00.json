@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-10a-034b-a_012-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-10A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid ICS and SCU Return Check Valve \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid ICS and SCU Return Check Valve\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) return check valve in each system makes sure that the PECS (Power Electronics Cooling System) cooling fluid flows in one direction in the line that comes from the LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger). This makes sure that the CCS (Common Core System) can isolate the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) loop if there is a break in the line. The HX (Heat Exchanger) is in the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit)PECS (Power Electronics Cooling System) fluid return line.2.GeneralThere is a return line check valve downstream of each of the two LGV (Lavatory/Galley Ventilation) system liquid-to-air HX (Heat Exchanger)s (LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger)s). The fluid flows out of the check valve to the connection with the PECS (Power Electronics Cooling System) return line of the HVDC (High Voltage DC) racks P700(E5)/P800(E6). The mixed fluid then goes to the pump package inlet.The check valve has no external control.Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU RETURN CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU RETURN CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

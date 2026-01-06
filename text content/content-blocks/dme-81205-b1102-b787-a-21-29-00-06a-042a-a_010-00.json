@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-29-00-06a-042a-a_010-00",
+  "ata": "21",
+  "subAta": "29",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-29-00-06A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Air Distribution System \u2013 Description of Function\nSystems Description Section\n787Crew Rest Area Air Distribution System\nDescription of Function\nDescription1.GeneralThe overhead crew rests air distribution system gives these functions:\u25cfSupplies conditioned air to the crew rest\u25cfRemoves smoke from the crew rest.2.PowerRPDU (Remote Power Distribution Unit)s controlled by the CCS (Common Core System) supply power to control the air distribution valves.3.Airflow and ControlSupply air for the OFCR (Overhead Flight Crew Rest) comes from the zone D distribution duct system. The OFCR (Overhead Flight Crew Rest) gets supply air through the open supply SOV (Shutoff Valve) when the passenger cabin air is available.Supply air for the OFAR (Overhead Flight Attendant Rest) comes from the zone D distribution duct system. The OFAR (Overhead Flight Attendant Rest) does not get supply air while the airplane is on the ground. It gets supply air through the open supply SOV (Shutoff Valve) approximately 10 minutes after the weight-off-wheels condition. The OFAR (Overhead Flight Attendant Rest) continues to get supply air until 15 minutes after the start of descent.The crew rest uses an in-line heater and a humidifier. These two devices are in the air supply duct systems of the crew rest upstream of the supply SOV (Shutoff Valve)s.When a smoke detector in the overhead crew rest senses smoke, the CCS (Common Core System) closes the crew rest supply SOV (Shutoff Valve). At the same time, the CCS (Common Core System) opens the exhaust SOV (Shutoff Valve). When the exhaust SOV (Shutoff Valve) opens, the LGV (Lavatory/Galley Ventilation) system pulls air from each of the bunk areas back through the crew rest air distribution ducts. Air and smoke flow through the open valve into the LGV (Lavatory/Galley Ventilation) duct system. The LGV (Lavatory/Galley Ventilation) fan pulls the air and smoke through the LGV (Lavatory/Galley Ventilation) duct system and the LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger). From the fan outlet, the air and smoke go to the area of the aft OFV (Outflow Valve). The open OFV (Outflow Valve) causes the air and smoke to go out of the airplane.During air conditioning conditions when the AVS (Alternate Ventilation System) switch is on, the supply valve goes to the closed position. Figure\u00a01\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

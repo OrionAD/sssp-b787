@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-11a-034b-a_003-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EPGSS - VFSG Oil Level Sightglass \u2013 Component Description\nSystems Description Section\n787EPGSS - VFSG Oil Level Sightglass\nComponent Description\nDescription1.PurposeThe VFSG (Variable Frequency Starter Generator) oil level sightglass shows the oil level.Figure\u00a01\u00a0\u00a0EPGSS - VFSG Oil Level Sightglass - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EPGSS - VFSG Oil Level Sightglass - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

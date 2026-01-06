@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-34a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-34A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Inlet and Outlet Door Actuators \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Inlet and Outlet Door Actuators\nComponent Description\nDescription1.PurposeThe RAI (Ram Air Inlet) door actuator controls the open/closed position of the RAI (Ram Air Inlet) door. The ram air outlet door actuator controls the open/closed position of the ram air outlet door.2.GeneralEach ram air door actuator uses a brushless DC (Direct Current) motor to operate it. The actuator has a 4\u00a0in. (10\u00a0cm) stroke. The PCU (Pack Control Unit) controls the actuator. The PCU (Pack Control Unit) uses data from sensors and airplane data from the CCS (Common Core System) to calculate the position data.3.Ram Air Inlet Door ActuatorThe actuator extends to move the door more closed and retracts to move the door more open. Normally, on the ground, the inlet door position is a function of the outlet door position reference. Normally, the inlet door tracks the outlet door, but not at a set relation.4.Ram Air Outlet Door ActuatorThe actuator extends to close the door and retracts to open the door. Normally, the opening of the ram air outlet door gives the reference for the function of the RAI (Ram Air Inlet) door.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOOR ACTUATORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOOR ACTUATORS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOOR ACTUATORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOOR ACTUATORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-03a-040b-a_006-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-03A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating \u2013 General System Description\nSystems Description Section\n787Water/Waste Heating\nGeneral System Description\nDescription1.GeneralThe water/waste heating uses electric heaters to supply heat to the water lines. The quantity of heat is a function of the rate of the heat cycle. Temperature sensors control the heat cycle rate.2.Components and InterfacesThe water/waste heating components are part of the water lines and waste tank rinse fittings. These components are electrical resistance heater wires and in-line temperature sensors.There are interfaces with the CCS (Common Core System) for control of the heaters.3.System DescriptionEach of the line heaters of the water/waste heating operates in the same way. The heaters operate automatically when the airplane has electrical power and the temperature is low. The data from the temperature sensors causes the CCS (Common Core System) to close the RPDU (Remote Power Distribution Unit) circuit. The closed RPDU (Remote Power Distribution Unit) causes the line heater to energize. The heat that comes from the heater increases the temperature of the water to make sure that it does not change to ice.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WATER/WASTE HEATING (30-71)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WATER/WASTE HEATING (30-71)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

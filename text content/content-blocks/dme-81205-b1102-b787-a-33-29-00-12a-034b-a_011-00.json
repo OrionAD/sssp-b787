@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-12a-034b-a_011-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-12A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFAR Exit Sign \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFAR Exit Sign\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) exit sign gives a lighted indication of the OFAR (Overhead Flight Attendant Rest) exit doors.2.Physical DescriptionThe exit sign has a lens and a LED (Light Emitting Diode) module. If the sign fails, you must replace the assembly.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR EXIT SIGN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR EXIT SIGN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

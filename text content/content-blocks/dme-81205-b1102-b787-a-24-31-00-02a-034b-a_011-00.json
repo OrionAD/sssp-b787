@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-02a-034b-a_011-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-02A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Enclosure \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Enclosure\nComponent Description\nDescription1.GeneralThe main battery and APU (Auxiliary Power Unit) batteries are sealed in stainless steel enclosures. The enclosure has these components:\u25cfEnclosure door\u25cfBattery connector\u25cfBattery monitor cable\u25cfBattery rail and fasteners\u25cfOverboard vent tube\u25cfPressure burst diskLINE 15, 22 PRE B787-81205-SB240064-00;\n\u25cfPressure BDI (Burst Disk Indicator).LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfE-BDI (Electric Burst Disk Indicator).LINE 15, 22;\nThe enclosure limits the quantity of oxygen around the batteries and has an overboard vent path for battery gases.The pressure burst disk is a disk. It will rupture if the pressure in the battery enclosure and the vent tube is more than 18 PSI (Pounds per Square Inch). This lets the battery gases vent overboard.LINE 15, 22 PRE B787-81205-SB240064-00;\nThere is a pressure BDI (Burst Disk Indicator) that gives a visual indication if the differential pressure is more than 3 PSI (Pounds per Square Inch).LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\nThere is an E-BDI (Electric Burst Disk Indicator) that gives a visual indication and causes an EICAS (Engine Indication and Crew Alerting System) message if the differential pressure is more than 3 PSI (Pounds per Square Inch)LINE 15, 22;\nTwo calibrated orifices (small holes) let pressure inside the enclosure equal cabin pressure as the airplane climbs and descends. The holes are too small to support combustion.LINE 15, 22 PRE B787-81205-SB240064-00;\nFigure\u00a01\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTIONLINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\nFigure\u00a02\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTIONLINE 15, 22;\nFigure\u00a03\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE - COMPONENT DESCRIPTIONLINE 15, 22;LINE 15, 22 PRE B787-81205-SB240064-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

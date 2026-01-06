@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-02a-055c-a_003-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-02A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System \u2013 Component Location\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System\nComponent Location\nDescription1.Left WingThese NGS (Nitrogen Generation System) distribution components are in the left main tank:\u25cfIsolation valve body and driveshaft\u25cfPiccolo tubes\u25cfCheck valve\u25cfOrifice.The isolation valve actuator is on the left wing front spar.The isolation valve adapter is on the left wing front spar.2.Right WingThese NGS (Nitrogen Generation System) distribution components are in the right main tank:\u25cfIsolation valve body and drive shaft\u25cfPiccolo tubes\u25cfCheck valve\u25cfOrifice.These NGS (Nitrogen Generation System) distribution components are on the right wing front spar:\u25cfIsolation valve actuators (2)\u25cfIsolation valve adapters (2)\u25cfSpar mounted check valve.3.Center TankThese NGS (Nitrogen Generation System) distribution components are in the center tank:\u25cfIsolation valve body and drive shaft\u25cfOrifice\u25cfCheck valve\u25cfCenter tank ejector pump.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

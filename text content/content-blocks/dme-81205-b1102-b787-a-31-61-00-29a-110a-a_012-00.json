@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-29a-110a-a_012-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-29A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Airport Map Underlay \u2013 Operation\nSystems Description Section\n787Primary Display System - Airport Map Underlay\nOperation\nDescription1.Airport Map IndicationsThe airport map is part of the ND (Navigation Display). It shows a map of the airport surface with the airplane position and heading. The airport surface shows this data:\u25cfRunways\u25cfTaxiways\u25cfAprons\u25cfBuildings.The airplane position comes from the FMF (Flight Management Function). The airport map shows in the map and plan modes and is available in the wide and narrow formats.The airport map shows automatically during these conditions:\u25cfAirport is the origin or destination airport from the active flight plan\u25cfAirport is in the airport map database.The airport map is available in these ranges:\u25cf5 NM (Nautical Miles)\u25cf2 NM (Nautical Miles)\u25cf1 NM (Nautical Miles)\u25cf0.5 NM (Nautical Miles).The error message ARPT MAP shows if the airport map is not available.2.Airport Map DatabaseThe airport map database is in the EFB (Electronic Flight Bag)EU (Electronic Unit). There is one copy of the database in each EFB (Electronic Flight Bag)EU (Electronics Unit). The airport map software application is in the L3 GPM (General Processing Module). It gets access to the airport map database through the avionics gateway in the core network cabinet. The airport map software application uses the data from the first EU (Electronics Unit) that responds to its request for the map data. This redundancy makes sure that airport map data is available if an EU (Electronic Unit) fails.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM- AIRPORT MAP UNDERLAY - OPERATION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM- AIRPORT MAP UNDERLAY - OPERATION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

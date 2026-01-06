@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-31-00-00a-055c-a_012-00",
+  "ata": "33",
+  "subAta": "31",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-31-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Service Lights \u2013 Component Location\nSystems Description Section\n787Service Lights\nComponent Location\nDescription1.GeneralService lights are in these areas:\u25cfFWD (Forward)EE (Electronic Equipment) center\u25cfAft EE (Electronic Equipment) center\u25cfAPU (Auxiliary Power Unit) compartment\u25cfTailcone compartment\u25cfMLG (Main Landing Gear) wheel well\u25cfNLG (Nose Landing Gear) wheel well\u25cfECS (Environmental Control System) compartments (left and right)\u25cfRCP (Refuel Control Panel).2.Nose Landing Gear Wheel WellThere are two service lights in the NLG (Nose Landing Gear) wheel well.You use the switch on the P40 panel to control the lights in the NLG (Nose Landing Gear) wheel well.3.Main Landing Gear Wheel WellThere are four service lights in the MLG (Main Landing Gear) wheel well.You use the switch on the P56 panel to control the lights in the MLG (Main Landing Gear) wheel well.4.Air Conditioning CompartmentThere are six service lights in the ECS (Environmental Control System) compartments.There are two switches to control the lights in the ECS (Environmental Control System) compartments. One switch controls the lights on the right side. The other switch controls the lights on the left side.5.APU and Tailcone CompartmentThere are two service lights in the APU (Auxiliary Power Unit) compartment.There is one switch that controls the lights in the APU (Auxiliary Power Unit) compartment. It is near the forward light on the left side of the bulkhead.There are three service lights in the tailcone area.There are two switches that control the lights in the tailcone area. One switch is in the forward area and the other is in the middle of the tailcone area. The two switches control all three lights.6.Forward Electronic Equipment CenterThere are 10 service lights in the FWD (Forward)EE (Electronic Equipment) center.There are four ON/OFF switches to control the lights. Three of these switches control 9 of the 10 service lights. They are near these entry areas:\u25cfCabin access\u25cfGround access\u25cfCargo bay access.The fourth switch is in the FWD (Forward) part of the equipment center and controls the FWD (Forward) tenth light.7.Aft Electronic Equipment CenterThere are seven service lights in the aft EE (Electronic Equipment) center.There are two switches that control the lights. One switch is near the cargo entry area and controls two lights on the left and two lights in the center. The other switch is near the ground entry area and controls two lights on the right and the third center light.8.Refuel Control PanelThere are three service lights at the RCP (Refuel Control Panel).The RCP (Refuel Control Panel) service lights come on when the panel has power and the door is open.The RCP (Refuel Control Panel) service lights are different than the other service lights.Figure\u00a01\u00a0\u00a0SERVICE LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

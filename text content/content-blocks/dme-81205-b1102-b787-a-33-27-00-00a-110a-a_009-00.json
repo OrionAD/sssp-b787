@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-27-00-00a-110a-a_009-00",
+  "ata": "33",
+  "subAta": "27",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-27-00-00A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Galley Lights \u2013 Operation\nSystems Description Section\n787Galley Lights\nOperation\nDescription1.GeneralThe galley area lights are set by the CAP (Cabin Attendant Panel) and the galley area light switch. The area lights can show scenes like the cabin area lights.The galley insert has an electrical panel with CB (Circuit Breaker)s and switches. The galley insert has work lights and a control switch. The work lights are part of the galley insert. The work lights are LED (Light Emitting Diode)s. The work lights can show white light only. Use the WORK LIGHT switch to control the galley work lights.2.Area LightsThe galley area lights are LED (Light Emitting Diode) lights. The galley area light switch selects between preset brightness settings and control with the CAP (Cabin Attendant Panel) menu. These are the positions of the galley area light switch:\u25cfOFF\u25cfDIM\u25cfBRT\u25cfAUTO.You use the DIM and BRT switch positions to show white light from the galley area lights.When the galley area light switch is set to AUTO, you use the CAP (Cabin Attendant Panel) to control the galley lights. The galley area lights can show scenes like the cabin area lights.Select the cabin lighting menu item on a CAP (Cabin Attendant Panel) to show the lighting control menu. The area select indicator in the screen lets you select the area of the cabin to control.The CDB (Configuration Database) in the CSSC (Cabin Services System Controller) supplies this lighting information:\u25cfName of area\u25cfNumber of area segments\u25cfLighting controls.The lighting operation is set by selecting a scene. A scene is a programmed sequence of light effects. Each scene can be a fixed intensity and color or can change over a period of time. The scenes are modified through the LDB (Lighting Database). You change the scenes available through the maintenance software load.To select a scene, scroll through the list using the up and down arrows, or touch the desired scene description . The scene then shows in the CURRENT SCENE box.Touch START to start the selected scene.Touch HOLD to pause the current scene.Touch RESUME to make the scene start again.The TIME REMAINING box shows the time remaining for the scene. If the scene is cyclical, the TIME REMAINING box shows the total time for all cycles.Touch START to cancel the previous scene and start a new scene.Figure\u00a01\u00a0\u00a0GALLEY LIGHTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY LIGHTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-24-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "24",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-24-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Waste Compartment Fire Extinguishing - Lavatory Waste Compartment Fire Extinguisher Bottle \u2013 Component Description\nSystems Description Section\n787Lavatory Waste Compartment Fire Extinguishing - Lavatory Waste Compartment Fire Extinguisher Bottle\nComponent Description\nDescription1.PurposeThe lavatory waste compartment fire extinguisher extinguishes fires in the waste compartment.2.Physical DescriptionA non-Halon fire extinguisher is in the lavatory waste compartment.The fire extinguishing agent is HFC-227 (heptafluoropropane)The fire extinguisher is a steel container with an internal volume of 9\u00a0in3 (0\u00a0l). The container has two discharge tubes on the bottom of the container. Each discharge tube has an end cap sealed with a fusible alloy. The end caps keep the fire extinguishing agent in the container.3.LocationThe fire extinguisher is above the waste container in the cabinet under the sink. The fire extinguisher nozzles point into the waste container. Open the cabinet under the sink for access.4.Functional DescriptionThe container operates automatically when the temperature of the end caps reaches a predetermined value. The discharge tubes control the direction of the flow of the extinguishing agent.The container will fully release its contents in 3 to 15 seconds. A lavatory waste compartment temperature indicator strip under the sink changes color if there is a fire in the waste container. You can see the indicator without removing the container to look inside.The indicator circles are normally white and will turn black to show a fire. The temperature strip has four circles. The centers of the circles are sensitive to different temperatures.Inspect the strip to see if the lavatory fire extinguisher has discharged due to heat.The container operates automatically when the temperature of the end caps increases to 170\u00b0F (77\u00b0C) to 177\u00b0F (81\u00b0C). At this temperature, the fusible alloy that seals the end caps melts and releases the end caps from the discharge tube. This lets the extinguishing agent come out of the container.Figure\u00a01\u00a0\u00a0EXTINGUISHING - LAVATORY WASTE COMPARTMENT FIRE EXTINGUISHER BOTTLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - LAVATORY WASTE COMPARTMENT FIRE EXTINGUISHER BOTTLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-04a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-04A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Flow and Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Flow and Temperature Sensor\nComponent Description\nDescription1.PurposeThe LGV (Lavatory/Galley Ventilation) flow and temperature sensor senses the temperature of the LGV (Lavatory/Galley Ventilation) air and measures the flow out of the LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger). This makes sure that the flow rate is correct. A low flow message occurs if the flow rate is less than 900 CFM (Cubic Feet per Minute) for 5 minutes.2.GeneralThe sensor has internal flow and temperature sense functions. The flow and temperature sensor senses the air flow and air temperature of the LGV (Lavatory/Galley Ventilation) air that comes out of the HX (Heat Exchanger). The data goes to the CCS (Common Core System) for PECS (Power Electronics Cooling System) control calculations. Figure\u00a01\u00a0\u00a0Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Flow and Temperature Sensor - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Flow and Temperature Sensor - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

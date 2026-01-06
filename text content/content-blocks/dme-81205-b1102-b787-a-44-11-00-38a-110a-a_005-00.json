@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-38a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-38A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test\nOperation\nDescription1.GeneralThe ENGINEERING TESTS menu has these functions:\u25cfINPUT/OUTPUT MONITOR\u25cfCOMMANDED OUTPUT\u25cfSHOP FAULTS.2.INPUT/OUTPUT MONITOR FunctionThe INPUT/OUTPUT MONITOR function shows the condition of the discrete and the ARINC (Aeronautical Radio Incorporated) 429 data.The Warning - Function in Progress pop-up window shows if you start the INPUT/OUTPUT MONITOR function and if a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.3.COMMANDED OUTPUT FunctionUse the COMMANDED OUTPUT function to start a test of system LRU (Line Replaceable Unit)s and change the condition of commanded outputs.When you make this screen selection, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.The Warning - Function in Progress pop-up window shows if you start the COMMANDED OUTPUT function during the operation of these functions:\u25cfINPUT/OUTPUT MONITOR\u25cfLAMPS TEST.4.SHOP FAULTS FunctionThe SHOP FAULTS function shows the faults for each LRU (Line Replaceable Unit).The Reject Function pop-up window shows when you start the SHOP FAULTS and if a different CAP (Cabin Attendant Panel) has one of these functions in operation:\u25cfSHOP FAULTS\u25cfALL TEST\u25cfDATALOAD.The Warning - Function in Progress pop-up window shows when you start the SHOP FAULTS function during both of these conditions:\u25cfA different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.\u25cfThe conditions for the Reject Function pop-up window are not in operation.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

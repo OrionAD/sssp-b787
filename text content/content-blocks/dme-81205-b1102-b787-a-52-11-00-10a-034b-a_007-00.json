@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-10a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-10A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Hold-Open Mechanism \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Hold-Open Mechanism\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) hold-open mechanism holds the PED (Passenger Entry Door) to the door cutout when the PED (Passenger Entry Door) is in the full open position. When the PED (Passenger Entry Door) gets to the full open position, the hinge arm contacts two rubber bumpers that make sure that the PED (Passenger Entry Door) does not damage airplane structure. The hold-open hook on the hinge arm engages the catch on the hinge fitting, which is on the fuselage. This holds the PED (Passenger Entry Door) in the open position. When you pull the hold-open release handle, this disengages the hook from the catch and the PED (Passenger Entry Door) can then move to the closed position. As part of the PED (Passenger Entry Door) open or close sequence, you can also use the hold-open release handle to push or pull on the door.The hold-open mechanism is on the hinge arm and has these components:\u25cfHandle\u25cfRelease linkage rod\u25cfHook.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HOLD-OPEN MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HOLD-OPEN MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

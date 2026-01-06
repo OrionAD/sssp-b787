@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-06a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-06A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System - APU Permanent Magnetic Generator Stator \u2013 Component Description\nSystems Description Section\n787APU Engine Fuel System - APU Permanent Magnetic Generator Stator\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)PMG (Permanent Magnetic Generator) supplies power to the APU (Auxiliary Power Unit) fuel module after APU (Auxiliary Power Unit) start and during operation.2.Physical DescriptionThe APU (Auxiliary Power Unit) battery supplies power to the APU (Auxiliary Power Unit) fuel module during APU (Auxiliary Power Unit) start. The APU (Auxiliary Power Unit)PMG (Permanent Magnetic Generator) supplies power after the APU (Auxiliary Power Unit) gets to 70 percent speed. The PMG (Permanent Magnetic Generator) has a rotor and a stator.If the PMG (Permanent Magnetic Generator) has a failure during APU (Auxiliary Power Unit) operation, the APU (Auxiliary Power Unit) battery supplies power to the fuel module.The PMG (Permanent Magnetic Generator) is on the front face of the gearbox between the two ASG (APU Starter Generator)s. The gearbox operates the PMG (Permanent Magnetic Generator).Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU PERMANENT MAGNETIC GENERATOR STATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU PERMANENT MAGNETIC GENERATOR STATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

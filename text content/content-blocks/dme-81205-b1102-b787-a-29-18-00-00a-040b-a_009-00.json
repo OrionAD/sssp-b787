@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-00a-040b-a_009-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Ground Servicing System \u2013 General System Description\nSystems Description Section\n787Ground Servicing System\nGeneral System Description\nDescription1.GeneralThe hydraulic ground servicing system has these components:\u25cfReservoir manual fill hand pump\u25cfReservoir fill filter module\u25cfReservoir (fill filter module) filter element\u25cfReservoir fill selector valve\u25cfReservoir fill remote quantity indicator gauge\u25cfReservoir fill LP (Low-Pressure) check valves (3).2.InterfacesThe hydraulic ground servicing system has interfaces with these components:\u25cfRDC (Remote Data Concentrator)s connected to the CDN (Common Data Network)\u25cfHydraulic indicating system quantity transducers.The hydraulic ground servicing system has an interface with the HYDIF (Hydraulic Interface Function) in the CCR (Common Computing Resource) cabinets.3.DescriptionThe components in the ground service bay are in the right MWW (Main Wheel Well) on the aft bulkhead. These components are used to service the hydraulic reservoirs. A four-position reservoir fill selector valve selects one of the hydraulic systems for servicing. A lever on the valve controls the selector valve position. A reservoir fill LP (Low-Pressure) check valve connects the selector valve to the return side of the selected hydraulic system. Set the selector valve to the OFF position after servicing.When the CCR (Common Computing Resource) cabinets have power, a switch on the reservoir fill selector valve sends a discrete signal in relation to the hydraulic system selected. An RDC (Remote Data Concentrator) sends the signal to the HYDIF (Hydraulic Interface Function) through the CDN (Common Data Network). The HYDIF (Hydraulic Interface Function) sends data back to the RDC (Remote Data Concentrator) that supplies current to the reservoir fill remote quantity indicator to show the system fluid quantity. An analog needle on the indicator moves to show the related reservoir quantity.A pressure fill connection can receive pressurized hydraulic fluid from a ground service cart. The connection has a cover when it is not in use.The reservoir fill manual pump is used to manually service the hydraulic systems. You use the pump handle to operate the manual pump. The manual pump suction hose connects on one end to the manual pump. The other end of the hose goes in the hydraulic fluid container. When the hose is not in use, you put the suction end in a protective cover.The reservoir fill filter module removes contamination from the hydraulic fluid before the fluid goes into the hydraulic systems.The hydraulic system uses ExxonMobil HyJet V (BMS3-11 Type V, Grade C) or Skydrol HP-5 (BMS3\u201311 Type V Grade A or Grade C) hydraulic fluids. These are a low-density, phosphate-ester based hydraulic fluid.Figure\u00a01\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - HYDRAULIC GROUND SERVICING (29-18)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - HYDRAULIC GROUND SERVICING (29-18)Figure\u00a03\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a04\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTION - QUANTITY INDICATING - VISUAL INDICATOR\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - GENERAL SYSTEM DESCRIPTION - QUANTITY INDICATING - VISUAL INDICATORLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

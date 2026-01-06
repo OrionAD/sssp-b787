@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-71-00-04a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "71",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-71-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Humidification System - Humidifier Pad \u2013 Component Description\nSystems Description Section\n787Humidification System - Humidifier Pad\nComponent Description\nDescription1.PurposeThe humidifier pad holds water to moisten the air supply airflow.2.GeneralThe humidifier pad is a fiberglass mesh material in a removable tray assembly. The pad assembly is behind an access panel on the face of the humidifier. A supply of water from the potable water system keeps the humidifier pad wet. If too much water goes to the pad, it flows out to a tray at the bottom and goes out to the airplane bilge area.The pad must be changed at intervals.A tubing quick-release connector, pad retention clips, and a removal handle let the pad be easily removed.Figure\u00a01\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - TUBING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - TUBING - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - RETENTION CLIPS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - RETENTION CLIPS - COMPONENT DESCRIPTIONFigure\u00a04\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - REMOVAL HANDLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER PAD - REMOVAL HANDLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

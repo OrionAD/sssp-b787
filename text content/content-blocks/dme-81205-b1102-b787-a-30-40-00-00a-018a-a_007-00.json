@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-40-00-00a-018a-a_007-00",
+  "ata": "30",
+  "subAta": "40",
+  "system": "Ice & Rain Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-40-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Windows, Windshields, and Doors \u2013 Introduction\nSystems Description Section\n787Windows, Windshields, and Doors\nIntroduction\nDescription1.PurposeThe windows ice and rain protection system makes sure that ice and fog do not collect on the windows of the flight compartment. The system also includes a wiper/washer system that can clean the windshield and remove rain from it. The windshield washer is for ground use only. It can be used during taxi.Figure\u00a01\u00a0\u00a0WINDOWS, WINDSHIELDS, AND DOORS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOWS, WINDSHIELDS, AND DOORS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

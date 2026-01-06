@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-82a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-82A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Faults Summary \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Faults Summary\nOperation\nDescription1.GeneralThe system keeps a log of the FDE (Flight Deck Effect) faults. Go to the FLIGHT DECK EFFECTS (FDE) - HISTORY FAULTS screen to see the faults in the log. This function shows this data about each FDE (Flight Deck Effect) fault:\u25cfDate and time of the first occurrence of the fault\u25cfDate and time of the last time that the fault occurred\u25cfNumber of times the fault occurred\u25cfPart number of the CDB (Configuration Database)\u25cfNumber of faults and the fault number of the fault shown\u25cfName of the LRU (Line Replaceable Unit)\u25cfBrief description of the fault condition\u25cfMaintenance message (these are not the same as a CMC (Central Maintenance Computer) maintenance message)\u25cfPossible causes for the fault.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - FAULTS SUMMARY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - FAULTS SUMMARY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

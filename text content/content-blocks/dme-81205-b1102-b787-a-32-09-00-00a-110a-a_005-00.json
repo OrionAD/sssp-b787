@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-00a-110a-a_005-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-00A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Air/Ground System - Indications \u2013 Operation\nSystems Description Section\n787Air/Ground System - Indications\nOperation\nDescription1.Landing Gear Indication and Steering Maintenance PageThe landing gear indication and steering maintenance page shows the following:Tail strike sensor information \u2013 voltage to the two channels (SYS 1 and SYS 2)Nose gear indication sensor data:\u25cfDown sensor/target information \u2013 NEAR/FAR\u25cfLocked sensor/target information \u2013 NEAR/FAR\u25cfDoor closed sensor information \u2013 NEAR/FAR.Main gear indication sensor data:\u25cfUplocked sensor information \u2013 NEAR/FAR\u25cfDoor closed sensor information \u2013 NEAR/FAR\u25cfSide brace down sensor information \u2013 NEAR/FAR\u25cfDrag brace down sensor information \u2013 NEAR/FAR.Hydraulic pressure information:\u25cfCenter system pressure \u2013 overall center system pressure\u25cfMLG (Main Landing Gear) system pressure \u2013 detected by the MLG (Main Landing Gear) pressure transmitter\u25cfNLG (Nose Landing Gear) system pressure \u2013 detected by the NLG (Nose Landing Gear) pressure transmitter\u25cfNLGIV (Nose Landing Gear Isolation Valve) pressure \u2013 detected by a transmitter on the isolation valve.Air/ground information:\u25cfTilt 1 and 2 information \u2013 NEAR/FAR\u25cfStrut 1 and 2 information \u2013 NEAR/FAR\u25cfOut \u2013 GND/AIR or SIM.NWS (Nose Wheel Steering) (SYS 1 and SYS 2):\u25cfCAPT and F/O TILLER positions (tiller input) \u2013 degrees of NWS (Nose Wheel Steering) tiller input\u25cfCAPT F/O RPDS SW (rudder pedal disconnect switch) positions \u2013 ON/OFF\u25cfFCE NWS COMMAND (FCE (Flight Control Electronics)NWS (Nose Wheel Steering) command) \u2013 (rudder pedal input) \u2013 degrees of NWS (Nose Wheel Steering) pedal input\u25cfNWS ANGLE (NWS (Nose Wheel Steering) angle) \u2013 degrees of NWS (Nose Wheel Steering) input\u25cfTOW LEVER position \u2013 ON/OFF\u25cfCHANNEL STATUS (indicates which REU (Remote Electronics Unit) channel is in charge) \u2013 CTRL/STBY.Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

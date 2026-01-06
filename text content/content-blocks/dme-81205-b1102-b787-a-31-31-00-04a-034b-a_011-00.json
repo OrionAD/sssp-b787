@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-04a-034b-a_011-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Recorder System - Flight Deck Area Microphone \u2013 Component Description\nSystems Description Section\n787Flight Recorder System - Flight Deck Area Microphone\nComponent Description\nDescription1.Flight Deck Area Microphone and PreamplifierThe FRS (Flight Recorder System) includes a flight deck area microphone in the P5 panel. The microphone is a cardioid condenser microphone with a 200 Hz (Hertz) to a 10 kHz (kilohertz) frequency response. The amplifier has three analog audio output channels. One channel goes to the forward FR (Flight Recorder). One channel goes to the aft FR (Flight Recorder). One channel goes to a headphone connector on the P40 panel.A test of the microphone's preamplifier occurs automatically during power-up. If the test fails, a status message shows.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT DECK AREA MICROPHONE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT DECK AREA MICROPHONE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT DECK AREA MICROPHONE - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - FLIGHT DECK AREA MICROPHONE - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-06a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System - Fuel Jettison Isolation Check Valve \u2013 Component Description\nSystems Description Section\n787Fuel Jettison System - Fuel Jettison Isolation Check Valve\nComponent Description\nDescription1.PurposeThe fuel jettison isolation check valve has these functions:\u25cfLets fuel flow from the main tanks to the engines and to the refuel/jettison manifold during jettison operation\u25cfPrevents the reverse flow of fuel to the OJ (Override/Jettison) pumps\u25cfMakes sure that air from the center tank does not go into the fuel feed system during suction feed operation. 2.Physical DescriptionThere are two check valves. They are in the center tank. There is one on each side of the crossfeed valve. The check valves are between the output of the related OJ (Override/Jettison) pump and the fuel feed manifold. They are 3-inch poppet-type check valves. When the check valve is open, it has a very small pressure drop. Because of this, there is no effect on normal engine feed operations.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-01a-034b-a_009-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery \u2013 Component Description\nSystems Description Section\n787Batteries - Battery\nComponent Description\nDescription1.GeneralThe main and APU (Auxiliary Power Unit) batteries are eight-cell lithium-ion batteries with a 65 ampere-hour capacity. The main and APU (Auxiliary Power Unit) batteries are interchangeable.When AC (Alternating Current) power is not available, the main battery supplies power for these functions:\u25cfAll the components that deploy the RAT (Ram Air Turbine)\u25cfFlight-critical components until the RAT (Ram Air Turbine) deploys\u25cfElectric brake system when all other 28V (Volts)DC (Direct Current) power sources are not available\u25cfLeft tank refueling\u25cfDC (Direct Current) loads that are necessary for ground operation\u25cfAirplane towing operations.The APU (Auxiliary Power Unit) battery supplies electrical power to start the APU (Auxiliary Power Unit) and position lights during airplane towing operations.2.Physical CharacteristicsThe batteries have a nominal out voltage of 28.8V (Volts)DC (Direct Current). The open circuit voltage of a fully charged battery is 31.9V (Volts)DC (Direct Current).These are the properties of the battery:\u25cfIn an aluminum case\u25cfWeight: 64.6\u00a0lb (29.3\u00a0kg) (approximate)\u25cfLength: 14.3\u00a0in. (36.3\u00a0cm)\u25cfWidth: 13.4\u00a0in. (34.0\u00a0cm)\u25cfHeight: 8.47\u00a0in. (21.5\u00a0cm).The battery has two temperature sensors that send temperature data to the BCU (Battery Charger Unit).The battery has a terminal block and an electrical connector. The terminal block connects the high power output. The electrical connector connects control and status signals.The case has two mounting flanges and handling straps. Bolts attach the mounting flanges to rails inside the battery enclosures.When no other power is on the airplane, the HBB (Hot Battery Bus) supplies power to the PCM (Power Conditioning Module) in the CCR (Common Computing Resource) cabinets.Figure\u00a01\u00a0\u00a0BATTERIES - BATTERY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

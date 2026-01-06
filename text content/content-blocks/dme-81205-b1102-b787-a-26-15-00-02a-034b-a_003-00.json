@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-15-00-02a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "15",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-15-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fire Detection System - Fire Detection - APU Remote Warning \u2013 Component Description\nSystems Description Section\n787APU Fire Detection System - Fire Detection - APU Remote Warning\nComponent Description\nDescription1.GeneralThe APU (Auxiliary Power Unit) has fire indications and control on the P40 panel on the NLG (Nose Landing Gear) strut for ground operation.2.DescriptionThere are controls and indications on the nose landing gear P40 panel. These controls and indications are used as remote control and indications of the APU (Auxiliary Power Unit) fire protection system.These are the controls on the P40 panel:\u25cfAPU (Auxiliary Power Unit) FIRE SHUTDOWN switch (red)\u25cfAPU (Auxiliary Power Unit) BOTTLE DISCHARGE switch (black).These are the indications on the P40 panel:\u25cfAPU (Auxiliary Power Unit) FIRE light (red)\u25cfFIRE BOTTLE ARMED light (amber).When you push the APU (Auxiliary Power Unit) FIRE SHUTDOWN switch, these things happen:\u25cfThe APU (Auxiliary Power Unit) shuts down\u25cfThe APU (Auxiliary Power Unit) fire extinguisher bottle arms\u25cfThe FIRE BOTTLE ARMED light comes on.When you push the APU (Auxiliary Power Unit) BOTTLE DISCHARGE switch, these things happen:\u25cfThe APU (Auxiliary Power Unit) fire extinguishing bottle squib activates\u25cfThe APU (Auxiliary Power Unit) fire extinguishing bottle releases the extinguishing agent into the APU (Auxiliary Power Unit) compartment.The crew call horn is in the nose wheel well. The horn sounds when there is an APU (Auxiliary Power Unit) fire indication.Figure\u00a01\u00a0\u00a0APU FIRE DETECTION SYSTEM - FIRE DETECTION - APU REMOTE WARNING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE DETECTION SYSTEM - FIRE DETECTION - APU REMOTE WARNING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

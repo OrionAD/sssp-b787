@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-05a-034b-a_008-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - ILS Glideslope Antenna \u2013 Component Description\nSystems Description Section\n787INR System - ILS Glideslope Antenna\nComponent Description\nDescription1.GeneralThe glideslope antenna is a dual-element antenna.Each element receives glideslope signals and sends them to the INR (Integrated Navigation Radio)s.One element of the antenna sends the glideslope signals to the left INR (Integrated Navigation Radio). The other element sends the glideslope signals to the right INR (Integrated Navigation Radio).The INR (Integrated Navigation Radio)s use the glideslope signals to find the vertical deviation of the airplane position from the normal landing glide path to the runway touchdown area.2.DescriptionThese are the dimensions and weight of the glideslope antenna:\u25cfLength (maximum): 2.0\u00a0in. (5.08\u00a0cm)\u25cfWidth (maximum): 4.6\u00a0in. (11.68\u00a0cm)\u25cfHeight (maximum): 6.9\u00a0in. (17.53\u00a0cm)\u25cfWeight (maximum): 0.6\u00a0lb (272\u00a0g).The glideslope antenna has one type C connector.Figure\u00a01\u00a0\u00a0INR SYSTEM - ILS GLIDESLOPE ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - ILS GLIDESLOPE ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - ILS GLIDESLOPE ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - ILS GLIDESLOPE ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

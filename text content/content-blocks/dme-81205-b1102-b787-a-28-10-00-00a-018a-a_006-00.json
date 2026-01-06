@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-10-00-00a-018a-a_006-00",
+  "ata": "28",
+  "subAta": "10",
+  "system": "Fuel",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-10-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Fuel Storage \u2013 Introduction\nSystems Description Section\n787Fuel Storage\nIntroduction\nDescription1.PurposeThe fuel storage system holds the fuel necessary for engine and Auxiliary Power Unit (APU) operation. The fuel storage system also does these functions:\u25cfGives maintenance access\u25cfPrevents large pressure differences\u25cfHelps drain the fuel tanks.2.Abbreviations and Acronyms\u25cfAPU (Auxiliary Power Unit)\u25cfSOB (Side of Body)\u25cfWTBF (Wing-to-Body Fairing)Figure\u00a01\u00a0\u00a0FUEL STORAGE - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL STORAGE - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

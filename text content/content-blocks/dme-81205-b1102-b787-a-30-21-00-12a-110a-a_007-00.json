@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-12a-110a-a_007-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-12A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - System Test \u2013 Operation\nSystems Description Section\n787Engine Anti-Ice - System Test\nOperation\nDescription1.GeneralThese are the CMCF (Central Maintenance Computing Function) system tests available for EAI (Engine Anti-Ice).Figure\u00a01\u00a0\u00a0Engine Anti-Ice - System Test - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Engine Anti-Ice - System Test - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

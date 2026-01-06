@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-20a-110a-a_008-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-20A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Tests Display 1 \u2013 Operation\nSystems Description Section\n787CMCF - Ground Tests Display 1\nOperation\nDescription1.ATA Chapter and NameThis field shows the ATA (Air Transport Association) chapter and system name from the initial selection on the ground tests selection dialog box.2.Test Type TitleThis field shows the test type title from the initial selection on the ground tests selection dialog box.3.Test TitleThis field shows the test title from the initial selection on the ground tests selection dialog box.4.Test Condition Messages and Test Control ButtonsThe TEST CONDITION messages field can show these messages:\u25cfREADY\u25cfINHIBITED\u25cfCAN NOT OPERATE\u25cfOPERATING\u25cfPASSED\u25cfFAILED\u25cfSTOPPED.These are the possible test control buttons:\u25cfSTART TEST\u25cfSTOP TEST\u25cfOPERATE TEST AGAIN\u25cfTO TEST.The test condition READY shows when no inhibit conditions or no interference conditions exist. The START TEST button shows next to the READY message.Push the START TEST button to cause the test to start. The test condition OPERATING shows after you push the START TEST button.When OPERATING shows, the button changes to STOP TEST.Push the STOP TEST button to cause the test condition STOPPED to show.At the completion of the test, PASSED or FAILED shows.The OPERATE TEST AGAIN shows for these test conditions:\u25cfSTOPPED\u25cfPASSED\u25cfFAILED.Push the OPERATE TEST AGAIN button to cause the precondition to show.The TO TEST button shows for these test conditions:\u25cfINHIBITED\u25cfCAN NOT OPERATE.The test condition INHIBITED shows when there is a test inhibit condition.Push the TO TEST button to show the test inhibit dialog box.The test condition CAN NOT OPERATE shows if a test interference condition exists. Push the TO TEST selection to show the test interference dialog box.5.Text FieldThe text field shows the MM (Maintenance Message) summary group and reported test results when a test fails.If the test condition STOPPED shows, and you stop the test, or if the system in test stops the test, the text field shows one of these messages:\u25cfTest stopped due to user request\u25cfTest stopped due to member system request.6.Text Field TitleIf the test condition FAILED or STOPPED shows, the title of the text field is CAUSE.7.ButtonsThe MAINTENANCE MESSAGE DATA selection is available when an MM (Maintenance Message) summary group shows for a test that fails.Push the SHOW NOTES button to show the notes dialog box for the applicable ground test. Notes text for the dialog box must be in the AMI (Airline Modifiable Information) for the SHOW NOTES button to show.Push the NEW TEST selection to show the ground tests selection dialog box.Figure\u00a01\u00a0\u00a0CMCF - GROUND TESTS DISPLAY 1 - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - GROUND TESTS DISPLAY 1 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

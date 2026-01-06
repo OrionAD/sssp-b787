@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-01a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Center Stowage Bin \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Center Stowage Bin\nComponent Description\nDescription1.PurposeThe center stowage bins are overhead stowage areas for passengers' belongings and for emergency equipment.2.GeneralThe center stowage bins have interfaces with these components:\u25cfIndirect ceiling lights\u25cfPSU (Passenger Service Unit)s.The indirect ceiling lights are attached above the center stowage bins.Each of the PSU (Passenger Service Unit)s aligns directly with a stowage bin.Seals on the edges and sides of the stowage bins decrease vibration noise.You open a center storage bin by using a latch on the front of the bin. A tool unlocks the emergency release latch if the storage bin does not open normally.Figure\u00a01\u00a0\u00a0STOWAGE COMPARTMENTS - CENTER STOWAGE BIN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STOWAGE COMPARTMENTS - CENTER STOWAGE BIN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

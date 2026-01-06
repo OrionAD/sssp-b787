@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-04a-034b-a_011-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "SATCOM System - Satellite Data Unit \u2013 Component Description\nSystems Description Section\n787SATCOM System - Satellite Data Unit\nComponent Description\nDescription1.GeneralThese are the functions of the SDU (Satellite Data Unit):\u25cfSystem interface and controller for the SATCOM (Satellite Communications System)\u25cfTwo voice channels\u25cfOne data channel\u25cfPosition and frequency data for each satellite\u25cfChanges intermediate-frequency signals to RF (Radio Frequency) signals for the satellites\u25cfHigh-power amplifier that increases the transmit signals to a maximum of 60 W (Watts).The SDU (Satellite Data Unit) has these front panel indicators:\u25cfSDU FAULT\u25cfANT FAULT\u25cfCHANNEL MODULE\u25cfCPU AVAILABLE\u25cfLOG ON STATUS\u25cfSELF TEST PASS.\u00a0The front panel has a TEST switch.Use the CMCF (Central Maintenance Computing Function) to do a ground test.The SDU (Satellite Data Unit) gets power from the 115V (Volts)AC (Alternating Current) left main bus through RPDU (Remote Power Distribution Unit) 33.Figure\u00a01\u00a0\u00a0SATCOM SYSTEM - SATELLITE DATA UNIT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - SATELLITE DATA UNITLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

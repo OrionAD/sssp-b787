@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-49-00-00a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "49",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-49-00-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Tire Pressure Indication System - Nose Landing Gear Axle Remote Data Concentrator \u2013 Component Description\nSystems Description Section\n787Tire Pressure Indication System - Nose Landing Gear Axle Remote Data Concentrator\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator)s monitor tire pressure from a wireless tire pressure sensor. An antenna, located at the outer rim, communicates wirelessly with the tire pressure sensor. The BSCU (Brake System Control Unit) software is loadable. Its data is sent to the BSCU (Brake System Control Unit) using a CAN (Controller Area Network) bus.2.GeneralThe NLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator) is attached to a mounting adapter that is installed onto the axle. Power and CAN (Controller Area Network) bus signals are routed to the unit through a connector on the back of the ARDC (Axle Remote Data Concentrator). The ARDC (Axle Remote Data Concentrator) is made of an antenna located at its outer rim to communicate with the tire pressure sensor.The NLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator) contains a circuit board that provides conversion and computation of the tire pressure for the nose gear and communicates to the BSCU (Brake System Control Unit)s using a CAN (Controller Area Network) bus.Figure\u00a01\u00a0\u00a0TIRE PRESSURE INDICATION SYSTEM - NOSE LANDING GEAR AXLE REMOTE DATA CONCENTRATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TIRE PRESSURE INDICATION SYSTEM - NOSE LANDING GEAR AXLE REMOTE DATA CONCENTRATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

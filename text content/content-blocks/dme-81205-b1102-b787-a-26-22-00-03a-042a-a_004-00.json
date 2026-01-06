@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-03a-042a-a_004-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-03A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing - APU Fire Extinguishing Bottle \u2013 Description of Function\nSystems Description Section\n787APU Fire Extinguishing - APU Fire Extinguishing Bottle\nDescription of Function\nDescription1.GeneralThe APU (Auxiliary Power Unit) fire extinguishing system has these components:\u25cfOne fire extinguishing bottle \u2013 on the forward side of the APU (Auxiliary Power Unit) firewall\u25cfExtinguishing agent plumbing from the bottle to the APU (Auxiliary Power Unit) compartment\u25cfControls and indications \u2013 in the flight compartment and the service and APU (Auxiliary Power Unit) shutdown panel.The APU (Auxiliary Power Unit) fire extinguishing bottle has these components:\u25cfDischarge outlet, which has an electrically activated explosive device (squib)\u25cfElectrically activated explosive device will rupture a restraining disc and release fire extinguishing agent into the plumbing\u25cfA TCPT (Temperature Compensated Pressure Transducer), which monitors the pressure in the bottle and provides an indication in the flight compartment.Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

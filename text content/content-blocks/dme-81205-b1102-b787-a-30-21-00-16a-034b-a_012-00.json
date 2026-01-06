@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-16a-034b-a_012-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-16A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - Engine Anti-Ice Valve Controller \u2013 Component Description\nSystems Description Section\n787Engine Anti-Ice - Engine Anti-Ice Valve Controller\nComponent Description\nDescription1.PurposeThe EAI (Engine Anti-Ice) valve controller controls theEAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve).2.GeneralThe EAI (Engine Anti-Ice) valve controller is an electrically operated pneumatic device. The controller gets control data from the MEDC (Main Engine Data Concentrator). The control data is an electrical input to the torque motor of the controller. The torque motor controls the quantity of air to the PRSOV (Pressure Regulating and Shutoff Valve) to change the valve position.Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE VALVE CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE VALVE CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

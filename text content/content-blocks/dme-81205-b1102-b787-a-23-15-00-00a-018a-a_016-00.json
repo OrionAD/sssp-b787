@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-00a-018a-a_016-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-00A-018A-A_016-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Satellite Communications (SATCOM) System \u2013 Introduction\nSystems Description Section\n787Satellite Communications (SATCOM) System\nIntroduction\nDescription1.PurposeThe Satellite Communications System (SATCOM) uses ground stations and satellites for communication of data and voice messages with the airplane.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfAGU (Audio Gateway Unit)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCMF (Communication Management Function)\u25cfDCMF (Data Communication Management Function)\u25cfDLNA (Diplexer Low Noise Amplifier)\u25cfECB (Electronic Circuit Breaker)\u25cfEE (Electronic Equipment)\u25cfERS (Earth Reference System)\u25cfGES (Ground Earth Station)\u25cfHDD (Head-Down Display)\u25cfHGA (High Gain Antenna)\u25cfHM (Health Management)\u25cfORT (Owner Requirements Table)\u25cfPFD (Primary Flight Display)\u25cfRF (Radio Frequency)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSATCOM (Satellite Communications System)\u25cfSDU (Satellite Data Unit)\u25cfTCP (Tuning Control Panel).Figure\u00a01\u00a0\u00a0SATELLITE COMMUNICATIONS (SATCOM) SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATELLITE COMMUNICATIONS (SATCOM) SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

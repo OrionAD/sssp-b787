@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-00a-040b-a_010-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights \u2013 General System Description\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights\nGeneral System Description\nDescription1.GeneralThe landing, runway turnoff, and taxi lights system has these components:\u25cfNose landing lights\u25cfWing landing lights\u25cfRunway turnoff lights\u25cfTaxi lights\u25cfA double power supply for the for the nose landing lights\u25cfA double power supply for the taxi lights\u25cfA triple power supply for the wing landing lights and runway turnoff lights on the left wing\u25cfA triple power supply for the wing landing lights and runway turnoff lights on the right wing.The landing, runway turnoff, and taxi lights system consists of the landing lights system, the runway turnoff lights system, and the taxi lights system.2.Components and InterfacesThe landing lights system has these components:\u25cfNose landing lights (2), on the upper NLG (Nose Landing Gear)\u25cfA double power supply for the nose landing lights, in the forward EE (Electronic Equipment) compartment\u25cfWing landing lights (2), in the leading edge of the left wing strakelet\u25cfWing landing lights (2), in the leading edge of the right wing strakelet\u25cfA triple power supply for the left wing landing lights\u25cfA triple power supply for the right wing landing lights.The wing landing lights get power from two channels of each triple-channel power supply. The other channel gives power to the runway turnoff light.The taxi lights system has these components:\u25cfTaxi lights (2), on the upper NLG (Nose Landing Gear)\u25cfA double power supply, in the forward EE (Electronic Equipment) compartment.The power supply has two channels. Each channel gives power to one taxi light.The runway turnoff light system has these components:\u25cfA runway turnoff light on the left wing strakelet\u25cfA runway turnoff light on the right wing strakelet\u25cfA triple power supply for the left runway turnoff light\u25cfA triple power supply for the right runway turnoff light.The runway turnoff lights get power from one channel of each triple-channel power supply. The other two channels give power to the wing landing lights.Each of the lights has interfaces with these:\u25cfThe LCP (Lighting Control Panel) on the P5 overhead panel\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit).The lights have an interface with the CCS (Common Core System) for the exterior lighting function.3.System DescriptionYou use the LEFT LANDING, NOSE LANDING, and RIGHT LANDING light switches on P5 to control the landing lights.You use the L RUNWAY TURNOFF and R RUNWAY TURNOFF switches on P5 to control the runway turnoff lights.You use the TAXI light switch on P5 to control the taxi lights.Signals from each of the switches go to an RDC (Remote Data Concentrator). The signal goes through the CDN (Common Data Network) to the CCS (Common Core System) software. The signal then goes to an RPDU (Remote Power Distribution Unit), which gives power to the light.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-41-00-01a-018a-a_004-00",
+  "ata": "32",
+  "subAta": "41",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-41-00-01A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Brake Actuation System \u2013 Introduction\nSystems Description Section\n787Brake Actuation System\nIntroduction\nDescription1.GeneralThe Main Landing Gear (MLG) wheel brake actuation system uses electric brakes to decrease the speed or stop the airplane during landing and taxi.2.Abbreviations and Acronyms\u25cfAMM (Airplane Maintenance Manual)\u25cfARDC (Axle Remote Data Concentrator)\u25cfBITE (Built-In-Test Equipment)\u25cfBSCU (Brake System Control Unit)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCAN (Controller Area Network)\u25cfDC (Direct Current)\u25cfERS (Earth Reference System)\u25cfEBA (Electric Brake Actuator)\u25cfEBAC (Electric Brake Actuator Controller)\u25cfEBPSU (Electric Brake Power Supply Unit)\u25cfEEC (Electronic Engine Control)\u25cfEE (Electronic Equipment)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFCE (Flight Control Electronics)\u25cfKTS (Knots)\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering)\u25cfLRU (Line Replaceable Unit)\u25cfLVDT (Linear Variable Differential Transformer)\u25cfMLG (Main Landing Gear)\u25cfNLG (Nose Landing Gear)\u25cfNC (Network Controller)\u25cfPSI (Pounds per Square Inch)\u25cfRF (Radio Frequency)\u25cfRTO (Rejected Take-Off)\u25cfRDC (Remote Data Concentrator)\u25cfTRA (Thrust Resolver Angle)\u25cfTRU (Transformer Rectifier Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0BRAKE ACTUATION SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

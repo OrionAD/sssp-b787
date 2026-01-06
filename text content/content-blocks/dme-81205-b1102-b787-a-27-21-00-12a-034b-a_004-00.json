@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-12a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Trim Module \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Trim Module\nComponent Description\nDescription1.PurposeYou use the selector on the rudder trim module to adjust rudder trim.2.GeneralThe rudder trim module is on the aisle stand. It has a rotary rudder trim switch.Turn the control in the desired direction of rudder trim:\u25cfClockwise for airplane nose right\u25cfCounterclockwise for airplane nose left.The control sends these switch signals:\u25cfTrim direction\u25cfTrim rate.Turn the control more to cause the rudder to move faster.Switch signals go to the FCE (Flight Control Electronics) cabinets.The FCE (Flight Control Electronics) cabinets make the trim commands and send them to the rudder trim actuator.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER TRIM MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER TRIM MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

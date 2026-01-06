@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-08a-110a-a_003-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-08A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System - CMCF Other Functions \u2013 Operation\nSystems Description Section\n787Nitrogen Generation System - CMCF Other Functions\nOperation\nDescription1.GeneralThe NGS (Nitrogen Generation System) SPECIAL FUNCTIONS lets you select one of these maintenance modes:\u25cfNGS (Nitrogen Generation System) Pack On maintenance mode\u25cfNGS (Nitrogen Generation System) Pack Off maintenance mode\u25cfNGS (Nitrogen Generation System) Return to Normal Operation.2.OperationThe Pack On maintenance mode starts the NGS (Nitrogen Generation System). It removes fumes from the fuel tanks for maintenance or after the airplane has been parked for extended times. This maintenance mode stops after 8 hours of gate operation or by selecting the Return to Normal Operation mode.The Pack Off maintenance mode does a controlled shutdown of the NGS (Nitrogen Generation System).The Return to Normal Operation mode stops the operation of the Pack On or Pack Off maintenance modes. It puts the NGS (Nitrogen Generation System) in the normal condition.The NGS (Nitrogen Generation System) Pack On and Pack Off maintenance modes will be unlatched when APU (Auxiliary Power Unit), external power, or battery power is removed from the airplane, causing it to be electrically dead. This results because the NGS (Nitrogen Generation System) function in the CCS (Common Core System) does not save the SPECIAL FUNCTIONS data in NVM (Non Volatile Memory). The SPECIAL FUNCTIONS will have to be repeated again when power is restored.The NGS (Nitrogen Generation System) Pack On makes sure that there is sufficient inert gas in the fuel tanks after maintenance and extended shutdown periods. The ground test enable switch must be set to ENABLE. The function operates the NGS (Nitrogen Generation System) manually in maintenance mode.The NGS (Nitrogen Generation System) Pack Off can be turned off in these ways:\u25cfIn SPECIAL FUNCTIONS\u25cfAutomatically.The test duration is 2 to 5 minutes.Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATIONFigure\u00a02\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATIONFigure\u00a03\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATIONFigure\u00a04\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF OTHER FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

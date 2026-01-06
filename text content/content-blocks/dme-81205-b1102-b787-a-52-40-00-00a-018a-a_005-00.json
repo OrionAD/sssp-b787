@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-00a-018a-a_005-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-00A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors \u2013 Introduction\nSystems Description Section\n787Service and Miscellaneous Doors\nIntroduction\nDescription1.PurposeEquipment compartment doors give maintenance access to compartments that contain components and equipment. Service doors give maintenance access for component servicing.2.Abbreviations and Acronyms\u25cfAEEAD (Aft Electronic Equipment Access Door)\u25cfAPS (Auxiliary Power System)\u25cfAPU (Auxiliary Power Unit)\u25cfCFRP (Carbon Fiber Reinforced Plastic)\u25cfECS (Environmental Control System)\u25cfEE (Electronic Equipment)\u25cfFAD (Forward Access Door)\u25cfFEEAD (Forward Electronic Equipment Access Door)\u25cfWTBF (Wing-to-Body Fairing)Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

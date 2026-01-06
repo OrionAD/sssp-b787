@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-09a-110a-a_011-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-09A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Application Manager Status \u2013 Operation\nSystems Description Section\n787EFB - Application Manager Status\nOperation\nDescription1.GeneralWhen you select an EFB (Electronic Flight Bag) page from the EFB (Electronic Flight Bag) main menu, that page shows these items:\u25cfScreen title\u25cfOn-screen buttons\u25cfEFB (Electronic Flight Bag) status messages.2.Screen TitleThe application manager controls the top two lines of the EFB (Electronic Flight Bag) display at all times. It uses this space to show the title of the current page and the status of the EFB (Electronic Flight Bag).3.On-Screen ButtonsWhen the page shows, the available application or function buttons show. These are the colors of the on-screen buttons that show the status of the function:\u25cfGray background with white text \u2013 the function is available for selection\u25cfBlack background with white border and white text \u2013 the function is selected\u25cfBlack background with cyan border and text \u2013 the function is not available at this time\u25cfWhen the cursor from the CCD (Cursor Control Device) enters an active function area of a button, the border changes to magenta. When you push the selection switch on the CCD (Cursor Control Device), the border changes to white and the function activates.\u25cfWhen your finger enters an active function area of a button on the touch screen, the border changes to white. When you remove your finger from the touch screen, the function activates.4.EFB Status MessagesThese EFB (Electronic Flight Bag) status messages show for certain EFB (Electronic Flight Bag) conditions:\u25cfFAULT\u25cfMEMO\u25cfXFR (transfer).5.FaultThis amber message shows when there is a system or application fault. The SYSTEM page shows more details about the fault condition.6.MemoThis white message shows when an application needs attention from the flight crew. Go to the page related to the application for more details about the memo.7.XFRThis green message shows that the EFB (Electronic Flight Bag)DU (Display Unit) is in the XFR (Transfer) mode to view the contents of the other DU (Display Unit). When in the XFR (Transfer) mode, all touch screen keys and most LSK (Line Select Key) on the EFB (Electronic Flight Bag) bezel are inhibited. The XFR and MENU LSK (Line Select Key)s stay active. Push the XFR or MENU LSK (Line Select Key)s to remove the EFB (Electronic Flight Bag) from the XFR (Transfer) mode.Figure\u00a01\u00a0\u00a0EFB - APPLICATION MANAGER STATUS - OPERATION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - APPLICATION MANAGER STATUS - OPERATION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

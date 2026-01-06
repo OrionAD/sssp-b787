@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-05a-034b-a_006-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Pressure Burst Disk \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Pressure Burst Disk\nComponent Description\nDescription1.PurposeThe battery pressure burst disk opens to release gas overboard when there is a battery event. The battery pressure burst disk is the same part for the main and the APU (Auxiliary Power Unit) batteries.2.GeneralThe battery pressure burst disk is in the vent interface assembly on the battery enclosure. The vent interface connects to the vent tube assembly. When the pressure inside the battery enclosure is more than 18 PSIG (Pounds per Square Inch Gauge), the battery pressure burst disk opens to release the gases overboard through the vent tube assembly.3.Physical DescriptionThe battery pressure burst disk is a metal cylinder that is 1\u00a0in. (3\u00a0cm) thick and is 2\u00a0in. (5\u00a0cm) in diameter.Figure\u00a01\u00a0\u00a0BATTERIES - BATTERY PRESSURE BURST DISK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY PRESSURE BURST DISK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

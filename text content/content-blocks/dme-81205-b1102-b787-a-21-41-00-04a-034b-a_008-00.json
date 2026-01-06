@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-04a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System - OFAR Supply Duct Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Heating System - OFAR Supply Duct Temperature Sensor\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) supply duct temperature sensor senses the temperature of the supply air to the OFAR (Overhead Flight Attendant Rest) and sends the temperature data to the CCS (Common Core System).2.GeneralThe supply duct temperature data is part of the temperature control system of the OFAR (Overhead Flight Attendant Rest). The CCS (Common Core System) compares the supply air temperature data from the duct temperature sensor with the ambient temperature data and temperature selector control panel data for control of the temperature in the OFAR (Overhead Flight Attendant Rest).Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR SUPPLY DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR SUPPLY DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

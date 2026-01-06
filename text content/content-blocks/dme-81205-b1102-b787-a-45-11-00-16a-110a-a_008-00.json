@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-16a-110a-a_008-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-16A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Single Maintenance Message Data Display \u2013 Operation\nSystems Description Section\n787CMCF - Single Maintenance Message Data Display\nOperation\nSymptom Text for CMCF - Single Maintenance Message Data DisplayDescription1.GeneralThe MAINTENANCE message (MSG) DATA page button shows on these CMCF (Central Maintenance Computing Function) menus:\u25cfINBOUND FLIGHT DECK EFFECTS\u25cfEXISTING FLIGHT DECK EFFECTS\u25cfGROUND TEST\u25cfPRESENT LEG FAULTS\u25cfEXISTING FAULTS\u25cfFAULT HISTORY.The MAINTENANCE MSG DATA page in all menus shows this data:\u25cfDisplay title\u25cfFault information\u25cfMM (Maintenance Message) number\u25cfMM (Maintenance Message) condition\u25cfOccurrence information\u25cfRecommended maintenance action\u25cfCorrelated FDE (Flight Deck Effect).This data shows on the MAINTENANCE MSG DATA page when you push the button from the INBOUND FLIGHT DECK EFFECTS menu and the PRESENT LEG FAULTS menu:\u25cfPhase of flight\u25cfTime and date stamp.The MAINTENANCE MSG DATA page in all menus has these buttons:\u25cfNEXT MESSAGE\u25cfPREVIOUS MESSAGE\u25cfFAULT DETAILS\u25cfPARAMETRIC DATA (if applicable)\u25cfGO BACK\u25cfFAULT ISOLATION\u25cf SHOW NOTES.2.ButtonsThe ERASE FAULT button shows on the MAINTENANCE MSG DATA page when you select the button from the FAULT HISTORY menu.Push the NEXT MESSAGE button to show the next MM (Maintenance Message) in the list for the menu.Push the PREVIOUS MESSAGE button to show the previous MM (Maintenance Message) in the list for the menu.Push the FAULT DETAILS button to show a dialog box that shows the fault monitor window. Data that the LRU (Line Replaceable Unit) sends for the fault that caused the CMCF (Central Maintenance Computing Function) to make the MM (Maintenance Message) shows in the window. This data shows in the Fault Details list:\u25cfFault monitor data from LRU (Line Replaceable Unit) that originated the corresponding fault report\u25cfFault report(s) associated with the MM (Maintenance Message)\u25cfCMCF (Central Maintenance Computing Function) parametric data collected at the time of the occurrence of the fault report.The PARAMETRIC DATA button shows when the ACMF (Airplane Condition Monitoring Function) makes a parametric data report for the applicable MM (Maintenance Message). Push the PARAMETRIC DATA button to show the report.Push the GO BACK button to go to the CMCF (Central Maintenance Computing Function) menu.Push the FAULT ISOLATION button to cause the CMCF (Central Maintenance Computing Function) to send a request to the OMI (Onboard Maintenance Information). This will cause the fault isolation procedure related with the MM (Maintenance Message) to show. Push the ERASE FAULT button to erase the records of the MM (Maintenance Message)s that are in fault history.The SHOW NOTES button does not show if Notes text is not available in the AMI (Airline Modifiable Information). Push the SHOW NOTES button to cause the Notes dialog box to show.Figure\u00a01\u00a0\u00a0CMCF - SINGLE MAINTENANCE MESSAGE DATA DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - SINGLE MAINTENANCE MESSAGE DATA DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

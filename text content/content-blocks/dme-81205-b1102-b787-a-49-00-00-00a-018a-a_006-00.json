@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-00-00-00a-018a-a_006-00",
+  "ata": "49",
+  "subAta": "00",
+  "system": "APU",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-00-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Airborne Auxiliary Power \u2013 Introduction\nSystems Description Section\n787Airborne Auxiliary Power\nIntroduction\nDescription1.PurposeThe Hamilton Sundstrand APS5000A Auxiliary Power Unit (APU) supplies auxiliary electrical power to the airplane.This lets airplane systems operate independently of electrical power from ground external power or power from the engines. The APU can also supply backup electrical power in flight.The APU is the primary source of electrical power to start the engines.The APU is a part of the Auxiliary Power System (APS). Some documents refer to the APU as the APS.2.Operating LimitsAt sea level, the two APU Starter Generator (ASG)s supply a maximum of 450 Kilovolt Amperes (KVA) of continuous electrical power to the airplane electrical system. At 43,100\u00a0ft (13,137\u00a0m), the APU can supply 100 KVA of continuous electrical power. The APU can operate on the ground at altitudes of up to 14,000\u00a0ft (4267\u00a0m). The APU can be started at altitudes of up to 43,100\u00a0ft (13,137\u00a0m).3.Abbreviations and Acronyms\u25cfAGB (Accessory Gear Box)\u25cfAC (Alternating Current)\u25cfACOC (Air Cooled Oil Cooler)\u25cfATRU (Auto Transformer Rectifier Unit)\u25cfAPB (Auxiliary Power Breaker)\u25cfAPS (Auxiliary Power System)\u25cfAPU (Auxiliary Power Unit)\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfASG (APU Starter Generator)\u25cfBITE (Built-In-Test Equipment)\u25cfBPCU (Bus Power Control Unit)\u25cfCAC (Cabin Air Compressor)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMSC (Common Motor Start Controller)\u25cfCAN (Controller Area Network)\u25cfCCD (Cursor Control Device)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEMP (Electric Motor Pump)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEGT (Exhaust Gas Temperature)\u25cfFOHE (Fuel/Oil Heat Exchanger)\u25cfGNR (Generator Neutral Relay)\u25cfHX (Heat Exchanger)\u25cfHBB (Hot Battery Bus)\u25cfHz (Hertz)\u25cfKVA (Kilovolt Amperes)\u25cfKPa (kiloPascal)\u25cfLRU (Line Replaceable Unit)\u25cfMCC (Magnetic Chip Collector)\u25cfMC (Motor Controller)\u25cfMDC (Motor Driven Compressor)\u25cfNGC (Nitrogen Generation Contactor)\u25cfNGS (Nitrogen Generation System)\u25cfNVM (Non Volatile Memory)\u25cfNLG (Nose Landing Gear)\u25cfOJ (Override/Jettison)\u25cfPMG (Permanent Magnet Generator)\u25cfPSI (Pounds per Square Inch)\u25cfPSIA (Pounds Per Square Inch Ambient)\u25cfPSID (Pounds per Square Inch Differential)\u25cfPBIT (Power-up Built-In Test)\u25cfPRV (Pressure Relief Valve)\u25cfPDS (Primary Display System)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRTD (Resistive Temperature Device)\u25cfRPM (Revolutions Per Minute)\u25cfSPU (Start Power Unit)\u25cfSPUB (Start Power Unit Breaker)\u25cfSPUC (SPU Contactor)\u25cfSC (Start Contactor)\u25cfTAT (Total Air Temperature)\u25cfUMD (Universal Maintenance Device)\u25cfVFSG (Variable Frequency Starter Generator)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0AIRBORNE AUXILIARY POWER - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRBORNE AUXILIARY POWER - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

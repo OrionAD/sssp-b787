@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-20-00-00a-040b-a_014-00",
+  "ata": "21",
+  "subAta": "20",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-20-00-00A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Air Conditioning Distribution \u2013 General System Description\nSystems Description Section\n787Air Conditioning Distribution\nGeneral System Description\nDescription1.GeneralThe A/C (Air Conditioning) distribution system moves air to and from different areas in the airplane for these functions:\u25cfSend conditioned air to different areas of the airplane\u25cfVentilate an area\u25cfChange the humidity of the air\u25cfClean the air.These are the subsystems of the A/C (Air Conditioning) distribution system:\u25cfMain air distribution \u2013 includes the AVS (Alternate Ventilation System)\u25cfFlight deck conditioned air distribution\u25cfPassenger cabin conditioned air distribution\u25cfPersonal air distribution system\u25cfRecirculation system\u25cfLGV (Lavatory/Galley Ventilation) system\u25cfEquipment cooling system\u25cfCrew rest area air distribution system2.ComponentsThese are the components of the A/C (Air Conditioning) distribution system:\u25cfAir distribution ducts\u25cfAir distribution duct flow control orifices\u25cfPlenum/manifold.There are several ducts of different sizes in the airplane. There is an orifice at most duct connections to make sure that the airflow is correct into the branch systems. Risers are ducts that move air up from a lower level to a higher level. Downers are ducts that move air from a higher level to a lower level. There are also check valves that let air move only from areas without pressurization (ECS (Environmental Control System) bays) to areas of pressurization. There are two special valves that let air move from the pressurized area (the mix bay) to the unpressurized area (the pack bays). The distribution system uses different ducts for these functions:\u25cfMain air distribution\u25cfRecirculation air\u25cfVentilation air\u25cfZone temperature sensor precision\u25cfTrim air supply\u25cfPersonal air distribution and supply\u25cfAlternate ventilation air supply\u25cfOverhead crew rests air distribution\u25cfReturn air grilles (no ducts)\u25cfAir mixing.Figure\u00a01\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

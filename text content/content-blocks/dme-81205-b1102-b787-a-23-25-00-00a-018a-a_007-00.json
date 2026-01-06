@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-25-00-00a-018a-a_007-00",
+  "ata": "23",
+  "subAta": "25",
+  "system": "Communications",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-25-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Low Frequency Underwater Locator System \u2013 Introduction\nSystems Description Section\n787Low Frequency Underwater Locator System\nIntroduction\nDescription1.PurposeThe Underwater Locating Device (ULD) operates only in the event of an accident over water. The ULD automatically activates when it is immersed in fresh water or salt water. It transmits a pulsed sonic signal for 90 days to aid in the location of the submerged airplane wreckage.2.Abbreviations and Acronyms\u25cfDC (Direct Current)\u25cfLF-ULD (Low Frequency-Underwater Locator Device)\u25cfULD (Underwater Locating Device)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0Low Frequency Underwater Locator System - Introduction\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Low Frequency Underwater Locator System - IntroductionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

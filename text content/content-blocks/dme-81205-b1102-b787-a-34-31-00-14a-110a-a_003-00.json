@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-14a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-14A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - GNSS/GPS - Indication \u2013 Operation\nSystems Description Section\n787INR System - GNSS/GPS - Indication\nOperation\nDescription1.Position Initialization PageThe GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) position shows on the POS INIT (Position Initialization) page on the CDU (Control Display Unit).2.TCP \u2013 Alternate NavigationPush the NAV (Navigation) key on the TCP (Tuning Control Panel) to show the ALTN NAV (Alternate Navigation) page. The GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) position shows on the ALTN NAV (Alternate Navigation) page.3.Navigation DisplayWith the ND (Navigation Display) in the MAP display, select POS (Position) on the drop-down menu to cause the GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) position data to show.Figure\u00a01\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION - POSITION INITIALIZATION PAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION - POSITION INITIALIZATION PAGEFigure\u00a02\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION -TCP - ALTERNATE NAVIGATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION -TCP - ALTERNATE NAVIGATIONFigure\u00a03\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION - NAVIGATION DISPLAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - GNSS/GPS INDICATION - NAVIGATION DISPLAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

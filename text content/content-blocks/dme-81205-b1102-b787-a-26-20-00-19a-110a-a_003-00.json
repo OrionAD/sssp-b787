@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-20-00-19a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "20",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-20-00-19A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Extinguishing - Fire/OVHT Test Switch \u2013 Operation\nSystems Description Section\n787Extinguishing - Fire/OVHT Test Switch\nOperation\nDescription1.GeneralThe fire detection system operates automatically when electrical power is on. To do a manual test, push and hold the FIRE/OVHT TEST switch.The FIRE/OVHT TEST switch is a part of the APU and cargo fire panel on P5. Push and hold the FIRE/OVHT TEST switch until the manual test is completed.A FIRE/OVHT TEST using battery power will cause a FIRE TEST FAIL EICAS message because of the power down condition of the cargo fire protection system.2.OperationWhen the FIRE/OVHT TEST switch is pushed, these indications show:\u25cfFIRE TEST IN PROG shows on the EICAS (Engine Indication and Crew Alerting System) display and changes to FIRE TEST PASS within 5 seconds\u25cfLeft and Right engine fire switches illuminate\u25cfLeft and Right fuel control switches illuminate\u25cfTwo master warning lights illuminate\u25cfFWD and AFT cargo fire arm switches illuminate\u25cfAPU (Auxiliary Power Unit) fire switch illuminates\u25cfFlight deck aural warning sounds\u25cfNLG (Nose Landing Gear) horn sounds.When the FIRE/OVHT TEST switch is released, the indications are removed.Figure\u00a01\u00a0\u00a0EXTINGUISHING - FIRE/OVHT TEST SWITCH - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - FIRE/OVHT TEST SWITCH - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

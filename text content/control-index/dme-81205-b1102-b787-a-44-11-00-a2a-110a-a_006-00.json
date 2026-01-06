@@ -1,0 +1,11 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-a2a-110a-a_006-00",
+  "classification": "control",
+  "excludeFromUI": true,
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-A2A-110A-A_006-00.HTM",
+    "taskCode": "110A",
+    "ata": "44",
+    "subAta": "11"
+  }
+}

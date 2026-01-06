@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-04a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-04A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ERS - Airplane Personality Module \u2013 Component Description\nSystems Description Section\n787ERS - Airplane Personality Module\nComponent Description\nDescription1.GeneralThe APM (Airplane Personality Module) stores mount misalignment and configuration data. The IRU (Inertial Reference Unit) and the AHRU (Attitude and Heading Reference Unit) use this data to correct for misalignment between the IRU (Inertial Reference Unit) and the AHRU (Attitude and Heading Reference Unit) mounting trays and the principal axes of the airframe. The APM (Airplane Personality Module) also stores data that corrects for the GPS (Global Positioning System) antennas not being on the airplane centerline.There is an APM (Airplane Personality Module) for each IRU (Inertial Reference Unit) and for each AHRU (Attitude and Heading Reference Unit). The APM (Airplane Personality Module) is a solid state device. After the APM (Airplane Personality Module) is programmed, it should stay in position for the life of the airplane. If the related IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) is replaced, the APM (Airplane Personality Module) gives the IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) the mount misalignment data. If an APM (Airplane Personality Module) is replaced, the related IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) sends the stored misalignment data to the APM (Airplane Personality Module). Do not replace the APM (Airplane Personality Module) and the related IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) at the same time or the misalignment data will be lost.The APM (Airplane Personality Module) receives power from the related IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit).Figure\u00a01\u00a0\u00a0ERS - AIRPLANE PERSONALITY MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - AIRPLANE PERSONALITY MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

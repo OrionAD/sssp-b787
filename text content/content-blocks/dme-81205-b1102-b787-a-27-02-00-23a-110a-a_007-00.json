@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-23a-110a-a_007-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-23A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PFCF - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787PFCF - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralThese are the LRU (Line Replaceable Unit) replacement tests for the flight control systems:\u25cf27 Primary Flight Control System\u25cf27 Flight Control Electronics.2.Primary Flight Control SystemBecause the flight control system is fly-by-wire, when a flight control component is removed and replaced, it will be necessary to do an LRU (Line Replaceable Unit) replacement test and electronic rig.3.Flight Controls ElectronicsAfter removal and replacement of any ACE (Actuator Control Electronics) module or FCM (Flight Control Module), a LRU (Line Replaceable Unit) replacement test is necessary.No electronic rigging is necessary during this test.Figure\u00a01\u00a0\u00a0PFCF - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

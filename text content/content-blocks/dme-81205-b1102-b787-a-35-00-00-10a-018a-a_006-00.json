@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-00-00-10a-018a-a_006-00",
+  "ata": "35",
+  "subAta": "00",
+  "system": "Oxygen",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-00-00-10A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Oxygen System \u2013 Introduction\nSystems Description Section\n787Oxygen System\nIntroduction\nDescription1.PurposeThe oxygen system uses three subsystems to supply oxygen to the flight crew, cabin crew, and passengers during flight emergencies or medical emergencies.These are the three oxygen subsystems:\u25cfCrew oxygen (oxygen cylinder supply to flight crew)\u25cfPassenger oxygen (single-use oxygen cylinder supply to passengers and cabin crew)\u25cfPortable oxygen (portable oxygen cylinder supply to passengers and cabin crew).The lavatories use a single-use oxygen cylinder.2.Abbreviations and Acronyms\u25cfCCS (Common Core System)\u25cfPSU (Passenger Service Unit)Figure\u00a01\u00a0\u00a0OXYGEN SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OXYGEN SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

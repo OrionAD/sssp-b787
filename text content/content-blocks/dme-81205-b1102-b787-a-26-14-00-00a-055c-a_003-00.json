@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-14-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "14",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-14-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Crew Rest Smoke Detection \u2013 Component Location\nSystems Description Section\n787Crew Rest Smoke Detection\nComponent Location\nDescription1.Overhead Flight Attendant RestFlight attendant crew rest smoke detectors are in the OFAR (Overhead Flight Attendant Rest) compartment.2.Overhead Flight Crew RestFlight crew rest smoke detectors are in the OFCR (Overhead Flight Crew Rest) compartment.Figure\u00a01\u00a0\u00a0CREW REST SMOKE DETECTION - COMPONENT LOCATION - OVERHEAD FLIGHT ATTENDANT REST\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST SMOKE DETECTION - COMPONENT LOCATION - OVERHEAD FLIGHT ATTENDANT RESTFigure\u00a02\u00a0\u00a0CREW REST SMOKE DETECTION - COMPONENT LOCATION - OVERHEAD FLIGHT CREW REST\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST SMOKE DETECTION - COMPONENT LOCATION - OVERHEAD FLIGHT CREW RESTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

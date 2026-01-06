@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-49-00-01a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "49",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-49-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Tire Pressure Indication System - Tire Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Tire Pressure Indication System - Tire Pressure Sensor\nComponent Description\nDescription1.PurposeA tire pressure sensor senses the pressure in each MLG (Main Landing Gear) tire and NLG (Nose Landing Gear) tire.2.GeneralEach tire pressure sensor has three channels that monitor capacitance changes with tire pressure. Each channel supplies data that transmits by wireless RF (Radio Frequency). The MLG (Main Landing Gear) and NLG (Nose Landing Gear) tire pressure sensors are the same. The sensor can measure pressures from 0 to 350 PSI (Pounds per Square Inch).A passive temperature sensor is in the tire pressure sensor. The ARDC (Axle Remote Data Concentrator) uses the temperature information to correct the tire pressure for the ambient temperature changes.Figure\u00a01\u00a0\u00a0TIRE PRESSURE INDICATION SYSTEM - TIRE PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TIRE PRESSURE INDICATION SYSTEM - TIRE PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

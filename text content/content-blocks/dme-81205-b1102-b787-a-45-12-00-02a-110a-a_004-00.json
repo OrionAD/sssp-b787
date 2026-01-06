@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-02a-110a-a_004-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-02A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function - Mnemonic Data \u2013 Operation\nSystems Description Section\n787Airplane Condition Monitoring Function - Mnemonic Data\nOperation\nDescription1.GeneralThe mnemonic data page shows real-time data. You use this page to monitor a specific signal parameter for troubleshooting.The mnemonic data page shows this information for each mnemonic:\u25cfSource LRU (Line Replaceable Unit)\u25cfLeft, center, or right position (if applicable)\u25cfParameter value\u25cfEngineering units of measure.The mnemonic data page has command buttons at the bottom of the display.2.Start and StopSelect START and the mnemonic data page updates the parameters at a 1 Hz (Hertz) rate. Select STOP and the parameters do not update.3.Search ParameterTo show a parameter, select SEARCH PARAMETER and the parameter search dialog box shows.The parameter search dialog box finds any signal in the ACMF (Airplane Condition Monitoring Function) database. Put the signal name in the SIGNAL NAME field or put an LRU (Line Replaceable Unit) in the SOURCE field. An asterisk (*) can be used as a wild card in the SIGNAL NAME field.Selecting FIND SIGNAL shows a list of signals in the dialog box window.The desired signal is selected from the list and is then added by selecting ADD SIGNAL.Selecting DONE closes the parameter search dialog box.The selected signal then shows on the mnemonic data page.Selecting ABORT SEARCH stops a search.The programmable report specification page also uses this dialog box.4.Delete ParameterTo delete a parameter, select the parameter and then select DELETE PARAMETER.5.Clear ListSelect CLEAR LIST and the mnemonic list on the mnemonic data page goes away.6.PrintThe PRINT selection causes the list to go to the printer.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - MNEMONIC DATA - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - MNEMONIC DATA - OPERATIONFigure\u00a02\u00a0\u00a0ACMF - MNEMONIC DATA - OPERATION - PARAMETER SEARCH DIALOG BOX\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ACMF - MNEMONIC DATA - OPERATION - PARAMETER SEARCH DIALOG BOXLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

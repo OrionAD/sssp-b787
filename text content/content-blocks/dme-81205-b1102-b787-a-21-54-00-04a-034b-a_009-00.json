@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-04a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Liquid Temperature Sensor \u2013 Component Description\nSystems Description Section\n787FCAC System - Liquid Temperature Sensor\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning) liquid temperature sensor senses the temperature of the FCAC (Forward Cargo Air Conditioning) cooling fluid used to control the internal temperature of the CRU (Cargo Refrigeration Unit).2.GeneralThe liquid temperature sensor is in the forward cargo compartment at the inlet of the CRU (Cargo Refrigeration Unit) compressor MC (Motor Controller)s.The temperature data goes to the CCS (Common Core System) to calculate control of the CRU (Cargo Refrigeration Unit) and the FCAC (Forward Cargo Air Conditioning) cooling fluid system.Figure\u00a01\u00a0\u00a0FCAC SYSTEM - LIQUID TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - LIQUID TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

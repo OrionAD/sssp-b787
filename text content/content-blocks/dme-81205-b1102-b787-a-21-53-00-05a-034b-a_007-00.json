@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-05a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Supplemental Cooling Unit \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Supplemental Cooling Unit\nComponent Description\nDescription1.PurposeThe SCU (Supplemental Cooling Unit)s decrease the temperature of the ICS (Integrated Cooling System) cooling fluid.2.GeneralAn SCU (Supplemental Cooling Unit) is a vapor cycle refrigeration unit. The airplane can have a maximum of four SCU (Supplemental Cooling Unit)s. The SCU (Supplemental Cooling Unit)s are in the bulk cargo compartment area. Each SCU (Supplemental Cooling Unit) includes these parts:\u25cfCompressor\u25cfMotor\u25cfCondenser\u25cfThermal expansion valve\u25cfFlash tank\u25cfFlash tank pressurization valve\u25cfLiquid-to-refrigerant evaporator\u25cfCompressor suction inlet pressure sensor\u25cfFilter/dryer\u25cfFill and drain valve\u25cfDischarge pressure sensor\u25cfDischarge temperature sensor\u25cfTemperature fuse.The SCU (Supplemental Cooling Unit) operates when these conditions occur:\u25cfThe ICS (Integrated Cooling System) pump operates\u25cfThe PECS (Power Electronics Cooling System) is available\u25cfThe ICS (Integrated Cooling System) control selection is not off.The operation of the SCU (Supplemental Cooling Unit) causes cold refrigerant to go into the SCU (Supplemental Cooling Unit) evaporator. The ICS (Integrated Cooling System) cooling fluid flows through the cold evaporator, where its temperature decreases. As the cooling fluid flows through each subsequent SCU (Supplemental Cooling Unit), its temperature decreases further.The SCU (Supplemental Cooling Unit) compressor and compressor MC (Motor Controller)s make heat during their operation. The hot refrigerant out of the compressor makes the SCU (Supplemental Cooling Unit) condenser hot. The PECS (Power Electronics Cooling System) cooling decreases the temperature of the SCU (Supplemental Cooling Unit) condenser and the compressor MC (Motor Controller). The heat goes into the PECS (Power Electronics Cooling System) fluid and out of the equipment.The control of the SCU (Supplemental Cooling Unit) is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - SUPPLEMENTAL COOLING UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - SUPPLEMENTAL COOLING UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

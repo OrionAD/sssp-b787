@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-11a-110a-a_005-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-11A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - VNAV Climb \u2013 Operation\nSystems Description Section\n787Thrust Management System - VNAV Climb\nOperation\nDescription1.GeneralAbove 400 feet AGL (Above Ground Level), the master FMF (Flight Management Function) supplies the applicable thrust targets to the TMS (Thrust Management System).2.Mode SelectionThe thrust limit mode engages in CLB (Climb) with these conditions:\u25cfVNAV (Vertical Navigation) armed\u25cfAirplane altitude more than 400 feet AGL (Above Ground Level)\u25cfA/T (Auto throttle) armed\u25cfFlight director or autopilot active.3.Climb OperationAt the thrust reduction altitude, the master FMF (Flight Management Function) sends commands to the TMF (Thrust Management Function) to move the TL (Thrust Lever)s to the climb thrust position. This occurs at or above 400 feet for a specified flap or altitude setting. The thrust limit mode on the EICAS (Engine Indication and Crew Alerting System) display changes from a takeoff thrust limit to a climb thrust limit at the same time.The flap or altitude setting is preset in the AMI (Airline Modifiable Information) data base. You can change it on the CDU TAKEOFF REF page 2.The thrust limit cursor changes from green to magenta on the EICAS (Engine Indication and Crew Alerting System) display when CLB (Climb) thrust engages.The A/T (Auto throttle) mode on the PFD (Primary Flight Display) changes from HOLD to THR REF (Thrust Reference) at 400 feet when VNAV (Vertical Navigation) engages.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV CLIMB - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV CLIMB - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

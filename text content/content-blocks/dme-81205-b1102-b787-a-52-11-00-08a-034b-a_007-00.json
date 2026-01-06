@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-08a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Gas Spring \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Gas Spring\nComponent Description\nDescription1.PurposeThere are two gas springs on each PED (Passenger Entry Door). One is a handle cam gas spring and the other is a latch shaft gas spring. These overcenter assist springs aid handle motion toward the latched or unlatched positions of the operating handle and provide a positive force to hold the handle in the fully latched or fully unlatched position.2.GeneralThe handle gas spring provides a force to prevent accidental movement of the operating handle from either the closed, latched, and locked position or the fully lifted position. To latch or unlatch a PED (Passenger Entry Door), you must first overcome the overcenter force provided by the gas spring. The latch shaft gas spring helps you move the handle toward the latched or unlatched positions and provides a force to hold the handle in the fully latched or fully unlatched position.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GAS SPRING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GAS SPRING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

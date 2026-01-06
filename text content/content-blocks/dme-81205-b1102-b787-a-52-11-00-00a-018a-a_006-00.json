@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-00a-018a-a_006-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Passenger Entry Door System \u2013 Introduction\nSystems Description Section\n787Passenger Entry Door System\nIntroduction\nDescription1.PurposeThe passenger entry doors give access to the airplane passenger compartment. Each door can function as these:\u25cfA passenger entry door\u25cfA service door\u25cfAn emergency exit.2.Abbreviations and Acronyms\u25cfCAN (Controller Area Network)\u25cfCCR (Common Computing Resource)\u25cfCFRP (Carbon Fiber Reinforced Plastic)\u25cfCSS (Cabin Services System)\u25cfDC (Direct Current)\u25cfDCAS (Display Crew Alerting System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEPAS (Emergency Power Assist System)\u25cfKT (Knot)\u25cfPED (Passenger Entry Door)\u25cfPSID (Pounds per Square Inch Differential)\u25cfPSIG (Pounds per Square Inch Gauge)\u25cfPSS (Proximity Sensing System)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSTA (Station)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0PASSENGER ENTRY DOOR SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ENTRY DOOR SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

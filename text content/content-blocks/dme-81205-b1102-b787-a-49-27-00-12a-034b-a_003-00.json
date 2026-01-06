@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-12a-034b-a_003-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-12A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - Scavenge Pumps \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - Scavenge Pumps\nComponent Description\nDescription1.GeneralDuring the lubrication process, oil is returned to the oil sump by gravity and by three scavenge pumps. There is one scavenge pump for each ASG (APU Starter Generator) and one for the engine rear bearing area.The scavenge pumps are internal to the gearbox and are not LRU (Line Replaceable Unit)s.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - SCAVENGE PUMPS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - SCAVENGE PUMPS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

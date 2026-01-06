@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-01a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-01A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Recirculation System - Air Purification Filter \u2013 Component Description\nSystems Description Section\n787Recirculation System - Air Purification Filter\nComponent Description\nDescription1.PurposeEach air purification filters remove small particles of material and odors from the air that flows back to the passenger cabin.2.GeneralThe recirculation fan pulls air from the mix bay through a HEPA (High Efficiency Particulate Air) filter to remove very small particles at the bacteria and microorganism level. HEPA (High Efficiency Particulate Air) filters are made of a fine mesh that is highly effective at removing particulates such as viruses, bacteria, and fungi from recirculated air. The filters also remove volatile organic compounds (VOC) to reduce odors in the recirculation air.The outlet of the filter assembly goes to the related bulkhead high flow shutoff check valve.The filter weighs 40\u00a0lb (18\u00a0kg).Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - AIR PURIFICATION FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - AIR PURIFICATION FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

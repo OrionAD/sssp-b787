@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-36-00-04a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "36",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-36-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Bulk Cargo Door System - Bulk Cargo Door Latch Mechanism \u2013 Component Description\nSystems Description Section\n787Bulk Cargo Door System - Bulk Cargo Door Latch Mechanism\nComponent Description\nDescription1.PurposeThe bulk cargo door handle mechanism latches and unlatches the door.2.GeneralThe door has interior and exterior handles that turn to latch and unlatch the door. Movement of either handle causes both latch probes to retract into the door structure and disengage from the latch fittings on the cutout so that the door can move inward.The handle mechanism has these parts:\u25cfTwo latch handles (interior and exterior)\u25cfTwo latch pins connected to the handles by an overcenter linkage\u25cfTwo compression springs\u25cfTwo push/pull rods.Figure\u00a01\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR LATCH MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR LATCH MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

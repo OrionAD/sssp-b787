@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-83a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-83A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Multifunction Keypad \u2013 Operation\nSystems Description Section\n787Primary Display System - Multifunction Keypad\nOperation\nDescription1.GeneralThere are two MFK (Multi-Function Keypad)s, one for the captain and one for the first officer. Each MFK (Multi-Function Keypad) has these controls and indications:\u25cfLower display switches\u25cfAlphanumeric keys\u25cfPage keys\u25cfExecute key and indicator\u25cfMFD (Multi Function Display) cursor control switch and selector.2.Lower Display SwitchesYou use the lower display switches to control the MFD (Multi Function Display) formats on each side of the lower HDD (Head-Down Display). Each MFK (Multi-Function Keypad) has these switches:\u25cfSYS \u2013 shows the status page on the ground and shows a menu that gives you access to the system synoptic pages and other functions\u25cfCDU \u2013 shows the CDU (Control Display Unit)\u25cfINFO \u2013 shows the ACTIVE airport map database\u25cfCHKL \u2013 shows the electronic checklists\u25cfCOMM \u2013 shows the pages and menus for the communication function\u25cfND \u2013 shows the ND (Navigation Display).3.Alphanumeric KeysUse the alphanumerics keys to enter data in the scratchpad of the CDU (Control Display Unit) and other MFD (Multi Function Display) displays. In addition to the standard letters and numbers, there are these special keys:\u25cf+/- alternates between a + (plus) or a \u2013 (minus) sign in the scratchpad\u25cfDEL \u2013 enters DELETE in the scratchpad and lets you delete a data field\u25cfSP \u2013 enters a space in the scratchpad\u25cfCLR \u2013 erases the last character in the scratchpad. Push and hold the key to erase all characters.The ENTER key lets you make cursor selections.4.Page KeysThe page keys let you see the next page or the previous page on the CDU (Control Display Unit) display.5.Execute Key and IndicatorPush the EXEC (execute) key to execute flight plan changes entered in the CDU (Control Display Unit). The light above the key is on when the key is active and the flight plan changes are ready to execute.6.MFD Cursor Control Switch and SelectorRotate the switch to move the cursor over selectable options on an MFD (Multi Function Display) display. When the desired selection is highlighted, push the center selector switch or the ENTER key to select that option.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTI-FUNCTION KEYPAD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTI-FUNCTION KEYPAD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

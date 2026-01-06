@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-01a-042a-a_010-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-01A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System \u2013 Description of Function\nSystems Description Section\n787Lavatory/Galley Ventilation System\nDescription of Function\nDescription1.GeneralThe LGV (Lavatory/Galley Ventilation) system moves air from different areas of the airplane through the LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger) to the area of the aft OFV (Outflow Valve) and then out of the airplane.2.PowerThe 235 V (Volts)AC (Alternating Current) buses supply power to the fans from the P100 and P200 electrical power panels through their MC (Motor Controller)s. The CCS (Common Core System) controls these functions:\u25cfFan on/off\u25cfFan speed\u25cf28 V (Volts)DC (Direct Current) power from an RPDU (Remote Power Distribution Unit).The 28V (Volts)DC (Direct Current) power from an RPDU (Remote Power Distribution Unit) supplies power to the internal MC (Motor Controller) electronics.3.Airflow and ControlThe LGV (Lavatory/Galley Ventilation) fan 1 usually pulls air across area temperature sensors in these areas of the airplane:\u25cfFlight deck\u25cfPassenger compartment 6 temperature control zones\u25cfPassenger compartment crown area \u25cfOverhead crew rests\u25cfBulk cargo compartment.The fans pull air from these areas for ventilation and air flow control functions:\u25cfLavatories\u25cfGalleys\u25cfOverhead crew rests (smoke removal)\u25cfRelief spuds (3) (minimum airflow control devices).The three relief spuds make sure that the minimum quantity of air can flow through the HX (Heat Exchanger) so that its operation can sufficiently decrease the temperature of the PECS (Power Electronics Cooling System) cooling fluid. The relief spuds also supply a small quantity of ventilation for the crown area.Usually, only one of the lavatory/galley fans operates at a time. The air from the fan outlet goes to the area of the aft OFV (Outflow Valve) to go out of the airplane. The CCS (Common Core System) controls which fan operates. LGV (Lavatory/Galley Ventilation) fan 1 is the primary fan. During normal conditions, crew rest smoke or AVS (Alternate Ventilation System) is on, fan 1 is on, and fan 2 is off. The CCS (Common Core System) causes the LGV (Lavatory/Galley Ventilation) fan 1 to go off and the LGV (Lavatory/Galley Ventilation) fan 2 to go on if the LGV (Lavatory/Galley Ventilation) fan 1 has a malfunction or low-flow condition. During non-normal conditions, the two fans can be off or the two fans can be on.The two fans are off during smoke conditions. The smoke condition occurs when there is a fire alarm signal for the aft cargo compartment or if the two LGV (Lavatory/Galley Ventilation) fans have malfunctions.The two fans are on during rotorburst conditions. A rotorburst condition occurs when there is an engine failure during takeoff and all the CAC (Cabin Air Compressor)s of the two packs go off. A rotorburst condition prevents the smoke condition operation. The CCS (Common Core System) causes the overhead crew rests exhaust SOV (Shutoff Valve) to go to the open position if the smoke detectors in the related crew rest sense smoke conditions. When this occurs, the supply air SOV (Shutoff Valve) of the related crew rest goes to the closed position.Figure\u00a01\u00a0\u00a0SYNOPTIC - LAVATORY/GALLEY VENTILATION SYSTEM (21-26)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LAVATORY/GALLEY VENTILATION SYSTEM (21-26)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-00a-042a-a_014-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-00A-042A-A_014-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs \u2013 Description of Function\nSystems Description Section\n787Lavatory Lights and Signs\nDescription of Function\nDescription1.GeneralThe lavatory lights and signs system is controlled by the CSSC (Cabin Services System Controller).The lavatory lights and signs system has these components:\u25cfDome light\u25cfMirror light\u25cfInformation sign\u25cfLavatory-occupied sign\u25cfCall light.The door-locked switch and call switch send signals to the CSSC (Cabin Services System Controller).2.PowerThe RPDS (Remote Power Distribution System) gives 115V (Volts)AC (Alternating Current) power to the dome and mirror lights.The RPDS (Remote Power Distribution System) gives 28V (Volts)DC (Direct Current) power to these:\u25cfCall lights\u25cfInformation signs\u25cfLavatory-occupied signs\u25cfDoor-locked signs.3.Functional DescriptionThe dome and mirror lights come on bright when the lavatory door is locked. The door-lock switch sends a signal through the RDC (Remote Data Concentrator) and the CDN (Common Data Network) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends the control through the CDN (Common Data Network) and the RDC (Remote Data Concentrator) to set the light.The lights are on bright on the ground. The CDN (Common Data Network) gives air/ground information to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a signal through the CDN (Common Data Network) to the appropriate RDC (Remote Data Concentrator) to set the light.The information sign in the LAV (Lavatory) provides information to passengers in the LAV (Lavatory). The information on the signs is set by the CSSC (Cabin Services System Controller) passenger signs software function. The LAV (Lavatory) information sign shows these messages:\u25cfLOCK DOOR \u2013 shows until door is locked.\u25cfRETURN TO SEAT \u2013 shows when cabin passenger information signs show FASTEN SEAT BELTS. The CSSC (Cabin Services System Controller) does not show RETURN TO SEAT when passenger oxygen is deployed.The lavatory-occupied sign shows outside the LAV (Lavatory) when the door is locked. The door-locked switch sends a signal through the RDC (Remote Data Concentrator) and CDN (Common Data Network) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a signal through the CDN (Common Data Network) to the appropriate RDC (Remote Data Concentrator) to set the sign. Door-locked information is also used by the CSSC (Cabin Services System Controller) to show lavatory-occupied on the cabin information signs and smart signs. The CSSC (Cabin Services System Controller) sends a signal through the CZU (Cabin Zone Unit) and PSM (Passenger Service Module) to set the smart signs and information signs in the cabin.The lavatory-occupied signs also show when the waste tanks are full.The call switch sends a signal through the RDC (Remote Data Concentrator) and CDN (Common Data Network) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a signal through the CDN (Common Data Network) to the appropriate RDC (Remote Data Concentrator) to set the light. The CSS (Cabin Services System) sends a signal through the CZU (Cabin Zone Unit) to set the MCL (Master Call Light)s.Figure\u00a01\u00a0\u00a0LAVATORY LIGHT AND SIGNS - DESCRIPTION OF FUNCTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHT AND SIGNS - DESCRIPTION OF FUNCTION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-03a-034b-a_010-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-03A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AFDS - Autopilot Disconnect Switch \u2013 Component Description\nSystems Description Section\n787AFDS - Autopilot Disconnect Switch\nComponent Description\nDescription1.PurposeAn A/P (Autopilot) disconnect switch is on the outboard side of each pilot control wheel. Each switch is a single-action, multiple-pole, pushbutton switch.To remove and install the A/P (Autopilot) disconnect switch, you must install a rig pin in the control wheel.Each switch has these four sets of contacts:\u25cfThree sets of contacts that send a disconnect/reset signal to the ACE (Actuator Control Electronics)\u25cfOne set of contacts that sends a signal through a RDC (Remote Data Concentrator) to the DCAF (Display and Crew Alerting Function).The signal to the DCAF (Display and Crew Alerting Function) is to stop a disconnect warning if the three FCM (Flight Control Module)s fail.Figure\u00a01\u00a0\u00a0AFDS - AUTOPILOT DISCONNECT SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - AUTOPILOT DISCONNECT SWITCH - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AFDS - AUTOPILOT DISCONNECT SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - AUTOPILOT DISCONNECT SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-40-00-00a-055c-a_013-00",
+  "ata": "32",
+  "subAta": "40",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-40-00-00A-055C-A_013-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Wheels and Brake System \u2013 Component Location\nSystems Description Section\n787Wheels and Brake System\nComponent Location\nDescription1.Flight DeckThese wheels and brake system components are on the flight deck:\u25cfAutobrake selector switch on the landing gear lever module\u25cfParking brake and alternate pitch trim module on the aisle stand.2.Forward CompartmentThe brake pedal sensors are in the forward compartment below the flight deck floor. The sensors are on the brake pedal assembly.3.Forward EE CompartmentThe left and right BSCU (Brake System Control Unit)s are forward of the access door on each side of the forward EE (Electronic Equipment) compartment.4.Aft EE CompartmentThe four EBAC (Electric Brake Actuation Controller)s are in the aft EE (Electronic Equipment) compartment.5.Main Landing GearThese wheels and brake system components are on each MLG (Main Landing Gear):\u25cfMLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator) (one each MLG (Main Landing Gear) wheel)\u25cfMagnet ring and link (one each MLG (Main Landing Gear) wheel)\u25cfMLG (Main Landing Gear) wheel and tire assembly (4)\u25cfTire inflation valve (one each MLG (Main Landing Gear) wheel and tire assembly)\u25cfTire pressure sensor (one each MLG (Main Landing Gear) wheel and tire assembly)\u25cfMLG (Main Landing Gear) brake (4).6.MLG BrakeThese wheels and brake system components are on each MLG (Main Landing Gear) brake:\u25cfEBA (Electric Brake Actuator) motor (4)\u25cfEBA (Electric Brake Actuator) gear train (4)\u25cfBrake temperature sensor.7.Nose Landing GearThese wheels and brakes system components are on the NLG (Nose Landing Gear):\u25cfNLG (Nose Landing Gear) wheel and tire assembly (2)\u25cfTire inflation valve (one each NLG (Nose Landing Gear) wheel and tire assembly)\u25cfNLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator) (one each NLG (Nose Landing Gear) wheel)\u25cfTire pressure sensor (one each NLG (Nose Landing Gear) wheel and tire assembly).8.Nose Wheel WellThe nose wheel spin brake is on the ceiling in the NWW (Nose Wheel Well).Figure\u00a01\u00a0\u00a0WHEELS AND BRAKE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS AND BRAKE SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0WHEELS AND BRAKE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS AND BRAKE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

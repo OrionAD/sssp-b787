@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-20a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-20A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Krueger Flap \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Krueger Flap\nComponent Description\nDescription1.IntroductionKrueger flaps are part of the LE (Leading Edge) high lift system.When extended, the Krueger flaps seal a gap between the engine pylon and the inboard LE (Leading Edge) slats.2.GeneralThere is one Krueger flap on each wing. The Krueger flaps are outboard of LE (Leading Edge) slats 6 and 7, between the slats and the inboard side of the engine pylon.The Krueger flaps have two positions: retracted and extended. In the retracted position, the Krueger flap is flush with the bottom of the wing. In the extended position, the Krueger flap fills the gap between the inboard LE (Leading Edge) slat and the inboard side of the engine pylon.There are no position or skew sensors.Each Krueger flap has these components: \u25cfGRA (Geared Rotary Actuator)\u25cfKrueger panel\u25cfBull nose\u25cfLink.3.DescriptionThe GRA (Geared Rotary Actuator) moves the Krueger flap. As the GRA (Geared Rotary Actuator) turns, the links in the Krueger flap mechanism move. The links extend the Krueger flap.When the LE (Leading Edge) slats extend to the middle position, the Krueger flaps move to the fully extended position. When the LE (Leading Edge) slats move to the fully extended position, the links in the Krueger flap mechanism prevent more movement of the Krueger flap. Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - KRUEGER FLAP - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - KRUEGER FLAP - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0LEADING EDGE SLAT SYSTEM - KRUEGER FLAP - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - KRUEGER FLAP - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

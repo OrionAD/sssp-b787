@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-13a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-13A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - VNAV Descent \u2013 Operation\nSystems Description Section\n787Thrust Management System - VNAV Descent\nOperation\nDescription1.GeneralIn a VNAV (Vertical Navigation) descent, the master FMF (Flight Management Function) uses one of these two basic modes:\u25cfVNAV (Vertical Navigation)PTH (Path)\u25cfVNAV (Vertical Navigation)SPD (Speed).2.VNAV Path OperationThe master FMF (Flight Management Function) calculates a vertical flight path (VNAV (Vertical Navigation)PTH (Path)) between the T/D (Top of Descent) and the E/D (End of Descent). At the T/D (Top of Descent), the master FMF (Flight Management Function) commands the AFDS (Autopilot Flight Director System) to fly to a specified vertical speed. At the same time, the master FMCF (Flight Management Computer Function) commands the TMS (Thrust Management System) to move the TL (Thrust Lever) to the idle position.The A/T (Auto throttle) mode annunciation on the FMA (Flight Mode Annunciator) will change to IDLE. When the TL (Thrust Lever)s are at the aft mechanical stops, the A/T (Auto throttle) mode annunciation will change to HOLD.The A/T (Auto throttle) mode will also change to HOLD if you move the throttles opposite to the TMS (Thrust Management System) command.3.VNAV Speed OperationIf flight plan modifications or forecasted windspeeds and directions occur, the master FMF (Flight Management Function) will revert to a VNAV (Vertical Navigation)SPD (Speed) descent.The thrust limit mode on the EICAS (Engine Indication and Crew Alerting System) display stays in CRZ (Cruise) during the descent.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV DESCENT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV DESCENT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

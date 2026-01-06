@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-24a-040b-a_006-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-24A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "ISS - Air Traffic Control System \u2013 General System Description\nSystems Description Section\n787ISS - Air Traffic Control System\nGeneral System Description\nDescription1.GeneralThe ATC (Air Traffic Control) function receives interrogation signals from ATC (Air Traffic Control) ground stations. The ATC (Air Traffic Control) function sends airplane barometric altitude data and a 4-digit aircraft identity code back to the ground station. ATC (Air Traffic Control) uses this data to identify and track the airplane.The ATC (Air Traffic Control) function receives barometric altitude data from the ADRF (Air Data Reference Function) in the FCE (Flight Control Electronics).ATC (Air Traffic Control) control data comes from these:\u25cfTCP (Tuning Control Panel)s (3)\u25cfATCP (Alerting and Transponder Control Panel).The ATC (Air Traffic Control)XPDR (Transponder) function transmits at 1090 MHz (Megahertz) and receives at 1030 MHz (Megahertz).ATC (Air Traffic Control), TCAS (Traffic Alert and Collision Avoidance System), and DME (Distance Measuring Equipment) all operate in the same frequency band (L-band). Whenever any of these are transmitting, they send a suppression pulse to the other L-band radios through a coax tee network. The suppression pulse causes the other radios on the network to inhibit their transceivers. This prevents interference between systems, and protects the receiver section of the radios from damage.Either ISSPU (Integrated Surveillance System Processor Unit) can control the ATC (Air Traffic Control)XPDR (Transponder) function. You use the XPDR (Transponder) menu on the TCP (Tuning Control Panel) to select which ISSPU (Integrated Surveillance System Processor Unit) is active for the function. The right ISSPU (Integrated Surveillance System Processor Unit) sends commands to an RPDU (Remote Power Distribution Unit) to switch the upper and lower TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas to the selected ISSPU (Integrated Surveillance System Processor Unit).The ISSPU (Integrated Surveillance System Processor Unit) sends ATC (Air Traffic Control) information to the CCR (Common Computing Resource) cabinets for the DCAF (Display and Crew Alerting Function).Figure\u00a01\u00a0\u00a0ISS - AIR TRAFFIC CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - AIR TRAFFIC CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

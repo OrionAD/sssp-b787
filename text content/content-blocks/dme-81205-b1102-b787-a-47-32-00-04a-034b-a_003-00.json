@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-04a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Control Valves - Stator Cooling Check Valve \u2013 Component Description\nSystems Description Section\n787Control Valves - Stator Cooling Check Valve\nComponent Description\nDescription1.PurposeThe stator cooling check valve lets the ECS (Environmental Control System) ram air cool the MDC (Motor Driven Compressor) electric motor rotor and stator. It also makes sure that the MDC (Motor Driven Compressor) cooling air does not go to the ECS (Environmental Control System) ram air duct when the motor cooling SOV (Shutoff Valve) is open to cool the MDC (Motor Driven Compressor) electric motor rotor and stator.2.GeneralThe stator cooling check valve is a 2.5\u00a0in. (6.4\u00a0cm), dual-flapper, springless check valve, with an aluminum housing. The valve uses differential pressure to close the two flappers and seal them to the housing. It attaches with a V-band coupling.When open, the stator cooling check valve lets ECS (Environmental Control System) ram air flow to the cooling inlets on the MDC (Motor Driven Compressor) to cool the MDC (Motor Driven Compressor) electric motor rotor and stator.During flight, the air comes from ECS (Environmental Control System) ram air. The valve opens in flight with air pressure from ram air flow. Air goes directly to cool the MDC (Motor Driven Compressor) stator. First stage MDC (Motor Driven Compressor) air through the HX (Heat Exchanger) cools the MDC (Motor Driven Compressor) rotor.On the ground, there is not sufficient cooling air because there is no ram air. The motor cooling SOV (Shutoff Valve) is commanded open to let the MDC (Motor Driven Compressor) first-stage cooling air, used for bearing cooling, to also cool the MDC (Motor Driven Compressor) electric motor rotor and stator. This causes the stator cooling check valve to close.When closed, the stator cooling check valve prevents the loss of MDC (Motor Driven Compressor) first-stage compressor cooling air through the ECS (Environmental Control System) ram air duct when the motor cooling SOV (Shutoff Valve) is open during ground operations.The valve is toward the aft section of the NGS (Nitrogen Generation System) pack bay between the ram air duct and the MDC (Motor Driven Compressor).Figure\u00a01\u00a0\u00a0CONTROL VALVES - STATOR COOLING CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - STATOR COOLING CHECK VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - STATOR COOLING CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - STATOR COOLING CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

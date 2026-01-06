@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-60a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-60A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Pressure Filter Module Relief Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Pressure Filter Module Relief Valve\nComponent Description\nDescription1.PurposeThe pressure filter module relief valve sets a pressure limit to release excess pressure in the hydraulic system.2.GeneralThere is one relief valve on each of the three hydraulic system pressure filter modules. The pressure relief valve opens at 6,000 PSI (Pounds per Square Inch) to release hydraulic pressure to the return side.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - PRESSURE FILTER MODULE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - PRESSURE FILTER MODULE RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

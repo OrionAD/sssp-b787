@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-10-00-24a-055c-a_010-00",
+  "ata": "38",
+  "subAta": "10",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-10-00-24A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Potable Water System \u2013 Component Location\nSystems Description Section\n787Potable Water System\nComponent Location\nDescription1.Forward Cargo Compartment AreaThese potable water system components are aft of the forward cargo compartment area:\u25cfForward drain valve\u25cfFill line strainer\u25cfUV (Ultraviolet) water treatment module\u25cfFill/drain valve\u25cfService panel fill/drain fitting\u25cfFill line vent valve.2.Aft Cargo Compartment AreaThe mid drain valve of the potable water system is in the aft cargo compartment area.3.Bulk Cargo Compartment AreaThese potable water system components are in the bulk cargo compartment area:\u25cfWater tanks (2)\u25cfWater tank level sensor\u25cfPressure sensor\u25cfWater pumps (2)\u25cfAft drain valve\u25cfFill/supply valve\u25cfVent/overflow valve\u25cfPotable water flow orifice\u25cfWater tank vent screen.4.Lower Fuselage ExteriorThe water service panel is on the lower fuselage exterior. The service panel has these components:\u25cfWater level indicator\u25cfMode selector\u25cfFill/drain/flight selector\u25cfFill drain nipple.These three drain ports are also on the bottom of the fuselage:\u25cfForward drain port\u25cfMid drain port\u25cfAft drain port.5.Passenger CabinThese potable water system components are in the passenger cabin area:\u25cfLavatory water SOV (Shutoff Valve)\u25cfLavatory washbasin\u25cfWater heater.Figure\u00a01\u00a0\u00a0Potable Water System - Location\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Potable Water System - LocationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

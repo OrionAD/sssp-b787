@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-07a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - External Ground Power Supply Doors \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - External Ground Power Supply Doors\nComponent Description\nDescription1.PurposeThe external ground power supply doors give access to the forward and aft external power receptacles.2.GeneralThere are two external ground power supply doors. The forward door is aft of the nose landing gear, on the left side of the airplane centerline. There are two receptacles behind the forward door that can be connected to ground power cords. The aft door is aft of the main landing gear, on the left side of the airplane centerline. There is a receptacle behind the aft door that can be connected to a ground power cord. Each door has two quick-release latches.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - EXTERNAL GROUND POWER SUPPLY DOORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - EXTERNAL GROUND POWER SUPPLY DOORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

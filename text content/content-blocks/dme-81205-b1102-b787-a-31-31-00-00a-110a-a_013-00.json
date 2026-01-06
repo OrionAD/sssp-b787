@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-00a-110a-a_013-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-00A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Recorder System \u2013 Operation\nSystems Description Section\n787Flight Recorder System\nOperation\nDescription1.Automatic Start/StopThe operation of the FR (Flight Recorder) is automatic. The FR (Flight Recorder) starts recording flight data and audio when any of these events or conditions occurs:\u25cfThe flight crew enters the origin airport during preflight\u25cfAn engine starts\u25cfThe airplane is in the air\u25cfYou push the TEST switch on the CVR (Cockpit Voice Recorder) panel.If no engines start and the airplane does not take off within 10 minutes after you push the TEST switch, the FR (Flight Recorder) stops the recording operation.If the airplane is on the ground, the FR (Flight Recorder) stops the recording operation 10 minutes after both engines are shut down.2.Audio Erase SwitchPush the ERASE switch to erase all recorded audio. The ERASE function does not operate if the airplane is in the air or if an engine is running. You cannot erase flight data when the FR (Flight Recorder) is on the airplane.3.Test Switch for the Flight Deck Area MicrophonePush the TEST switch on the CVR (Cockpit Voice Recorder) panel to do a test of the flight deck area microphone. The test passes if these two things happen:\u25cfThe flight deck speakers make a 1 kHz (kilohertz) tone\u25cfThe status message VOICE RECORDER SYS does not show.4.Data Download and Monitor FunctionsUse the FR (Flight Recorder) download function on the UMD (Universal Maintenance Device) to download flight data from the forward FR (Flight Recorder). Use any airplane core network Ethernet jack. Data from the aft FR (Flight Recorder) can be downloaded only in the shop. Audio data from the two FR (Flight Recorder)s can be downloaded only in the shop. The FR (Flight Recorder) download function also lets you monitor FR (Flight Recorder) data in real time.You can use the FR (Flight Recorder) download function to do these tasks:\u25cfDownload recorded data\u25cfView FR (Flight Recorder) part numbers and serial numbers\u25cfClear FR (Flight Recorder) memories\u25cfProvide access to the DPD (Direct Parameter Display) software.The FR (Flight Recorder) download function is a software application on the UMD (Universal Maintenance Device). To use the download function to get access to the FR (Flight Recorder), do these steps:\u25cfConnect the UMD (Universal Maintenance Device) to the airplane with a wired or wireless full connection type\u25cfOn the UMD (Universal Maintenance Device), open the FR (Flight Recorder) download application. The download function opens to the FR (Flight Recorder) configuration page.A menu on the left side of the screen has links to these selections:\u25cfDownload \u2013 on the airplane, use this selection to download flight data from the forward FR (Flight Recorder) only\u25cfBIT (built-in test) \u2013 use this page to review stored data and clear recorder memories and parameters. This selection is active only if the FR (Flight Recorder) is in the shop.\u25cfMaintenance.\u25cfConfiguration (default page) \u2013 shows configuration data such as part numbers, serial number, and model number\u25cfDPD (Direct Parameter Display)\u2013 lets the user see real-time FR (Flight Recorder) data.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

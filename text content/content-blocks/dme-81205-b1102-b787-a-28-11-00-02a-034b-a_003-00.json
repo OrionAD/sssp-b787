@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-02a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks \u2013 Component Description\nSystems Description Section\n787Fuel Tanks\nComponent Description\nDescription1.GeneralThe fuel tanks are sealed parts of the wing structure. Access panels give access to different sections of the wing tanks. Wing ribs or other structure divide the sections. Most of the structure of the wings is composite material. The fuel tank access panels are composite material or titanium.The wing center section is the area between the side-of-body ribs. This access panel is on the rear spar in the right wheel well.Spanwise beams in the center wing section have baffle doors. To get access to each bay, you must remove the baffle door for that bay.Figure\u00a01\u00a0\u00a0FUEL TANKS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

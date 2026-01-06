@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-44-00-00a-110a-a_004-00",
+  "ata": "30",
+  "subAta": "44",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-44-00-00A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Windshield Washer System \u2013 Operation\nSystems Description Section\n787Windshield Washer System\nOperation\nDescription1.GeneralThe windshield wipers remove water or windshield washer fluid to make the windshield clear on the ground. There are windshield wiper selector switches on the P5 panel for the captain and the first officer. The switches give manual control of the speed of movement of the windshield wipers. The selector sets one of these control modes:\u25cfOff (OFF)\u25cfIntermittent (INT)\u25cfLow speed (LOW)\u25cfHigh speed (HIGH).The wipers are electrically and mechanically isolated to give continued operation of one wiper if there is a single fault. A wiper arm assembly is attached to each motor/converter output shaft to clear the windshield on the ground and during flight. The wipers are stowed vertically at the center post between the two windshields when not in use.The windshield wipers have high-speed continuous operation, low-speed continuous operation, and an intermittent speed.High and low speed functions operate using the common parts. Intermittent mode uses common parts with the high and low speed functions, but also uses additional parts. If high or low speed fails on either side, both wipers are inoperative for continuous operation and also for intermittent operation. The intermittent mode can fail independently. The high speed mode operates at 120 cycles per minute, and the low speed mode operates at 80 cycles per minute. The intermittent mode operates at one cycle every 7 seconds.The windshield washer system gives a spray of washer fluid to clean the windshield. Manual control of the windshield washer uses a pushbutton (L WASHER, R WASHER) on the P5 panel for the captain and the first officer. Each pushbutton causes a pump to spray washer fluid on the correct windshield. The windshield washer is for ground use only. It can be used during taxi.Figure\u00a01\u00a0\u00a0WINDSHIELD WASHER SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WASHER SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

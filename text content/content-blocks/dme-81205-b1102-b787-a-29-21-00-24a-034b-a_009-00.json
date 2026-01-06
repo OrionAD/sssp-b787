@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-24a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-24A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Control Module Filter Element \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Control Module Filter Element\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) control module filter element removes contamination from hydraulic fluid that comes from the RAT (Ram Air Turbine) pump.2.GeneralThe RAT (Ram Air Turbine) control module filter element does not have a bypass function or a differential pressure indication. The filter is in the RAT (Ram Air Turbine) control module.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE CONTROL MODULE FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE CONTROL MODULE FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

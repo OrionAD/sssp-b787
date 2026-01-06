@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-25a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-25A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Section 46 Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Section 46 Structure\nGeneral System Description\nDescription1.GeneralSection 46 structure spans from STA (Station) 1209 to STA (Station) 1605. The materials and construction methods for section 46 are similar to the rest of the fuselage except for the titanium keel extensions and the aft wheel well longerons.There are four major cutouts in section 46:\u25cfTwo passenger door cutouts centered on STA (Station) 1330.5\u25cfCargo door cutout centered on STA (Station) 1521\u25cfElectrical equipment hatch between the keel extensions.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 46 STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 46 STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

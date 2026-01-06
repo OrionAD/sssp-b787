@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-53a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-53A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Accumulator Charging Manifold Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Accumulator Charging Manifold Valve\nComponent Description\nDescription1.PurposeThe ACM (Accumulator Charging Manifold) valve lets you service the accumulator gas pressure with a ground cart.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

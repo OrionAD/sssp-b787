@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-07a-034b-a_012-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-07A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Distribution System - PPDS Lightning Protection Unit \u2013 Component Description\nSystems Description Section\n787Power Distribution System - PPDS Lightning Protection Unit\nComponent Description\nDescription1.GeneralThere are two LPU (Lightning Protection Unit)s in these power panels:\u25cfP100\u25cfP150\u25cfP200.The LPU (Lightning Protection Unit)s give protection for voltage spikes that can occur during lightning strikes.The LPU (Lightning Protection Unit)s provide protection for these types of signals:\u25cfContactor/relay coil pickup and hold signals\u25cfContactor/relay trip signals\u25cfInterlock signals\u25cf28V (Volts)DC (Direct Current) power\u25cfDPCT (Differential Protection Current Transformer) signals.They have an interface between the power panels and the other electrical and airplane systems.These are signals that use the LPU (Lightning Protection Unit)s as interfaces:\u25cfPMG (Permanent Magnetic Generator) voltages\u25cfGCS (Generator Control Switch)\u25cfVoltage sense signals\u25cfAuxiliary contactor signals\u25cfCommunication signals.Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS LIGHTNING PROTECTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS LIGHTNING PROTECTION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

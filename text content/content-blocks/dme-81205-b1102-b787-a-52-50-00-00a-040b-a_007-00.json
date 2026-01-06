@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-00a-040b-a_007-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Interior Doors \u2013 General System Description\nSystems Description Section\n787Interior Doors\nGeneral System Description\nDescription1.GeneralThese are the interior doors:\u25cfFlight deck security door\u25cfEE (Electronic Equipment) bay access hatch\u25cfVertical stabilizer access door.2.Components and Interfaces \u2013 Flight Deck Security DoorThese are the components of the flight deck security door:\u25cfFlight deck security door\u25cfFlight deck door strike\u25cfFlight deck deadbolt\u25cfFlight deck door lock\u25cfFlight deck door keypad\u25cfFlight deck door module\u25cfFlight deck door decompression panel\u25cfFlight deck door power switch\u25cfFlight deck door armor.The flight deck security door has interfaces with the proximity software in the CCR (Common Computing Resource) and the FDAS (Flight Deck Access System) in the CCS (Common Core System).3.Electronic Equipment Bay Access HatchThere is a hatch for access to the forward EE (Electronic Equipment) center. This hatch is below the floor covering in the passenger compartment entryway floor of door 1. The hatch has handles on the passenger compartment side and the equipment center side. The passenger compartment side has a locking capability. The hatch opens and closes manually.4.Vertical Stabilizer DoorA door in the horizontal stabilizer compartment gives access to the vertical stabilizer. The door has no hinge. Bolts hold it closed.Figure\u00a01\u00a0\u00a0INTERIOR DOORS (52-50)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS (52-50)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

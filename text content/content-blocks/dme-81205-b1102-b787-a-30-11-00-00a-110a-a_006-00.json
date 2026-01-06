@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-00a-110a-a_006-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-00A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System - System Test \u2013 Operation\nSystems Description Section\n787Wing Ice Protection System - System Test\nOperation\nDescription1.GeneralThis is the WIPS (Wing Ice Protection System) test available in CMCF (Central Maintenance Computing Function).Figure\u00a01\u00a0\u00a0Wing Ice Protection - System Test - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Wing Ice Protection - System Test - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-16a-042b-a_007-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-16A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Ultraviolet Water Treatment Module - Power \u2013 Description of Interface\nSystems Description Section\n787Storage and Distribution - Ultraviolet Water Treatment Module - Power\nDescription of Interface\nDescription1.GeneralThe UV (Ultraviolet) water treatment module gets power from the left 115V (Volts)AC (Alternating Current) bus through RPDU (Remote Power Distribution Unit) 21.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - POWER - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - POWER - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

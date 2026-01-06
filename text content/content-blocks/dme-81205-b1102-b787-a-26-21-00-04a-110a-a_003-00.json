@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-21-00-04a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "21",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-21-00-04A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Fire Extinguishing \u2013 Operation\nSystems Description Section\n787Engine Fire Extinguishing\nOperation\nDescription1.GeneralThe engine fire extinguishing system has fire extinguishing bottles to extinguish fires in the engine nacelles. The engine fire extinguishing bottles are manually activated. The engine fire extinguishing bottles are activated with the fire switches in the flight deck. The engine fire switches get power from the HBB (Hot Battery Bus).The engine fire switches are normally locked by a solenoid. When an engine fire/overheat condition is detected, the solenoid energizes to unlock the related fire switch. The red warning light comes on in the related fire switch handle. If the solenoid does not unlock, use the override button to manually unlock the fire switch. When the fire switch is unlocked, pull the fire switch to arm the fire bottles. When the fire switch is armed, turn it to the DISCH 1 or DISCH 2 position. This will set a fire bottle to use. The DISCH 1 position fires the squib for bottle 1. The DISCH 2 position fires the squib for bottle 2. The fire bottle releases the extinguishing agent into the related engine nacelle.These indications and advisory messages show when the extinguishing agent is released or when the pressure is too low:\u25cfENG BTL 1 DISCH light comes on and BTL 1 DISCH ENG shows on EICAS\u25cfENG BTL 2 DISCH light comes on and BTL 2 DISCH ENG shows on EICAS.2.Engine Fire PanelThe engine fire panel on P8 has these controls and functions:\u25cfFire switch LEFT\u25cfFire switch RIGHT\u25cfFire switch unlocking solenoid (2)\u25cfFire switch override button (2).The engine fire panel on P8 has these indications:\u25cfFire switch LEFT warning light (red)\u25cfFire switch RIGHT warning light (red)\u25cfENG BTL 1 DISCH light (amber)\u25cfENG BTL 2 DISCH light (amber).Figure\u00a01\u00a0\u00a0ENGINE FIRE EXTINGUISHING - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE EXTINGUISHING - OPERATIONFigure\u00a02\u00a0\u00a0ENGINE FIRE EXTINGUISHING - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE EXTINGUISHING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

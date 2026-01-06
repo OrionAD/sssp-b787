@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-25-00-01a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "25",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-25-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Seats - Passenger Seat \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Seats - Passenger Seat\nComponent Description\nDescription1.PurposePassenger seats give passengers a place to sit during flight.2.GeneralThe passenger seats are attached to the seat tracks on the floor and have interfaces with the components of the IFE (In-Flight Entertainment) system. Different types of passenger seats are available for each passenger class. The airline selects the seat types and the row configuration.Premium first class seats are 28\u00a0in. (71\u00a0cm) wide.Economy seats are 18.5\u00a0in. (47.0\u00a0cm) wide in the 8-seat economy class area and 17\u00a0in. (43\u00a0cm) wide in the 9-seat economy class area.Each seat can weigh up to 250\u00a0lb (113\u00a0kg).If a passenger seat's recline mechanism is inoperative, the seat can still be occupied if it is locked in the full upright position.It is acceptable for an under-seat baggage restraining bar to be inoperative if all of these conditions are met:\u25cfBaggage is not stowed under the seat\u25cfThe seat has a placard stating DO NOT STOW BAGGAGE UNDER THIS SEAT\u25cfThere are procedures to alert the cabin crew of an inoperative restraining bar.If an armrest with a recline mechanism is missing, the seat can still be occupied if it is locked in the full upright position.If an armrest is inoperative, the seat can still be occupied if all of these conditions are met:\u25cfThe armrest does not block an emergency exit\u25cfThe armrest does not restrict the access of any passenger to the main aisle of the airplane\u25cfThe seat is locked in the full upright position.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

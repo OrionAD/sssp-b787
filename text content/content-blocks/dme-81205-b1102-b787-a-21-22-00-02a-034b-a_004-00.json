@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-22-00-02a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "22",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-22-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Muffler \u2013 Component Description\nSystems Description Section\n787Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Muffler\nComponent Description\nDescription1.PurposeThe flight deck air supply muffler decreases air conditioning pack noise and forward cargo compartment noise in the conditioned air supply ducts to the flight compartment.2.GeneralThere are two flight deck air supply mufflers. The mufflers are in the flight compartment air supply duct in the forward cargo compartment. There are no external controls for the mufflers.Figure\u00a01\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY MUFFLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

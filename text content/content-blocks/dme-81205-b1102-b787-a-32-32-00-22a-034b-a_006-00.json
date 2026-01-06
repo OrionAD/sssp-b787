@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-22a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-22A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Uplock Assembly \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Uplock Assembly\nComponent Description\nDescription1.GeneralThe MLG (Main Landing Gear) uplock assembly holds the MLG (Main Landing Gear) strut in the retract position. A hook on the uplock assembly connects to an uplock roller on the inboard side of the MLG (Main Landing Gear) shock strut.Both retract hydraulic pressure on the uplock actuator piston and tension springs, and help the hook lock the MLG (Main Landing Gear) strut in the up position. When retract hydraulic pressure is removed, the tension springs help the hook hold the strut in the up position.The MLG (Main Landing Gear) uplock assembly has these components:\u25cfFrame assembly\u25cfHook assembly\u25cfUplock actuator\u25cfAlternate release actuator\u25cfActuator link \u25cfAlternate link\u25cfIntermediate link.NOTE:Two proximity sensors on the uplock assembly send landing gear up and locked data for landing gear indication.2.Functional DescriptionThe MLG (Main Landing Gear) uplock actuator is on the top of the MLG (Main Landing Gear) uplock frame assembly.The MLG (Main Landing Gear) uplock actuator is a double-action hydraulic type. The actuator has both a retract and an extend port. The retract port sends hydraulic pressure to the rod side of the actuator piston. The extend port sends hydraulic pressure to the head side of the actuator piston.When the MLG (Main Landing Gear) is extended, tension springs hold the hook assembly in the unlocked or extend position.When the MLG (Main Landing Gear) retracts, retract pressure goes to the rod side of the piston. As the MLG (Main Landing Gear) strut moves into the MWW (Main Wheel Well), the roller on the shock strut contacts the uplock hook. This force makes the uplock hook pivot upward. The force of the hook movement through the intermediate and actuator links, and the retract pressure on the actuator piston, makes the piston retract into the actuator body.This movement also puts a force on the tension springs. The tension springs hold the uplock hook in the up position when retract hydraulic pressure is removed.When the MLG (Main Landing Gear) extends, extend pressure goes to the head side of the actuator piston. This pressure makes the piston extend through the actuator body. The force of the piston as it moves out of the actuator body goes through the actuator link and the intermediate link to the hook assembly. This movement makes the hook assembly pivot downward, away from the uplock roller. This unlocks the MLG (Main Landing Gear) strut. As the strut moves down, the tension springs hold the hook assembly in the down or unlock position.NOTE:The MLG (Main Landing Gear) uplock alternate release actuator is in the landing gear alternate release section.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG UPLOCK ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG UPLOCK ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

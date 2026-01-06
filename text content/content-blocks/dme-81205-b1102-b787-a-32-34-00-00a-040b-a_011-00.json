@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-00a-040b-a_011-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear Extension and Retraction System \u2013 General System Description\nSystems Description Section\n787Nose Landing Gear Extension and Retraction System\nGeneral System Description\nDescription1.GeneralThe two LGA/NWS (Landing Gear Actuation/Nose Wheel Steering)HA (Hosted Application) partitions use these components to retract and extend the NLG (Nose Landing Gear):\u25cfLanding gear control lever\u25cfNLG (Nose Landing Gear) bypass/auto-off valve module\u25cfNLG (Nose Landing Gear) control valve module\u25cfNLG (Nose Landing Gear) door safety valve module\u25cfNLG (Nose Landing Gear) up control proximity sensors (2)\u25cfNLG (Nose Landing Gear) down control proximity sensors (2)\u25cfNLG (Nose Landing Gear) door open proximity sensors (2).2.Retraction System DescriptionThe center hydraulic system pressure comes through the open NLG (Nose Landing Gear) bypass/auto-off valve module to operate the NLG (Nose Landing Gear) extension and retraction components.The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering)HA (Hosted Application)s use these control proximity sensors to control the sequence of the NLG (Nose Landing Gear) retract and extend functions:\u25cfNLG (Nose Landing Gear) up\u25cfNLG (Nose Landing Gear) down\u25cfNLG (Nose Landing Gear) doors open.When the NLG (Nose Landing Gear) doors are near the full-open position, the control valve moves to the retract position.When the NLG (Nose Landing Gear) strut is near the full-up position, the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) commands the NLG (Nose Landing Gear) door control valve for the NLG (Nose Landing Gear) doors to close.When the NLG (Nose Landing Gear) strut is near the up position, the NLG (Nose Landing Gear) door control valve module closes the forward NLG (Nose Landing Gear) doors.After 10 seconds when the NLG (Nose Landing Gear) strut is up and locked, the NLG (Nose Landing Gear) doors are closed, and the landing gear lever is up, the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) does these functions:\u25cfCommands the NLG (Nose Landing Gear) bypass/auto-off valve to close\u25cfCommands the NLG (Nose Landing Gear) door control valve module to neutral\u25cfCommands the NLG (Nose Landing Gear) control valve module to neutral.3.Extension System DescriptionWhen the landing gear lever is in the EXTEND position, the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering)HA (Hosted Application)commands the bypass/auto-off valve to open, then the NLG (Nose Landing Gear) door control opens the forward doors.When the NLG (Nose Landing Gear) doors are near the full-open position, the NLG (Nose Landing Gear) control valve module moves to the extend position. When the NLG (Nose Landing Gear) strut is near the full-down position, the NLG (Nose Landing Gear) door control valve module closes the NLG (Nose Landing Gear) forward doors.4.NLG Door Safety Valve ModuleThe NLG (Nose Landing Gear) door safety valve module prevents the NLG (Nose Landing Gear) doors from closing with hydraulic pressure for maintenance on the ground. The valve must be in SAFE mode to prevent the doors from closing.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - NLG EXTENSION/RETRACTION (32-34)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - NLG EXTENSION/RETRACTION (32-34)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

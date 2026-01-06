@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-08a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-08A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Axle \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Axle\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) axle holds a wheel and brake assembly on each side.2.GeneralThere is a forward axle and an aft axle that attach to each truck.3.Physical DescriptionEach MLG (Main Landing Gear) axle weighs 155\u00a0lb (70\u00a0kg).Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG AXLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG AXLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

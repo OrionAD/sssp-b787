@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-03a-040b-a_011-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-03A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Air/Ground System \u2013 General System Description\nSystems Description Section\n787Air/Ground System\nGeneral System Description\nDescription1.Components and InterfacesThese are the AGS (Air/Ground System) components on each MLG (Main Landing Gear):\u25cfAGS (Air/Ground System) proximity sensors (two truck tilt, two strut compressed)\u25cfProximity sensor truck position assembly (2).The AGS (Air/Ground System) has these interfaces:\u25cfPSDC (Proximity Sensing Data Concentrator)s\u25cfCCS (Common Core System) through RDC (Remote Data Concentrator)s.The AGS (Air/Ground System) has an interface with the PSS (Proximity Sensing System) ground door control function in the CCS (Common Core System).2.System DescriptionThe PSDC (Proximity Sensing Data Concentrator)s in the MWW (Main Wheel Well)s monitor the AGS (Air/Ground System) proximity sensors. Each MWW (Main Wheel Well)PSDC (Proximity Sensing Data Concentrator) receives one strut compressed proximity sensor input and one truck tilt proximity sensor input. One sensor in each MLG (Main Landing Gear) sensor pair connects to a PSDC (Proximity Sensing Data Concentrator) in the left MWW (Main Wheel Well). The other sensor in each MLG (Main Landing Gear) sensor pair connects to a PSDC (Proximity Sensing Data Concentrator) in the right MWW (Main Wheel Well).The PSDC (Proximity Sensing Data Concentrator)s change the analog sensor position data to digital and send the data to RDC (Remote Data Concentrator)s.The RDC (Remote Data Concentrator)s put the data on the CDN (Common Data Network).The PSS (Proximity Sensing System) ground door control function in the CCS (Common Core System) uses this data to set the air/ground conditions (fast on ground or slow on ground) for airplane systems.\u25cfFast on ground \u2013 sensors indicate that the MLG (Main Landing Gear) truck is not tilted and the MLG (Main Landing Gear) strut is not compressed\u25cfSlow on ground \u2013 sensors indicate that the MLG (Main Landing Gear) truck is not tilted and the MLG (Main Landing Gear) strut is compressed.Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

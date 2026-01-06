@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-14-00-00a-040b-a_007-00",
+  "ata": "44",
+  "subAta": "14",
+  "system": "Cabin Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-14-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Cabin Interphone System \u2013 General System Description\nSystems Description Section\n787Cabin Interphone System\nGeneral System Description\nDescription1.GeneralThe CIS (Cabin Interphone System) has handsets and uses dial codes to make calls.2.Components and InterfacesThe CIS (Cabin Interphone System) has handsets in the flight deck and cabin. The handsets are all the same.The cabin interphone function is software in the CSSC (Cabin Services System Controller).The CIS (Cabin Interphone System) has these interfaces:\u25cfCSS (Cabin Services System)\u25cfCCR (Common Computing Resource) cabinets\u25cfDisplays\u25cfTCP (Tuning Control Panel)s\u25cfACP (Audio Control Panel)s.Cabin Services System / Passenger Address / Passenger Service / Cabin Interphone System - Illustration (Synoptic), SYN B787-A-44-11-00-00A-911B-T3.System DescriptionThe CIS (Cabin Interphone System) uses dial codes to start a call. The dial codes are loaded into the CAH (Cabin Attendant Handset) memory from the CSSC (Cabin Services System Controller).The CIS (Cabin Interphone System) lets you make these types of calls:\u25cfCabin interphone calls between two handsets\u25cfConference calls among up to four handsets.You use the FDH (Flight Deck Handset), TCP (Tuning Control Panel)s, and ACP (Audio Control Panel)s to make cabin interphone calls from the flight compartment.You use the CAH (Cabin Attendant Handset)s for calls in the cabin.When you start a call, a signal goes through an adjacent CZU (Cabin Zone Unit) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends the signal to the CZU (Cabin Zone Unit) adjacent to the call station. The CZU (Cabin Zone Unit) sends the signal to the handset at that station.You use the CAP (Cabin Attendant Panel)s to monitor conference calls. Use the ACP (Audio Control Panel) MIC buttons to select a conference between a channel of the SATCOM (Satellite Communications System) radio and the cabin interphone. You can do a SATCOM (Satellite Communications System) conference on one of the three ACP (Audio Control Panel)s. When you call the FDH (Flight Deck Handset), the CSSC (Cabin Services System Controller) sends a chime request to the ACP (Audio Control Panel). The CSSC (Cabin Services System Controller) sends a request to the DCAS (Display Crew Alerting System). The DCAF (Display and Crew Alerting Function) causes an EICAS (Engine Indication and Crew Alerting System) comm message to show.Figure\u00a01\u00a0\u00a0CABIN SERVICES SYSTEM (44-11) - PASSENGER ADDRESS SYSTEM (44-12) - PASSENGER SERVICE SYSTEM (44-13) - CABIN INTERPHONE SYSTEM (44-14)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN SERVICES SYSTEM (44-11) - PASSENGER ADDRESS SYSTEM (44-12) - PASSENGER SERVICE SYSTEM (44-13) - CABIN INTERPHONE SYSTEM (44-14)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

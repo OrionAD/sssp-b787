@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-22a-110a-a_005-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-22A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Emergency Lights - CMCF Ground Tests - System Test - Emergency Lighting Rekey \u2013 Operation\nSystems Description Section\n787Emergency Lights - CMCF Ground Tests - System Test - Emergency Lighting Rekey\nOperation\nDescription1.GeneralBefore you do the ReKey procedure, do these steps to prevent the activation of the emergency lights system:\u25cfOn the P5 overhead panel, set the EMER LIGHTS switch to OFF.\u25cfOn the M-ASP (Master Attendant Switch Panel) at the attendant seat headrest at door 1L or 2L (as applicable), make sure that the EMER LIGHTS switch is in the normal mode (the red LED (Light Emitting Diode) on the switch is off).Access the SYSTEM CONFIGURATION screen in the CMCF (Central Maintenance Computing Function). Use the SYSTEM CONFIGURATION screen to make sure that the WELS (Wireless Emergency Lighting System) network is fully formed. To do this, compare the number of WCU (WELS Control Unit) REPORTING to the number of WCU (WELS Control Unit) CONFIGURED. A network is fully formed when the number of WCU (WELS Control Unit)s reporting is equal to the WCU (WELS Control Unit)s configured.To start the emergency light system ReKey ground test, go to the CMCF (Central Maintenance Computing Function) and select 33 Emergency Lighting System, then SYSTEM TEST, then Emergency Lighting System ReKey, then CONTINUE, and follow the instructions.When the test is complete, make sure that PASSED shows adjacent to TEST CONDITION.If FAILED shows, do the fault isolation procedure for the maintenance message.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - CMCF GROUND TESTS - SYSTEM TEST - EMERGENCY LIGHTING REKEY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - CMCF GROUND TESTS - SYSTEM TEST - EMERGENCY LIGHTING REKEY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

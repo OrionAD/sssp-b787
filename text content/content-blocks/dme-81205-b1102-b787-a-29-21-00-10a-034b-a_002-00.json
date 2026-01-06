@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-10a-034b-a_002-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-10A-034B-A_002-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Stow Switch \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Stow Switch\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) stow switch lets maintenance personnel retract the RAT (Ram Air Turbine).2.GeneralIf the RAT (Ram Air Turbine) is deployed, you use the RAT (Ram Air Turbine) stow switch to retract it. The RAT (Ram Air Turbine) stow switch is a two-position switch, spring loaded to the OFF position. Holding the switch in the ON position gives a ground signal to a RDC (Remote Data Concentrator). The HYDIF (Hydraulic Interface Function) uses this data to give a RAT (Ram Air Turbine) stow command and energize the RAT (Ram Air Turbine) stow solenoid. The RAT (Ram Air Turbine) can retract only if there is pressure from the center hydraulic system and the ground test (GND TEST) selector on the P5 panel is in the ENABLE position or the DATA LOAD/ENABLE position.The RAT (Ram Air Turbine) stow switch is on the RAT (Ram Air Turbine) stow control panel.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE STOW SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE STOW SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

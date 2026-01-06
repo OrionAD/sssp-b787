@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-03a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Condenser \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Condenser\nComponent Description\nDescription1.PurposeThe condenser is an air-to-air HX (Heat Exchanger) that cools humid air from the secondary HX (Heat Exchanger), causing water vapor to condense into liquid water.2.GeneralThe condenser is between the outlet of the secondary HX (Heat Exchanger) and the water extractor. The condenser uses two air flow paths. From the secondary HX (Heat Exchanger), pack air initially flows through the first path of the condenser. Cold air from the outlet of the ACM (Air Cycle Machine) first stage turbine, T1, goes through its second routing and decreases the temperature in the condenser.When pack air flows through the first path of the condenser, it becomes cold. This causes condensation of water from the air as it flows through. The air with its liquid water then goes to the water extractor. The water extractor collects the water from the air and sends it out of the pack to the spray nozzle.The condenser can also get air from ECV (Economy Cooling Valve). When the ECV (Economy Cooling Valve) is open, air enters the condenser and goes to the ACM (Air Cycle Machine) T2 turbine, bypassing the heat exchanger.There is no external control of the condenser, but the temperature sensors send data to the PCU (Pack Control Unit) for control of the LLV (Low Limit Valve). The LLV (Low Limit Valve) controls the temperature of the condenser cooling air to protect it.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CONDENSER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CONDENSER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-07a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-07A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Menu Flow \u2013 Operation\nSystems Description Section\n787EFB - Menu Flow\nOperation\nDescription1.GeneralThe EFB (Electronic Flight Bag) has two partitioned OS (Operating System)s:\u25cfLinux (certified) \u2013 basic OS (Operating System)\u25cfMicrosoft Windows (operationally approved) \u2013 user-modifiable software and data.2.Functions and ApplicationsThese are the EFB (Electronic Flight Bag) maintenance functions:\u25cfData load\u25cfTouch screen calibration\u25cfFault isolation\u25cfRe-imaging and repair.EFB (Electronic Flight Bag) flight applications are based on customer configuration and can include these:\u25cfAirport map\u25cfPerformance\u25cfTerminal charts\u25cfFault reporting\u25cfDocuments.The application manager is responsible for the main menu display screen. Certain functions are inhibited when in flight. Inhibited function buttons are dimmed and are not selectable. The EFB (Electronic Flight Bag) will permit access to the maintenance mode only if the airplane is on the ground.3.Operational Approved SoftwareThe OAS (Operational Approved Software) partition is a separate single-board computer with a Microsoft Windows OS (Operating System). The OAS (Operational Approved Software) partition is activated from the Linux side. The OAS (Operational Approved Software) applications are started through the application dispatch controller.Figure\u00a01\u00a0\u00a0EFB - MENU FLOW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - MENU FLOW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

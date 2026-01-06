@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-00-00-00a-055c-a_005-00",
+  "ata": "29",
+  "subAta": "00",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-00-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Hydraulic Power \u2013 Component Location\nSystems Description Section\n787Hydraulic Power\nComponent Location\nDescription1.GeneralHydraulic system components are in these locations:\u25cfLeft and right engines and aft strut fairings\u25cfLeft, right, and NLG (Nose Landing Gear) wheel wells\u25cfAft wing-to-body fairings\u25cfLeft and right main fuel tanks.2.Left and Right Hydraulic SystemsThe left and right hydraulic system components are the same. Most left system components are in the left engine aft strut fairing. Most right system components are in the right engine aft strut fairing. The components in each engine aft strut fairing include these:\u25cfHydraulic reservoir\u25cfEMP (Electric Motor Pump)\u25cfFilter modules (3)\u25cfESSOV (Engine Supply Shutoff Valve)\u25cfAccumulator.The left system EDP (Engine Driven Pump) is on the left engine. The right system EDP (Engine Driven Pump) is on the right engine. The system pressure transducers are on the pressure filter module behind each engine.3.Center Hydraulic SystemMost center hydraulic system components are in the MWW (Main Wheel Well) area, and in the left aft wing to body fairing behind the left wheel well. The components include these:\u25cfHydraulic reservoir\u25cfEMP (Electric Motor Pump)s (2)\u25cfFilter modules (3)\u25cfAccumulator\u25cfIsolation valves.The RAT (Ram Air Turbine) is in the right aft wing-to-body fairing behind the right wheel well.4.Other Hydraulic System ComponentsSystem pressure transducers for all three systems are on the pressure filter modules. Heat exchangers are in the left and right main fuel tanks. Hydraulic ground servicing station is on the aft wall of the right MWW (Main Wheel Well). A hydraulic accumulator is in the NWW (Nose Wheel Well).Figure\u00a01\u00a0\u00a0HYDRAULIC POWER - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC POWER - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

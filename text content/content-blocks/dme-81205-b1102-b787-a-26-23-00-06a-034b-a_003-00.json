@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-06a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Flow Valve \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Flow Valve\nComponent Description\nDescription1.GeneralThere are two flow valves used in the cargo compartment fire extinguishing system: one for the forward cargo compartment and one for the aft. The flow valves direct the flow of extinguishing agent to the forward or aft cargo compartment.During normal operation, both flow valves are closed.The forward flow valve lets fire extinguishing agent from the bottles go to the forward cargo compartment. The aft flow valve lets fire extinguishing agent from the bottles go to the aft and bulk cargo compartments.Before discharge of the HRD (High Rate Discharge) bottles, the appropriate flow valve (forward or aft) is opened by the discharge of a squib in the flow valve. 2.DescriptionBoth flow valves are downstream of the HRD (High Rate Discharge) and LRD (Low Rate Discharge) bottles.The flow valves are near the extinguishing bottles.The inlet port connects to the fire extinguishing bottles. The outlet port connects to the discharge line.The squibs fire when you operate the related fire extinguishing controls. The explosion breaks the diaphragm and lets extinguishing agent go through the valve to the cargo compartment. The debris screen catches pieces of the disc and squibs to prevent contamination of downstream components.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FLOW VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FLOW VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

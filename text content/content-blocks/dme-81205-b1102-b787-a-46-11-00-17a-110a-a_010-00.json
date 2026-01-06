@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-17a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-17A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Touchscreen Calibration \u2013 Operation\nSystems Description Section\n787EFB - Touchscreen Calibration\nOperation\nDescription1.GeneralDo this to go to the touchscreen calibration page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect TOUCHSCREEN CALIBRATION on the EFB MAINTENANCE page.2.Touchscreen Calibration PageThis function lets you calibrate the DU (Display Unit) touchscreen. If the on-screen buttons do not operate or are not accurate, you must do the calibration steps. Calibration is necessary before you do a function test.3.CalibrationThe DU (Display Unit) shows three numbered boxes that you push in sequence. If the cursor then tracks your inputs correctly, you set the calibration by pushing the CALIBRATE bezel key.NOTE:You must complete the calibration sequence if it has been selected. You cannot return to the EFB MAINTENANCE page until the sequence is complete.Figure\u00a01\u00a0\u00a0EFB - TOUCHSCREEN CALIBRATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TOUCHSCREEN CALIBRATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

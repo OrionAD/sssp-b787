@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-06a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Footwell Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Footwell Light\nComponent Description\nDescription1.PurposeThe footwell lights give light to the floor area around the rudder pedals.There are two footwell lights in the flight deck, one on the CAPT (Captain) side and one on the F/O (First Officer) side.2.Physical DescriptionThe footwell lights are LED (Light Emitting Diode) assemblies. The footwell light assemblies are held in place with spring clips.The footwell lights get analog signals from the Miscellaneous Light PCU (Power Control Unit).If a light fails, you must change the footwell light assembly.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - FOOTWELL LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - FOOTWELL LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

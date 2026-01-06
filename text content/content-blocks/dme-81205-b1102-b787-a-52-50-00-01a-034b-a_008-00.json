@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-01a-034b-a_008-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Interior Doors - Flight Deck Door Decompression Panel \u2013 Component Description\nSystems Description Section\n787Interior Doors - Flight Deck Door Decompression Panel\nComponent Description\nDescription1.PurposeBecause there is a possibility of a rapid decompression of the passenger compartment when flying at altitude, there must be a way to equalize the pressure between the compartments to prevent structural damage to the partitioning devices or the airplane.The flight deck door decompression panel separates the passenger compartment from the flight deck. A shear pin in the door strike allows the door to open during decompression.Figure\u00a01\u00a0\u00a0INTERIOR DOORS - FLIGHT DECK DOOR DECOMPRESSION PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS - FLIGHT DECK DOOR DECOMPRESSION PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-01a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Water Tank \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Water Tank\nComponent Description\nDescription1.PurposeThe two potable water tanks hold water for the potable water system.2.GeneralThe two tanks are the same. They are CFRP (Carbon Fiber Reinforced Plastic). The gross volume of each tank is 145\u00a0gal (549\u00a0l). The usable volume of each tank is 135\u00a0gal (511\u00a0l). This gives space for water to drain from the system into the tanks. The empty tank weight is 60\u00a0lb (27\u00a0kg).Each tank has a water quantity sensor.There is an end cap on each tank. Remove the end cap to clean the inside of the tank.The tanks are not pressurized. Gravity-fed water pumps below the tanks make water pressure for the potable water system.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - WATER TANK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - WATER TANK - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0STORAGE AND DISTRIBUTION - WATER TANK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - WATER TANK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

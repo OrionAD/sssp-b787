@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-06a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-06A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Stowage Bin Snubber \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Stowage Bin Snubber\nComponent Description\nDescription1.PurposeThe stowage bin snubbers control the rate at which each stowage bin opens.2.GeneralThere is a snubber at the forward and aft sides of each stowage bin. Each snubber has silicone fluid in it that does not burn and is not toxic. No servicing is necessary for the snubbers.Figure\u00a01\u00a0\u00a0STOWAGE COMPARTMENTS - STOWAGE BIN SNUBBER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STOWAGE COMPARTMENTS - STOWAGE BIN SNUBBER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

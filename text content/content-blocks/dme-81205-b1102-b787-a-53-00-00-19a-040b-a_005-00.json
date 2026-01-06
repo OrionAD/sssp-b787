@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-19a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-19A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Fuselage Floor Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Fuselage Floor Structure\nGeneral System Description\nDescription1.GeneralThe floor panels support passenger loading between the seat tracks and carry the in-plane loads out the side of body. The outboard seat track is connected to stringer 22 by a horizontal shear truss to transfer in-plane loads to the fuselage skin. The critical in-plane loads are typically due to crash conditions.The passenger floor structure consists of:\u25cfTransverse floor beams\u25cfVertical stanchions\u25cfLongitudinal seat tracks\u25cfFloor panels.The floor panels are a carbon-faced aramid honeycomb sandwich construction using BMS (Boeing Material Specification) 4-20.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FUSELAGE FLOOR STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FUSELAGE FLOOR STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-16a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-16A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Variable Lead-In Guide \u2013 Component Description\nSystems Description Section\n787CHS - Variable Lead-In Guide\nComponent Description\nDescription1.PurposeThe variable lead-in guide aligns ULD (Unit Loading Devices) (containers) and pallets as they move over the door edge into or out of the cargo compartment.2.GeneralThe variable lead-in guides are in a ball-mat roller tray near the door. Each guide can be in the up position or in the down position. It must be in the down position to move containers and pallets.Figure\u00a01\u00a0\u00a0CHS - VARIABLE LEAD-IN GUIDE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - VARIABLE LEAD-IN GUIDE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

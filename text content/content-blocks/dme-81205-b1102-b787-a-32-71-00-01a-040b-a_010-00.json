@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-71-00-01a-040b-a_010-00",
+  "ata": "32",
+  "subAta": "71",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-71-00-01A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Tail Strike Protection System \u2013 General System Description\nSystems Description Section\n787Tail Strike Protection System\nGeneral System Description\nDescription1.Components and InterfacesThe tail strike module is the only component of the tail strike protection system.The tail strike protection system has an interface with the CCS (Common Core System) through RDC (Remote Data Concentrator)s.The tail strike system has an interface with the DCAF (Display and Crew Alerting Function) in the CCS (Common Core System).2.System DescriptionThe tail strike protection system uses a module on the bottom of the aft fuselage to show an indication of an airplane tail strike. RDC (Remote Data Concentrator)s monitor wires in the tail strike module and send continuity data on the CDN (Common Data Network) to the DCAF (Display and Crew Alerting Function) in the CCS (Common Core System).3.Functional DescriptionThe tail strike module is in the shape of a blade and has two internal wire loops near the bottom edge. RDC (Remote Data Concentrator)s connect 10V (Volts)DC (Direct Current) to one end of a wire loop. Each RDC (Remote Data Concentrator) monitors the other end of the loop for wire continuity. The RDC (Remote Data Concentrator)s change the analog continuity to digital data and put the data on the CDN (Common Data Network). The CCS (Common Core System) uses this data to set logic for flight deck messages.Damage to the tail strike module because of ground contact with the aft fuselage forward of the aft pressure bulkhead causes the internal wires to break. When an RDC (Remote Data Concentrator) finds a continuity break in one wire loop, a related tail strike status message shows on EICAS (Engine Indication and Crew Alerting System).When the RDC (Remote Data Concentrator)s find continuity breaks in both wire loops, a tail strike caution message also shows on EICAS (Engine Indication and Crew Alerting System).NOTE:The tail strike modules on the 787-8, 787-9, and 787-10 are not interchangeable because of differences in size.Figure\u00a01\u00a0\u00a0TAIL STRIKE PROTECTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TAIL STRIKE PROTECTION SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - PROXIMITY SENSING SYSTEM (32-08) - AIR/GROUND SYSTEM (32-09) - LG POSITION INDICATING AND WARNING SYSTEM (32-61) - TAIL STRIKE PROTECTION SYSTEM (32-71)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PROXIMITY SENSING SYSTEM (32-08) - AIR/GROUND SYSTEM (32-09) - LG POSITION INDICATING AND WARNING SYSTEM (32-61) - TAIL STRIKE PROTECTION SYSTEM (32-71)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

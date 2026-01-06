@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-36-00-06a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "36",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-36-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Bulk Cargo Door System - Bulk Cargo Door Damper \u2013 Component Description\nSystems Description Section\n787Bulk Cargo Door System - Bulk Cargo Door Damper\nComponent Description\nDescription1.PurposeThe bulk cargo door damper operates with the bulk cargo door gas spring to limit the rate at which the door closes and make sure that the rate of closure is safe if the gas spring or its attachments fail.2.GeneralThe damper is on a lug on the aft hinge arm and a fitting supported by the passenger floor structure. The damper contains oil that goes through orifices in its piston to extend or retract the unit. These are the primary parts of the damper assembly:\u25cfDamper\u25cfRod ends\u25cfBearings.Figure\u00a01\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BULK CARGO DOOR SYSTEM - BULK CARGO DOOR DAMPER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

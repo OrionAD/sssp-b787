@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-00a-018a-a_016-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-00A-018A-A_016-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Core Network System \u2013 Introduction\nSystems Description Section\n787Core Network System\nIntroduction\nDescription1.GeneralThe core network system does these functions:\u25cfGives connections between airplane and ground networks\u25cfGives connections between the airplane and wireless devices such as wireless Universal Maintenance Device (UMD)\u25cfMoves data between the airplane and ground networks\u25cfStores airline data, airplane Software (S/W), and applications\u25cfMakes sure that the network is safe.2.Acronyms and Abbreviations\u25cfABM (Air Blocking Module)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfAIM (Avionics Interface Module)\u25cfAMI (Airline Modifiable Information)\u25cfAP (Access Point)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfBEDS (Boeing Electronic Distribution of Software)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCIS (Crew Information System)\u25cfCISS (Crew Information System Services)\u25cfCIS/MS (Crew Information System/Maintenance System)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCMS (Cabin Management System)\u25cfCNAS (Core Network Applications System)\u25cfCOTS (Commercial off the Shelf)\u25cfCSS (Cabin Services System)\u25cfCSM (Controller Server Module)\u25cfCWLU (Crew Wireless LAN Unit)\u25cfDHCP (Dynamic Host Configuration Protocol)\u25cfDNS (Domain Name Service)\u25cfEMI (Electro-Magnetic Interference)\u25cfEFB (Electronic Flight Bag)\u25cfEGM (Ethernet Gateway Module)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEMPPI (EICAS Maintenance Page Plug-In)\u25cfFCP (Flight Compartment Printer)\u25cfFDEVSS (Flight Deck Entry Video Surveillance System)\u25cfFMCF (Flight Management Computer Function)\u25cfFR (Flight Recorder)\u25cfFSM (File Server Module)\u25cfFTS (File Transfer System)\u25cfIDL (Initial Data Load)\u25cfIDN (Isolated Data Network)\u25cfIP (Internet Protocol)\u25cfLAN (Local Area Network)\u25cfLED (Light Emitting Diode)\u25cfLSAP (Loadable Software Airplane Part)\u25cfMAC (Media Access Control)\u25cfMCDF (Maintenance Control Display Function)\u25cfMS (Maintenance System)\u25cfMSD (Mass Storage Device)\u25cfMTF (Maintenance Terminal Function)\u25cfMVPN (Maintenance Virtual Private Network)\u25cfNIM (Network Interface Module)\u25cfOAS (Onboard Authentication Service)\u25cfOBEDS (Onboard Boeing Electronic Distribution of Software)\u25cfODLF (Onboard Data Load Function)\u25cfODN (Open Data Network)\u25cfOMLS (Onboard Maintenance Laptop Support)\u25cfOSMF (Onboard Storage Management Function)\u25cfOSM (Onboard Storage Management)\u25cfPES (Passenger Entertainment System)\u25cfPMM (Power Management Module)\u25cfRF (Radio Frequency)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSATCOM (Satellite Communications System)\u25cfS/W (Software)\u25cfTCU (Terminal Cellular Unit)\u25cfTCS (Terminal Cellular System)\u25cfTWLU (Terminal Wireless LAN Unit)\u25cfUMD (Universal Maintenance Device)\u25cfVPN (Virtual Private Network)\u25cfWLAN (Wireless Local Area Network)\u25cfWLU (Wireless LAN Unit).Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

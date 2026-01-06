@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-68a-034b-a_014-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-68A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Accumulator Charging Manifold \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Accumulator Charging Manifold\nComponent Description\nDescription1.PurposeThe ACM (Accumulator Charging Manifold) is used to service the accumulator.2.Physical DescriptionThe ACM (Accumulator Charging Manifold) assembly has a HP (High-Pressure) manifold, a pressure gauge, and a valve.3.GeneralDuring maintenance, the accumulators are pre-charged to 2,000 PSI (Pounds per Square Inch). The ACM (Accumulator Charging Manifold) pressure gauge lets you do a visual check of the accumulator pre-charge pressure. The ACM (Accumulator Charging Manifold) has a valve you use to service the accumulator gas pressure with a ground cart. You also use the valve to depressurize the accumulator.Use the ACM (Accumulator Charging Manifold) pressure gauge to see if the bootstrap reservoir circuit is pressurized. If the circuit is pressurized, the gauge shows a pressure more than the 2,000PSI (Pounds per Square Inch) pre-charge.NOTE:When you service or check the accumulator gas pre-charge, you must remove pressure from the bootstrap reservoir hydraulic circuit.4.LocationThere are four ACM (Accumulator Charging Manifold) locations. The left and right system reservoir ACM (Accumulator Charging Manifold)s are in the aft strut fairing area. The center system reservoir ACM (Accumulator Charging Manifold) is in the left aft wing-to-body fairing. The center system NLG (Nose Landing Gear)ACM (Accumulator Charging Manifold) is in the left side of the NLG (Nose Landing Gear) wheel well.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-10-00-00a-018a-a_007-00",
+  "ata": "25",
+  "subAta": "10",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-10-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Flight Compartment \u2013 Introduction\nSystems Description Section\n787Flight Compartment\nIntroduction\nDescription1.PurposeThe flight compartment equipment gives the necessary accommodations for a flight crew of two pilots and two observers.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

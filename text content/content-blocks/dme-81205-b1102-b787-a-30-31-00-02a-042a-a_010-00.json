@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-31-00-02a-042a-a_010-00",
+  "ata": "30",
+  "subAta": "31",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-31-00-02A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Pitot-Static Anti-Ice System \u2013 Description of Function\nSystems Description Section\n787Pitot-Static Anti-Ice System\nDescription of Function\nDescription1.GeneralThe pitot-static anti-ice system prevents ice on the air data sensor probes. This makes sure that the air data to the airplane systems is correct. The system uses electrical heaters for ice protection on these components:\u25cfPitot probes (3)\u25cfAOA (Angle of Attack) probes (2)\u25cfTAT (Total Air Temperature) probe.\u25cfP20T20 (one each engine). 2.PowerControl of the electrically energized pitot-static anti-ice system heaters is from the CCS (Common Core System). There are no manual controls.3.Ice PreventionEach sensor has an internal electric heater that comes on to make the sensor hot. This prevents ice on the sensor. The temperature control is from the CCS (Common Core System) through the RPDU (Remote Power Distribution Unit)s.The pitot probe heaters operate when any of these conditions are true:\u25cfAt least one engine is running\u25cfAirplane is in the air\u25cfAirspeed is greater than 50 KTS (Knots).The pitot probe heaters come on to give the probes a lower temperature until the airplane moves at more than 50\u00a0knots (93\u00a0km/h) and the airplane is in the air. At that time, the probe heater gives the probe a higher temperature.The AOA (Angle of Attack) heaters operate when any of these conditions are true:\u25cfAt least one engine is running\u25cfAirplane is in the air\u25cfAirspeed is greater than 50 KTS (Knots).115V (Volts)AC (Alternating Current) power is applied to both the case heater and the vane heater of the AOA (Angle of Attack) sensors. Electrical power is applied by RPDU (Remote Power Distribution Unit)s and sensed and reported by RPDU (Remote Power Distribution Unit)s to the ADRF (Air Data Reference Function)s for heater monitoring. This is similar to the power and sensing for the pitot probes.The heater in the TAT (Total Air Temperature) probe receives electrical power from the left 115V (Volts)AC (Alternating Current) bus. Heater power for the TAT (Total Air Temperature) probe is commanded by redundant heater control logic in the ADRF (Air Data Reference Function)s. 115V (Volts)AC (Alternating Current) power is applied to the heater when the airplane is in the air or airspeed is greater than 50 KTS (Knots). Electrical power is applied by an RPDU (Remote Power Distribution Unit) and is sensed and reported by the RPDU (Remote Power Distribution Unit) to the ADRF (Air Data Reference Function)s for heater monitoring.The P20T20 probe electrical heater prevents ice on the probe (one for each engine). The heater comes on when the engine starts by data from the EEC (Engine Electronic Controller) through an RPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - AIR DATA SENSOR ICE PROTECTION SYSTEM (RR) (30-30)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - AIR DATA SENSOR ICE PROTECTION SYSTEM (RR) (30-30)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

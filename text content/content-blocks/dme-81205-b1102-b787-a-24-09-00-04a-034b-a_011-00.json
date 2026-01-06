@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-04a-034b-a_011-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Distribution System - PPDS Contactor \u2013 Component Description\nSystems Description Section\n787Power Distribution System - PPDS Contactor\nComponent Description\nDescription1.PurposeThe contactors connect or remove electrical power to PPDS (Primary Power Distribution System) loads.2.GeneralThese are the contactors in the PPDS (Primary Power Distribution System):\u25cf235V (Volts)AC (Alternating Current), 430 AMP (Ampere)BTB (Bus Tie Breaker) and ATRUC (Autotransformer Rectifier Unit Contactor)\u25cf235V (Volts)AC (Alternating Current), 150 AMP (Ampere)ATUC (Autotransformer Unit Contactor)\u25cf235V (Volts)AC (Alternating Current), 65 AMP (Ampere) backup bus isolation relay and TRU (Transformer Rectifier Unit) relays\u25cf115V (Volts)AC (Alternating Current), 260 AMP (Ampere)BSB (Bus Source Breaker)\u25cf28V (Volts)DC (Direct Current), 400 AMP (Ampere)DC (Direct Current) tie and SPU (Start Power Unit) contactor (SPUC (SPU Contactor))\u25cf235V (Volts)AC (Alternating Current), 65 AMP (Ampere) and 115V (Volts)AC (Alternating Current), 65 AMP (Ampere)ELCC (Electrical Load Control Contactor)s\u25cf235V (Volts)AC (Alternating Current), 150 AMP (Ampere)WIPS (Wing Ice Protection System) contactors.Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS CONTACTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS CONTACTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

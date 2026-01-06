@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-66a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-66A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Case Drain Filter Module Thermal Bypass Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Case Drain Filter Module Thermal Bypass Valve\nComponent Description\nDescription1.PurposeThe CD (Case Drain) filter module TBV (Thermal Bypass Valve) controls fluid temperature of the hydraulic system.2.GeneralThe CD (Case Drain) filter module TBV (Thermal Bypass Valve) lets hydraulic fluid bypass the HX (Heat Exchanger) if fluid temperature is low. The TBV (Thermal Bypass Valve) keeps the system temperature between 81\u00b0F (27\u00b0C) and 160\u00b0F (71\u00b0C). When closed, hydraulic fluid flow must move through the HX (Heat Exchanger) to cool. When open, it lets CD (Case Drain) fluid bypass the HX (Heat Exchanger) and flow directly into the return line.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE THERMAL BYPASS VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE THERMAL BYPASS VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

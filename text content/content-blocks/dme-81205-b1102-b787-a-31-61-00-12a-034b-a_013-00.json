@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-12a-034b-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-12A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Remote Light Sensor \u2013 Component Description\nSystems Description Section\n787Primary Display System - Remote Light Sensor\nComponent Description\nDescription1.PurposeThe two RLS (Remote Light Sensor)s are on the forward part of the glareshield. The sensors point forward. The RLS (Remote Light Sensor)s sense and measure ambient light in the flight compartment with a photodiode sensor and supply an analog signal that is in proportion to the ambient light. They send the ambient light data through the onside inboard HDD (Head-Down Display) to the CDN (Common Data Network).2.DescriptionEach RLS (Remote Light Sensor) gets these voltages from the inboard HDD (Head-Down Display) on the side the sensor is on:\u25cf24 V (Volts)DC (Direct Current)\u25cf\u20135 V (Volts)DC (Direct Current).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - REMOTE LIGHT SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - REMOTE LIGHT SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

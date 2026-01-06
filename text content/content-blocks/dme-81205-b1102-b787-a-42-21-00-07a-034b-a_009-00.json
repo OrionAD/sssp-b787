@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-07a-034b-a_009-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - Common Computing Resource Cabinet Reset Switch \u2013 Component Description\nSystems Description Section\n787Common Core System - Common Computing Resource Cabinet Reset Switch\nComponent Description\nDescription1.GeneralThe CCS (Common Core System) has two guarded RESET switches. The switches are on the P5 overhead panel.There is one switch for each of the CCR (Common Computing Resource) cabinets.There are flight crew procedures to use the reset switches to reboot the modules in the CCR (Common Computing Resource) cabinets.The switches are hard-wired to the PCM (Power Conditioning Module)s in the CCR (Common Computing Resource) cabinets. When you push the switches, they send a ground discrete to the PCM (Power Conditioning Module). This will remove power from all the modules in the CCR (Common Computing Resource) cabinet. This procedure does not permit the 11-second shutdown that occurs during a normal shutdown procedure.The reset switches cause the cabinet modules to start in the inhibit mode when any of these conditions are true:\u25cfThe airplane is in the air.\u25cfA fuel cutoff switch is in the RUN position.\u25cfNo fuel cutoff switch data is available.The operation of the switches does not affect the ARS (ARINC 664 Network Remote Switch)s or the RDC (Remote Data Concentrator)s.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET RESET SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET RESET SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

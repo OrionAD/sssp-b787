@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-05a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Electric Motor Control Unit \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Electric Motor Control Unit\nComponent Description\nDescription1.IntroductionThe LE (Leading Edge) slat EMCU (Electric Motor Control Unit) sends control signals to operate the electric motor in the LE (Leading Edge) slat PDU (Power Drive Unit).The LE (Leading Edge) slat EMCU (Electric Motor Control Unit) is the same part number as, and is interchangeable with, the TE (Trailing Edge) flap EMCU (Electric Motor Control Unit). 2.DescriptionThe EMCU (Electric Motor Control Unit) controls the electric motor in the LE (Leading Edge) slat PDU (Power Drive Unit) for HLF (High Lift Function) secondary and alternate modes.ACE (Actuator Control Electronics) module L sends digital control data to the EMCU (Electric Motor Control Unit). The EMCU (Electric Motor Control Unit) converts the digital control data to analog format. The analog signals are used to control the electric motor for these LE (Leading Edge) slat functions:\u25cfPower-off brake release\u25cfExtend\u25cfRetract.3.Fault MonitoringThe EMCU (Electric Motor Control Unit) sends fault data to the L ACE (Actuator Control Electronics). ACE (Actuator Control Electronics) L sends the fault data to the FCM (Flight Control Module)s in FCE (Flight Control Electronics) cabinets L, R, and C1.The EMCU (Electric Motor Control Unit) is a LRU (Line Replaceable Unit).Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

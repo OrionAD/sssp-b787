@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-03a-110a-a_005-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-03A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Satellite Communications (SATCOM) System - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787Satellite Communications (SATCOM) System - CMCF Ground Tests - Operational Test\nOperation\nDescription1.Ground TestsThe SATCOM (Satellite Communications System) has the Left SATCOM (Satellite Communications System) System CMCF (Central Maintenance Computing Function) operational test.Figure\u00a01\u00a0\u00a0SATELLITE COMMUNICATIONS (SATCOM) SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATELLITE COMMUNICATIONS (SATCOM) SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

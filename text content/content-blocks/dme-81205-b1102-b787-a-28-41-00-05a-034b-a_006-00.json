@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-05a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - Fuel Compensator Sensor \u2013 Component Description\nSystems Description Section\n787FQIS - Fuel Compensator Sensor\nComponent Description\nDescription1.PurposeThe FCS (Fuel Compensator Sensor)s measure the dielectric properties of fuel in a tank. This is also known as the dielectric constant of the fuel. This has an effect on the fuel volume calculation in the CCS (Common Core System).2.GeneralThe FCS (Fuel Compensator Sensor) is a dual metal tube assembly attached near the bottom of the fuel tank.Fuel is above the FCS (Fuel Compensator Sensor) until each tank is almost empty. When fuel is above the sensor, it is an adjustable capacitor. A change in the dielectric constant of the fuel makes a change in the capacitance. The fuel dielectric constant changes as a result of temperature differences and the type of fuel.The FQDC (Fuel Quantity Data Concentrator) measures the capacitance. The FQDC (Fuel Quantity Data Concentrator) supplies power to and receives the signal from the FCS (Fuel Compensator Sensor). The FQDC (Fuel Quantity Data Concentrator) sends this data to the CCS (Common Core System).Figure\u00a01\u00a0\u00a0FQIS - FUEL COMPENSATOR SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL COMPENSATOR SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

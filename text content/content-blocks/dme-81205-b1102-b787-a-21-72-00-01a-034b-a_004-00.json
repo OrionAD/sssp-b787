@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-01a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - Forward and Aft Zonal Dryers \u2013 Component Description\nSystems Description Section\n787Crown Dehumidification System - Forward and Aft Zonal Dryers\nComponent Description\nDescription1.PurposeThe forward and aft zonal dryers remove moisture from the air in the passenger compartment crown area. This prevents condensation of the water vapor on the cold areas in the crown. The zonal dryer filter also helps keep the air clean. As a secondary function, the zonal dryers supply moist air through a HEPA (High Efficiency Particulate Air) filter to the lower recirculation air system to supply increased humidity in the passenger cabin.2.GeneralThere are two zonal dryers. The zonal dryer installations are in the passenger compartment crown areas, forward and aft. The inlet air for the zonal dryer is from the crown area through a filter. The inlet air flows through the zonal dryer air filter to the dryer device. The zonal dryer uses these internal devices:\u25cfFan to move air through the dryer\u25cfDesiccant wheel to make 80% of the air volume dry \u2013 this makes the desiccant wheel wet in that location\u25cfHeater to increase the temperature of the remaining 20 percent of the air volume \u2013 the regeneration air \u2013 to go through the desiccant wheel in a different point in its rotation to make the desiccant dry again at that wheel location.The filter is a particle filter that protects the internal parts.There are two outlets of the zonal dryer. The larger (80 percent) part of the air volume is dry and goes back to the crown area through special ducts. The flow rate for the dry air is approximately 170 CFM (Cubic Feet per Minute) (4.8 cubic meters per minute). The smaller (20 percent) part of the air volume is moist and goes through a regeneration duct to the mix bay area aft of the forward cargo compartment. The flow rate for the hot, moist air is approximately 35 CFM (Cubic Feet per Minute) (1 cubic meter per minute). The zonal dryer controller has an internal relay that sends control power from an RPDU (Remote Power Distribution Unit) to the zonal dryer components. The zonal dryer has an internal series circuit that goes through all four of the main zonal dryer components. The series circuit has bi-metallic thermal switches in each of the four main components of the dryer. All the thermal switches must be closed for the zonal dryer controller to energize the control power relay closed. The energized closed relay sends the control power to the components for zonal dryer operation. When the temperature of a component is more than its maximum limit, the thermal switch in that component opens. Any open bi-metallic thermal switch in the series circuit makes the control power relay de-energize and open. This removes the control power from the zonal dryer and the dryer operation stops.These are the temperature values of the thermal switches in the series circuit that control for over-temperature protection of the zonal dryer: \u25cfFan temperature limit is 285\u00b0F (141\u00b0C)\u25cfRotor motor temperature limit is 212\u00b0F (100\u00b0C)\u25cfHeater thermostat-trip is 285\u00b0F (141\u00b0C)\u25cfExhaust air temperature limit is 176\u00b0F (80\u00b0C).Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

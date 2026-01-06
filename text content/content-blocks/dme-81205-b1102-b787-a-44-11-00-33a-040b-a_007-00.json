@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-33a-040b-a_007-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-33A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Engineering Tests Sub-Menu Tree \u2013 General System Description\nSystems Description Section\n787CSS - CAP - Engineering Tests Sub-Menu Tree\nGeneral System Description\nDescription1.GeneralThis is the ENGINEERING TESTS submenu tree.These are the ENGINEERING TESTS submenu items:\u25cfINPUT/OUTPUT MONITOR\u25cfCOMMANDED OUTPUT\u25cfSHOP FAULTS.2.INPUT/OUTPUT MONITOR SubmenuThese are the selections in the INPUT/OUTPUT MONITOR submenu:\u25cfCSS CONTROLLER (CSSC)\u25cfCABIN ZONE UNIT (CZU)\u25cfPASSENGER SERVICE MODULE (PSM)\u25cf485.These are the selections in the CSS CONTROLLER (CSSC) submenu:\u25cfDISCRETES\u25cfCDN\u25cfIFE.These are the selections in the 485 submenu:\u25cfCOLUMN\u25cfLRU.3.COMMANDED OUTPUT SubmenuThese are the selections in the COMMANDED OUTPUT submenu:\u25cfCSS CONTROLLER (CSSC)\u25cfCABIN ATTENDANT PANEL (CAP)\u25cfCABIN ZONE UNIT (CZU)\u25cfSPEAKER DRIVE MODULE (SDM)\u25cfPASSENGER SERVICE MODULE (PSM)\u25cfCSS HANDSET (CHS)\u25cfGENERAL LIGHTING SYSTEM (GLS)\u25cfELECTRONIC DIMMABLE WINDOW (EDW)\u25cfMASTER CALL LIGHT (MCL).These are the selections in the SPEAKER DRIVE MODULE (SDM) submenu:\u25cfAUDIO TEST\u25cfVOLUME.4.SHOP FAULTS SubmenuThese are the selections in the SHOP FAULTS submenu:\u25cfCSS CONTROLLER (CSSC)\u25cfCABIN ATTENDANT PANEL (CAP)\u25cfCABIN ZONE UNIT (CZU)\u25cfSPEAKER DRIVE MODULE (SDM)\u25cfPASSENGER SERVICE MODULE (PSM)\u25cfCSS HANDSET (CHS)\u25cf485 LRU\u25cfEXTERNAL ETHERNET LRU.Figure\u00a01\u00a0\u00a0CSS - CAP - ENGINEERING TESTS SUB-MENU TREE - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - ENGINEERING TESTS SUB-MENU TREE - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

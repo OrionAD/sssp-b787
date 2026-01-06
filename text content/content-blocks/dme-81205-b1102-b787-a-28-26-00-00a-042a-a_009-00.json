@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-26-00-00a-042a-a_009-00",
+  "ata": "28",
+  "subAta": "26",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-26-00-00A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Defueling \u2013 Description of Function\nSystems Description Section\n787Defueling\nDescription of Function\nDescription1.GeneralYou do defuel functions at the RCP (Refuel Control Panel) on the left wing. You also use the FCP (Fuel Control Panel) in the flight deck.2.PowerPower for the valve operation is from the left main 28V (Volts)DC (Direct Current) bus (L 28V DC) and the right main 28V (Volts)DC (Direct Current) bus (R 28V DC).3.Pressure Defuel ModeThe defuel/isolation valves must be open to defuel the airplane.The defuel/isolation valves are controlled by the DEFUEL VALVES switch on the RCP (Refuel Control Panel). The switch is set to ON to open the defuel/isolation valves and OFF to close the valves. The switch gives an input signal to the FMS (Fuel Management System) function in the CCS (Common Core System).The FMS (Fuel Management System) function gives a signal to an RPDU (Remote Power Distribution Unit) to operate the valves. The valves move with motor actuators. The RPDU (Remote Power Distribution Unit) gives left main 28V (Volts)DC (Direct Current) bus (L 28V DC) and right main 28V (Volts)DC (Direct Current) bus (R 28V DC) power to the related valve actuators. Power to operate the actuator goes through limit switches in the actuator. The actuator moves the valve to the selected position. When the valve is in the selected position, the limit switches remove power from the actuator. 4.Suction Defuel ModeSuction defuel is the same as pressure defuel except that you do not turn the fuel pumps on.During suction defuel, the fuel is pulled through the suction feed check valves in the main tanks. The center tank fuel comes out through the OJ (Override/Jettison) pumps and the refuel valves.Suction defueling stops when one of the suction feed check valves is uncovered.Figure\u00a01\u00a0\u00a0DEFUELING - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

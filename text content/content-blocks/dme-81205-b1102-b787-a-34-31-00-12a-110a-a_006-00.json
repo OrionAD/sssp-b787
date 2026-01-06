@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-12a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-12A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - ILS/GLS - Audio \u2013 Operation\nSystems Description Section\n787INR System - ILS/GLS - Audio\nOperation\nDescription1.General Use the ACP (Audio Control Panel) to control the audio from the ILS (Instrument Landing System) or GLS (GNSS Landing System).2.Audio Control PanelThese are the controls on the ACP (Audio Control Panel) for ILS (Instrument Landing System) or GLS (GNSS Landing System) audio:\u25cfNavigation filter selector\u25cfApproach audio volume control\u25cfApproach audio selection.These are the three positions of the navigation filter selector:\u25cfVoice (V)\u25cfBoth (B)\u25cfRange (R).Put the navigation filter selector in the voice (V) position to hear ILS (Instrument Landing System) or GLS (GNSS Landing System) voice audio. Put the navigation filter selector in the range (R) position to hear range audio. Put the navigation filter selector in the both (B) position to hear voice and range audio.Use the approach audio volume control to turn on the audio and control the volume. Push the approach audio volume control to cause the approach audio indication to come on.Use the approach audio selection to select approach or marker beacon as the source of the audio.Figure\u00a01\u00a0\u00a0INR SYSTEM - OPERATION - ILS/GLS - AUDIO\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - OPERATION - ILS/GLS - AUDIOLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

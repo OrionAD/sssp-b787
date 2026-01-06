@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-03a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Retract Actuator \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Retract Actuator\nComponent Description\nDescription1.GeneralThe NLG (Nose Landing Gear) retract actuator uses center system hydraulic pressure to retract the NLG (Nose Landing Gear) strut. The NLG (Nose Landing Gear) retract actuator body connects to airplane structure by a fitting at the top of the NWW (Nose Wheel Well).2.Functional DescriptionDuring NLG (Nose Landing Gear) retract, center system hydraulic pressure goes into the actuator to retract the NLG (Nose Landing Gear).Ten seconds after NLG (Nose Landing Gear) retraction, hydraulic pressure returns to the center hydraulic system. The NLG (Nose Landing Gear) lock links move to overcenter and hold the NLG (Nose Landing Gear) strut in the retract or up position.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG RETRACT ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG RETRACT ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

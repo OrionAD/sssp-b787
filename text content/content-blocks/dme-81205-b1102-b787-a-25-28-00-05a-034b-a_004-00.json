@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-05a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Floor Mounted Stowage Box \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Floor Mounted Stowage Box\nComponent Description\nDescription1.PurposeThe floor mounted stowage box is a place to stow necessary equipment.2.GeneralThe floor mounted stowage box is attached to the seat tracks and opens from the aisle side. The airline sets the locations of the floor mounted stowage boxes.Figure\u00a01\u00a0\u00a0STOWAGE COMPARTMENTS - FLOOR MOUNTED STOWAGE BOX - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STOWAGE COMPARTMENTS - FLOOR MOUNTED STOWAGE BOX - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

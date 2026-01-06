@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-11a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-11A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - CACTCS Terminal Block \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - CACTCS Terminal Block\nComponent Description\nDescription1.PurposeThe CACTCS (Cabin Air Conditioning and Temperature Control System) terminal blocks give a place to make power and data wire connections in the air conditioning pack.2.GeneralThere are different terminal blocks in each pack. The terminal blocks make it easy to connect and disconnect wires for power and data.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CACTCS TERMINAL BLOCK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CACTCS TERMINAL BLOCK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

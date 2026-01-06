@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-14a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-14A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Liquid Diverter Valve \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Liquid Diverter Valve\nComponent Description\nDescription1.PurposeThe ICS (Integrated Cooling System) liquid diverter valve opens and closes to cause the ICS (Integrated Cooling System) cooling fluid to go to the lower recirculation HX (Heat Exchanger)s or go back to the ICS (Integrated Cooling System).2.GeneralThe ICS (Integrated Cooling System) liquid diverter valve is a three-way valve in the forward part of the right pack bay. A manual handle can change the valve position. There is an external position indicator.The inlet of the ICS (Integrated Cooling System) liquid diverter valve is cooling fluid from the forward GCU (Galley Cooling Unit). The liquid diverter valve has two outlets:\u25cfCoolant line to the ICS (Integrated Cooling System) liquid cooling pump package\u25cfCoolant line to the lower recirculation HX (Heat Exchanger)s.The coolant line to the lower recirculation HX (Heat Exchanger)s divides into two lines. One line goes to the left lower recirculation system and one goes to the right lower recirculation system. The same quantity of coolant goes to the left and right HX (Heat Exchanger)s.When the liquid diverter valve goes more closed, more of the ICS (Integrated Cooling System) cooling fluid bypasses the two HX (Heat Exchanger)s. The fluid that bypasses the HX (Heat Exchanger)s returns to the inlet of the ICS (Integrated Cooling System) liquid cooling pump package. The more cooling fluid that bypasses the HX (Heat Exchanger)s, the more electrical load the pack has on the electrical system.The CCS (Common Core System) controls the liquid diverter valve.Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID DIVERTER VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID DIVERTER VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

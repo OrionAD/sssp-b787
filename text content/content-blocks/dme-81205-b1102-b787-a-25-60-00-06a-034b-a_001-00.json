@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-60-00-06a-034b-a_001-00",
+  "ata": "25",
+  "subAta": "60",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-60-00-06A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency - Overwater Survival Equipment \u2013 Component Description\nSystems Description Section\n787Emergency - Overwater Survival Equipment\nComponent Description\nDescription1.GeneralThe overwater survival equipment is used for flotation and survival if the airplane has a water landing. The airplane can have this overwater survival equipment:\u25cfAttendant life vests\u25cfInfant life vests\u25cfPassenger life vests\u25cfPortable ELT (Emergency Locator Transmitter)s\u25cfSupplemental life rafts.NOTE:Refer to section 25-63 for more information about the portable ELT (Emergency Locator Transmitter)s.NOTE:Refer to section 25-66 for more information about the life rafts.2.LocationThe life vests can be installed in these locations:\u25cfAttendant seat stowage compartments\u25cfCaptain's seat stowage compartments\u25cfClosets\u25cfFirst officer's seat stowage compartment\u25cfFloor-mounted stowage boxes \u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOverhead stowage units\u25cfUnder or adjacent to each passenger seat.3.Physical DescriptionThe life vests are sealed in protective packages with a tamper seal. They are labeled adult, child, or infant as required.The life vests typically have these parts:\u25cfCO2 cylinder\u25cfHarness assembly\u25cfManifold\u25cfOral tube\u25cfPull tab (inflator)\u25cfSurvival locator light.Figure\u00a01\u00a0\u00a0Emergency - Overwater Survival Equipment - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Emergency - Overwater Survival Equipment - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

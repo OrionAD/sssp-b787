@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-27a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-27A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Map Mode Vertical Situation Display \u2013 Operation\nSystems Description Section\n787Primary Display System - Map Mode Vertical Situation Display\nOperation\nDescription1.Vertical Situation DisplayThe VSD (Vertical Situation Display) shows vertical situation awareness data. It is a side view of the flight plan and other data. The VSD (Vertical Situation Display) improves flight crew awareness of terrain and flight path data.To show the VSD (Vertical Situation Display), select VSD (Vertical Situation Display) on the ND (Navigation Display) pull-down menu. The display shows on the bottom of the ND (Navigation Display). The VSD (Vertical Situation Display) shows in both the wide and the narrow ND (Navigation Display) display formats.The data that shows on the VSD (Vertical Situation Display) follows the flight path of the airplane, even if the path is not straight. The cyan dashed lines on either side of the projected flight path (profile swath) are the edges of the flight path data that show on the VSD (Vertical Situation Display).The VSD (Vertical Situation Display) shows this data:\u25cfRange\u25cfWaypoints\u25cfTerrain\u25cfMCP (Mode Control Panel) altitude\u25cfActive vertical flight path\u25cfFinal approach path.The VSD (Vertical Situation Display) range is the same as the ND (Navigation Display) range, with these exceptions:\u25cfIn the narrow ND (Navigation Display) display format, the VSD (Vertical Situation Display) has a range between 5 and 1,280 NM (Nautical Miles).\u25cfIn the wide ND (Navigation Display) display format, the VSD (Vertical Situation Display) has a range between 10 and 2,560 NM (Nautical Miles).While terrain data shows only on the ND (Navigation Display) under certain conditions, terrain data always shows on the VSD (Vertical Situation Display). Terrain data does not show beyond 320 miles.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE VERTICAL SITUATION DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE VERTICAL SITUATION DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

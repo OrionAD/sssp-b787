@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-00a-018a-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-00A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Stabilizers \u2013 Introduction\nSystems Description Section\n787Stabilizers\nIntroduction\nDescription1.IntroductionThe stabilizer has these substructures:\u25cfHorizontal stabilizer\u25cfVertical stabilizerFigure\u00a01\u00a0\u00a0STABILIZERS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

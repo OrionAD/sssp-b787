@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-00-00-01a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "00",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-00-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lights - Light Assembly - LED \u2013 Component Description\nSystems Description Section\n787Lights - Light Assembly - LED\nComponent Description\nDescription1.GeneralThese lighting systems use LED (Light Emitting Diode) assemblies:\u25cfFlight deck lights\u25cfPassenger compartment lights\u25cfExterior lights\u25cfInterior cargo compartment lights\u25cfCargo loading lights\u25cfAnti-collision lights\u25cfPosition lights.If an LED (Light Emitting Diode) light fails, you must change the LED (Light Emitting Diode) assembly.Figure\u00a01\u00a0\u00a0LIGHTS - LIGHT ASSEMBLY - LED - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LIGHTS - LIGHT ASSEMBLY - LED - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

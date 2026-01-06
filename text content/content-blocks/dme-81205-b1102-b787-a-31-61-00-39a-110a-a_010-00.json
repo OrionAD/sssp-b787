@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-39a-110a-a_010-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-39A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Alternate EFIS/DSP \u2013 Operation\nSystems Description Section\n787Primary Display System - Alternate EFIS/DSP\nOperation\nDescription1.GeneralThe SYS (system) switch gives access to the alternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). This gives you access to EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) controls if the hardware control panels fail.The alternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) function gives control for all the switches on the captain and first officer EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panels except for the cursor control selectors.This selection is to have alternate operation of the two EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panels.2.Alternate EFIS/DSP ControlTo operate the alternate EFIS (Electronic Flight Instrument System) function, do these steps:\u25cfPush SYS on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel or on a MFK (Multi-Function Keypad)\u25cfSelect EFIS/DSP\u25cfSelect CAPT or FO\u25cfSelect EFIS CTRL BACKUP.When you select the alternate function on one side (captain or first officer), the EFIS/DSP selection is not available on the SYS (system) menu on the other side.3.Alternate EFIS/DSP IndicationsThe top part of the alternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel has the PFD (Primary Flight Display) and the ND (Navigation Display) controls. You must make the select either CAPT or FO, and then EFIS CTRL BACKUP, before you can make other selections. After you select EFIS CTRL BACKUP for the captain or first officer, the applicable EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel does not operate. An EICAS (Engine Indication and Crew Alerting System) advisory message and a status message shows when the hardware control panel fails or when you select the alternate control panel.The bottom part of the display has the alternate DSP (Display Select Panel) controls. Even when the alternate function is turned on, the DSP (Display Select Panel) operates normally.There is a scratchpad at the bottom of the display. Use the alphanumeric keypad on an MFK (Multi-Function Keypad) to put in MINS (Minimums) or BARO (Barometric) data.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - ALTERNATE EFIS/DSP - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - ALTERNATE EFIS/DSP - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

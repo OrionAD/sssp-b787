@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-24a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-24A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Outlet Header \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Outlet Header\nComponent Description\nDescription1.PurposeThe ram air outlet header gives a 90-degree turn to the ram air from the primary HX (Heat Exchanger). The ram air outlet header is the interface for these devices:\u25cfRAF (Ram Air Fan) inlet\u25cfRAF (Ram Air Fan) bearing cooling exhaust\u25cfRam fan check valves inlet\u25cfPrimary HX (Heat Exchanger) outlet\u25cfRAF (Ram Air Fan) pressure sensor\u25cfPCU (Pack Control Unit) cooling outlet.2.GeneralThe ram air outlet header is the structure that the ram fan and check valves attach to. The air from the ram fan and check valves goes to the ram air outlet duct. The ram air outlet duct is necessary for the 90-degree turn for the ram air outlet through the outlet doors. The aft end of the outlet duct has the ram air outlet door.The header attaches to the primary HX (Heat Exchanger) exhaust flange.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR OUTLET HEADER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR OUTLET HEADER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR OUTLET DUCT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR OUTLET DUCT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

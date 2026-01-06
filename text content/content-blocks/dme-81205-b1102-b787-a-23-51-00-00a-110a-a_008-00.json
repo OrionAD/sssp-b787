@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-00a-110a-a_008-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Interphone System \u2013 Operation\nSystems Description Section\n787Flight Interphone System\nOperation\nDescription1.GeneralUse an ACP (Audio Control Panel) to set the flight interphone system for voice communication between crew members. A PTT (Push-To-Talk) signal activates the flight interphone system.2.Audio Control PanelPush the FLT (Flight) interphone transmitter select switch to select the flight interphone system. The MIC (Microphone) light comes on and other MIC (Microphone) lights go off. This connects the transmitter to the microphone key line and lets you hear the receiver audio. Turn the receiver volume control to adjust the receiver volume. To set more receivers, push the receiver volume control and turn it to adjust the volume. The receiver light comes on. You can select any or all of the receiver switches at the same time.3.PTT SignalsUse one of these PTT (Push-To-Talk) switches. \u25cfHand microphone\u25cfControl wheel\u25cfACP (Audio Control Panel)\u25cfGlareshield.The audio is available at all crew stations.The control wheel and ACP (Audio Control Panel) transmit switches have three positions:\u25cfCenter \u2013 normal spring-loaded off\u25cfMIC (Microphone)\u2013 selected system transmits \u2013 switch is spring-loaded and returns to center when you release it\u25cfINT \u2013 flight interphone system transmits to all stations.A PTT (Push-To-Talk) signal for more than 30 seconds causes an EICAS (Engine Indication and Crew Alerting System) message to show.4.Observer Audio SelectorUse the switch on the observer audio override panel if the captain or first officer ACP (Audio Control Panel) does not operate. Turn the switch to the CAPT (Captain) position to connect the first observer ACP (Audio Control Panel) to the captain audio and PTT (Push-To-Talk) signals. Turn the switch to the F/O (First Officer) position to connect the first observer ACP (Audio Control Panel) to the first officer audio and PTT (Push-To-Talk) signals. Normal operation is with the switch in the NORM position.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

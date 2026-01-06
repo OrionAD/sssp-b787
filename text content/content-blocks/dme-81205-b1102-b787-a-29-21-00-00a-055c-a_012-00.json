@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-00a-055c-a_012-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Ram Air Turbine System \u2013 Component Location\nSystems Description Section\n787Ram Air Turbine System\nComponent Location\nDescription1.Right Aft Wing-to-Body FairingThe RAT (Ram Air Turbine) in the right aft wing-to-body fairing has these components:\u25cfBlades\u25cfDeployment actuator\u25cfDeployment actuator hoses\u25cfDeployment actuator uplock switch\u25cfPressure switch\u25cfCompartment door\u25cfCompartment link\u25cfControl module filter element\u25cfControl module pressure transducer\u25cfHydraulic pump\u25cfElectric generator.2.Lower FuselageThe RAT (Ram Air Turbine) stow switch is on the RAT (Ram Air Turbine) stow control panel.3.Right Main Landing Gear Wheel WellThe RAT (Ram Air Turbine) stow control panel is in the right MLG (Main Landing Gear) wheel well, on the aft bulkhead. Access to the RAT (Ram Air Turbine) stow control panel is through the stow panel access door.Figure\u00a01\u00a0\u00a0RAM AIR TURBINE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAM AIR TURBINE SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0RAM AIR TURBINE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RAM AIR TURBINE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

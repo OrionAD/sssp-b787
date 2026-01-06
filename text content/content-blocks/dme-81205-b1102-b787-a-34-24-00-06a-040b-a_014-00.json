@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-24-00-06a-040b-a_014-00",
+  "ata": "34",
+  "subAta": "24",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-24-00-06A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Integrated Standby Flight Display System \u2013 General System Description\nSystems Description Section\n787Integrated Standby Flight Display System\nGeneral System Description\nDescription1.GeneralThe ISFD (Integrated Standby Flight Display) system is a color LCD (Liquid Crystal Display). It gives the flight crew an additional (third) source of airplane attitude, airspeed, and altitude, independent from the flight data on the primary displays.The ISFD (Integrated Standby Flight Display) has controls on the front panel.2.Components and InterfacesThe ISFD (Integrated Standby Flight Display) has internal solid-state rate and acceleration sensors used with airplane sensor data to calculate these:\u25cfAirspeed\u25cfAttitude\u25cfAltitude data.The ISFD (Integrated Standby Flight Display) system has these interfaces:\u25cfCenter pitot ADM (Air Data Module)\u25cfCenter static ADM (Air Data Module)\u25cfFCE (Flight Control Electronics) C1 \u25cfLeft INR (Integrated Navigation Radio)\u25cfCCS (Common Core System).3.System DescriptionThe ISFD (Integrated Standby Flight Display) gets ARINC (Aeronautical Radio Incorporated) 429 pressure data from the center pitot ADM (Air Data Module) and the center static ADM (Air Data Module). The ISFD (Integrated Standby Flight Display) receives total pressure data from the center pitot ADM (Air Data Module). It receives static pressure data from the center static ADM (Air Data Module). It uses these inputs to calculate airspeed and barometric altitude.The ISFD (Integrated Standby Flight Display) receives localizer and glideslope data from the left INR (Integrated Navigation Radio). It uses this data to calculate approach deviations.The ISFD (Integrated Standby Flight Display) also receives heading, ground speed, and brightness data from FCE (Flight Control Electronics) C1.The ISFD (Integrated Standby Flight Display) also gets these inputs from the FCE (Flight Control Electronics) C1:\u25cfARINC (Aeronautical Radio Incorporated) 429 heading, ground speed, brightness data\u25cf2V (Volts)DC (Direct Current).The ISFD (Integrated Standby Flight Display) sends backup inertial and air data to the CDN (Common Data Network). This data is a backup if the four FCE (Flight Control Electronics)s fail. The ISFD (Integrated Standby Flight Display) air and inertial data show on the PFD (Primary Flight Display)s and HUD (Head-Up Display) during any of these conditions:\u25cfIf the four FCE (Flight Control Electronics)s fail\u25cfWhen the air data/attitude source select switch is in the ALTN (Alternate) positionFigure\u00a01\u00a0\u00a0SYNOPTIC - STANDBY MAGNETIC COMPASS (34-23)/INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM (34-24)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - STANDBY MAGNETIC COMPASS (34-23)/INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM (34-24)Figure\u00a02\u00a0\u00a0INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

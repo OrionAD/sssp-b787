@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-07a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Air Inlet Door \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Air Inlet Door\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) air inlet door moves external air into the APU (Auxiliary Power Unit) air inlet silencer duct and APU (Auxiliary Power Unit) air inlet cooling ducts. The air inlet system supplies air for these purposes:\u25cfAPU (Auxiliary Power Unit) operation\u25cfDecreasing the temperature of the oil\u25cfCompartment airflow.2.GeneralThe opening of the APU (Auxiliary Power Unit) air inlet door is on the top right side of section 48. There is a hinge on the aft edge of the door. The door opens into the airstream. The door is open only during APU (Auxiliary Power Unit) operation. At the start of the APU (Auxiliary Power Unit) start sequence, a motor-driven actuator moves the inlet door to the open position. In the open position, the door supplies positive air pressure for combustion and cooling. The APU (Auxiliary Power Unit) inlet door must be fully open for the APU (Auxiliary Power Unit) to start. When the APU (Auxiliary Power Unit) is shut down, the actuator closes the door.The APU (Auxiliary Power Unit) air inlet door has an aluminum door frame. Door insulation blankets supply protection for the frame. Flexible seals along the perimeter of the door frame supply a moisture barrier. They also prevent airflow through the APU (Auxiliary Power Unit) air inlet duct when the door is closed.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU AIR INLET DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU AIR INLET DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

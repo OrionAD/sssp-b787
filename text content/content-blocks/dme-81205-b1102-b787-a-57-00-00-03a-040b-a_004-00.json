@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-03a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-03A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings \u2013 General System Description\nSystems Description Section\n787Wings\nGeneral System Description\nDescription1.GeneralThe wing box consists of a front and rear spar with ribs oriented perpendicular to the stringers. The wing box is covered with one-piece upper and lower skin panels stiffened with longitudinal stringers. The engines and landing gear are attached to the wing box with fittings that attach directly to the box external surfaces backed up by internal fittings and ribs where necessary. The fixed leading and trailing edge structure attaches directly to the wing box panels and spars.There is extensive use of carbon fiber reinforced plastic (CFRP) laminated materials in the 787 wing box. The wing box is constructed mostly with CFRP material. The skin panels, stringers, and spars are made with BMS 8-276, form 3, grade 190 tape.A 17-foot long raked tip is attached to the outboard end of the section 12 wing box. This tip improves aerodynamic performance. The rake increases the span without additional high lift devices to maintain low speed aerodynamic performance. Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

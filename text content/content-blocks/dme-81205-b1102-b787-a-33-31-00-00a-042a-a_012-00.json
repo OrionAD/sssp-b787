@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-31-00-00a-042a-a_012-00",
+  "ata": "33",
+  "subAta": "31",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-31-00-00A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Service Lights \u2013 Description of Function\nSystems Description Section\n787Service Lights\nDescription of Function\nDescription1.GeneralThe service lights give light to the service areas of the airplane.The RPDS (Remote Power Distribution System) gives 28 V (Volts)DC (Direct Current) power to the service compartment lights.2.Functional DescriptionThe service compartment has switches for the area lights. Push the switch to set a light. The signal goes to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The software is in the CCR (Common Computing Resource) cabinet. It controls these lights: \u25cfExterior\u25cfCargo\u25cfService.The software sends a signal through the CDN (Common Data Network) to the appropriate RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit)s give power to the lights.The RCP (Refuel Control Panel) service lights are powered and controlled by the same logic that gives power to the RCP (Refuel Control Panel). The RCP (Refuel Control Panel) service lights and RCP (Refuel Control Panel) come on when the door is open. A proximity sensor at the door sends a signal to the left engine MEDC (Main Engine Data Concentrator). The MEDC (Main Engine Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The FQMS (Fuel Quantity Management System) software sends a signal through the CDN (Common Data Network) to the appropriate RPDS (Remote Power Distribution System). The RPDS (Remote Power Distribution System) gives power to the RCP (Refuel Control Panel) and lights. If the proximity sensor fails, or normal power is not available, you move the RCP (Refuel Control Panel) POWER switch to BATT (Battery). This sends a signal to the BPCU (Bus Power Control Unit) to give power to the RCP (Refuel Control Panel) and RCP (Refuel Control Panel) service lights.Figure\u00a01\u00a0\u00a0SERVICE LIGHTS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

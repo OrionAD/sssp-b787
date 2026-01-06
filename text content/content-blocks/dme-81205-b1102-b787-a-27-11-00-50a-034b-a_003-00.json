@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-50a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-50A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Lateral Feel and Centering Units \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Lateral Feel and Centering Units\nComponent Description\nDescription1.PurposeThe lateral feel and centering units give the pilot tactile feedback. Each unit also returns the control wheel to the neutral position when control wheel input is removed.2.GeneralEach control wheel assembly has a lateral feel and centering unit. Each feel unit is mounted to the lateral feel shaft. Each feel unit normally supplies about half of the total feel force that is required for pilot tactile feedback.A spring-loaded roller and cam in each unit provide the centering force. The mechanism uses springs to produce resistance, in proportion to the control wheel position, to the lateral feel shaft. As the control wheel moves, the feel cam rotates, causing the roller to move away and thus extending the feel spring.There is a different feel cam on the captain\u2019s and first officer's feel units. Only the first officer\u2019s feel unit cam has a centering detent. This is to compensate for differential thermal expansion, which would otherwise vary the feel unit breakout forces and cause force fight between breakouts.The captain\u2019s feel unit produces no centering force over a small range around the center position and an increasing force outside of this range.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - LATERAL FEEL AND CENTERING UNITS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - LATERAL FEEL AND CENTERING UNITS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

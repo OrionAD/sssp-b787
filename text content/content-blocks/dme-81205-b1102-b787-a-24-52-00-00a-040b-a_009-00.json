@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-52-00-00a-040b-a_009-00",
+  "ata": "24",
+  "subAta": "52",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-52-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "230VAC Power Distribution \u2013 General System Description\nSystems Description Section\n787230VAC Power Distribution\nGeneral System Description\nDescription1.PurposeThe 230V (Volts)AC (Alternating Current) power distribution system does these functions for the EPS (Electrical Power System) on the airplane:\u25cfDistributes\u25cfMonitors\u25cfControls\u25cfProtects.The components of the 230V (Volts)AC (Alternating Current) power distribution system are in these panels:\u25cfP100 power distribution panel\u25cfP150 auxiliary power panel\u25cfP200 power distribution panel.Each panel has these distribution components:\u25cfELCU (Electrical Load Control Unit)\u25cfELCC (Electrical Load Control Contactor)\u25cfTCB (Thermal Circuit Breaker).These are the electrical buses in the P100 and P200 power distribution panels:\u25cfL1 235V (Volts)AC (Alternating Current)\u25cfL2 235V (Volts)AC (Alternating Current)\u25cfR1 235V (Volts)AC (Alternating Current)\u25cfR2 235V (Volts)AC (Alternating Current).These components communicate on the PPDN (Power Panel Data Network):\u25cfBPCU (Bus Power Control Unit)\u25cfELCU (Electrical Load Control Unit).2.OperationThese components and systems control the ELCC (Electrical Load Control Contactor)s:\u25cfAirplane systems\u25cfBPCU (Bus Power Control Unit)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfESIC (Electrical System Indication and Control).The airplane systems send the signals through the CDN (Common Data Network) to the BPCU (Bus Power Control Unit)s. The BPCU (Bus Power Control Unit)s send the signals through the PPDN (Power Panel Data Network) to the ELCU (Electrical Load Control Unit)s.The CBIC (Circuit Breaker Indication and Control) and ESIC (Electrical System Indication and Control)HA (Hosted Application)s communicate with the ELCC (Electrical Load Control Contactor)s in the same way.The ELCU (Electrical Load Control Unit)s use discretes to open or close the ELCC (Electrical Load Control Contactor)s and also receive ELCC (Electrical Load Control Contactor) status and current monitoring data from the ELCC (Electrical Load Control Contactor).3.230V AC Power DistributionThe P100 and P200 power distribution panels have two ELCU (Electrical Load Control Unit)s and two ELCC (Electrical Load Control Contactor)s. These are the ELCU (Electrical Load Control Unit)s and ELCC (Electrical Load Control Contactor)s:\u25cfL1\u25cfL2\u25cfR1\u25cfR2.The ELCU (Electrical Load Control Unit)s have an ELCU-C (Electrical Load Control Unit Communications)CCA (Circuit Card Assembly) and ELCU-P (Electrical Load Control Unit Protection)CCA (Circuit Card Assembly)s.The P150 auxiliary power panel has two ELCC (Electrical Load Control Contactor)s. The ELCC (Electrical Load Control Contactor)s connect 235V (Volts)AC (Alternating Current) power to the WIPS (Wing Ice Protection System).Figure\u00a01\u00a0\u00a0230VAC POWER DISTRIBUTION - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0230VAC POWER DISTRIBUTION - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

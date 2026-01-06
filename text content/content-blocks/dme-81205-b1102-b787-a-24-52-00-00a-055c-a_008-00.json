@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-52-00-00a-055c-a_008-00",
+  "ata": "24",
+  "subAta": "52",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-52-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "230VAC Power Distribution \u2013 Component Location\nSystems Description Section\n787230VAC Power Distribution\nComponent Location\nDescription1.P100 PanelThe 230V (Volts)AC (Alternating Current) power distribution system has these components in the P100 power distribution panel:\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor).There are two ELCU-C (Electrical Load Control Unit Communications) modules and five ELCU-P (Electrical Load Control Unit Protection) modules.There are 24 active ELCC (Electrical Load Control Contactor)s and two spare ELCC (Electrical Load Control Contactor)s.2.P150 PanelThe 230V (Volts)AC (Alternating Current) power distribution system in the P150 power distribution panel has two ELCC (Electrical Load Control Contactor)s.3.P200 PanelThe 230V (Volts)AC (Alternating Current) power distribution system has these components in the P200 power distribution panel:\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor).There are two ELCU-C (Electrical Load Control Unit Communications) modules and five ELCU-P (Electrical Load Control Unit Protection) modules. There are 20 active ELCC (Electrical Load Control Contactor)s and four spare ELCC (Electrical Load Control Contactor)s.Figure\u00a01\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P100 PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P100 PANELFigure\u00a02\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P150 PANEL\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P150 PANELFigure\u00a03\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P200 PANEL\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0230VAC POWER DISTRIBUTION - COMPONENT LOCATION - P200 PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

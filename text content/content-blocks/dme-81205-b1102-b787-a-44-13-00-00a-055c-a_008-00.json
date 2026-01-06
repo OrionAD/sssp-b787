@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-13-00-00a-055c-a_008-00",
+  "ata": "44",
+  "subAta": "13",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-13-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Passenger Service System \u2013 Component Location\nSystems Description Section\n787Passenger Service System\nComponent Location\nDescription1.Passenger CompartmentThe PSM (Passenger Service Module)s are in the passenger compartment.2.Overhead Flight Crew RestThere are PSM (Passenger Service Module)s in the flight crew rest area.3.Overhead Flight Attendant RestThere are PSM (Passenger Service Module)s in the flight attendant rest area.Figure\u00a01\u00a0\u00a0PASSENGER SERVICE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER SERVICE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

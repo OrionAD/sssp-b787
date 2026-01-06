@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-14a-034b-a_016-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-14A-034B-A_016-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Case Drain Filter Module \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Case Drain Filter Module\nComponent Description\nDescription1.PurposeThe CD (Case Drain) filter module for each hydraulic system removes contamination from the hydraulic fluid from the pumps. It also supplies pressure and temperature signals to the HYDIF (Hydraulic Interface Function).2.DescriptionEach module has these components:\u25cfTwo filter bowls with filter elements\u25cfDifferential pressure transducers\u25cfEDP (Engine Driven Pump) temperature transducer (left and right systems only)\u25cfTwo check valves (one downstream of each filter)\u25cfTBV (Thermal Bypass Valve).3.Filter ElementThe CD (Case Drain) filter module filter elements remove contamination from the hydraulic fluid from the pumps. You cannot clean or reuse the filter element.4.Differential Pressure TransducerThe differential pressure transducer monitors the pressure across each filter element and sends data to the HYDIF (Hydraulic Interface Function). A high differential pressure across the filter element is an indication of a filter clog. For this condition, EICAS (Engine Indication and Crew Alerting System) shows a related status message. There is no differential \u201cpop out\u201d indicator for the CD (Case Drain) filter module.5.EDP Temperature TransducerThe EDP (Engine Driven Pump)CD (Case Drain) filter module temperature transducer measures the temperature of the hydraulic fluid supplied from the related EDP (Engine Driven Pump). The HYDIF (Hydraulic Interface Function) stops EDP (Engine Driven Pump) operation if the EDP (Engine Driven Pump) temperature is more than 221\u00b0F (105\u00b0C). When the temperature is safe again, the HYDIF (Hydraulic Interface Function) starts EDP (Engine Driven Pump) operation.6.Check ValveThe CD (Case Drain) line check valve prevents back-flushing of the filter.7.Thermal Bypass ValveThe CD (Case Drain) filter module has a TBV (Thermal Bypass Valve) that lets CD (Case Drain) flow bypass the HX (Heat Exchanger) if the temperature becomes too low. The bypass valve is designed to maintain the system temperature between 81\u00b0F (27\u00b0C) and 160\u00b0F (71\u00b0C). When closed, the valve limits flow to the return port so that it must travel through the HX (Heat Exchanger) to cool. When open, it lets CD (Case Drain) fluid bypass the HX (Heat Exchanger) and flow directly into the return line.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

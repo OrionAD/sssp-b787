@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-05a-034b-a_004-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control - Electrical Module Assembly \u2013 Component Description\nSystems Description Section\n787AC Generation and Bus Control - Electrical Module Assembly\nComponent Description\nDescription1.PurposeThe electrical module assembly is the ELECTRICAL panel on the P5. It gives manual control of electrical power system functions with related indications and start control of the APU (Auxiliary Power Unit). It is a PIP (Panel Interface Pod).2.Controls and IndicationsThese are the momentary-action switches:\u25cfFWD EXT PWR (L and R) \u2013 green AVAIL light indication, green ON light indication\u25cfAFT EXT PWR \u2013 green AVAIL light indication, green ON light indication\u25cfDRIVE DISC (L1, L2, R1, and R2) \u2013 amber DRIVE light indication.These alternate-action switches each have a mechanical ON indication and an amber OFF light indication:\u25cfBATTERY\u25cfIFE/PASS SEATS\u25cfCABIN/UTILITY\u25cfAPU GEN (L and R)\u25cfGEN CTL (L1, L2, R1, and R2).The APU (Auxiliary Power Unit) selector has three positions with an amber FAULT light indication.Figure\u00a01\u00a0\u00a0AC GENERATION AND BUS CONTROL - ELECTRICAL MODULE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - ELECTRICAL MODULE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

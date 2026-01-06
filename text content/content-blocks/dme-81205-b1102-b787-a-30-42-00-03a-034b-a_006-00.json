@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-42-00-03a-034b-a_006-00",
+  "ata": "30",
+  "subAta": "42",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-42-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Windshield Wiper System - Windshield Wiper Electronic Controller Unit \u2013 Component Description\nSystems Description Section\n787Windshield Wiper System - Windshield Wiper Electronic Controller Unit\nComponent Description\nDescription1.Purpose The WWECU (Windshield Wiper Electronic Controller Unit) sends electrical power to the windshield wiper motor/converter to cause the correct operation of the related wiper. The WWECU (Windshield Wiper Electronic Controller Unit) receives 115V (Volts)AC (Alternating Current) electrical power from a RPDU (Remote Power Distribution Unit) and operation mode data from the P5 selector switch. The WWECU (Windshield Wiper Electronic Controller Unit) also receives sensor data from the motor/converter.2.GeneralThere is a WWECU (Windshield Wiper Electronic Controller Unit) for each wiper installation. The WWECU (Windshield Wiper Electronic Controller Unit) has these interfaces:\u25cfControl panel for wiper speed and park selections\u25cfRPDU (Remote Power Distribution Unit) for 115V (Volts)AC (Alternating Current) power\u25cfRDC (Remote Data Concentrator) for motor and controller status data\u25cfWindshield wiper motor/converter for control signals to the wipers and operation data from the motor/converter.Figure\u00a01\u00a0\u00a0WINDSHIELD WIPER SYSTEM - WINDSHIELD WIPER ELECTRONIC CONTROLLER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WIPER SYSTEM - WINDSHIELD WIPER ELECTRONIC CONTROLLER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

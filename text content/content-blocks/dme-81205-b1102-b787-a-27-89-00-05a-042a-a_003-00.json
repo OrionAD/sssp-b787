@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-89-00-05a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "89",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-89-00-05A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Skew Detection System \u2013 Description of Function\nSystems Description Section\n787Leading Edge Slat Skew Detection System\nDescription of Function\nDescription1.GeneralThere are three different types of sensors that look at skew for the LE (Leading Edge) slat system:\u25cfRVDT (Rotary Variable Differential Transformer)s (inboard)\u25cfDMA (Detection Mechanism Assembly) (outboard)\u25cfBreakaway cable/connector (slats 4, 5, 8, and 9).2.Inboard LE Slat Skew Functional DescriptionThe FCM (Flight Control Module)s identify an inboard LE (Leading Edge) slat skew fault by comparing the linear measurement of two symmetric LE (Leading Edge) slat auxiliary tracks.The FCM (Flight Control Module)s compare the linear measurement from the skew sensors at slat 6 outboard to slat 7 outboard. The FCM (Flight Control Module)s also compare the linear measurement from the skew sensors at slat 6 inboard to slat 7 inboard.3.Outboard LE Slat Skew Functional DescriptionThe outboard slat skew detection can occur for either an actual skew condition, or the loss of an outboard LE (Leading Edge) slat.A slat skew DMA (Detection Mechanism Assembly) in the left wing uses the cable lanyard that goes from slats 1 to through 5. The DMA (Detection Mechanism Assembly) proximity sensor is in slat 5.The DMA (Detection Mechanism Assembly) in the right wing uses a cable lanyard that goes from slats 8 through 12. The DMA (Detection Mechanism Assembly) proximity sensor is in slat 8.With all slats aligned, and the cable tension correct, a target is near the sensor. If any slat that connects to the cable lanyard has a jam or skew condition, it will cause that slat to put more tension on the cable. The increase in tension makes the target move far from the sensor.A target far from a sensor sets a skew fault condition.4.Outboard LE Slat Skew (Slats 4, 5, 8, and 9) Functional DescriptionAnother short cable in each wing connects a slat to an electric breakaway connector. The breakaway connectors are used to detect a skew condition at the inboard end of either slat 5 or 8.The electric breakaway connectors are near the outboard end of slats 5 and 8. A cable lanyard connects the breakaway connectors to near the inboard end of slats 4 and 9.The breakaway connectors connect to an electrical circuit that is inside the TWB (Translating Wire Bundle) for slats 5 and 8. The TWB (Translating Wire Bundle)s are part of the WIPS (Wing Ice Protection System).An inboard skew condition of either slat 5 or 8 will cause the breakaway connector to disconnect from the electrical circuit. An open circuit condition will also cause a skew fault to set.As with the LE (Leading Edge) slat asymmetry faults, a slat skew fault also shuts down the LE (Leading Edge) slat operation for HLF (High Lift Function), in both the primary and secondary modes. An EICAS (Engine Indication and Crew Alerting System) caution message shows for the crew.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-23-00-00a-040b-a_012-00",
+  "ata": "34",
+  "subAta": "23",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-23-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Standby Magnetic Compass System \u2013 General System Description\nSystems Description Section\n787Standby Magnetic Compass System\nGeneral System Description\nDescription1.GeneralThe standby magnetic compass shows airplane heading relative to the magnetic north pole.2.Primary ComponentsThe only component in the system is the standby magnetic compass.3.System DescriptionThe standby magnetic compass gets power from the 28V (Volts)DC (Direct Current)HBB (Hot Battery Bus). The power goes to a line-replaceable lamp.The standby magnetic compass has a circular heading card. The card floats in a case that is filled with liquid. The liquid does not allow the card to rotate quickly.There are two magnets in the standby magnetic compass. The magnets are parallel to each other. The magnets align the compass with the magnetic flux lines of the Earth.The standby magnetic compass has N-S (north-south) and E-W (east-west) compensation screws. The screws change the position of the magnets. Use the compensation screws to correct for magnetic deviations caused by electric currents in the flight deck.There is a compensation card below the compass. Use this card to write small errors that the compensation screws cannot remove.Figure\u00a01\u00a0\u00a0SYNOPTIC - STANDBY MAGNETIC COMPASS (34-23)/INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM (34-24)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - STANDBY MAGNETIC COMPASS (34-23)/INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM (34-24)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

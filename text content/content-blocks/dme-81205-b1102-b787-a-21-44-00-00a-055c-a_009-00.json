@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-00a-055c-a_009-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System \u2013 Component Location\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System\nComponent Location\nDescription1.Aft Cargo CompartmentThese aft and bulk cargo compartment heating system components are in the aft cargo:\u25cfAft cargo compartment heat duct\u25cfBulk cargo heat supply fan FOD (Foreign Object Damage) screen\u25cfBulk cargo heat supply fan\u25cfBulk cargo heat electric heater\u25cfBulk cargo heat exhaust duct temperature sensorThe aft cargo heat valve is also below the floor of the aft cargo compartment. The valve is part of the aft EE (Electronic Equipment) cooling system 21\u201327.2.Bulk Cargo CompartmentThese aft and bulk cargo compartment heating system components are in the bulk cargo:\u25cfBulk cargo heat supply SOV (Shutoff Valve)\u25cfBulk cargo heat supply zone temperature sensor.Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-16a-110a-a_003-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-16A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EPGSS - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787EPGSS - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThere are system tests for the EPGSS (Electrical Power Generation and Start System).Figure\u00a01\u00a0\u00a0EPGSS - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EPGSS - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

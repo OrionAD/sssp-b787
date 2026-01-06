@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-21-00-03a-110a-a_008-00",
+  "ata": "23",
+  "subAta": "21",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-21-00-03A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Selective Calling (SELCAL) System \u2013 Operation\nSystems Description Section\n787Selective Calling (SELCAL) System\nOperation\nDescription1.GeneralEach airplane has a unique four-tone sequence. The AGU (Audio Gateway Unit)s monitor VHF (Very High Frequency) and HF (High Frequency) audio and send a signal to the flight deck if the assigned tone sequence is detected. The SELCAL (Selective Calling) function is automatic. The AGU (Audio Gateway Unit)s continuously monitor for the SELCAL (Selective Calling) code.When a ground station is ready to contact the airplane, it transmits the encoded tone signal on the standard VHF (Very High Frequency) or HF (High Frequency) voice channel. The VHF (Very High Frequency) or HF (High Frequency) transceivers demodulate the RF (Radio Frequency) signal. They send the signal to the AGU (Audio Gateway Unit), where the SELCAL (Selective Calling) tones are decoded.If the SELCAL (Selective Calling) system finds that the decoded tones match the programmed code, it activates several indications in the flight deck.2.IndicationsWhen a SELCAL (Selective Calling) signal is detected, these indications show:\u25cfAlert chime\u25cfEICAS (Engine Indication and Crew Alerting System) message\u25cfCALL light on the ACP (Audio Control Panel).The CALL light shows which radio received the SELCAL (Selective Calling) audio. Push the ACP (Audio Control Panel) transmitter select switch to reset the EICAS (Engine Indication and Crew Alerting System) message. A PTT (Push-To-Talk) signal causes the CALL light to go off.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OPERATION - SELCAL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - OPERATION - SELCALLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

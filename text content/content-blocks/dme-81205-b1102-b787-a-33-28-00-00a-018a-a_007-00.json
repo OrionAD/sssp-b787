@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-28-00-00a-018a-a_007-00",
+  "ata": "33",
+  "subAta": "28",
+  "system": "Lights",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-28-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Passenger Call Lights \u2013 Introduction\nSystems Description Section\n787Passenger Call Lights\nIntroduction\nDescription1.PurposeThe passenger call lights system has these components:\u25cfPassenger call lights\u25cfFlight deck entry area light.The passenger call lights identify the seats of passengers who need assistance.The flight deck entry area light gives light to the passenger compartment side of the flight deck door.2.Abbreviations and Acronyms\u25cfCAP (Cabin Attendant Panel)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfCMD (Command)\u25cfDC (Direct Current)\u25cfECS (Environmental Control System)\u25cfID (identification)\u25cfIFE (In-Flight Entertainment)\u25cfLAV (Lavatory)\u25cfLED (Light Emitting Diode)\u25cfMCL (Master Call Light)\u25cfPCU (Passenger Control Unit)\u25cfPSM (Passenger Service Module)\u25cfPSU (Passenger Service Unit)\u25cfRDC (Remote Data Concentrator)\u25cfRPDS (Remote Power Distribution System)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0PASSENGER CALL LIGHTS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CALL LIGHTS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

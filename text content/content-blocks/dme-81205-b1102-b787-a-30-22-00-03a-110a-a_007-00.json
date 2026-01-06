@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-22-00-03a-110a-a_007-00",
+  "ata": "30",
+  "subAta": "22",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-22-00-03A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cabin Air Compressor Inlet Ice Protection - System Test \u2013 Operation\nSystems Description Section\n787Cabin Air Compressor Inlet Ice Protection - System Test\nOperation\nDescription1.GeneralThis is the CAC (Cabin Air Compressor) ice protection system test in the CMCF (Central Maintenance Computing Function).Figure\u00a01\u00a0\u00a0Cabin Air Compressor Inlet Ice Protection - System Test - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Cabin Air Compressor Inlet Ice Protection - System Test - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

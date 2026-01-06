@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-09a-110a-a_009-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-09A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - Cabin Log Book \u2013 Operation\nSystems Description Section\n787CSS - Cabin Log Book\nOperation\nDescription1.GeneralThe CLB (Cabin Logbook) lets you enter non-flight-critical faults in the cabin area into the ELB (Electronic Logbook) system. The CLB (Cabin Logbook) is a menu item on the CAP (Cabin Attendant Panel).2.Main MenuTo get access to the CLB (Cabin Logbook) from the CAP (Cabin Attendant Panel), do these steps:\u25cfSelect MAIN MENU or EXIT \u2013 the CAP (Cabin Attendant Panel) goes back to the highest level screen. This is also the power-up default screen.\u25cfFrom the main menu, select CABIN APPLICATIONS.\u25cfFrom the CABIN APPLICATIONS menu, select CABIN LOG BOOK.3.CABIN LOG/HOME MenuThe upper level screen in the CLB (Cabin Logbook) program is the CABIN LOG/HOME menu.From the HOME screen, select one of these menu items:\u25cfFLIGHT INITIALIZE \u2013 enter flight leg information\u25cfSTART A NEW FAULT REPORT (FAULT FINDER) \u2013 enter fault information through a set of screens that give menu choices to select\u25cfSTART A NEW FAULT REPORT (FORM ONLY) \u2013 manually enter fault information into a screen\u25cfFINISH A DRAFT FAULT REPORT \u2013 complete a fault report that was incomplete and saved as a draft\u25cfREVIEW A LIST OF OPEN FAULTS \u2013 show a list of faults not cleared or deferred in the log book system\u25cfREVIEW A LIST OF ALL FAULT REPORTS \u2013 show a list of log book fault reports entered in the last 30 daysA fault entered into the CAP (Cabin Attendant Panel)CLB (Cabin Logbook) menu is communicated to the ELB (Electronic Logbook). Access to ELB (Electronic Logbook) faults is from the EFB (Electronic Flight Bag) displays in the flight deck. ELB (Electronic Logbook) faults can be automatically transmitted to ground stations.These are the other menu selections available from the HOME screen:\u25cfFAULT HISTORY \u2013 shows cabin log faults for up to the last eight flight legs\u25cfMAINT \u2013 controls to let maintenance personnel defer or clear a fault\u25cfCOMM \u2013 shows status and settings of CLB (Cabin Logbook) link with flight deck ELB (Electronic Logbook)\u25cfSETTINGS \u2013 changes airline option settings for display and menu items.4.MAINT MenuThe MAINT menu lets a cabin fault be cleared or deferred. Select the MAINT menu item to show a list of faults. Faults are arranged by severity and date.Each fault shows this information:\u25cfFAULT CODE\u25cfDATE/TIME\u25cfSEVERITY\u25cfFAULT DESCRIPTION.Select a fault to clear it from the log book. The display has clear or defer selections and an electronic signature box. After the fault is cleared, it stays in fault history, but does not show in the ELB (Electronic Logbook). After all open faults in the ELB (Electronic Logbook) are cleared or deferred, an airplane release menu shows.Figure\u00a01\u00a0\u00a0CSS - CABIN LOG BOOK - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CABIN LOG BOOK - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-44-00-00a-040b-a_010-00",
+  "ata": "33",
+  "subAta": "44",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-44-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Anti-Collision Lights \u2013 General System Description\nSystems Description Section\n787Anti-Collision Lights\nGeneral System Description\nDescription1.GeneralThe airplane has a red anti-collision light system and a white anti-collision light system.The red anti-collision light system has these lights:\u25cfA light on the top of the fuselage\u25cfA light on the bottom of the fuselage.The white anti-collision light system has these lights:\u25cfA light on the leading edge of the left wingtip that points forward\u25cfA light on the leading edge of the right wingtip that points forward\u25cfTwo lights on the tailcone that point aft.2. Components and InterfacesThe anti-collision light system has these components:\u25cfAn anti-collision light on the top of the fuselage\u25cfAn anti-collision light on the bottom of the fuselage\u25cfTwo wing anti-collision lights\u25cfTwo tailcone anti-collision lights.The anti-collision light system has interfaces with these components:\u25cfThe lighting panel on the P5 overhead panel\u25cfRDC (Remote Data Concentrator)s\u25cfRPDU (Remote Power Distribution Unit)s.The anti-collision lights have an interface with the CCS (Common Core System) for the exterior lighting function.3.System DescriptionYou use the STROBE switch on the lighting panel to control the white anti-collision lights.You use the BEACON switch on the lighting panel to control the red anti-collision lights.The signal goes to an RDC (Remote Data Concentrator), then through network switches in the CDN (Common Data Network). The switches send the signal to the GPM (General Processing Module) that has the exterior light function.From there, the signal goes to an RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends 115V (Volts)AC (Alternating Current) or 28V (Volts)DC (Direct Current) power when necessary to the lights.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)Figure\u00a02\u00a0\u00a0ANTI-COLLISION LIGHTS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ANTI-COLLISION LIGHTS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

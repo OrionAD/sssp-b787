@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-00a-055c-a_004-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-00A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Central Maintenance Computing Function \u2013 Component Location\nSystems Description Section\n787Central Maintenance Computing Function\nComponent Location\nDescription1.Flight CompartmentThese components have an interface with the CMCF (Central Maintenance Computing Function) and are in the flight compartment:\u25cfGround test enable switch\u25cfHDD (Head-Down Display)\u25cfEFB (Electronic Flight Bag)\u25cfEthernet port\u25cfPrinter.The ground test enable switch is on the P5 overhead panel.The HDD (Head-Down Display)s are on these panels:\u25cfP1 captain main panel\u25cfP2 center forward panel\u25cfP10 forward aisle stand.The EFB (Electronic Flight Bag)s are on these panels:\u25cfCaptain left sidewall\u25cfFirst officer right sidewall.The Ethernet port is in the bottom of the aft cabinet between the observer seats.The printer is on the aft end of the P8 aft aisle stand.2.Forward EEThe CMCF (Central Maintenance Computing Function) software is in the left and right CCR (Common Computing Resource) cabinets.The right CCR (Common Computing Resource) cabinet is above the housing for the landing gear for the nose wheel.The left CCR (Common Computing Resource) cabinet is at the bottom of the E1 rack.The Ethernet port has an interface with the CMCF (Central Maintenance Computing Function) and is in the forward EE (Electronic Equipment) bay. The Ethernet port is at the top of the E1 rack.3.Aft EEThe Ethernet port has an interface with the CMCF (Central Maintenance Computing Function).The Ethernet port is on the E3 rack.Figure\u00a01\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a03\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CENTRAL MAINTENANCE COMPUTING FUNCTION - COMPONENT LOCATION - AFT EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

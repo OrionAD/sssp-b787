@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-10a-034b-a_011-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-10A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFAR Backup Area Light \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFAR Backup Area Light\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) backup area light gives light to the OFAR (Overhead Flight Attendant Rest) area if there is a loss of normal power.2.Physical DescriptionControl of the backup area light is by the airplane emergency lighting system (WELS (Wireless Emergency Lighting System)). Each attendant rest area has a WCU (WELS Control Unit).The backup area light has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the assembly.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR BACKUP AREA LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR BACKUP AREA LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

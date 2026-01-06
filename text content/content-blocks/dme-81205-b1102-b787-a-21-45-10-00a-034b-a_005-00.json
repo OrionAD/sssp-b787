@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-10-00a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-10-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Foot Rest Surface Heater \u2013 Component Description\nSystems Description Section\n787Flight Deck Foot Rest Surface Heater\nComponent Description\nDescription1.PurposeThe flight deck foot rest surface heater increases the temperature of the area below the rudder pedals of the flight deck.2.GeneralThe flight deck foot rest surface heater is an electric radiant heater. There are two heaters for the captain and two heaters for the first officer. The control of the heaters is from the foot heater controls in the flight compartment through the CCS (Common Core System) and RPDU (Remote Power Distribution Unit)s. Different RPDU (Remote Power Distribution Unit)s control the captain foot rest surface heaters and the first officer foot rest surface heaters. There are two thermostats in series with the power circuit in the heater. The thermostats use different temperatures to open the circuit for temperature control and overheat conditions.The foot rest heaters have a power rating of 50 W (Watts).These components are in the foot heaters:\u25cfHeating element\u25cfControl thermostat\u25cfOverheat thermostat.The control thermostat opens at a temperature of 105\u00b0F (41\u00b0C) and closes at 90\u00b0F (32\u00b0C).The overheat thermostat opens at a temperature of 145\u00b0F (63\u00b0C) and resets closed at 135\u00b0F (57\u00b0C). The foot rest heaters do not operate at a temperature of more than 105\u00b0F (41\u00b0C).The flight deck foot rest surface heaters do not operate for these conditions:\u25cfBoth recirculation fans are off\u25cfTwo or fewer CAC (Cabin Air Compressor)s and one lower recirculation fan operate\u25cfThe AVS (Alternate Ventilation System) operates.Figure\u00a01\u00a0\u00a0FLIGHT DECK FOOT REST SURFACE HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK FOOT REST SURFACE HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

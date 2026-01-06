@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-27a-110a-a_014-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-27A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - VNAV \u2013 Operation\nSystems Description Section\n787AFDS - VNAV\nOperation\nDescription1.GeneralIn the VNAV (Vertical Navigation) mode, the FMF (Flight Management Function) controls the pitch attitude of the airplane with the A/P (Autopilot) or with the pitch FD (Flight Director) command.To arm the VNAV (Vertical Navigation) mode, push the VNAV (Vertical Navigation) mode select switch on the MCP (Mode Control Panel). The LED (Light Emitting Diode) on the switch goes on. The PFD (Primary Flight Display) shows VNAV (Vertical Navigation) in white. The HUD (Head-Up Display) shows VNAV (Vertical Navigation) in green.You arm VNAV (Vertical Navigation) during these conditions:\u25cfBefore takeoff\u25cfIn flight if the G/S (Glideslope) or G/P (Glide Path) mode is not active.The VNAV (Vertical Navigation) mode arms on the ground, with a valid steering signal from the FMF (Flight Management Function). The capture occurs above 400 feet.During the arm phase, these procedures disarm the VNAV (Vertical Navigation) mode:\u25cfA second push of the VNAV (Vertical Navigation) mode select switch\u25cfSelecting the APP (Approach) mode\u25cfSelecting the TO/GA (Takeoff/Go-Around) mode.VNAV (Vertical Navigation) disarms if you push the TO/GA (Takeoff/Go-Around) switch above 80 KTS (Knots) when the airplane is on the ground or if you push the TO/GA (Takeoff/Go-Around) switch in the air.The VNAV (Vertical Navigation) mode has these submodes:\u25cfVNAV (Vertical Navigation)SPD (Speed)\u25cfVNAV (Vertical Navigation)PTH (Path)\u25cfVNAV (Vertical Navigation)ALT (Altitude).2.VNAV SPDThe VNAV (Vertical Navigation)SPD (Speed) mode controls the elevator to hold the FMF (Flight Management Function) target speed. The mode is active in these conditions:\u25cfClimb\u25cfCruise or descent when the airspeed is more than an FMF (Flight Management Function) target speed by 5 KTS (Knots).3.VNAV PTHIn climb, VNAV (Vertical Navigation)SPD (Speed) changes to VNAV (Vertical Navigation)PTH (Path) to capture and hold the FMF (Flight Management Function) target altitude.Before descent, you set an approach altitude on the MCP (Mode Control Panel). At the T/D (Top of Descent), the throttle retards and the A/T (Auto Throttle) mode is IDLE. The pitch mode stays in VNAV (Vertical Navigation)PTH (Path) and the airplane descends. The FMF (Flight Management Function)T/D (Top of Descent) point determines descent angle and airspeed during descent. In descent, the VNAV (Vertical Navigation)PTH (Path) mode continues until the airplane is near the approach altitude. The A/T (Auto Throttle) mode returns to SPD (Speed). VNAV (Vertical Navigation)PTH (Path) stays active and holds the approach altitude.4.VNAV ALTThe VNAV (Vertical Navigation)ALT (Altitude) mode occurs when one of these conditions is true:\u25cfIn VNAV (Vertical Navigation)SPD (Speed) submode, the airplane captures the MCP (Mode Control Panel) selected altitude before the FMF (Flight Management Function) target altitude\u25cfIn VNAV (Vertical Navigation)PTH (Path) (descent) submode, the airplane captures the MCP (Mode Control Panel) altitude before the FMF (Flight Management Function) altitude.5.Mode DeactivationThe VNAV (Vertical Navigation) mode deactivates during these conditions:\u25cfA different vertical control mode is activated\u25cfWhen the A/P (Autopilot) disconnects and the two FD (Flight Director) switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - VNAV - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - VNAV - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

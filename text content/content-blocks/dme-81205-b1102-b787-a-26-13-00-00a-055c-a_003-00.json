@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-13-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "13",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-13-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Lavatory Smoke Detection \u2013 Component Location\nSystems Description Section\n787Lavatory Smoke Detection\nComponent Location\nDescription1.Lavatory (Typical)Lavatory smoke detectors are in the lavatories.Figure\u00a01\u00a0\u00a0LAVATORY SMOKE DETECTION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY SMOKE DETECTION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

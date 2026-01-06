@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-40-00-00a-040b-a_012-00",
+  "ata": "47",
+  "subAta": "40",
+  "system": "Nitrogen Generation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-40-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "NGS Indicating \u2013 General System Description\nSystems Description Section\n787NGS Indicating\nGeneral System Description\nDescription1.Components and InterfacesThe NGS (Nitrogen Generation System) indicating system has these components:\u25cfFlow sensor\u25cfOxygen sensor\u25cfASM (Air Separation Module) inlet pressure sensor\u25cfCompressor outlet temperature sensor\u25cfASM (Air Separation Module) inlet temperature sensor\u25cfPack bay temperature sensor\u25cfOverheat detection temperature sensor.The NGS (Nitrogen Generation System) indicating system interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfNGS (Nitrogen Generation System) function.The overheat detection temperature sensor interfaces with the ECS (Environmental Control System)ODS (Overheat Detection System).The NGS (Nitrogen Generation System) indicating system interfaces with the core network to communicate with the MCDF (Maintenance Control Display Function).2.System DescriptionSensors sense system temperature and airflow. The flow sensor senses airflow at the ASM (Air Separation Module) inlet. The oxygen sensor senses the output of the ASM (Air Separation Module) to the distribution system. The ASM (Air Separation Module) inlet pressure sensor senses the airflow pressure at the ASM (Air Separation Module) inlet.There are four temperatures sensors. Three temperature sensors sense the temperature at these areas:\u25cfCompressor outlet\u25cfASM (Air Separation Module) inlet\u25cfPack bay.An overheat detection temperature sensor is in the NGS (Nitrogen Generation System) bay for an overheat warning.The NGS (Nitrogen Generation System) sensors give the system condition to the CCS (Common Core System). The NGS (Nitrogen Generation System)EICAS (Engine Indication and Crew Alerting System) messages show on the HDD (Head-Down Display) units. Any MM (Maintenance Message) will show in the CMCF (Central Maintenance Computing Function).Figure\u00a01\u00a0\u00a0NGS GENERATION/STORAGE, DISTRIBUTION, CONTROLLING, INDICATION (787-8) (47-10/20/30/40)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS GENERATION/STORAGE, DISTRIBUTION, CONTROLLING, INDICATION (787-8) (47-10/20/30/40)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

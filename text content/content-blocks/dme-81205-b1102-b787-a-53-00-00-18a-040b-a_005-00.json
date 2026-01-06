@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-18a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-18A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Circumferential Frames Structures \u2013 General System Description\nSystems Description Section\n787Fuselage - Circumferential Frames Structures\nGeneral System Description\nDescription1.GeneralThe primary purpose of the fuselage circumferential frames is to stabilize the skin and carry a small percentage of the internal pressurization. The typical circumferential frame is a C-channel constructed of CFRP (Carbon Fiber Reinforced Plastic)BMS (Boeing Material Specification) 9-22 braided dry preform. This dry preform is infused with resin with a bulk resin infusion process.The frames are mechanically fastened to shear ties made from BMS (Boeing Material Specification) 8-276 tape. Except for a few locations, all frames are 24\u00a0in. (61\u00a0cm) apart.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - CIRCUMFERENTIAL FRAMES STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - CIRCUMFERENTIAL FRAMES STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

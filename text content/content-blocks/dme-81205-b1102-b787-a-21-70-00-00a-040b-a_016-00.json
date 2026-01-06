@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-70-00-00a-040b-a_016-00",
+  "ata": "21",
+  "subAta": "70",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-70-00-00A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Moisture/Air Contaminant Control \u2013 General System Description\nSystems Description Section\n787Moisture/Air Contaminant Control\nGeneral System Description\nDescription1.GeneralThe moisture/air contaminant control system uses several processes to control air quality.The humidification system uses water from the potable water system to add moisture to air distribution. These areas receive humidified air:\u25cfFlight deck\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)The dehumidification system uses two zonal dryers (forward and aft) to remove moist air from the passenger crown area.The ozone control system removes ozone molecules from the supply air for the packs and the temperature control trim air system.Figure\u00a01\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTIONFigure\u00a03\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0MOISTURE/AIR CONTAMINANT CONTROL - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

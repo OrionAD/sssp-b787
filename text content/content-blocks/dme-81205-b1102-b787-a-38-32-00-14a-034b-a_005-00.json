@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-14a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-14A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Drain Ball Valve \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Drain Ball Valve\nComponent Description\nDescription1.PurposeThe waste drain ball valve opens to release the waste tank contents during ground service operations.2.GeneralThere is a waste drain ball valve on each waste tank drain line. The downstream ends of the two valves connect together and make one drain line to the service panel. The service panel has drain handles to open and close the valves. A switch inside the valve monitors the position of the drain handle. If the handle is not in the full-closed position, the switch sends a signal to the water/waste control function to disable the onside vacuum blower.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE DRAIN BALL VALVE -COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE DRAIN BALL VALVE -COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

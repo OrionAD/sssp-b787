@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-10a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Torque Tube Coupling \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Torque Tube Coupling\nComponent Description\nDescription1.PurposeThe LE (Leading Edge) slat torque tube coupling takes the rotational movement of the torque tube and transmits it to the GRA (Geared Rotary Actuator).27-81-49 LEADING EDGE SLAT TORQUE TUBE COUPLING - Illustration (Photographs), MTP B787-A-27-81-49-01A-911E-T27-81-49 LEADING EDGE SLAT TORQUE TUBE COUPLING - Illustration (Photographs), MTP B787-A-27-81-49-02A-911E-T2.GeneralThere are two types of couplings:\u25cfDiaphragm\u25cfUniversal.The diaphragm coupling takes out small amounts of angular misalignment and wing deflection.The universal joint coupling handles larger angular misalignment and wing deflection.The TE (Trailing Edge) flap torque tubes and couplings and the LE (Leading Edge) slat torque tubes and couplings are not interchangeable.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE COUPLING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE COUPLING - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE COUPLING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE COUPLING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

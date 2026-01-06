@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-18a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-18A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Check Valve \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Vacuum Check Valve\nComponent Description\nDescription1.PurposeThe vacuum check valve closes during the vacuum blower operation to make sure that the air flows from the waste tank through the blower to decrease the pressure in the waste tank.2.GeneralThe connection of vacuum blower inlet is the same as the differential pressure line inlet. This makes it necessary to have a check valve in the differential pressure line downstream of that connection so that the blower can decrease the pressure in the tank. There is no external control for the check valve.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM CHECK VALVE -COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM CHECK VALVE -COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

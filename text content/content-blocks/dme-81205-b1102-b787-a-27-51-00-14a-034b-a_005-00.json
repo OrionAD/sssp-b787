@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-14a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-14A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit Hydraulic Motor \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit Hydraulic Motor\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap PDU (Power Drive Unit) hydraulic motor drives the flaps to the extend or retract positions.2.GeneralThere is one hydraulic motor on the TE (Trailing Edge) flap PDU (Power Drive Unit).High-pressure fluid rotates the gears inside the TE (Trailing Edge) flap PDU (Power Drive Unit) hydraulic motor. The direction of flow of the hydraulic fluid controls the direction of the motor.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT HYDRAULIC MOTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT HYDRAULIC MOTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

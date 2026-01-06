@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-24a-110a-a_008-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-24A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PFCF - Special Functions \u2013 Operation\nSystems Description Section\n787PFCF - Special Functions\nOperation\nDescription1.GeneralSpecial functions are used to set conditions to help in maintenance or to support limited dispatch conditions. Special functions tests do not result in a pass or fail indication.These are the special functions tests for the PFCS (Primary Flight Control System):\u25cf27 Primary Flight Control System\u25cf27 Flight Control Electronics.Figure\u00a01\u00a0\u00a0PFCF - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

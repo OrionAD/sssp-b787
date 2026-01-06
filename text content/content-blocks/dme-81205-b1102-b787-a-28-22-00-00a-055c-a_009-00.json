@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-00a-055c-a_009-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System \u2013 Component Location\nSystems Description Section\n787Engine Fuel Feed System\nComponent Location\nDescription1.WingThese engine fuel feed system components are in each wing:\u25cfFuel boost pump (2)\u25cfFuel boost pump housing (2)\u25cfBoost pump pressure relief valve (2)\u25cfEngine fuel shutoff (spar) valve body and driveshaft\u25cfEngine fuel shutoff (spar) valve actuator\u25cfEngine fuel shutoff (spar) valve adapter\u25cfSuction feed check valve\u25cfWater scavenge jet pump\u25cfFuel scavenge isolation check valve (2)\u25cfEngine fuel feed manifold.2.Wing Center SectionThese engine fuel feed system components are in the wing center section:\u25cfOJ (Override/Jettison) pump (2)\u25cfOJ (Override/Jettison) pump housing (2)\u25cfFuel crossfeed valve body and driveshaft\u25cfFuel crossfeed valve actuator\u25cfFuel crossfeed valve adapter\u25cfFuel scavenge jet pump (2)\u25cfFuel scavenge isolation valve (2)\u25cfFuel scavenge isolation valve actuator (2)\u25cfFuel scavenge isolation valve adapter (2)\u25cfFuel scavenge tubes, fittings, and couplings\u25cfEngine fuel feed manifold.3.Aft Equipment CenterThe OJMC (Override/Jettison Pump Motor Controller)s (two) are in the aft equipment center.4.Flight DeckThe FCP (Fuel Control Panel) and FSM (Fuel Shutoff Module) are in the flight deck.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-23-00-01a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "23",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-23-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Cabin Conditioned Air Distribution - Sidewall Return Air Grill (Decompression Vent) \u2013 Component Description\nSystems Description Section\n787Passenger Cabin Conditioned Air Distribution - Sidewall Return Air Grill (Decompression Vent)\nComponent Description\nDescription1.GeneralReturn air grills below the sidewall panels in the passenger cabin let air move from the passenger cabin area to the lower lobe area. Cabin air in the lower lobe can flow out of the airplane through the outflow valves or into these systems:\u25cfLower recirculation system\u25cfForward equipment cooling system\u25cfAft equipment cooling system\u25cfBulk cargo ventilation systems.Figure\u00a01\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - SIDEWALL RETURN AIR GRILL (DECOMPRESSION VENT) - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - SIDEWALL RETURN AIR GRILL (DECOMPRESSION VENT) - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

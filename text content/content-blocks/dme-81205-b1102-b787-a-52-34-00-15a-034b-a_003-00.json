@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-15a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-15A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door Removable Skin Panel \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door Removable Skin Panel\nComponent Description\nDescription1.PurposeThere are 12 removable aluminum skin panels on the lower half of the forward cargo door. They do these functions:\u25cfKeep GSE (Ground Support Equipment) from damaging the CFRP (Carbon Fiber Reinforced Plastic) skin\u25cfProtect the edges of the CFRP (Carbon Fiber Reinforced Plastic) skin from erosion\u25cfAllow simple replacement.Also, if the door latch and lock mechanisms do not operate correctly, the skin panels give access to the door mechanism to open the door.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR REMOVABLE SKIN PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR REMOVABLE SKIN PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

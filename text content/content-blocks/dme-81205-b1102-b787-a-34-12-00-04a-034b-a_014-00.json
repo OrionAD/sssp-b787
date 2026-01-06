@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-04a-034b-a_014-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-04A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ADS - Angle Of Attack Sensor \u2013 Component Description\nSystems Description Section\n787ADS - Angle Of Attack Sensor\nComponent Description\nDescription1.PurposeThe AOA (Angle of Attack) sensor senses the angle between the wing chord line and the direction of the airflow.2.DescriptionThe AOA (Angle of Attack) sensor uses a vane and a shaft assembly to align with the airflow and sense the airplane AOA (Angle of Attack). Primary and secondary electromechanical resolvers in each AOA (Angle of Attack) sensor sense the vane position and send analog signals to the ACE (Actuator Control Electronics). The ACE (Actuator Control Electronics) are in the FCE (Flight Control Electronics) cabinets.The resolvers get 6V (Volts)AC (Alternating Current), 1800 Hz (Hertz) excitation from the ACE (Actuator Control Electronics)s.The sensors send data to the ACE (Actuator Control Electronics)s.The ACE (Actuator Control Electronics)s send AOA (Angle of Attack) data to the AOA (Angle of Attack) support function in the FCM (Flight Control Module). The AOA (Angle of Attack) support function calculates AOA (Angle of Attack) data. The AOA (Angle of Attack) support function and the ADRF (Air Data Reference Function) are different software applications.The FCE (Flight Control Electronics)s calculate a synthetic AOA (Angle of Attack) from the inertial AOA (Angle of Attack). This is a third AOA (Angle of Attack) voted input.The sensors have 115V (Volts)AC (Alternating Current) resistive-type heaters for the vane and the case. The heaters do these functions:\u25cfPrevent moisture in the case\u25cfPrevent bearing freeze\u25cfKeep the fluid in the viscous damper at a constant temperature.The vane movement limit is plus and minus 100 DEG (Degree).Figure\u00a01\u00a0\u00a0ADS - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADS - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AIR DATA SYSTEM - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - ANGLE OF ATTACK SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-19a-034b-a_013-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-19A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - Engine Anti-Ice Pressure Regulating Valve \u2013 Component Description\nSystems Description Section\n787Engine Anti-Ice - Engine Anti-Ice Pressure Regulating Valve\nComponent Description\nDescription1.PurposeThe engine anti-ice PRV (Pressure Regulating Valve) gives a limit to the pressure of the hot anti-ice air that goes to the engine cowl.2.GeneralThe PRV (Pressure Regulating Valve) is a butterfly valve spring-loaded to the open position. It has an internal pneumatically controlled servo to move the valve toward the close position. The servo gets muscle air from a bleed port at the outlet side of the valve.Anti-ice air goes through the PRV (Pressure Regulating Valve) to the engine cowl to prevent ice on the external leading edge surface of the cowl. The PRV (Pressure Regulating Valve) is a 2.5\u00a0in. (6.4\u00a0cm) diameter valve. It can be locked in the open position or the mid-lock open position. The PRV (Pressure Regulating Valve) is in the fan area of the engine.Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE PRESSURE REGULATING VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE PRESSURE REGULATING VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

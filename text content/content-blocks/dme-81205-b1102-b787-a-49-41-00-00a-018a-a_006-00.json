@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-41-00-00a-018a-a_006-00",
+  "ata": "49",
+  "subAta": "41",
+  "system": "APU",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-41-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Ignition System \u2013 Introduction\nSystems Description Section\n787APU Ignition System\nIntroduction\nDescription1.PurposeThe APU (Auxiliary Power Unit) ignition system supplies the electrical energy to start and continue combustion during the first steps of the APU (Auxiliary Power Unit) start sequence.Figure\u00a01\u00a0\u00a0APU IGNITION SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU IGNITION SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

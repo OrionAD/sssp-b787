@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-03a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Exhaust Fan \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Exhaust Fan\nComponent Description\nDescription1.PurposeThe forward cargo heat exhaust fan pulls air from the cargo compartment through a piccolo duct. The fan sends the air to the open forward cargo heat exhaust SOV (Shutoff Valve) so that it can go out of the airplane through the forward OFV (Outflow Valve).2.GeneralThe inlet to the exhaust fan is the air from the piccolo-type duct system below the cargo floor. The outlet of the fan is a duct that goes to the forward cargo heat exhaust SOV (Shutoff Valve).The forward cargo heat exhaust fan uses 235V (Volts)AC (Alternating Current) power from the electrical power panels.The CCS (Common Core System) uses this data to control the fan:\u25cfEquipment cooling air flow data\u25cfExhaust valve condition\u25cfAirplane data.The fan can also operate in the ventilation mode (heater is off). This mode operates when the FWD switch on the CARGO TEMP P5 panel is in the OFF position.The fan goes to the off mode during some non-normal conditions.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT EXHAUST FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT EXHAUST FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-32a-040b-a_006-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-32A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Miscellaneous Equipment Cooling System \u2013 General System Description\nSystems Description Section\n787Equipment Cooling System - Miscellaneous Equipment Cooling System\nGeneral System Description\nDescription1.GeneralThe miscellaneous equipment cooling system removes heat from the IFE (In-Flight Entertainment) equipment in the forward EE (Electronic Equipment) bay and moves air from the forward passenger crown area to the mix bay area.2.System Description - Miscellaneous EE Cooling SystemThe miscellaneous EE (Electronic Equipment) cooling system uses only an exhaust fan in the mix bay area aft of the forward cargo compartment to pull air from two locations:\u25cfThe right cheek area of the forward cargo compartment\u25cfThe forward crown area in the passenger compartment.The air from the right cheek area goes through the IFE (In-Flight Entertainment) equipment in the forward EE (Electronic Equipment) bay. The air from the crown areas helps to give some ventilation of the crown area. The exhaust air from the fan goes into the mix bay area. There is a smoke detector downstream of the fan to control the operation.Figure\u00a01\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

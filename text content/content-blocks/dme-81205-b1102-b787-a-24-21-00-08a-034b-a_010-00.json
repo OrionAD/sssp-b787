@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-08a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-08A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EPGSS - APU Starter Generator \u2013 Component Description\nSystems Description Section\n787EPGSS - APU Starter Generator\nComponent Description\nDescription1.PurposeThe ASG (APU Starter Generator) is a secondary source of electrical power when the airplane is on the ground or during flight. There are two ASG (APU Starter Generator)s. They make 235V (Volts)AC (Alternating Current), 360 to 440 Hz (Hertz) power.The ASG (APU Starter Generator)s do these functions:\u25cfOperate as start motors with electrical input power from the CMSC (Common Motor Start Controller) to supply torque to start the APU (Auxiliary Power Unit)\u25cfSupply necessary electrical power for the HVDC (High Voltage DC) system for MES (Main Engine Start) with the CMSC (Common Motor Start Controller)s\u25cfSupply electrical power when the airplane is on the ground\u25cfHelp the VFSG (Variable Frequency Starter Generator)s supply some loads during takeoff and climb and during descent and landing\u25cfBackup power source when one or more VFSG (Variable Frequency Starter Generator)s do not operate.The ASG (APU Starter Generator) has no brushes. These are the nominal output ratings of the ASG (APU Starter Generator):\u25cf3-phase, 235V (Volts)AC (Alternating Current)\u25cf225 KVA (Kilovolt Amperes)\u25cf360 to 440 Hz (Hertz).The ASG (APU Starter Generator) normally supplies 225 KVA (Kilovolt Amperes). In overload conditions, it can supply 280 KVA (Kilovolt Amperes) for a maximum of 5 minutes or 394 KVA (Kilovolt Amperes) for a maximum of 5 seconds. The APU (Auxiliary Power Unit) can support dual ASG (APU Starter Generator) operation up to approximately 25,000 feet and one ASG (APU Starter Generator) above 27,000 feet.2.LocationThe ASG (APU Starter Generator) attaches to the AGB (Accessory Gear Box) of the APU (Auxiliary Power Unit). The ASG (APU Starter Generator) has keyhole slots in the mounting flange.There is a seal plate between the ASG (APU Starter Generator) and the gearbox. The seal plate prevents oil leakage at the mounting flange.3.Physical DescriptionThese are the properties of the ASG (APU Starter Generator):\u25cfDry weight: 123\u00a0lb (56\u00a0kg) \u25cfLength: 16.0\u00a0in. (40.6\u00a0cm) \u25cfDiameter: 13.3\u00a0in. (33.8\u00a0cm)\u25cfOil cooled\u25cf3-phase\u25cfBrushless.The generator has these components:\u25cfAn exciter\u25cfA main generator\u25cfA PMG (Permanent Magnetic Generator).When the APU (Auxiliary Power Unit) is running, the APU (Auxiliary Power Unit) oil system supplies oil to the ASG (APU Starter Generator) for lubrication and cooling.The ASG (APU Starter Generator) has a terminal block and two electrical connectors. The terminal block connects the power feeder cables to the ASG (APU Starter Generator). The other connectors are for the control and monitoring of the ASG (APU Starter Generator).An alignment pin (not shown) on the ASG (APU Starter Generator) helps align the ASG (APU Starter Generator) with the gearbox during installation.Figure\u00a01\u00a0\u00a0EPGSS - APU STARTER GENERATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EPGSS - APU STARTER GENERATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

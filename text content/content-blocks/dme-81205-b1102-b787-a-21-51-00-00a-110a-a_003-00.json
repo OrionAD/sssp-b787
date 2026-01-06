@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-00a-110a-a_003-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-00A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System \u2013 Operation\nSystems Description Section\n787Pack Flow Control System\nOperation\nDescription1.GeneralThe pack flow control system is controlled through the P5 A/C (Air Conditioning) panel and the miscellaneous system control pages on the HDD (Head-Down Display). Indications show on the HDD (Head-Down Display) air synoptic and the air conditioning maintenance page.2.P5 Air Conditioning PanelThe P5 air conditioning panel lets the crew operate the pack flow control system. There are L PACK and R PACK alternate action switches for the left and right flow control systems. When AUTO is selected, the associated pack flow control system will operate when sufficient electrical power is available. When AUTO does not show, the associated pack flow control system will turn off. The OFF indicator will illuminate when the flow control system is off.3.Head-Down DisplayThe HDD (Head-Down Display) has an air synoptic display that shows the system operation. This display shows by manually selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). There are many different EICAS (Engine Indication and Crew Alerting System) status messages for normal and non-normal modes and operational conditions of the cooling subsystems and devices. Maintenance pages show operational and functional data of the CAC (Cabin Air Compressor)s and other A/C (Air Conditioning) cooling system subsystems.The miscellaneous system control page gives control for each individual CAC (Cabin Air Compressor). There are two selections: ON and AUTO. When AUTO is selected, operation of the associated CAC (Cabin Air Compressor) is automatic. When OFF is selected, the associated CAC (Cabin Air Compressor) will be turned off.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

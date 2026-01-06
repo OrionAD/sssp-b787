@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-17a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-17A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Aft Cargo Door Main Latch Cams and Pin \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Aft Cargo Door Main Latch Cams and Pin\nComponent Description\nDescription1.PurposeThe five main latch cams are attached to a torque tube at the bottom of the door. They engage the five latch pins attached to the door sill. The main latch cams and pins do these functions:\u25cfLock the door in the closed position\u25cfMove the primary loads between the door and fuselage.Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR MAIN LATCH CAMS AND PINS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR MAIN LATCH CAMS AND PINS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

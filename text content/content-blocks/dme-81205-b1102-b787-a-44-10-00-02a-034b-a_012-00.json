@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-02a-034b-a_012-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-02A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Cabin Attendant Panel \u2013 Component Description\nSystems Description Section\n787Cabin Core Systems - Cabin Attendant Panel\nComponent Description\nDescription1.PurposeThere are three CAP (Cabin Attendant Panel)s. They are the same. The CAP (Cabin Attendant Panel)s control the cabin functions through screen menus.2.GeneralThe CAP (Cabin Attendant Panel)s have these cabin functions:\u25cfCabin temperature control and monitoring\u25cfLavatory smoke detection monitoring\u25cfCabin doors open/close status monitoring\u25cfPotable water and waste tanks level monitoring\u25cfSeat count control\u25cfGalley chillers control and monitoring.The CAP (Cabin Attendant Panel)s also have system maintenance control and monitoring functions.Each CAP (Cabin Attendant Panel) can store a backup copy of the CSS (Cabin Services System) software that is stored on the CSS (Cabin Services System)MSD (Mass Storage Device).If you replace the CSSC (Cabin Services System Controller), you use a CAP (Cabin Attendant Panel) to restore the CSS (Cabin Services System) software to the CSS (Cabin Services System) mass storage device. The core network FSM (File Server Module) does not permanently store a copy of the CSSC (Cabin Services System Controller) software.A CAP (Cabin Attendant Panel) connects to each CZU (Cabin Zone Unit).You can use a CAP (Cabin Attendant Panel) to control functions in another zone. For example, the CAP (Cabin Attendant Panel) at door 1L can control dimmable windows in any of the three cabin zones.Failure of one CAP (Cabin Attendant Panel) has no effect on the other CAP (Cabin Attendant Panel)s.Each CAP (Cabin Attendant Panel) lets you do these functions:\u25cfView cabin doors open/close status\u25cfView potable water and waste tank levels\u25cfView and control cabin zone temperatures\u25cfControl EDW (Electrically Dimmable Window)s.The menu also has maintenance control selections.3.Physical DescriptionThe CAP (Cabin Attendant Panel) screen is an LCD (Liquid Crystal Display) with a diagonal dimension of 10.4\u00a0in. (26.4\u00a0cm) and an aspect ratio of 4:3. The screen resolution is 1024 x 768 pixels.4.ControlsThe CAP (Cabin Attendant Panel) screen uses a touch panel that you make selections on.Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - CABIN ATTENDANT PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - CABIN ATTENDANT PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-42-00-01a-034b-a_007-00",
+  "ata": "47",
+  "subAta": "42",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-42-00-01A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Oxygen Sensing - Oxygen Sensor \u2013 Component Description\nSystems Description Section\n787Oxygen Sensing - Oxygen Sensor\nComponent Description\nDescription1.PurposeThe NGS (Nitrogen Generation System) software uses the oxygen sensor to measure the percentage of O2 (Oxygen) in the NEA (Nitrogen Enriched Air) supply going to the distribution system. The oxygen sensor is used to identify proper ASM (Air Separation Module) operation. It is also used for NEA (Nitrogen Enriched Air) flow control.The percentage of O2 (Oxygen) is used for these functions:\u25cfSystem control of NGS (Nitrogen Generation System) pack\u25cfMeasurement of the ASM (Air Separation Module) performance for the AHM (Airplane Health Monitoring) system.2.GeneralThe oxygen sensor is an electrical-pneumatic device with an internal heater. At power-up, the oxygen sensor heater voltage gradually increases to prevent a thermal shock to the ceramic oxygen sensor element. This heater warmup takes 3 to 4 minutes.The sensor has an NEA (Nitrogen Enriched Air) inlet and an exhaust port where the sample air goes out.The oxygen sensor gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 22.The oxygen sensor can detect O2 (Oxygen) concentration in a range of 1 percent to 21 percent. It changes the O2 (Oxygen) concentration level to a voltage that is proportional to the O2 (Oxygen) percentage and sends the signal to the NGS (Nitrogen Generation System) function in the CCS (Common Core System). The output for the oxygen sensor is 0V (Volts)DC (Direct Current) to 9V (Volts)DC (Direct Current). The sensor feedback goes through RDC (Remote Data Concentrator) 21 to the NGS (Nitrogen Generation System) function.The oxygen sensor mounts on the forward section of the ASM (Air Separation Module) with four vibration/shock mounts.Figure\u00a01\u00a0\u00a0OXYGEN SENSING - OXYGEN SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OXYGEN SENSING - OXYGEN SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0OXYGEN SENSING- OXYGEN SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0OXYGEN SENSING- OXYGEN SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

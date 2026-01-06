@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-12a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination - Ceiling Wash Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Illumination - Ceiling Wash Light\nComponent Description\nDescription1.PurposeThe ceiling wash lights give light to the flight compartment.There are two ceiling wash lights in the flight compartment:\u25cfLeft side\u25cfRight side.2.Physical DescriptionThe ceiling wash lights are LED (Light Emitting Diode) assemblies. The ceiling wash lights are under the HUD (Head-Up Display) covers on the left and right ceiling.The ceiling wash lights are controlled from the dome light PCU (Power Control Unit) using CAN (Controller Area Network) bus digital signals.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - CEILING WASH LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - CEILING WASH LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

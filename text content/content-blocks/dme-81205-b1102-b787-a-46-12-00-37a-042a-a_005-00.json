@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-37a-042a-a_005-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-37A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Core Network System - ODLF \u2013 Description of Function\nSystems Description Section\n787Core Network System - ODLF\nDescription of Function\nDescription1.GeneralThe ODLF (Onboard Data Load Function) is a hosted function that is part of the MS (Maintenance System)OPS (Operational Program Software) on the CIS (Crew Information System)/MS (Maintenance System) system - 1 FSM (File Server Module) of the core network cabinet.The ODLF (Onboard Data Load Function) is ready when these conditions exist:\u25cfPower is applied to the airplane core network cabinet\u25cfThe airplane is in the ground mode\u25cfThe GND (Ground) TEST switch on P5 OVHD (Overhead) panel is in the DATA LOAD/ENABLE position.Only one ODLF (Onboard Data Load Function) session can operate at one time. You use the EFB (Electronic Flight Bag)DU (Display Unit) or the UMD (Universal Maintenance Device)MCDF (Maintenance Control Display Function) to show and operate the ODLF (Onboard Data Load Function). You must connect the UMD (Universal Maintenance Device) to the core network cabinet with a wired or wireless full connection.2.Functional DescriptionThe ODLF (Onboard Data Load Function) communicates with the OBEDS (Onboard Boeing Electronic Distribution of Software) to show the LSAP (Loadable Software Airplane Part) on the core network cabinet FSM (File Server Module). The ODLF (Onboard Data Load Function) uses ARINC (Aeronautical Radio Incorporated) 615-4 and ARINC (Aeronautical Radio Incorporated) 615A-2 protocols to software data load airplane systems connected to the airplane networks.The NIM (Network Interface Module) connects the ODLF (Onboard Data Load Function) to these networks:\u25cfARINC (Aeronautical Radio Incorporated) 664 CDN (Common Data Network)\u25cfIDN (Isolated Data Network)\u25cfODN (Open Data Network).The ODLF (Onboard Data Load Function) uses ARINC (Aeronautical Radio Incorporated) 615-4 protocol to load ARINC (Aeronautical Radio Incorporated) 429 airplane systems. Most ARINC (Aeronautical Radio Incorporated) 429 systems are connected to the CDN (Common Data Network) with an RDC (Remote Data Concentrator).The TWLU (Terminal Wireless LAN Unit) and CWLU (Crew Wireless LAN Unit) are connected to the ODN (Open Data Network) with the EGM (Ethernet Gateway Module) for data load.The NIM (Network Interface Module)IDN (Isolated Data Network) connects the ODLF (Onboard Data Load Function) to these components and systems:\u25cfEFB (Electronic Flight Bag)EU (Electronics Unit)\u25cfFlight deck printer\u25cfARINC (Aeronautical Radio Incorporated) 664 CDN (Common Data Network)\u25cfOther IDN (Isolated Data Network) airplane systems.The ODLF (Onboard Data Load Function) uses ARINC (Aeronautical Radio Incorporated) 615A-2 to load CAN (Controller Area Network) bus systems connected to the CDN (Common Data Network) with an RDC (Remote Data Concentrator). There are no CAN (Controller Area Network) bus systems connected to the ODN (Open Data Network).Figure\u00a01\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)Figure\u00a02\u00a0\u00a0CORE NETWORK SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

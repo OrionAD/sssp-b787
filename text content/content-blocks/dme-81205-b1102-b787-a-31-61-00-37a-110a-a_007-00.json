@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-37a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-37A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Status Messages and Status Cue \u2013 Operation\nSystems Description Section\n787Primary Display System - Status Messages and Status Cue\nOperation\nDescription1.GeneralA status message is applicable to the requirements in the MMEL (Master Minimum Equipment List). You must correct the condition that caused the status messages or defer the fault condition before you can dispatch the airplane.There are two types of status messages:\u25cfNon-latched\u25cfLatched.Non-latched status messages show for some malfunctions. These messages do not show when you correct the condition that caused the message.Some status messages latch. These are the three types of latched status messages:\u25cfLatched in the PDS (Primary Display System)\u25cfLatched in the system\u25cfLatched in the PDS (Primary Display System) and in the system.When there is a latched status message, it is necessary to do a maintenance procedure to correct the condition and cause the status message to not show.2.Latched Status Message ControlThere are two procedures for erasing a latched status message. For some messages, the message does not show after you repair the fault and do a ground test. For other latched messages, use the LATCHED MESSAGE ERASE page.3.Status Message Cue IndicationA STATUS cue shows on the EICAS (Engine Indication and Crew Alerting System) display below the memo messages when the status pages does not show and a new status message occurs.4.Status Messages IndicationsThe status message field shows a maximum of 13 messages. If there are more than 13 messages, use the NEXT PAGE key to see other pages. When the last page shows, the NEXT PAGE key goes to page 1. The most recent status message shows at the top of the list on page 1.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - STATUS MESSAGES AND STATUS CUE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - STATUS MESSAGES AND STATUS CUE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

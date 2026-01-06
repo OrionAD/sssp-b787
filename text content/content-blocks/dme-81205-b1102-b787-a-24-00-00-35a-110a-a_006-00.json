@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-00-00-35a-110a-a_006-00",
+  "ata": "24",
+  "subAta": "00",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-00-00-35A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Electrical Power - ESIC - Access \u2013 Operation\nSystems Description Section\n787Electrical Power - ESIC - Access\nOperation\nDescription1.GeneralAccess to the ESIC (Electrical System Indication and Control) system is through a MFD (Multi Function Display) or a UMD (Universal Maintenance Device). The ESIC (Electrical System Indication and Control) page is accessible in the air or on the ground.Do these steps on an MFD (Multi Function Display) to get access to ESIC (Electrical System Indication and Control):\u25cfPush the SYS button\u25cfPush the MAINT button\u25cfPush the MAINT CTRL PGS button\u25cfPush the ESIC button.Do these steps on a UMD (Universal Maintenance Device) to get access to ESIC (Electrical System Indication and Control):\u25cfSelect the MCDF (Maintenance Control Display Function) icon\u25cfPush the AIRPLANE FUNCTIONS menu button on the MCDF (Maintenance Control Display Function) toolbar\u25cfSelect the MAINT PGS on the Airplane Functions Menu\u25cfSelect the MAINT CTRL PGS\u25cfSelect the ESIC (Electrical System Indication and Control).Four different users can use ESIC (Electrical System Indication and Control) at one time. The first ESIC (Electrical System Indication and Control) that is open on the flight deck has control.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER - ESIC - ACCESS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ESIC - ACCESS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

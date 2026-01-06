@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-17a-034b-a_002-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-17A-034B-A_002-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Aft Keel Beam Fairing Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Aft Keel Beam Fairing Door\nComponent Description\nDescription1.GeneralThe aft keel beam fairing door is an access panel in the lower aft WTBF (Wing-to-Body Fairing). It is on the aft end of the keel beam.This door must be unlatched and lowered to get access to the AEEAD (Aft Electronic Equipment Access Door). It is latched with four snap latches.There is a flag door in the aft keel beam fairing door. The flags are spring-loaded flaps. The trigger is a button on the structure.If the AEEAD (Aft Electronic Equipment Access Door) is not closed and latched correctly, the flags spring open when the panel is closed. The flags are red on the outside. They must be manually reset after they open.When the AEEAD (Aft Electronic Equipment Access Door) is closed and latched, a flag door pushrod disarms the flag trip mechanism.For walk-around inspections, the aft keel beam fairing door gives an indication if it is closed and the AEEAD (Aft Electronic Equipment Access Door) is not closed.The flags and flag door are not monitored by proximity sensors.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AFT KEEL BEAM FAIRING DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AFT KEEL BEAM FAIRING DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

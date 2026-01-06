@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-17a-042b-a_006-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-17A-042B-A_006-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Ultraviolet Water Treatment Module - System \u2013 Description of Interface\nSystems Description Section\n787Storage and Distribution - Ultraviolet Water Treatment Module - System\nDescription of Interface\nDescription1.GeneralThe UV (Ultraviolet) water treatment module is in the mix bay area behind the aft endwall of the forward cargo compartment. It uses 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 21. The UV (Ultraviolet) water treatment module is controlled and monitored by the water/waste control function in the CCR (Common Computing Resource) cabinets.Operation of the UV (Ultraviolet) water treatment module is fully automatic. The UV (Ultraviolet) water treatment module sends an analog signal to the water/waste control function through a RDC (Remote Data Concentrator), which converts the signal to digital ARINC (Aeronautical Radio Incorporated) 664 through the CDN (Common Data Network), then to the CCR (Common Computing Resource) cabinet. The water/waste control function sends feedback and command signals to the UV (Ultraviolet) water treatment module in reverse. Indications show on the potable water service panel during normal operation or the CMCF (Central Maintenance Computing Function) for faults.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

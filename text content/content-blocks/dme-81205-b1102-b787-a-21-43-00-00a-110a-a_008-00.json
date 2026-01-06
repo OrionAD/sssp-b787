@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-00a-110a-a_008-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System \u2013 Operation\nSystems Description Section\n787Forward Cargo Compartment Heating System\nOperation\nDescription1.GeneralThe forward cargo compartment heating system uses the FCAC (Forward Cargo Air Conditioning) boost fan to move air from forward EE (Electronic Equipment) cooling system and barrier filter. It sends the air through the CRU (Cargo Refrigeration Unit) and the in-line duct heater.Data from the CARGO TEMP - FWD heater control switch on the P5 panel enables control of the dual-element heater by the CCS (Common Core System). The CCS (Common Core System) controls the heater through RPDU (Remote Power Distribution Unit)s. Two area temperature sensors and a duct temperature sensor send temperature data to the CCS (Common Core System). The CCS (Common Core System) uses the data to control the temperature of the cargo compartment.2.Cargo Temperature PanelThe CARGO TEMP panel on the P5 panel has switches for the forward cargo compartment heater control. They cause control of the heater by the CCS (Common Core System). The CCS (Common Core System) can control the forward cargo compartment heater when the FWD CARGO A/C switch is not in the off position. The rotary switch position causes the CCS (Common Core System) to control the cargo compartment temperature to a lower or higher value.3.Head-Down DisplayThe HDD (Head-Down Display) shows EICAS (Engine Indication and Crew Alerting System) status messages for malfunction conditions in different heating subsystems. Advisory messages appear when all cargo heat temperature sensors in a cargo compartment have malfunction conditions. Maintenance pages show operation and functional data for the air conditioning system and the heating subsystem. This is the forward cargo heat data that appears:\u25cfForward cargo compartment area temperature\u25cfHeater duct temperature\u25cfSupply valve position\u25cfHeater status\u25cfExhaust fan status\u25cfExhaust fan speed\u25cfExhaust valve position.Cargo smoke detector data also shows for the forward cargo compartment.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - OPERATION - OPTIONAL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - OPERATION - OPTIONALFigure\u00a02\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

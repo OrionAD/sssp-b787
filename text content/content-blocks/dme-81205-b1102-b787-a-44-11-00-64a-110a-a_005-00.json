@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-64a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-64A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - List of Files on USB Memory \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - List of Files on USB Memory\nOperation\nDescription1.GeneralThe LIST OF FILES ON USB MEMORY function shows the files that are on a USB (Universal Serial Bus) memory device that is connected to a CAP (Cabin Attendant Panel).The screen display is blank during these conditions:\u25cfThere is not a USB (Universal Serial Bus) memory device in the USB (Universal Serial Bus) port.\u25cfThere is a USB (Universal Serial Bus) memory device in the USB (Universal Serial Bus) port but the memory device has no files.These buttons operate:\u25cfSAVE\u25cfPRINT.2.Scroll OperationThe list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - LIST OF FILES ON USB MEMORY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - LIST OF FILES ON USB MEMORY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

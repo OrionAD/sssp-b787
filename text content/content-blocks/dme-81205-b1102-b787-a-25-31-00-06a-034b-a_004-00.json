@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-31-00-06a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "31",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-31-00-06A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Galley Systems - Fixed Galley \u2013 Component Description\nSystems Description Section\n787Galley Systems - Fixed Galley\nComponent Description\nDescription1.PurposeThe cabin crew uses the forward and aft fixed galleys to stow and prepare passenger meals.2.GeneralThese are the interface connections for each fixed galley:\u25cfConditioned air\u25cfElectrical power\u25cfInserts\u25cfLiquid waste drain\u25cfRefrigeration air\u25cfVentilation\u25cfWater.Potable water for the fixed galleys comes from the water tanks aft of the bulk cargo compartment.The galley liquid and small solid waste goes to the vacuum waste system.These devices in each fixed galley use electrical power:\u25cfArea lights\u25cfCall lights\u25cfEmergency lights\u25cfGalley inserts\u25cfInformation signs.The air distribution duct supplies conditioned air to the galleys. In-line electrical heaters supply warm air to the galleys.The GCU (Galley Cooling Unit) is above the galley monument. The GCU (Galley Cooling Unit) is a part of the galley refrigeration system that supplies cold air to the galley food carts.The LGV (Lavatory/Galley Ventilation) system removes air from the galley. The LGV (Lavatory/Galley Ventilation) system is a draw-through system that uses a primary ventilation fan and a secondary ventilation fan. The fans are in the bulk cargo area, and the air goes out of the airplane near the aft pressurization OFV (Outflow Valve).NOTE:For galley insert information, refer to 25\u201332\u201300.Figure\u00a01\u00a0\u00a0GALLEY SYSTEMS - FORWARD FIXED GALLEY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - FORWARD FIXED GALLEY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0GALLEY SYSTEMS - AFT FIXED GALLEY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - AFT FIXED GALLEY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-36a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-36A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Scavenge Tubes, Fittings and Couplings \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Scavenge Tubes, Fittings and Couplings\nComponent Description\nDescription1.PurposeThe fuel scavenge tubes move fuel from the center tank to the main tanks during fuel scavenge operations. This increases the usable fuel. The fuel scavenge tubes use these parts:\u25cfClamps\u25cfFittings\u25cfIsolators\u25cfCouplings.2.TubesFuel scavenge tubes are similar in construction to the tubes in the refuel/jettison manifold. They are made of aluminum.3.ClampsClamps in the fuel tanks hold the tubes.4.FittingsFittings let the tubes connect through structural bulkheads, ribs, and spars. Fittings isolate the manifold from composite structure. They let fuel manifold sections electrically bond for lightning protection. Fittings also give a path to ground to permit electrical discharge. 5.IsolatorsThe wings use composite materials as an alternative to aluminum for most of their structure. Composite materials do not supply a good electrical ground. They also do not give the same protection from RF (Radio Frequency) and lightning as aluminum. Electrical current and voltage can collect on the tubing in the fuel tank. Isolators are dielectric tubes with fittings on each end that connect with adjacent tubing or components. The dielectric material supplies a high-impedance path to lightning currents. It also supplies a conductive surface to decrease the static electricity.6.CouplingsCouplings assemble the tubes into manifold sections. Couplings connect with locking devices and electrically bond the sections together. These are the three types of couplings used in the fuel system:\u25cfRigid\u25cfFlexible\u25cfFlareless.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE TUBES, FITTINGS AND COUPLINGS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE TUBES, FITTINGS AND COUPLINGS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

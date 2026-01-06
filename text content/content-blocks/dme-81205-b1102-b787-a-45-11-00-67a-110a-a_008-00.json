@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-67a-110a-a_008-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-67A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Dataload History \u2013 Operation\nSystems Description Section\n787CMCF - Dataload History\nOperation\nDescription1.GeneralThe dataload history screen shows this data:\u25cfFlight number\u25cfAirplane tail ID\u25cfTime and date\u25cfDataload history\u25cfUPDATE DISPLAY button.The dataload history shows for these events:\u25cfGND TEST SWITCH position change to DATA LOAD/ENABLE position\u25cfGND TEST SWITCH position change from DATA LOAD/ENABLE position\u25cfData Load Initiated command from the member system when put into the data load mode.The dataload history events show with the most recent event at the top of the list. The dataload history shows the last 100 events.Push the UPDATE DISPLAY button to update the dataload history events.Figure\u00a01\u00a0\u00a0CMCF - DATALOAD HISTORY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - DATALOAD HISTORY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

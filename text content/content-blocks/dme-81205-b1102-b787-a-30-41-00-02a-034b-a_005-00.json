@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-02a-034b-a_005-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Window Heat System - Window Heat Protection Unit \u2013 Component Description\nSystems Description Section\n787Window Heat System - Window Heat Protection Unit\nComponent Description\nDescription1.PurposeThe WHPU (Window Heat Protection Unit) supplies controlled power to the resistive heat films in the flight deck windows. The resistive heat films de-ice the exterior surfaces of both the left and right front windows. They also de-fog the interior surfaces of the left and right front-side windows.2.GeneralThere are three input connectors (J1, J2, and J3) on one side of the WHPU (Window Heat Protection Unit) enclosure. On the opposite side, there are three output connectors (J4, J5, and J6).There is a ground stud on one side of the chassis. A ground wire is installed on the ground stud and then connected to the airplane CRN (Current Return Network).The WHPU (Window Heat Protection Unit) contains three main pass-through wiring harnesses that contain four high-speed surge suppressors.3.OperationThe anti-ice and de-fog connections go through a common mode choke and then a surge suppressor. The surge suppressor is a spark gap device. To protect the window heat components, the surge suppressor shunts large surge voltages away from them. The surge suppressor clamps the load voltage to 2,300 V (Volts). It holds the load voltage until the surge voltage is below an acceptable level.Figure\u00a01\u00a0\u00a0WINDOW HEAT SYSTEM - WINDOW HEAT PROTECTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOW HEAT SYSTEM - WINDOW HEAT PROTECTION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

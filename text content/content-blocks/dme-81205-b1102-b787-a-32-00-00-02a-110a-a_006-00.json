@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-00-00-02a-110a-a_006-00",
+  "ata": "32",
+  "subAta": "00",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-00-00-02A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Landing Gear - Gear and Doors \u2013 Operation\nSystems Description Section\n787Landing Gear - Gear and Doors\nOperation\nDescription1.Landing Gear Control Lever ModuleThe landing gear lever on the landing gear control lever module is the normal control for operation of the landing gear. When the airplane is on the ground, the landing gear lever locks in the down position. The LOCK OVRD releases the lock for operation of the landing gear lever on the ground.The ALTN GEAR switch is a backup control that releases the landing gear and doors for these conditions:\u25cfFailure of normal operation\u25cfLoss of center hydraulic system pressure.The ALTN GEAR switch has a guard in the NORM position. The momentary DOWN position releases the landing gear and doors. The landing gear doors stay open after an alternate extension.2.EICAS DisplayThe landing gear indication shows above the flaps indication on the EICAS (Engine Indication and Crew Alerting System) display. The normal indication shows landing gear operation together in one box for up, down, or transit conditions. After the gear is up for 10 seconds, the indication goes blank. Non-normal landing gear operation causes an indication of three boxes, one for each gear. Each box shows an up, down, or transit condition for the related landing gear. A white box shows for no landing gear data.3.Landing Gear SynopticThe landing gear synoptic shows door indications for each landing gear. Normal indications show the doors closed or not closed. A white box shows for no landing gear door data.Figure\u00a01\u00a0\u00a0LANDING GEAR - GEAR AND DOORS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR - GEAR AND DOORS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

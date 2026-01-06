@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-04a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Magnetic Chip Collector and Drain Plug \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Magnetic Chip Collector and Drain Plug\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)MCC (Magnetic Chip Collector) and drain plug has a magnet that collects magnetic metal particles in the oil.2.GeneralThe APU (Auxiliary Power Unit)MCC (Magnetic Chip Collector) and drain plug is an assembly. To examine the MCC (Magnetic Chip Collector), remove only the collector. When the MCC (Magnetic Chip Collector) is removed, a valve in the drain plug housing closes. This keeps the oil in the sump. To drain the oil from the sump, remove the drain plug assembly.The APU (Auxiliary Power Unit)MCC (Magnetic Chip Collector) and drain plug are on the lower front of the gearbox assembly housing.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU MAGNETIC CHIP COLLECTOR AND DRAIN PLUG - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU MAGNETIC CHIP COLLECTOR AND DRAIN PLUG - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

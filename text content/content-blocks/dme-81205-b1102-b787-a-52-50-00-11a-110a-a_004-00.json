@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-11a-110a-a_004-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-11A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Interior Doors - Indications \u2013 Operation\nSystems Description Section\n787Interior Doors - Indications\nOperation\nDescription1.GeneralThe flight deck security door separates the flight deck from the main cabin. The door opens aft of the flight deck and has a hinge on the left side. The door has a FDAS (Flight Deck Access System) to control access in and out of the flight deck.The EE (Electronic Equipment) bay access hatch gives access to the forward EE (Electronic Equipment) bay. The door has a lock and opens into the main cabin.The vertical stabilizer access door gives access to the vertical stabilizer attachment fittings.2.Controls for the Flight Deck Security Door The flight deck security door has two switches in the flight deck for operation. One is the flight deck door power (FD DOOR POWER) switch on the P5 panel. The other is the flight deck door access (FD DOOR ACCESS) switch on the P8 panel.The FD DOOR POWER switch has two positions:\u25cfON: gives power to the FDAS (Flight Deck Access System) and locks the flight deck door\u25cfOFF (amber): removes power from the FDAS (Flight Deck Access System) and unlocks the flight deck door.The FD DOOR ACCESS switch is a three-position rotary switch. It is springloaded to AUTO. These are the three positions of the switch:\u25cfUNLKD\u25cfAUTO\u25cfDENY.To move the switch to the unlocked (UNLKD) position, you push, turn, and hold the switch.In the AUTO position, the door locks when the door power switch is on and unlocks when the door power switch is off. This switch position unlocks the door when you enter the emergency access code into the keypad.The DENY position is a momentary position. This position rejects a correct access code entry and cancels the aural alert. When the switch is in this position, the door will not automatically unlock for a specified period of time.3.Modes of Operation for the Flight Deck Access SystemThe FDAS (Flight Deck Access System) has two modes of operation:\u25cfRequest for access mode\u25cfDoorbell mode.In the request for access mode, you can request access to the flight deck by entering a 3- to 8-digit code, and then pressing the ENT key on the keypad. After you enter a correct door entry code on the keypad and the access time delay expires, the door unlocks for 5 seconds unless the crew denies access with the FD DOOR ACCESS switch. Incorrect entries do not affect the function of the operation of the system and are ignored.The doorbell mode is enabled by the customer. When enabled, you press 1, then the ENT key, on the keypad. There is a cabin alert message, F/D DOOR CALL, and an associated chime in the flight deck. It does not unlock the door or produce any other flight deck effects.4.EE Bay Access HatchThe EE (Electronic Equipment) bay access hatch opens from the cabin or the EE (Electronic Equipment) bay. Access from the cabin is through a key-locked handle. The door opens no more than 85 degrees. The door closes by gravity. The door has a hold-open rod to keep the door open when necessary.5.Vertical Stabilizer Access DoorThe vertical stabilizer access door is held closed by two latches. The latches are held closed by pins. Remove the pins to release the door. The door is held to the structure by a cable.Figure\u00a01\u00a0\u00a0INTERIOR DOORS (52-50)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS (52-50)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

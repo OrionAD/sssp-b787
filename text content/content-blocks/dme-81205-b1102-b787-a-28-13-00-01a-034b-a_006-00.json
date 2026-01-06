@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-01a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-01A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Fuel Vent Tubes, Fittings, and Couplings \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Fuel Vent Tubes, Fittings, and Couplings\nComponent Description\nDescription1.PurposeThe fuel vent tubes let the air from the fuel tanks go to the surge tank and then go overboard. The tubes also let air pressure go from the surge tank to the fuel tanks.The fittings and couplings connect the fuel vent tubes together and give a bonding path. 2.Fuel Vent TubesThe fuel vent tubes are similar in construction to the tubes in the refuel/jettison manifold. They are made of aluminum. The tubes have openings near the top of the tank. The openings let air pressure into or out of the tanks. The tubes also have drain valves. The drain valves let fuel go back to the fuel tank when a fuel tank is overfilled. There are two center tank vent tubes. One center tank vent tube goes to the right wing surge tank. The other center tank vent tube goes to the left wing surge tank. The tubes change from one tube to two tubes halfway out through the left and right wing tanks.The right center tank vent tubes have two fuel vent crossflow check valves and a fuel vent float valve installed.The right center tank vent tube has an interface with the NGS (Nitrogen Generation System). The NGS (Nitrogen Generation System) center tank jet pump (ejector) lets NEA (Nitrogen Enriched Air) go to the right center vent tube. The vent tube lets the NEA (Nitrogen Enriched Air) go to the center tank.Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT TUBES, FITTINGS, AND COUPLINGS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT TUBES, FITTINGS, AND COUPLINGS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

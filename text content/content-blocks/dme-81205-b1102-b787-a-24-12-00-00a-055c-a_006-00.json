@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-12-00-00a-055c-a_006-00",
+  "ata": "24",
+  "subAta": "12",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-12-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Starting \u2013 Component Location\nSystems Description Section\n787APU Starting\nComponent Location\nDescription1.GeneralThere are two ASG (APU Starter Generator)s. They are on the APU (Auxiliary Power Unit)AGB (Accessory Gear Box). The ASG (APU Starter Generator) has keyhole slots in the mounting flange. Because of the slots, the fasteners stay on the APU (Auxiliary Power Unit) when you replace an ASG (APU Starter Generator).Figure\u00a01\u00a0\u00a0APU STARTING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU STARTING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

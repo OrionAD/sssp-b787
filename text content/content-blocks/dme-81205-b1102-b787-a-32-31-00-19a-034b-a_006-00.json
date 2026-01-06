@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-19a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-19A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - MLG Up Control Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - MLG Up Control Proximity Sensor\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) up control proximity sensor gives an output for these conditions:\u25cfMLG (Main Landing Gear) up\u25cfMLG (Main Landing Gear) not up.2.GeneralTwo MLG (Main Landing Gear) up control proximity sensors are part of the MLG (Main Landing Gear) uplock assembly. Targets on the MLG (Main Landing Gear) uplock hook move between the sensors in the UP position. A sensor near position occurs immediately before the MLG (Main Landing Gear) locks in the UP position.The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function uses this data to start the close sequence of the MLG (Main Landing Gear) body door after gear retraction.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG UP CONTROL PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG UP CONTROL PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

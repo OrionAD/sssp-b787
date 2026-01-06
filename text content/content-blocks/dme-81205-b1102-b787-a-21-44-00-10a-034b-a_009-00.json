@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-10a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-10A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Shutoff Valve\nComponent Description\nDescription1.PurposeThe bulk cargo heat supply SOV (Shutoff Valve) opens to supply warm air to the bulk cargo compartment.2.GeneralThe bulk cargo heat supply SOV (Shutoff Valve) is in the right cheek area of the cargo compartment. The inlet of the valve is the duct from the in-line bulk cargo heat electric heater. The outlet of the valve is the duct to the bulk cargo compartment sidewall outlet. The control of the valve is from the CCS (Common Core System) through a RPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

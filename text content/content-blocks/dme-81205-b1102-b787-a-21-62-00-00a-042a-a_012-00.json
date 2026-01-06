@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-00a-042a-a_012-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-00A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Zone Trim System \u2013 Description of Function\nSystems Description Section\n787Zone Trim System\nDescription of Function\nDescription1.GeneralA zone trim pressure regulation system is in each air conditioning pack. The left pack system controls the zone trim air pressure for zones B and D and helps supply trim air pressure for the flight deck. The right pack system controls the zone trim air pressure for zones A and C and also helps supply trim air pressure for the flight deck. The two pack systems operate in the same way. Each pack system uses a TAPRV (Trim Air Pressure Regulator Valve) to control the air pressure for the trim system.2.PowerThe PCU (Pack Control Unit)s of the left and right air conditioning packs electrically energize the 3-phase brushless DC (Direct Current)TAPRV (Trim Air Pressure Regulator Valve)s. The PCU (Pack Control Unit)s directly control the two valves with this procedure.3.Airflow and Pressure ControlThe source of the air for the zone trim pressure regulation system is the outlets of the two CAC (Cabin Air Compressor)s through the ozone converter and flow sensor of each pack installation. This high-pressure hot air enters the inlet of the TAPRV (Trim Air Pressure Regulator Valve). The PCU (Pack Control Unit) uses the trim air pressure sensor data to calculate the control of the position of the related regulator valve for control of the trim pressure. The regulator valve supplies the necessary air pressure to the three related trim air valves. When a trim air valve opens for more trim air, the air pressure decreases. The trim air pressure sensor sends pressure data to the PCU (Pack Control Unit). The PCU (Pack Control Unit) causes the TAPRV (Trim Air Pressure Regulator Valve) to open more and cause the trim air pressure to go back up, as necessary.The pressure reference is usually 5 PSI (Pounds per Square Inch) more than the cabin air pressure, but can be as low as low as 2 PSI (Pounds per Square Inch) or as high as 9.5 PSI (Pounds per Square Inch) during these conditions:\u25cfTrim valve failure\u25cfPull up condition\u25cfTo increase trim authority.Usually, trim air goes off if the ACM (Air Cycle Machine) speed is less than 6,000 RPM (Revolutions Per Minute) for 90 seconds. Trim air goes on when the ACM (Air Cycle Machine) speed is more then 9,000 RPM (Revolutions Per Minute).The TAPRV (Trim Air Pressure Regulator Valve) goes off when the related P5 TRIM AIR switch is off.Figure\u00a01\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

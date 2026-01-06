@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-21a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-21A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Aft Cargo Door External Control Switch \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Aft Cargo Door External Control Switch\nComponent Description\nDescription1.PurposeThe aft cargo door external control switch is a three-position, momentary-action toggle switch. It is spring-loaded to return to the center position when you release it. You must pull the switch lever out before you can move it. The door stops moving if you release the control switch.When you move the switch to operate the door, a signal goes to the CCS (Common Core System). The signal goes from the CCS (Common Core System) through a RPDU (Remote Power Distribution Unit) to energize the operation.These are the positions of the switch:\u25cfUP (door open)\u25cfCenter (off)\u25cfDOWN (door close).Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR EXTERNAL CONTROL SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR EXTERNAL CONTROL SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

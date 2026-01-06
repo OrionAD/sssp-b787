@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-13a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-13A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door (Door Control) Proximity Sensors \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door (Door Control) Proximity Sensors\nComponent Description\nDescription1.PurposeThe forward cargo door (door control) proximity sensors include one sensor on each lift actuator and one door handle open sensor on the door handle housing.2.GeneralThere are six proximity sensors to sequence and monitor the door functions:\u25cfHandle unlocked \u2013 detects the lock handle in the full open position\u25cfDoor closed \u2013 detects that the bottom of the door is closed\u25cfDoor latched \u2013 detects when the aft latch torque tube is in the latched position\u25cfDoor locked \u2013 detects when the lock torque tube bellcrank is in the locked position\u25cfFull open (2) \u2013 detects when the lift actuator pistons are fully extended and the hold uplocks are engaged.The door open sensors on the lift actuators provide the logic for the white FULL OPEN light on the control panel. The door closed and door latched sensors provide the logic for the yellow READY TO LOCK light on the control panel. The door closed, door latched, and door locked sensors provide the logic for the green CLOSED & LOCKED light on the control panel. All position sensor data is processed through a PSDC (Proximity Sensing Data Concentrator).This data goes to a RDC (Remote Data Concentrator) and then to the proximity sense functions of the CCS (Common Core System). The CCS (Common Core System) uses proximity data to find when to operate these:\u25cfHydraulic power pack motor \u25cfControl valve \u25cfControl panel.The proximity sensor function also sends data to the DCAF (Display and Crew Alerting Function). All six proximity sensors are used for indications at the door control panel.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FWD CARGO DOOR (DOOR CONTROL) PROXIMITY SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FWD CARGO DOOR (DOOR CONTROL) PROXIMITY SENSORS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR (DOOR CONTROL) PROXIMITY SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR (DOOR CONTROL) PROXIMITY SENSORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-08a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-08A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Pitch Trim Switches \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Pitch Trim Switches\nComponent Description\nDescription1.PurposeThe pitch trim switches on the captain and first officer control wheels give manual control of the horizontal stabilizer trim.2.GeneralThere is an arm pitch trim switch and a control pitch trim switch on the outboard side of each control wheel. Each switch has a nose down trim position and a nose up trim position.With the PFCF (Primary Flight Control Function) normal mode, the adjustment to the trim reference speed is in the primary control laws only.With the PFCF (Primary Flight Control Function) secondary and direct modes, the movement of the stabilizer comes from the pitch trim switches.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - PITCH TRIM SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - PITCH TRIM SWITCHES - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - PITCH TRIM SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - PITCH TRIM SWITCHES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

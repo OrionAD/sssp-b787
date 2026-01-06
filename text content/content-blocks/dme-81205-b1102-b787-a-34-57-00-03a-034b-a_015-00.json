@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-57-00-03a-034b-a_015-00",
+  "ata": "34",
+  "subAta": "57",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-57-00-03A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ADF System - ADF Antenna \u2013 Component Description\nSystems Description Section\n787ADF System - ADF Antenna\nComponent Description\nDescription1.PurposeThe ADF (Automatic Direction Finder) antenna receives RF (Radio Frequency) signals from non-directional beacons, amplifies the signals, and sends them to the ADF (Automatic Direction Finder) receiver.2.DescriptionThe antenna assembly is a fixed integrated teardrop design that has these components:\u25cfTwo loop antenna elements\u25cfOne sense antenna\u25cfThree amplifiers, one for each antenna element\u25cfThree transformers, one for each antenna element.The loop antennas supply two directional signals to the ADF (Automatic Direction Finder) receiver. The receiver uses the directional signals with the non-directional sense antenna to calculate the bearing to the signal source.The ADF (Automatic Direction Finder) antenna amplifier gets 12V (Volts)DC (Direct Current) power from the ADF (Automatic Direction Finder) receiver.3.Antenna InterfacesThe ADF (Automatic Direction Finder) receiver gets loop-and-sense signals from the onside antenna. The ADF (Automatic Direction Finder) receiver sends 12V (Volts)DC (Direct Current) power to the antenna signal preamplifier circuits.4.Signal Distortion CorrectionThe airplane structure can cause distortion of the signal and cause ADF (Automatic Direction Finder) bearing data to be incorrect. The QEC (Quadrangle Error Correction) adjusts for this distortion of the signal.5.Program PinsThe program pins on the receiver have these functions:\u25cfSet the QEC (Quadrangle Error Correction) characteristics\u25cfReceiver location (L (Left) or R (Right)) and the antenna location.Figure\u00a01\u00a0\u00a0ADF - ADF ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADF - ADF ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ADF - ADF ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ADF - ADF ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

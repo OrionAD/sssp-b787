@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-33-00-00a-042a-a_016-00",
+  "ata": "31",
+  "subAta": "33",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-33-00-00A-042A-A_016-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Flight Compartment Printing \u2013 Description of Function\nSystems Description Section\n787Flight Compartment Printing\nDescription of Function\nDescription1.GeneralThe printer has interfaces with these components:\u25cfEFB (Electronic Flight Bag)EU (Electronics Unit)\u25cfCore network cabinet\u25cfRPDU (Remote Power Distribution Unit).2.Power SupplyThe printer gets 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 75.The printer power supply has an automatic thermal shutoff function. If the temperature of the printer head is more than 140\u00b0F (60\u00b0C), the printer stops operation until the temperature decreases. The printer operation starts again automatically when the temperature decreases to less than 140\u00b0F (60\u00b0C). The FAIL and the PAPER lights come on when the automatic thermal shutoff function operates.3.Functional DescriptionThe print manager software controls the printer function. The software is in the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module).The printer gets print commands from these systems through the core network:\u25cfDCMF (Data Communication Management Function)\u25cfCMCF (Central Maintenance Computing Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfEFB (Electronic Flight Bag).The print commands from the first officer EFB (Electronic Flight Bag) usually go through the captain EFB (Electronic Flight Bag)EU (Electronics Unit). This is the primary path to the printer. If the captain EFB (Electronic Flight Bag)EU (Electronics Unit) is defective, print commands from the first officer EFB (Electronic Flight Bag) go through the core network. This is the secondary path.The CCS (Common Core System) sends print requests to the avionics gateway module in the core network cabinet. The avionics gateway module sends the requests to the printer through the core network.The UMD (Universal Maintenance Device) or any MFD (Multi Function Display) sends print requests to the core network. The core network then sends the requests to the printer.When the printer gets more than one print request, the print request from the most important system prints first. This is the priority of the systems:\u25cfDCMF (Data Communication Management Function)\u25cfCMCF (Central Maintenance Computing Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfPDS (Primary Display System)\u25cfEFB (Electronic Flight Bag).Figure\u00a01\u00a0\u00a0SYNOPTIC - FLIGHT COMPARTMENT PRINTING (31-33)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FLIGHT COMPARTMENT PRINTING (31-33)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

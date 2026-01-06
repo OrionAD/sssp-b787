@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-03a-034b-a_014-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-03A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Recirculation System - Lower Recirculation Fan \u2013 Component Description\nSystems Description Section\n787Recirculation System - Lower Recirculation Fan\nComponent Description\nDescription1.PurposeThe lower recirculation fans pull moist air from the mix bay and send the air to the plenum/manifold.2.GeneralThere is a recirculation fan at the forward end of each pack bay. The fan uses air bearings. The fan uses a 3-phase AC (Alternating Current) motor. 235V (Volts)AC (Alternating Current) electrical power for the left and right fan MC (Motor Controller) comes from the P100 and P200 power panels. Each fan is on when the LOWER RECIRC FANS switch is on. The fans do not operate during these conditions:\u25cfThe fan has a malfunction.\u25cfThe AVS (Alternate Ventilation System) switch is on.\u25cfThe miscellaneous EE (Electronic Equipment) cooling system smoke detector senses smoke (7 minutes only).\u25cfA forward or aft cargo fire alarm occurs.The inlet to the fan is filtered air from the mix bay through the bulkhead high flow shutoff check valve on the forward spar in the related pack bay. The duct from the bulkhead high flow shutoff check valve connects to the inlet of the fan. The outlet of the recirculation fan goes to the recirculation HX (Heat Exchanger) inlet, then to the compact mixer.The speed control of the lower recirculation fan is a function of the necessary total air conditioning air flow minus the upper recirculation air flow. At lower cabin pressures, the fan speed is higher. During MES (Main Engine Start) or when the airplane gets ground power from one or two external power sources, the lower recirculation fan speed control causes it to decrease to 7,350 RPM (Revolutions Per Minute).The right lower recirculation fan operates with the P5 LOWER RECIRC FAN switch OFF to supply ventilation of the right PCU (Pack Control Unit) when all of these conditions exist:\u25cfThe airplane is on the ground\u25cfPower is supplied by one external power source\u25cfThe two packs are off.The operation of the right PCU (Pack Control Unit) is necessary because the right ram air system must operate (by control of the right PCU (Pack Control Unit)). This lets the right PECS (Power Electronics Cooling System) cooling fluid get temperature control by the related HX (Heat Exchanger). The right PECS (Power Electronics Cooling System) operates as the preferred loop to help provide food cooling by the ICS (Integrated Cooling System).Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - LOWER RECIRCULATION FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - LOWER RECIRCULATION FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

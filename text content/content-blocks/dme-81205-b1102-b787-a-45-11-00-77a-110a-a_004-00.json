@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-77a-110a-a_004-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-77A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Interactive Dialog Boxes \u2013 Operation\nSystems Description Section\n787CMCF - Interactive Dialog Boxes\nOperation\nDescription1.Test TitleThe test title shows the title of the test from the initial selection on the Ground Tests selection dialog box.2.MessagesThe messages area shows directions for successfully operating and completing the test.The message area also shows any warnings for the test.If there is more text to show than can fit in the message area, a scroll bar shows.3.Exclusive SelectionsThe member systems define the exclusive selections. The selections permit communication between you and the LRU (Line Replaceable Unit) under test.Each interactive dialog box can show a maximum of 10 exclusive selections.Only the required exclusive selections show for each test. The ground test interactive dialog box expands to fit the buttons.4.ButtonsThe CONTINUE button is dim or is not available if exclusive selections are not available or until you make an exclusive selection.After you make an exclusive selection, push the CONTINUE button to cause that selection to go to the LRU (Line Replaceable Unit).The CMCF (Central Maintenance Computing Function) removes the interactive dialog box. The CMCF (Central Maintenance Computing Function) then starts the test.Push the STOP TEST button to remove the interactive dialog box and cause the TEST CONDITION message on the system test screen to show STOPPED. The control selection shows OPERATE TEST AGAIN.Figure\u00a01\u00a0\u00a0CMCF - INTERACTIVE DIALOG BOXES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - INTERACTIVE DIALOG BOXES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

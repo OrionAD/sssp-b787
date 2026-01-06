@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-32a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-32A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Elevator Control System - Elevator Feel Actuator \u2013 Component Description\nSystems Description Section\n787Elevator Control System - Elevator Feel Actuator\nComponent Description\nDescription1.PurposeThe elevator feel actuator changes the mechanical advantage of the elevator feel and centering units to change the feel force at the column.2.GeneralThere are two elevator feel actuators. The function of the elevator feel actuators is to control the control column feel force gradients. They do this by changing the mechanical advantage and pivot point in the elevator feel and centering mechanism.An increase of airspeed causes the actuator to extend. When the elevator feel actuators extend, the mechanical advantage changes and increases the force necessary for the pilot to move the control column. When the actuators retract, the force necessary to move the control column decreases.Each elevator feel actuator is controlled by an engage command and a rate command from one FCE (Flight Control Electronics) cabinet. The electronic control circuits within each actuator cause the actuator to engage and disengage in response to commands from the FCE (Flight Control Electronics) cabinets. These circuits also control the motor in response to the rate command from the FCE (Flight Control Electronics) cabinets.In the PFCF (Primary Flight Control Function) normal mode, the FCM (Flight Control Module)s schedule elevator feel position commands based on airspeed. In the PFCF (Primary Flight Control Function) secondary mode, the FCM (Flight Control Module)s schedule elevator feel position commands based on flap position.In the PFCF (Primary Flight Control Function) direct mode, the ACE (Actuator Control Electronics) schedule elevator feel position commands based on flap position.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - ELEVATOR FEEL ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - ELEVATOR FEEL ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

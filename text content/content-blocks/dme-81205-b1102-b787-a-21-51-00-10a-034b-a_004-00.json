@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-10a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-10A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Pack Control Unit \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Pack Control Unit\nComponent Description\nDescription1.PurposeThe PCU (Pack Control Unit) provides the control for different air conditioning subsystems:\u25cfAir supply (CAC (Cabin Air Compressor)s)\u25cfCooling air (packs)\u25cfTrim air.2.GeneralThere is a dual-channel PCU (Pack Control Unit) in each pack bay for each CACTCS (Cabin Air Conditioning and Temperature Control System). The PCU (Pack Control Unit) is an air-cooled ECU (Electronic Control Unit). The cooling air comes from the lower recirculation HX (Heat Exchanger). The exhaust air is a duct that is the same that the CAC (Cabin Air Compressor) cooling exhaust air uses to the ram air outlet duct.When power first goes to the PCU (Pack Control Unit), the PCU (Pack Control Unit) software selects one PCU (Pack Control Unit) channel to be in control and the other channel to operate in a tracking mode. (The control and tracking channels change on a per-flight basis).The two PCU (Pack Control Unit) channels get airplane data from the CCS (Common Core System) from two different RDC (Remote Data Concentrator)s. The PCU (Pack Control Unit) channel in control uses that data and data from different sensors, valves, and control panels to calculate control of these:\u25cfCAC (Cabin Air Compressor)s through the CMSC (Common Motor Start Controller)s\u25cfRam air fans through their MC (Motor Controller)s\u25cfCAC (Cabin Air Compressor) surge AHV (Add Heat Valve)s\u25cfVDA (Variable Diffuser Actuator)\u25cfCAC (Cabin Air Compressor) inlet deflector doors\u25cfAir conditioning pack valves \u25cfRAI (Ram Air Inlet) doors and outlet door actuators\u25cfLower recirculation fans through their attached MC (Motor Controller)s\u25cfTrim air valves of the temperature control system.The PCU (Pack Control Unit) cannot control CACTCS (Cabin Air Conditioning and Temperature Control System) operations if ground air supply occurs at the same time a pack operates. Damage to equipment can occur.The PCU (Pack Control Unit) uses CAN (Controller Area Network) buses to communicate with the CMSC (Common Motor Start Controller)s and recirculation fans. The PCU (Pack Control Unit)s also communicate with each other through a CAN (Controller Area Network) bus. The PCU (Pack Control Unit)s use CAN (Controller Area Network) buses to communicate with the RDC (Remote Data Concentrator)s. Communication with other pack bay components is by direct wire connections.Each PCU (Pack Control Unit) channel gets electrical power from different RPDU (Remote Power Distribution Unit)s. The PCU (Pack Control Unit) is air cooled. The air source is from the lower recirculation fan. The PCU (Pack Control Unit) cooling exhaust air goes to the ram air outlet header.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - PACK CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - PACK CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

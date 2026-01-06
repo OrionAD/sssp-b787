@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-00a-055c-a_013-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-00A-055C-A_013-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Power Distribution System \u2013 Component Location\nSystems Description Section\n787Power Distribution System\nComponent Location\nDescription1.P100 PanelThe 235V (Volts)AC (Alternating Current) distribution system has these components in the P100 power distribution panel:\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor).There are two ELCU-C (Electrical Load Control Unit Communications) modules and five ELCU-P (Electrical Load Control Unit Protection) modules.There are 24 active ELCC (Electrical Load Control Contactor)s and two spare ELCC (Electrical Load Control Contactor)s.2.P150 PanelThe 235V (Volts)AC (Alternating Current) distribution system in the P150 power distribution panel has two ELCC (Electrical Load Control Contactor)s.3.P200 PanelThe 235V (Volts)AC (Alternating Current) distribution system has these components in the P200 power distribution panel:\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor).There are two ELCU-C (Electrical Load Control Unit Communications) modules and five ELCU-P (Electrical Load Control Unit Protection) modules. There are 20 active ELCC (Electrical Load Control Contactor)s and four spare ELCC (Electrical Load Control Contactor)s.4.P300 PanelThe power distribution system has these components that distribute 115V (Volts)AC (Alternating Current) and 28V (Volts)DC (Direct Current) power in the P300 power distribution panel:\u25cfLeft BPCU (Bus Power Control Unit)\u25cfLeft DCTR (DC Tie Relay)\u25cfCIT (Captain Instrument Tie) relay\u25cfSPDU (Secondary Power Distribution Unit)\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor)\u25cfTCB (Thermal Circuit Breaker).5.P400 PanelThe power distribution system has these components that distribute 115V (Volts)AC (Alternating Current) and 28V (Volts)DC (Direct Current) power in the P400 power distribution panel:\u25cfRight BPCU (Bus Power Control Unit)\u25cfRight DCTR (DC Tie Relay)\u25cfFIT (First Officer Instrument Tie) relay\u25cfSPDU (Secondary Power Distribution Unit)\u25cfELCU-C (Electrical Load Control Unit Communications)\u25cfELCU-P (Electrical Load Control Unit Protection)\u25cfELCC (Electrical Load Control Contactor)\u25cfTCB (Thermal Circuit Breaker).Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P100 PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P100 PANELFigure\u00a02\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P150 PANEL\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P150 PANELFigure\u00a03\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P200 PANEL\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P200 PANELFigure\u00a04\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P300 PANEL\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P300 PANELFigure\u00a05\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P400 PANEL\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION - P400 PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

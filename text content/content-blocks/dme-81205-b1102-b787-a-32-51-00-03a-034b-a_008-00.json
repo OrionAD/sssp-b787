@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-03a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - NWS Remote Electronics Unit \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - NWS Remote Electronics Unit\nComponent Description\nDescription1.PurposeThe NWS (Nose Wheel Steering)REU (Remote Electronics Unit) supplies servo control of nose wheel position for steering on the ground.2.GeneralThe NWS (Nose Wheel Steering)REU (Remote Electronics Unit) has two internal channels. In normal operation one channel is in control, and the other channel is in standby and changes every gear retraction. The NWS (Nose Wheel Steering)REU (Remote Electronics Unit) receives the steering command from the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function. The NWS (Nose Wheel Steering)REU (Remote Electronics Unit) compares this command to the nose wheel position data from the NWS (Nose Wheel Steering) position transducer modules. The difference between the command position and the nose wheel position controls how much the NWS (Nose Wheel Steering)REU (Remote Electronics Unit) moves control valves in the NWS (Nose Wheel Steering) valve module.Operating the tow lever on the NWS (Nose Wheel Steering) valve module activates switches that the REU (Remote Electronics Unit) uses to disable steering.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS REMOTE ELECTRONICS UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

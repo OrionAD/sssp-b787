@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-04a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Center Tank Jet Pump Ejector \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Center Tank Jet Pump Ejector\nComponent Description\nDescription1.PurposeThe center tank jet pump ejector uses the NEA (Nitrogen Enriched Air) pressure to cause air movement in the center tank. This gives a better mixture of NEA (Nitrogen Enriched Air) to the empty tank space gas in the center tank.2.GeneralThe jet pump ejector is an elbow-shaped, 4\u00a0in. (10\u00a0cm) diameter tube that has a 1\u00a0in. (3\u00a0cm) diameter ejector nozzle near the center of the elbow. The jet pump ejector connects to the center tank vent tubing. The ejector nozzle is in the middle of a larger tube. NEA (Nitrogen Enriched Air) pressure through the nozzle causes low pressure in the larger tube. This mixing effect gives a balanced concentration of nitrogen in the center tank.The ejector has these components:\u25cfEjector assembly/body\u25cfNEA (Nitrogen Enriched Air) inlet tube/port\u25cfNEA (Nitrogen Enriched Air) ejector nozzle.The ejector is in a center tank vent line that goes to the right main surge tank. The ejector is in the right outboard center tank.A float valve is in the same center tank vent line that goes to the right main surge tank. The float valve is outboard of the ejector at the top of the tank.When the center fuel tank is full, the float valve is closed.The NEA (Nitrogen Enriched Air) flow does not mix with the center tank air and fuel vapors. When the center tank fuel level is below the vent (not full), the float valve opens to let the right side of the center tank vent. The vent effect pulls the mixture of NEA (Nitrogen Enriched Air) and vent air across the center tank by the left center tank vent.The center tank jet pump ejector is in the center tank between ribs 1 and 2 of the right wing in the center tank.NOTE:The center tank ejectors for the 787-9/-10 and the 787-8 ejector are different. The -9/-10 ejectors do not have a curved NEA (Nitrogen Enriched Air) inlet tube or curved center tank inlet tube. The diameter of the ejector nozzle is also smaller on the 787-9/-10 models.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - CENTER TANK JET PUMP EJECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - CENTER TANK JET PUMP EJECTOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - CENTER TANK JET PUMP EJECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - CENTER TANK JET PUMP EJECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

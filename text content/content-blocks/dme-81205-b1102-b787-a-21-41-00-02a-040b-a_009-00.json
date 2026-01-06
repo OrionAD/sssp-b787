@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-02a-040b-a_009-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-02A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System \u2013 General System Description\nSystems Description Section\n787Crew Rest Area Heating System\nGeneral System Description\nDescription1.GeneralThe overhead crew rest area heating system lets you control the temperature of the crew rest areas independently of the passenger cabin temperature.2.System DescriptionThe overhead crew rest area heating system gets air from the zone D distribution system. This air goes through in-line heaters that add heat to the supply air to the crew rests. This gives control of the temperature in the rest areas as selected at the related crew rest temperature selector control panels.Figure\u00a01\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-06a-110a-a_007-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-06A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Special Functions \u2013 Operation\nSystems Description Section\n787High Lift Function - Special Functions\nOperation\nDescription1.GeneralSpecial functions allow for the setting of conditions for aid in maintenance, and support of limited dispatch conditions. Use of special functions takes the airplane out of its normal or usual configuration.Special functions are different from ground tests. Ground tests end with a pass or fail indication. Special functions do not.2.Special FunctionsThe special functions for the HLF (High Lift Function) are flap/slat secondary inhibit override and flaps structure.To do special functions, select SPECIAL FUNCTIONS from the OTHER FUNCTIONS menu. Select 27 High Lift System from the Select ATA System menu. Select either special function from the Select Function menu.3.Flap/Slat Secondary Inhibit OverrideThis special function disables the secondary mode electric drive motor inhibit function for the LE (Leading Edge) slats, and TE (Trailing Edge) flaps. This lets these surfaces be moved electrically from one command.4.Flaps StructureThis special function lets a status message for the TE (Trailing Edge) flap structure be cleared. This function makes sure that a maintenance inspection is done on the structure of the TE (Trailing Edge) flaps. With no failures to the structure found, and no failures found for the TE (Trailing Edge) flaps, the status message can be cleared.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

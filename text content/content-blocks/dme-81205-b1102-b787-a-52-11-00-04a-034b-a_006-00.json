@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-04a-034b-a_006-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door)s give access to the airplane passenger compartment. The 787 has four pairs of translating PED (Passenger Entry Door)s. The door mechanisms and sensing systems are the same for all entry doors.2.Physical DescriptionThe external skin and major structural framing members are fabricated from CFRP (Carbon Fiber Reinforced Plastic) solid laminates. Metal parts (such as aluminum secondary frames, stiffeners, gussets, splices, and fittings) complete the structure. The door structure provides fittings to support window attachments and hooks to support emergency evacuation equipment (slide) on the door.Composite acoustic insulation panels are attached in skin pockets on the inner side of the door. Two layers of insulation blankets give fire protection and thermal insulation.These are the weights of each door without the slide rafts:\u25cfDoor 1 \u2013 319\u00a0lb (145\u00a0kg)\u25cfDoor 2 \u2013 306\u00a0lb (139\u00a0kg)\u25cfDoor 3 \u2013 305\u00a0lb (138\u00a0kg)\u25cfDoor 4 \u2013 311\u00a0lb (141\u00a0kg).These are the weights of each slide raft:\u25cfDoor 1 (single lane) \u2013 123.7\u00a0lb (56.1\u00a0kg)\u25cfDoor 2 (dual lane) \u2013 155.6\u00a0lb (70.6\u00a0kg)\u25cfDoor 3 (single lane) \u2013 109.6\u00a0lb (49.7\u00a0kg)\u25cfDoor 4 (dual lane) \u2013 143.9\u00a0lb (65.3\u00a0kg).Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

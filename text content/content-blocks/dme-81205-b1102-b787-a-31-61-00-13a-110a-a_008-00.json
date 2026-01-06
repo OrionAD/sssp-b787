@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-13a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-13A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Graphics Generator Module \u2013 Operation\nSystems Description Section\n787Primary Display System - Graphics Generator Module\nOperation\nDescription1.IndicationsData for the GG (Graphics Generator) modules shows on these maintenance pages:\u25cfDisplays maintenance page 1\u25cfCDN LRUs maintenance page.The displays maintenance page shows the status of each GG (Graphics Generator). This page also shows the status of the six fiber-optic pixel bus outputs from each GG (Graphics Generator). Green shows that the GG (Graphics Generator) or the bus is active. White shows for inactive and amber shows for a failed bus or GG (Graphics Generator).The status of the CDN (Common Data Network) terminal connections for each GG (Graphics Generator) shows on the CDN LRUs maintenance page. SEE CMCF shows if the connection has a fault.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

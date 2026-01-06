@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-42a-110a-a_015-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-42A-110A-A_015-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Pages Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Pages Overview\nOperation\nDescription1.Maintenance Access ControlUse the SYS (System) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel or MFK (Multi-Function Keypad) to show the SYS (System) menu. Select MAINT to get access to these maintenance selections:\u25cfMAINT DATA PGS\u25cfLATCHED MSG ERASE\u25cfMAINT CTRL PGS\u25cfCENTRAL MAINT.Select MAINT DATA PGS to show the first page of a menu to access system maintenance pages.Select LATCHED MSG ERASE to show a page that lets you control latched status messages and SMT (Scheduled Maintenance Task) messages.MAINT CTRL PGS gives access to these control functions:\u25cfESIC (Electrical System Indication and Control)\u25cfAirplane configuration data\u25cfFlight deck access\u25cfMiscellaneous system controls.These are the miscellaneous systems:\u25cfECL (Electronic Check List)\u25cfOverspeed warning\u25cfAPU (Auxiliary Power Unit) maintenance\u25cfEMU (Engine Monitor Unit) (GE (General Electric)) or EMU (Engine Monitor Unit) (RR (Rolls Royce)) maintenance\u25cfEEC (Electronic Engine Control) (GE (General Electric)) or EEC (Electronic Engine Control) (RR (Rolls Royce)) maintenance\u25cfCruise\u25cfFlaps\u25cfRAM (Random Access Memory) fans\u25cfCabin air.Select CENTRAL MAINT to get access to the CMCF (Central Maintenance Computing Function).You can get access to the maintenance pages when the airplane is on the ground or in the air above 10,000 feet.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGES OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGES OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

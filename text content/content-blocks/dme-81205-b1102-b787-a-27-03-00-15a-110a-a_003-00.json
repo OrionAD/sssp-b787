@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-15a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-15A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Low Speed Droop Indication \u2013 Operation\nSystems Description Section\n787High Lift Function - Low Speed Droop Indication\nOperation\nDescription1.GeneralThe MFD (Multi Function Display) has numerous screens that show flight control information. The flight control (FCTL) synoptic page shows a graphic display of only the PFCF (Primary Flight Control Function) surface positions and operating mode.The flight control synoptic display shows positions for each primary flight control surface by a pointer on a scale. Spoiler droop (lowering) does not show on this page. Only extending and the neutral position is indicated.Because the high lift components are not part of the PFCF (Primary Flight Control Function) function, they are not displayed on the synoptic page.2.Low Speed DroopThe control laws in the FCE (Flight Control Electronics) cabinets command symmetrical droop (lowering) of the ailerons, flaperons, and spoilers as a function of flap position, AOA (Angle of Attack), and speed to improve low-speed performance. It is commanded by the PFCF (Primary Flight Control Function) in the normal, secondary, and direct modes.Once the air/ground system detects that the airplane is on the ground, the spoilers, ailerons, and flaperon droop is removed as a function of speedbrake and independent from flap setting.Also, spoilers are symmetrically lowered (drooped) with flap extension to fill the wing trailing edge gap.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - LOW SPEED DROOP INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - LOW SPEED DROOP INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

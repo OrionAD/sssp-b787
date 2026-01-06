@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-10a-034b-a_006-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating - Water Supply Pump Manifold Heater \u2013 Component Description\nSystems Description Section\n787Water/Waste Heating - Water Supply Pump Manifold Heater\nComponent Description\nDescription1.PurposeThe water supply pump manifold heater prevents ice in the pump inlet and outlet water lines.2.GeneralThe three water pump manifold heaters are near the water pumps. The water pump inlet line has one manifold heater. The two pump outlet lines each have a manifold heater. The Water-Waste System Control LSAP (Loadable Software Airplane Part) controls the heaters using data from temperature sensors. 3.Physical DescriptionThe manifold heaters are a heater blanket assembly molded to fit over specific tube assemblies. The manifold heaters include insulation to limit heat loss. The manifold heaters do not have a built-in thermostat.Heater blankets are specially molded assemblies to fit over the potable water supply pump:\u25cfInlet manifold\u25cfDischarge manifolds.The heater is controlled by the Water-Waste System Control LSAP (Loadable Software Airplane Part) using data from temperature sensors.Figure\u00a01\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY PUMP MANIFOLD HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY PUMP MANIFOLD HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-10a-034b-a_012-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-10A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Small Galley Cooling Unit \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Small Galley Cooling Unit\nComponent Description\nDescription1.PurposeThe small GCU (Galley Cooling Unit) uses ICS (Integrated Cooling System) coolant to make low-temperature air for the galley food chillers to keep food and beverages cool.2.GeneralThere is a small GCU (Galley Cooling Unit) in the overhead of the related galley.The GCU (Galley Cooling Unit) has two primary parts, a fan module and an HX (Heat Exchanger) module. In the small GCU (Galley Cooling Unit), these two parts make one LRU (Line Replaceable Unit).The fan module gets the supply air from the food carts. A fan moves the air across the ICS (Integrated Cooling System) coolant lines in the core of the GCU (Galley Cooling Unit)HX (Heat Exchanger) module. This makes low-temperature air. The cold air goes back to the food carts. The GCU (Galley Cooling Unit) uses a liquid diverter valve to control the quantity of cold ICS (Integrated Cooling System) cooling fluid that flows through the HX (Heat Exchanger). GCU (Galley Cooling Unit) temperature sensors in the supply airflow and return airflow sense the air temperature and send the temperature data to the CCS (Common Core System). The CCS (Common Core System) controls the liquid diverter valve and the fan speed of the GCU (Galley Cooling Unit) to control the temperature in the food carts. Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - SMALL GALLEY COOLING UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - SMALL GALLEY COOLING UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

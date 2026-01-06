@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-06a-034b-a_007-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating - Waste Drain Valve Heater \u2013 Component Description\nSystems Description Section\n787Water/Waste Heating - Waste Drain Valve Heater\nComponent Description\nDescription1.GeneralThe waste drain valves are heated to prevent freezing in flight. A heater blanket assembly is on each drain valve. The heater blanket assembly gets 115V (Volts)AC (Alternating Current) power from a water line power circuit.The heater is a two-piece assembly that has these components:\u25cfA heater core\u25cfAn insulation jacket.The heater core has a formed silicone rubber boot with these components:\u25cfEmbedded resistive heater wire\u25cfA thermostat\u25cfA non-resettable thermal fuse\u25cfPigtail wires\u25cfAn electrical connector.The insulation jacket has a fiberglass insulation in a fiberglass covering.The drain lines between the tanks and the drain valves are covered by fiberglass insulation blankets. These insulation blankets are not heated.Figure\u00a01\u00a0\u00a0WATER/WASTE HEATING - WASTE DRAIN VALVE HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER/WASTE HEATING - WASTE DRAIN VALVE HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

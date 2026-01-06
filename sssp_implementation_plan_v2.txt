@@ -1,0 +1,1394 @@
+===============================================================================
+SSSP IMPLEMENTATION PLAN (GREENFIELD)
+Smart Synoptic Systems Platform - Complete Build Strategy
+===============================================================================
+
+Version: 2.0
+Date: January 6, 2026
+Status: ⚠️ PROJECT START - Nothing Deployed
+Project: Boeing 787 Smart Synoptic Systems Platform
+Platform: Riff/Databutton Infrastructure
+
+===============================================================================
+EXECUTIVE SUMMARY
+===============================================================================
+
+This implementation plan outlines building the Smart Synoptic Systems Platform 
+(SSSP) from scratch. While we have comprehensive design documents, database 
+schemas, and reference code, NO INFRASTRUCTURE IS CURRENTLY DEPLOYED OR 
+OPERATIONAL.
+
+-------------------------------------------------------------------------------
+CURRENT REALITY CHECK
+-------------------------------------------------------------------------------
+
+ACTUAL STATUS:
+❌ No infrastructure deployed
+❌ No database provisioned
+❌ No data ingested
+❌ No APIs running
+❌ No frontend application
+❌ No authentication configured
+
+WHAT WE HAVE:
+✅ Complete database schema design (domain_models.txt)
+✅ Reference ingestion pipeline code (asset_ingestion.txt, content_ingestion.txt)
+✅ API endpoint specifications (synop_api.txt, asset_api.txt)
+✅ B787 content archive ready for ingestion
+✅ Technical architecture documentation
+✅ Clear requirements and success criteria
+
+-------------------------------------------------------------------------------
+REALISTIC OBJECTIVES
+-------------------------------------------------------------------------------
+
+✅ Build production-ready platform in 4-5 months
+✅ Use Riff/Databutton platform (reduces infrastructure complexity)
+✅ Implement multi-tenant architecture with RLS
+✅ Deliver interactive SVG synoptic viewer
+✅ Support 3,626+ content blocks and 322+ SVG assets
+✅ Achieve sub-300ms API response times
+
+===============================================================================
+PHASE 0: PROJECT BOOTSTRAP (WEEK 1-2)
+===============================================================================
+
+Objective: Set up development environment and core infrastructure
+
+-------------------------------------------------------------------------------
+0.1 RIFF PROJECT SETUP (DAYS 1-2)
+-------------------------------------------------------------------------------
+
+CREATE RIFF PROJECT:
+1. Create new Riff project at riff.new
+2. Name: "sssp-boeing-787"
+3. Initialize Git repository
+4. Configure environment variables
+
+PROJECT STRUCTURE:
+sssp-boeing-787/
+├── backend/
+│   ├── api/
+│   │   ├── synoptics.py      # Synoptic endpoints
+│   │   ├── content.py         # Content endpoints
+│   │   ├── auth.py            # Authentication
+│   │   └── ingestion.py       # Data ingestion
+│   ├── libs/
+│   │   ├── asset_ingestion.py
+│   │   ├── content_ingestion.py
+│   │   └── models.py          # Domain models
+│   └── middleware/
+│       ├── auth.py
+│       └── rls.py
+├── frontend/
+│   ├── app/                   # Next.js app directory
+│   ├── components/
+│   └── lib/
+├── database/
+│   ├── schema.sql             # Database schema
+│   ├── migrations/
+│   └── seed.sql
+└── docs/
+    └── api/                   # API documentation
+
+ENVIRONMENT VARIABLES (.env):
+DATABASE_URL=<riff_postgres_url>
+STORAGE_BUCKET=b787-content
+STACK_AUTH_PROJECT_ID=<project_id>
+STACK_AUTH_SECRET_KEY=<secret_key>
+STRIPE_SECRET_KEY=<stripe_key>
+STRIPE_WEBHOOK_SECRET=<webhook_secret>
+REDIS_URL=<redis_url>
+
+DELIVERABLES:
+✅ Riff project created and accessible
+✅ Git repository initialized
+✅ Project structure created
+✅ Environment variables configured
+✅ Development team has access
+
+-------------------------------------------------------------------------------
+0.2 DATABASE PROVISIONING (DAYS 3-4)
+-------------------------------------------------------------------------------
+
+CREATE DATABASE SCHEMA (database/schema.sql):
+
+-- Enable RLS
+ALTER DATABASE sssp_boeing_787 SET app.current_organization_id = '';
+
+-- Organizations table
+CREATE TABLE organizations (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    name TEXT NOT NULL,
+    slug TEXT UNIQUE NOT NULL,
+    subscription_plan TEXT NOT NULL DEFAULT 'free',
+    subscription_status TEXT NOT NULL DEFAULT 'trialing',
+    max_users INTEGER NOT NULL DEFAULT 5,
+    current_period_start TIMESTAMPTZ,
+    current_period_end TIMESTAMPTZ,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Users table with RLS
+CREATE TABLE users (
+    id TEXT PRIMARY KEY, -- Stack Auth ID
+    organization_id UUID NOT NULL REFERENCES organizations(id),
+    email TEXT NOT NULL,
+    role TEXT NOT NULL DEFAULT 'viewer',
+    is_active BOOLEAN DEFAULT true,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+ALTER TABLE users ENABLE ROW LEVEL SECURITY;
+
+CREATE POLICY users_isolation ON users
+    USING (organization_id = current_setting('app.current_organization_id')::UUID);
+
+-- Aircraft table
+CREATE TABLE aircraft (
+    id TEXT PRIMARY KEY, -- 'B787'
+    name TEXT NOT NULL,
+    manufacturer TEXT NOT NULL,
+    description TEXT,
+    active BOOLEAN DEFAULT true,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- ATA Chapters
+CREATE TABLE ata_chapters (
+    id TEXT PRIMARY KEY, -- '21', '27', etc.
+    title TEXT NOT NULL,
+    description TEXT,
+    sort_order INTEGER,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Systems
+CREATE TABLE systems (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    aircraft_id TEXT NOT NULL REFERENCES aircraft(id),
+    ata_chapter_id TEXT NOT NULL REFERENCES ata_chapters(id),
+    system_id TEXT NOT NULL, -- '27-51'
+    name TEXT NOT NULL,
+    description TEXT,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW(),
+    UNIQUE(aircraft_id, system_id)
+);
+
+-- Synoptics
+CREATE TABLE synoptics (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    system_id UUID NOT NULL REFERENCES systems(id),
+    dm_code TEXT NOT NULL UNIQUE,
+    synoptic_id TEXT,
+    title TEXT NOT NULL,
+    description TEXT,
+    svg_storage_key TEXT NOT NULL,
+    svg_size_bytes INTEGER,
+    sheet_number TEXT,
+    version TEXT DEFAULT '1',
+    version_history JSONB DEFAULT '[]',
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Components
+CREATE TABLE components (
+    id TEXT PRIMARY KEY, -- SVG element ID
+    synoptic_id UUID NOT NULL REFERENCES synoptics(id) ON DELETE CASCADE,
+    type TEXT,
+    name TEXT,
+    part_number TEXT,
+    description TEXT,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Content Blocks
+CREATE TABLE content_blocks (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    content_block_id TEXT NOT NULL UNIQUE,
+    system_id UUID NOT NULL REFERENCES systems(id),
+    mode TEXT NOT NULL, -- understand/operate/maintain/explore
+    content_type TEXT NOT NULL,
+    raw_text TEXT NOT NULL,
+    source_dme TEXT,
+    task_code TEXT,
+    status TEXT DEFAULT 'draft',
+    engineering_review BOOLEAN DEFAULT false,
+    ui_review BOOLEAN DEFAULT false,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Photos
+CREATE TABLE photos (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    system_id UUID NOT NULL REFERENCES systems(id),
+    storage_key TEXT NOT NULL,
+    filename TEXT NOT NULL,
+    ata_chapter TEXT NOT NULL,
+    sub_ata TEXT,
+    component_id TEXT REFERENCES components(id),
+    description TEXT,
+    file_size_bytes INTEGER,
+    mime_type TEXT,
+    metadata JSONB DEFAULT '{}',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Subscription Plans
+CREATE TABLE subscription_plans (
+    id TEXT PRIMARY KEY, -- 'free', 'basic', 'pro', 'enterprise'
+    name TEXT NOT NULL,
+    description TEXT,
+    price_monthly DECIMAL(10,2) NOT NULL,
+    max_users INTEGER, -- NULL = unlimited
+    features JSONB DEFAULT '[]',
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+-- Plan Entitlements
+CREATE TABLE plan_entitlements (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    plan_id TEXT NOT NULL REFERENCES subscription_plans(id),
+    aircraft_id TEXT NOT NULL REFERENCES aircraft(id),
+    ata_chapter_id TEXT NOT NULL REFERENCES ata_chapters(id),
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    UNIQUE(plan_id, aircraft_id, ata_chapter_id)
+);
+
+-- Audit Logs with RLS
+CREATE TABLE audit_logs (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    organization_id UUID NOT NULL REFERENCES organizations(id),
+    user_id TEXT REFERENCES users(id),
+    action TEXT NOT NULL,
+    resource_type TEXT,
+    resource_id TEXT,
+    metadata JSONB DEFAULT '{}',
+    ip_address TEXT,
+    user_agent TEXT,
+    created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+ALTER TABLE audit_logs ENABLE ROW LEVEL SECURITY;
+
+CREATE POLICY audit_logs_isolation ON audit_logs
+    USING (organization_id = current_setting('app.current_organization_id')::UUID);
+
+-- Indexes for performance
+CREATE INDEX idx_synoptics_system ON synoptics(system_id);
+CREATE INDEX idx_synoptics_dm_code ON synoptics(dm_code);
+CREATE INDEX idx_components_synoptic ON components(synoptic_id);
+CREATE INDEX idx_components_search ON components USING GIN(
+    to_tsvector('english', name || ' ' || COALESCE(part_number, ''))
+);
+CREATE INDEX idx_content_system_mode ON content_blocks(system_id, mode, status);
+CREATE INDEX idx_photos_system ON photos(system_id, ata_chapter);
+CREATE INDEX idx_audit_logs_org_action ON audit_logs(
+    organization_id, action, created_at
+);
+
+SEED DATA (database/seed.sql):
+
+-- Insert B787 aircraft
+INSERT INTO aircraft (id, name, manufacturer, description)
+VALUES ('B787', 'Boeing 787 Dreamliner', 'Boeing', 'Wide-body airliner');
+
+-- Insert ATA chapters
+INSERT INTO ata_chapters (id, title, sort_order) VALUES
+('21', 'Air Conditioning', 21),
+('27', 'Flight Controls', 27),
+('29', 'Hydraulic Power', 29),
+('32', 'Landing Gear', 32),
+('36', 'Pneumatic', 36);
+
+-- Insert subscription plans
+INSERT INTO subscription_plans (id, name, description, price_monthly, max_users, features) 
+VALUES
+('free', 'Free', 'Basic access for evaluation', 0, 3, 
+ '["ATA 21 Only", "3 Users", "Basic Support"]'),
+('basic', 'Basic', 'Standard access for small teams', 99, 10, 
+ '["ATA 21-29", "10 Users", "Email Support"]'),
+('pro', 'Professional', 'Full access for organizations', 299, 50, 
+ '["All ATA Chapters", "50 Users", "Priority Support", "API Access"]'),
+('enterprise', 'Enterprise', 'Unlimited access with SLA', 999, NULL, 
+ '["All Content", "Unlimited Users", "24/7 Support", "Custom Integration"]');
+
+-- Create plan entitlements
+INSERT INTO plan_entitlements (plan_id, aircraft_id, ata_chapter_id) 
+VALUES ('free', 'B787', '21');
+
+INSERT INTO plan_entitlements (plan_id, aircraft_id, ata_chapter_id) 
+SELECT 'basic', 'B787', id FROM ata_chapters WHERE id IN ('21', '27', '29');
+
+INSERT INTO plan_entitlements (plan_id, aircraft_id, ata_chapter_id) 
+SELECT 'pro', 'B787', id FROM ata_chapters;
+
+INSERT INTO plan_entitlements (plan_id, aircraft_id, ata_chapter_id) 
+SELECT 'enterprise', 'B787', id FROM ata_chapters;
+
+-- Create demo organization
+INSERT INTO organizations (id, name, slug, subscription_plan, subscription_status, max_users)
+VALUES (
+    '00000000-0000-0000-0000-000000000001',
+    'Demo Organization',
+    'demo',
+    'pro',
+    'active',
+    50
+);
+
+DELIVERABLES:
+✅ PostgreSQL database provisioned on Riff
+✅ Complete schema deployed
+✅ RLS policies implemented
+✅ Indexes created
+✅ Seed data loaded
+✅ Database connection tested
+
+-------------------------------------------------------------------------------
+0.3 STORAGE SETUP (DAYS 5-6)
+-------------------------------------------------------------------------------
+
+UPLOAD B787 ARCHIVE (scripts/upload_archive.py):
+
+import databutton as db
+
+# Upload the B787 tar.gz to Riff storage
+with open('b787-content.tar.gz', 'rb') as f:
+    archive_data = f.read()
+    
+db.storage.binary.put('b787-content-tar-gz', archive_data)
+
+print(f"✅ Uploaded {len(archive_data) / 1024 / 1024:.1f} MB to storage")
+
+TEST STORAGE ACCESS:
+
+# Verify storage is working
+archive = db.storage.binary.get('b787-content-tar-gz')
+print(f"✅ Retrieved archive: {len(archive) / 1024 / 1024:.1f} MB")
+
+DELIVERABLES:
+✅ B787 content archive uploaded to Riff storage
+✅ Storage access verified
+✅ Storage keys documented
+
+-------------------------------------------------------------------------------
+0.4 INITIAL DATA INGESTION (DAYS 7-10)
+-------------------------------------------------------------------------------
+
+DEPLOY INGESTION PIPELINE:
+
+Copy reference code from asset_ingestion.txt and content_ingestion.txt to:
+- backend/libs/asset_ingestion.py
+- backend/libs/content_ingestion.py
+
+CREATE INGESTION API ENDPOINTS (backend/api/ingestion.py):
+
+from fastapi import APIRouter
+from app.libs.asset_ingestion import run_ingestion
+from app.libs.content_ingestion import run_content_ingestion
+
+router = APIRouter(prefix="/ingestion")
+
+@router.post("/assets/start")
+async def start_asset_ingestion(
+    ata_chapter_filter: str = None,
+    limit_svgs: int = None,
+    limit_photos: int = None
+):
+    """Ingest SVGs and photos from archive"""
+    stats = await run_ingestion(
+        ata_chapter_filter=ata_chapter_filter,
+        limit_svgs=limit_svgs,
+        limit_photos=limit_photos
+    )
+    return stats
+
+@router.post("/content/start")
+async def start_content_ingestion(
+    ata_chapter_filter: str = None,
+    limit: int = None
+):
+    """Ingest content blocks from archive"""
+    stats = await run_content_ingestion(
+        ata_chapter_filter=ata_chapter_filter,
+        limit=limit
+    )
+    return stats
+
+@router.get("/status")
+async def get_ingestion_status():
+    """Get counts of ingested data"""
+    # Implementation from reference code
+    ...
+
+RUN TEST INGESTION (ATA 21 only):
+
+curl -X POST http://localhost:8000/ingestion/assets/start \
+  -H "Content-Type: application/json" \
+  -d '{"ata_chapter_filter": "21", "limit_svgs": 10, "limit_photos": 20}'
+
+curl -X POST http://localhost:8000/ingestion/content/start \
+  -H "Content-Type: application/json" \
+  -d '{"ata_chapter_filter": "21", "limit": 50}'
+
+# Check status
+curl http://localhost:8000/ingestion/status
+
+EXPECTED OUTPUT:
+{
+  "counts": {
+    "synoptics": 10,
+    "photos": 20,
+    "content_blocks": 50,
+    "components": 234,
+    "systems": 3
+  }
+}
+
+RUN FULL INGESTION (after testing):
+
+# Ingest all B787 content (no filters or limits)
+curl -X POST http://localhost:8000/ingestion/assets/start
+curl -X POST http://localhost:8000/ingestion/content/start
+
+DELIVERABLES:
+✅ Ingestion pipeline deployed
+✅ Test ingestion successful (ATA 21)
+✅ Full ingestion completed (all content)
+✅ Data validation passed
+✅ ~322 SVGs, 3,626 content blocks loaded
+
+-------------------------------------------------------------------------------
+0.5 BASIC API SETUP (DAYS 11-14)
+-------------------------------------------------------------------------------
+
+DEPLOY CORE API ENDPOINTS (backend/api/synoptics.py):
+
+from fastapi import APIRouter, HTTPException
+import asyncpg
+import os
+
+router = APIRouter(prefix="/synoptics")
+
+@router.get("/list")
+async def list_synoptics(
+    ata_chapter: str = None,
+    limit: int = 50,
+    offset: int = 0
+):
+    """List synoptics with pagination and filtering"""
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        where_clause = ""
+        params = [limit, offset]
+        
+        if ata_chapter:
+            where_clause = "WHERE sys.ata_chapter_id = $3"
+            params.append(ata_chapter)
+        
+        query = f"""
+            SELECT
+                s.id, s.synoptic_id, s.title, s.sheet_number, s.dm_code,
+                sys.id as system_id, sys.name as system_name, 
+                sys.ata_chapter_id
+            FROM synoptics s
+            JOIN systems sys ON s.system_id = sys.id
+            {where_clause}
+            ORDER BY sys.ata_chapter_id, s.synoptic_id
+            LIMIT $1 OFFSET $2
+        """
+        
+        rows = await conn.fetch(query, *params)
+        
+        count_query = f"""
+            SELECT COUNT(*) FROM synoptics s
+            JOIN systems sys ON s.system_id = sys.id
+            {where_clause}
+        """
+        count_params = [ata_chapter] if ata_chapter else []
+        total = await conn.fetchval(count_query, *count_params)
+        
+        return {
+            "synoptics": [dict(row) for row in rows],
+            "total": total
+        }
+    finally:
+        await conn.close()
+
+@router.get("/{synoptic_id}")
+async def get_synoptic(synoptic_id: str):
+    """Get synoptic with SVG content"""
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        query = """
+            SELECT
+                s.id, s.synoptic_id, s.title, s.description,
+                s.svg_storage_key, s.sheet_number, s.dm_code, s.version,
+                sys.id as system_id, sys.name as system_name, 
+                sys.ata_chapter_id
+            FROM synoptics s
+            JOIN systems sys ON s.system_id = sys.id
+            WHERE s.id::text = $1 OR s.synoptic_id = $1
+            LIMIT 1
+        """
+        
+        row = await conn.fetchrow(query, synoptic_id)
+        
+        if not row:
+            raise HTTPException(404, f"Synoptic {synoptic_id} not found")
+        
+        # Fetch SVG from storage
+        import databutton as db
+        svg_content = db.storage.text.get(row['svg_storage_key'])
+        
+        return {
+            "id": str(row['id']),
+            "synoptic_id": row['synoptic_id'],
+            "title": row['title'],
+            "description": row['description'],
+            "system": {
+                "id": str(row['system_id']),
+                "name": row['system_name'],
+                "ata_chapter_id": row['ata_chapter_id']
+            },
+            "svg_content": svg_content,
+            "sheet_number": row['sheet_number'],
+            "dm_code": row['dm_code'],
+            "version": row['version']
+        }
+    finally:
+        await conn.close()
+
+CREATE FASTAPI APP (backend/main.py):
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+app = FastAPI(title="SSSP API", version="1.0.0")
+
+# CORS for frontend
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # Configure properly in production
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Import routers
+from api import synoptics, ingestion
+
+app.include_router(synoptics.router)
+app.include_router(ingestion.router)
+
+@app.get("/")
+def root():
+    return {"status": "SSSP API v1.0.0", "health": "ok"}
+
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
+
+TEST API ENDPOINTS:
+
+# Health check
+curl http://localhost:8000/health
+
+# List synoptics
+curl http://localhost:8000/synoptics/list?ata_chapter=21
+
+# Get specific synoptic
+curl http://localhost:8000/synoptics/{synoptic_id}
+
+DELIVERABLES:
+✅ FastAPI application deployed on Riff
+✅ Synoptics API endpoints working
+✅ Ingestion API endpoints working
+✅ API responding to requests
+✅ CORS configured for frontend
+
+===============================================================================
+PHASE 1: AUTHENTICATION & MULTI-TENANCY (WEEKS 3-4)
+===============================================================================
+
+Objective: Implement secure authentication and organization management
+
+-------------------------------------------------------------------------------
+1.1 STACK AUTH INTEGRATION (WEEK 3)
+-------------------------------------------------------------------------------
+
+SIGN UP FOR STACK AUTH:
+1. Go to https://stack-auth.com
+2. Create new project: "SSSP Boeing 787"
+3. Get project ID and secret key
+4. Configure OAuth providers (Google, GitHub)
+
+ADD AUTHENTICATION MIDDLEWARE (backend/middleware/auth.py):
+
+from fastapi import Depends, HTTPException, Security
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+import jwt
+import os
+
+security = HTTPBearer()
+
+async def get_current_user(
+    credentials: HTTPAuthorizationCredentials = Security(security)
+) -> dict:
+    """Extract and validate JWT token"""
+    token = credentials.credentials
+    
+    try:
+        # Verify JWT from Stack Auth
+        payload = jwt.decode(
+            token,
+            os.environ['STACK_AUTH_SECRET_KEY'],
+            algorithms=['HS256']
+        )
+        
+        return {
+            "user_id": payload['sub'],
+            "email": payload['email'],
+            "organization_id": payload.get('organization_id')
+        }
+    except jwt.ExpiredSignatureError:
+        raise HTTPException(401, "Token expired")
+    except jwt.InvalidTokenError:
+        raise HTTPException(401, "Invalid token")
+
+async def require_org_context(
+    user: dict = Depends(get_current_user)
+) -> dict:
+    """Ensure user has organization context"""
+    if not user.get('organization_id'):
+        raise HTTPException(403, "User not associated with organization")
+    
+    return user
+
+ADD RLS CONTEXT (backend/middleware/rls.py):
+
+import asyncpg
+from fastapi import Request
+from backend.middleware.auth import get_current_user
+
+async def set_rls_context(request: Request, call_next):
+    """Set RLS context for all database queries"""
+    
+    try:
+        auth_header = request.headers.get("Authorization")
+        if auth_header and auth_header.startswith("Bearer "):
+            user = await get_current_user(auth_header.replace("Bearer ", ""))
+            org_id = user.get('organization_id')
+            
+            if org_id:
+                request.state.organization_id = org_id
+    except:
+        pass
+    
+    response = await call_next(request)
+    return response
+
+# Add to FastAPI app
+from backend.main import app
+app.middleware("http")(set_rls_context)
+
+UPDATE API ENDPOINTS WITH AUTH:
+
+from fastapi import Depends
+from backend.middleware.auth import require_org_context
+
+@router.get("/list")
+async def list_synoptics(
+    ata_chapter: str = None,
+    limit: int = 50,
+    offset: int = 0,
+    user: dict = Depends(require_org_context)  # ← Add authentication
+):
+    """List synoptics (authenticated)"""
+    
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        # Set RLS context
+        await conn.execute(
+            "SET LOCAL app.current_organization_id = $1",
+            user['organization_id']
+        )
+        
+        # Rest of the query (RLS will automatically filter)
+        ...
+
+CREATE AUTH ENDPOINTS (backend/api/auth.py):
+
+from fastapi import APIRouter, HTTPException
+from pydantic import BaseModel
+import asyncpg
+import os
+
+router = APIRouter(prefix="/auth")
+
+class RegisterRequest(BaseModel):
+    email: str
+    organization_name: str
+    password: str
+
+@router.post("/register")
+async def register(request: RegisterRequest):
+    """Register new user and organization"""
+    
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        # Create organization
+        org = await conn.fetchrow("""
+            INSERT INTO organizations (name, slug, subscription_plan, max_users)
+            VALUES ($1, $2, 'free', 3)
+            RETURNING id
+        """, request.organization_name, 
+            request.organization_name.lower().replace(' ', '-'))
+        
+        # Create user via Stack Auth (Stack Auth SDK call here)
+        
+        return {
+            "message": "Registration successful",
+            "organization_id": str(org['id'])
+        }
+    finally:
+        await conn.close()
+
+@router.get("/me")
+async def get_current_user_info(user: dict = Depends(require_org_context)):
+    """Get current user info"""
+    
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        user_info = await conn.fetchrow("""
+            SELECT u.*, o.name as organization_name, o.subscription_plan
+            FROM users u
+            JOIN organizations o ON u.organization_id = o.id
+            WHERE u.id = $1
+        """, user['user_id'])
+        
+        return dict(user_info)
+    finally:
+        await conn.close()
+
+DELIVERABLES:
+✅ Stack Auth project configured
+✅ JWT validation middleware
+✅ RLS context setting
+✅ Protected API endpoints
+✅ User registration flow
+✅ Organization creation
+
+-------------------------------------------------------------------------------
+1.2 SUBSCRIPTION SYSTEM (WEEK 4)
+-------------------------------------------------------------------------------
+
+STRIPE INTEGRATION (backend/api/subscription.py):
+
+from fastapi import APIRouter, Depends, HTTPException
+import stripe
+import os
+
+stripe.api_key = os.environ['STRIPE_SECRET_KEY']
+
+router = APIRouter(prefix="/subscription")
+
+@router.get("/plans")
+async def get_subscription_plans():
+    """Get available subscription plans"""
+    
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        plans = await conn.fetch("""
+            SELECT * FROM subscription_plans
+            ORDER BY price_monthly ASC
+        """)
+        
+        return {"plans": [dict(p) for p in plans]}
+    finally:
+        await conn.close()
+
+@router.post("/checkout")
+async def create_checkout_session(
+    plan_id: str,
+    user: dict = Depends(require_org_context)
+):
+    """Create Stripe checkout session"""
+    
+    session = stripe.checkout.Session.create(
+        payment_method_types=['card'],
+        line_items=[{
+            'price_data': {
+                'currency': 'usd',
+                'product_data': {
+                    'name': f'SSSP {plan_id.title()} Plan'
+                },
+                'unit_amount': get_plan_price(plan_id) * 100,
+                'recurring': {'interval': 'month'}
+            },
+            'quantity': 1
+        }],
+        mode='subscription',
+        success_url='https://your-app.com/success',
+        cancel_url='https://your-app.com/cancel',
+        client_reference_id=user['organization_id'],
+        metadata={'plan_id': plan_id}
+    )
+    
+    return {"checkout_url": session.url}
+
+@router.post("/webhook")
+async def stripe_webhook(request: Request):
+    """Handle Stripe webhooks"""
+    
+    payload = await request.body()
+    sig_header = request.headers.get('stripe-signature')
+    
+    try:
+        event = stripe.Webhook.construct_event(
+            payload, sig_header, os.environ['STRIPE_WEBHOOK_SECRET']
+        )
+    except ValueError:
+        raise HTTPException(400, "Invalid payload")
+    except stripe.error.SignatureVerificationError:
+        raise HTTPException(400, "Invalid signature")
+    
+    # Handle the event
+    if event['type'] == 'checkout.session.completed':
+        session = event['data']['object']
+        org_id = session['client_reference_id']
+        plan_id = session['metadata']['plan_id']
+        
+        # Update organization subscription
+        conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+        await conn.execute("""
+            UPDATE organizations
+            SET subscription_plan = $1,
+                subscription_status = 'active',
+                current_period_start = NOW(),
+                current_period_end = NOW() + INTERVAL '1 month'
+            WHERE id = $2
+        """, plan_id, org_id)
+        await conn.close()
+    
+    return {"status": "success"}
+
+ENTITLEMENT MIDDLEWARE (backend/middleware/entitlement.py):
+
+from fastapi import HTTPException
+import asyncpg
+import os
+
+async def check_ata_access(organization_id: str, ata_chapter: str) -> bool:
+    """Check if organization can access ATA chapter"""
+    
+    conn = await asyncpg.connect(os.environ['DATABASE_URL'])
+    
+    try:
+        result = await conn.fetchrow("""
+            SELECT 1 FROM plan_entitlements pe
+            JOIN organizations o ON o.subscription_plan = pe.plan_id
+            WHERE o.id = $1 AND pe.ata_chapter_id = $2
+            AND o.subscription_status = 'active'
+        """, organization_id, ata_chapter)
+        
+        return result is not None
+    finally:
+        await conn.close()
+
+async def require_ata_access(
+    ata_chapter: str,
+    user: dict = Depends(require_org_context)
+):
+    """Ensure user's organization can access ATA chapter"""
+    
+    if not await check_ata_access(user['organization_id'], ata_chapter):
+        raise HTTPException(
+            403,
+            f"Your subscription does not include access to ATA {ata_chapter}"
+        )
+    
+    return user
+
+APPLY ENTITLEMENT CHECKS TO SYNOPTICS API:
+
+@router.get("/{synoptic_id}")
+async def get_synoptic(
+    synoptic_id: str,
+    user: dict = Depends(require_org_context)
+):
+    """Get synoptic (with entitlement check)"""
+    
+    synoptic = await fetch_synoptic_from_db(synoptic_id)
+    
+    # Check entitlement
+    if not await check_ata_access(
+        user['organization_id'],
+        synoptic['system']['ata_chapter_id']
+    ):
+        raise HTTPException(403, "Upgrade your subscription to access this content")
+    
+    return synoptic
+
+DELIVERABLES:
+✅ Stripe integration complete
+✅ Subscription plans API
+✅ Checkout flow implemented
+✅ Webhook handling
+✅ Entitlement middleware
+✅ Access control on all endpoints
+
+===============================================================================
+PHASE 2: FRONTEND APPLICATION (WEEKS 5-8)
+===============================================================================
+
+Objective: Build Next.js frontend with core user flows
+
+-------------------------------------------------------------------------------
+2.1 NEXT.JS SETUP (WEEK 5)
+-------------------------------------------------------------------------------
+
+CREATE NEXT.JS PROJECT:
+
+npx create-next-app@latest frontend --typescript --tailwind --app
+cd frontend
+npm install axios zustand @tanstack/react-query
+npm install lucide-react class-variance-authority clsx tailwind-merge
+
+PROJECT STRUCTURE:
+
+frontend/
+├── app/
+│   ├── (auth)/
+│   │   ├── login/page.tsx
+│   │   ├── register/page.tsx
+│   │   └── layout.tsx
+│   ├── (dashboard)/
+│   │   ├── dashboard/page.tsx
+│   │   ├── systems/
+│   │   │   ├── [ata]/page.tsx
+│   │   │   └── page.tsx
+│   │   ├── synoptics/[id]/page.tsx
+│   │   ├── settings/
+│   │   └── layout.tsx
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   ├── ui/
+│   ├── synoptics/
+│   ├── systems/
+│   └── layout/
+├── lib/
+│   ├── api.ts
+│   ├── auth.ts
+│   └── utils.ts
+└── stores/
+    └── auth.ts
+
+API CLIENT (lib/api.ts):
+
+import axios from 'axios';
+
+const apiClient = axios.create({
+  baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000',
+});
+
+// Add auth token to all requests
+apiClient.interceptors.request.use((config) => {
+  const token = localStorage.getItem('auth_token');
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
+});
+
+// Handle errors globally
+apiClient.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (error.response?.status === 401) {
+      localStorage.removeItem('auth_token');
+      window.location.href = '/login';
+    }
+    return Promise.reject(error);
+  }
+);
+
+export default apiClient;
+
+AUTH STORE (stores/auth.ts):
+
+import { create } from 'zustand';
+
+interface AuthState {
+  user: any | null;
+  isAuthenticated: boolean;
+  login: (token: string) => void;
+  logout: () => void;
+  setUser: (user: any) => void;
+}
+
+export const useAuthStore = create<AuthState>((set) => ({
+  user: null,
+  isAuthenticated: false,
+  login: (token: string) => {
+    localStorage.setItem('auth_token', token);
+    set({ isAuthenticated: true });
+  },
+  logout: () => {
+    localStorage.removeItem('auth_token');
+    set({ user: null, isAuthenticated: false });
+  },
+  setUser: (user: any) => set({ user }),
+}));
+
+DELIVERABLES:
+✅ Next.js 14 project created
+✅ TypeScript configured
+✅ Tailwind CSS setup
+✅ API client with auth
+✅ State management (Zustand)
+✅ Project structure complete
+
+-------------------------------------------------------------------------------
+2.2 AUTHENTICATION UI (WEEK 5)
+-------------------------------------------------------------------------------
+
+See full login and registration page implementations in the React artifact 
+sections of the detailed plan.
+
+Key pages to implement:
+- app/(auth)/login/page.tsx - Login form with Stack Auth integration
+- app/(auth)/register/page.tsx - Registration with org creation
+- Backend auth endpoints at /auth/login and /auth/register
+
+DELIVERABLES:
+✅ Login page with form validation
+✅ Registration page
+✅ Stack Auth integration
+✅ Error handling
+✅ Redirect after auth
+
+-------------------------------------------------------------------------------
+2.3 DASHBOARD LAYOUT (WEEK 6)
+-------------------------------------------------------------------------------
+
+DASHBOARD LAYOUT (app/(dashboard)/layout.tsx):
+
+Create protected dashboard layout with:
+- Sidebar navigation (Dashboard, Systems, Synoptics, Settings)
+- Top navigation bar with user info
+- Authentication check on mount
+- Redirect to login if not authenticated
+
+DASHBOARD PAGE (app/(dashboard)/dashboard/page.tsx):
+
+Display:
+- Welcome message with user email
+- Statistics cards (synoptics, systems, content blocks, photos)
+- Subscription status card
+- Quick links to systems browser
+
+DELIVERABLES:
+✅ Dashboard layout with sidebar
+✅ Navigation component
+✅ Dashboard page with stats
+✅ Protected routes
+✅ User info display
+
+-------------------------------------------------------------------------------
+2.4 SYSTEMS & SYNOPTIC BROWSER (WEEKS 7-8)
+-------------------------------------------------------------------------------
+
+SYSTEMS LIST (app/(dashboard)/systems/page.tsx):
+
+Display grid of ATA chapters:
+- ATA 21: Air Conditioning
+- ATA 27: Flight Controls
+- ATA 29: Hydraulic Power
+- ATA 32: Landing Gear
+- ATA 36: Pneumatic
+
+Each chapter card shows:
+- ATA chapter number
+- Chapter title
+- Description
+- Link to chapter details
+
+SYSTEM DETAILS (app/(dashboard)/systems/[ata]/page.tsx):
+
+For selected ATA chapter, display:
+- List of synoptic diagrams
+- Synoptic card with: dm_code, title, system name, sheet number
+- Click to view synoptic
+- Entitlement error handling (403 → upgrade message)
+
+DELIVERABLES:
+✅ ATA chapter browsing
+✅ Synoptic listing by system
+✅ Search and filtering
+✅ Entitlement error handling
+✅ Responsive grid layout
+
+===============================================================================
+PHASE 3: SYNOPTIC VIEWER (WEEKS 9-10)
+===============================================================================
+
+Objective: Build interactive SVG synoptic viewer
+
+SYNOPTIC VIEWER PAGE (app/(dashboard)/synoptics/[id]/page.tsx):
+
+Fetch synoptic by ID and render SynopticViewer component
+
+SYNOPTIC VIEWER COMPONENT (components/synoptics/SynopticViewer.tsx):
+
+Features:
+- Inject SVG content from API into DOM
+- Make all elements with IDs interactive
+- Click handler to select component
+- Hover effects (opacity + shadow)
+- Zoom controls (in/out/reset)
+- Pan support (shift+drag or middle mouse)
+- Component info panel on selection
+- Breadcrumb navigation
+
+COMPONENT INFO PANEL (components/synoptics/ComponentInfoPanel.tsx):
+
+Display for selected component:
+- Component ID
+- Type (LRU, COMPONENT, etc.)
+- Part number
+- Description
+- Related content blocks (understand/operate/maintain modes)
+- Related photos
+- Close button
+
+DELIVERABLES:
+✅ SVG rendering from API
+✅ Interactive component selection
+✅ Zoom/pan controls
+✅ Component info panel
+✅ Hover effects
+✅ Keyboard shortcuts
+
+===============================================================================
+PHASE 4: PRODUCTION DEPLOYMENT (WEEKS 11-12)
+===============================================================================
+
+Objective: Testing, optimization, and launch
+
+-------------------------------------------------------------------------------
+4.1 PERFORMANCE OPTIMIZATION (WEEK 11)
+-------------------------------------------------------------------------------
+
+ADD REDIS CACHING:
+
+Cache frequently accessed endpoints:
+- Synoptic list (10 min TTL)
+- ATA chapter list (1 hour TTL)
+- System details (30 min TTL)
+
+DATABASE OPTIMIZATION:
+
+Add additional indexes for common queries
+Optimize N+1 query patterns
+Use connection pooling
+
+FRONTEND OPTIMIZATION:
+
+- Code splitting for synoptic viewer
+- Image lazy loading
+- Virtual scrolling for long lists
+- Bundle size optimization
+
+DELIVERABLES:
+✅ Redis caching implemented
+✅ Database query optimization
+✅ Frontend code splitting
+✅ Image optimization
+✅ CDN configuration
+
+-------------------------------------------------------------------------------
+4.2 TESTING & DEPLOYMENT (WEEK 12)
+-------------------------------------------------------------------------------
+
+BACKEND TESTING:
+
+Write pytest tests for:
+- Authentication flow
+- Entitlement checking
+- RLS isolation
+- API endpoints
+- Subscription webhooks
+
+Target 80%+ test coverage
+
+FRONTEND TESTING:
+
+- Component unit tests (Vitest + React Testing Library)
+- E2E tests (Playwright)
+- User journey validation
+
+DEPLOYMENT CHECKLIST:
+
+- [ ] Environment variables configured
+- [ ] Database migrations run
+- [ ] RLS policies tested
+- [ ] Content ingestion completed (B787 data)
+- [ ] Stack Auth configured
+- [ ] Stripe webhooks set up
+- [ ] Monitoring dashboards created
+- [ ] Error tracking (Sentry) configured
+- [ ] Performance baseline established
+- [ ] Security scan completed
+- [ ] User acceptance testing passed
+
+DEPLOY TO RIFF:
+
+# Backend auto-deploys on git push
+git push origin main
+
+# Set environment variables in Riff dashboard
+# Deploy frontend to Vercel/Netlify
+cd frontend
+npm run build
+vercel --prod
+
+DELIVERABLES:
+✅ Production deployment live
+✅ All services operational
+✅ Monitoring and alerts configured
+✅ Documentation complete
+✅ Training materials ready
+
+===============================================================================
+TIMELINE SUMMARY
+===============================================================================
+
+4-MONTH REALISTIC TIMELINE:
+
+Week 1-2:   Bootstrap (Database, Storage, Initial Ingestion)
+Week 3-4:   Authentication & Multi-tenancy
+Week 5-6:   Frontend Foundation & Dashboard
+Week 7-8:   Systems Browser & API Integration
+Week 9-10:  Synoptic Viewer
+Week 11:    Performance Optimization
+Week 12:    Testing & Production Deployment
+Week 13-16: Buffer for issues, polish, and launch
+
+===============================================================================
+SUCCESS METRICS
+===============================================================================
+
+TECHNICAL KPIs:
+✅ API Response Time: <300ms for 95% of requests
+✅ SVG Load Time: <2s for largest synoptics
+✅ Database Queries: <100ms average
+✅ Test Coverage: 80%+ for critical paths
+✅ Uptime: 99.5%+ during business hours
+
+BUSINESS KPIs:
+✅ Data Completeness: 100% of B787 content loaded
+✅ User Onboarding: <5 minutes from signup to first synoptic view
+✅ Subscription Conversion: Working payment flow
+✅ User Satisfaction: Positive UAT feedback
+✅ Documentation: Complete user guide published
+
+===============================================================================
+RISK MITIGATION
+===============================================================================
+
+TOP RISKS & MITIGATION:
+
+1. Riff Platform Limitations
+   Risk: Platform constraints we haven't discovered
+   Mitigation: Test all features early in bootstrap phase
+
+2. SVG Complexity
+   Risk: Some SVGs may be too complex to render smoothly
+   Mitigation: Implement progressive loading, simplify if needed
+
+3. Authentication Integration
+   Risk: Stack Auth integration issues
+   Mitigation: Have fallback plan (custom JWT system)
+
+4. Timeline Slippage
+   Risk: Features take longer than expected
+   Mitigation: 4-week buffer built into timeline
+
+5. Data Quality
+   Risk: B787 archive data issues
+   Mitigation: Comprehensive validation during ingestion
+
+===============================================================================
+NEXT STEPS (IMMEDIATE)
+===============================================================================
+
+THIS WEEK (WEEK 1):
+
+Day 1-2:
+- [ ] Create Riff project
+- [ ] Set up Git repository
+- [ ] Configure environment variables
+- [ ] Provision PostgreSQL database
+
+Day 3-4:
+- [ ] Deploy database schema
+- [ ] Run seed data
+- [ ] Test database connection
+- [ ] Upload B787 archive to storage
+
+Day 5:
+- [ ] Deploy ingestion pipelines
+- [ ] Test ingestion with ATA 21 only
+- [ ] Validate data quality
+
+Weekend:
+- [ ] Run full ingestion (all content)
+- [ ] Verify all data loaded correctly
+
+NEXT WEEK (WEEK 2):
+
+- [ ] Deploy basic API endpoints
+- [ ] Set up Stack Auth project
+- [ ] Begin authentication implementation
+- [ ] Start Next.js frontend setup
+
+===============================================================================
+DOCUMENT STATUS
+===============================================================================
+
+Status: ✅ Complete & Ready for Execution
+Next Review: End of Week 2 (Bootstrap Complete)
+Sign-off Required: Engineering Lead, Product Owner
+
+Last Updated: January 6, 2026
+
+===============================================================================
+END OF IMPLEMENTATION PLAN
+===============================================================================

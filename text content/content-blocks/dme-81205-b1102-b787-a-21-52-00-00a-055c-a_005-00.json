@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-00a-055c-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System \u2013 Component Location\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System\nComponent Location\nDescription1.Pack BaysThese components are in the left and right pack bays:\u25cfA/C (Air Conditioning) pack heat exchangers\u25cfACM (Air Cycle Machine)\u25cfCondenser\u25cfWater extractor\u25cfACM (Air Cycle Machine) speed sensor\u25cfECV (Economy Cooling Valve)\u25cfLLV (Low Limit Valve)\u25cfACM (Air Cycle Machine) bypass valve\u25cfA/C (Air Conditioning) pack vibration isolators\u25cfCACTCS (Cabin Air Conditioning and Temperature Control System) terminal block\u25cfA/C (Air Conditioning) pack insulation\u25cfCACTCS (Cabin Air Conditioning and Temperature Control System) ducts\u25cfCompact mixer\u25cfRam air inlet header\u25cfRam air outlet header\u25cfRam air fan\u25cfRam air fan pressure sensor\u25cfRam air fan temperature sensor\u25cfRam air fan check valve\u25cfODS (Overheat Detection System) sensor\u25cfCabin air supply pack outlet temperature sensors\u25cfFlight deck air supply pack outlet temperature sensors\u25cfBulkhead high flow shutoff check valve\u25cfLower recirculation HX (Heat Exchanger).2.Lower FuselageThese air conditioning cooling components are inside the forward, lower WTBF (Wing-to-Body Fairing) on the left and right sides:\u25cfRam air inlet door\u25cfRam air inlet door actuator.The ram air outlet door and its actuator are in the aft part of the WTBF (Wing-to-Body Fairing).3.Aft Cargo CompartmentThe ODS (Overheat Detection System) controller is in the aft cargo compartment, aft of the E10 rack.4.Aft Equipment CenterThe RFMC (Ram Fan Motor Controller)s (2) are in the aft equipment center.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - PACK BAYS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - PACK BAYSFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - LOWER FUSELAGE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - LOWER FUSELAGEFigure\u00a03\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - LOWER FUSELAGE\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - LOWER FUSELAGEFigure\u00a04\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - AFT CARGO COMPARTMENT AND AFT EQUIPMENT CENTER\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPONENT LOCATION - AFT CARGO COMPARTMENT AND AFT EQUIPMENT CENTERLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

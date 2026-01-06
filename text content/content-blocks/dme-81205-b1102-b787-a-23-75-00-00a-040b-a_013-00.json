@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-040b-a_013-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 General System Description\nSystems Description Section\n787Video Surveillance System\nGeneral System Description\nDescription1.Components The VSS (Video Surveillance System) has these components:\u25cfThree flight deck entry cameras\u25cfOne SCIU (Surveillance Camera Interface Unit).2.InterfacesThe VSS (Video Surveillance System) connects to the EFB (Electronic Flight Bag)EU (Electronic Unit) through the core network IDN (Isolated Data Network).3.System DescriptionThe VSS (Video Surveillance System) cameras are in these locations:\u25cfAbove the flight deck entry door\u25cfAdjacent to door 1 left\u25cfAdjacent to door 1 right.Each camera sends a video signal to the SCIU (Surveillance Camera Interface Unit). The SCIU (Surveillance Camera Interface Unit) sends the video signals to the core network cabinet. The core network cabinet sends video signals to the two EFB (Electronic Flight Bag)EU (Electronic Unit)s. The EFB (Electronic Flight Bag)EU (Electronic Unit) then sends a signal to the EFB (Electronic Flight Bag)DU (Display Unit). You use the EFB (Electronic Flight Bag)DU (Display Unit) to control the view.You use the EFB (Electronic Flight Bag)DU (Display Unit) to see the video and monitor system status.Figure\u00a01\u00a0\u00a0SYNOPTIC - VIDEO SURVEILLANCE SYSTEM (23-75)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - VIDEO SURVEILLANCE SYSTEM (23-75)Figure\u00a02\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

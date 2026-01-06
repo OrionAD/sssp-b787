@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-95a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-95A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Help Menu Tree \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Help Menu Tree\nOperation\nDescription1.GeneralThe HELP - MENU TREE screen shows all the different functions available at a CAP (Cabin Attendant Panel) on one screen.Push the HELP button on the MAIN MENU screen to go to the HELP - MENU TREE.To see connector and pin data for a LRU (Line Replaceable Unit), push the button for that LRU (Line Replaceable Unit) in LRU PIN-OUTS.To see more data about a screen, push the button for that screen in the MAIN MENU list.Push the CLOSE button on the HELP screen to go back to the MAIN MENU screen.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - HELP MENU TREE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - HELP MENU TREE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

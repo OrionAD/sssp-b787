@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-17a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-17A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - CMCF Ground Tests - System Test\nOperation\nDescription1.Ground TestsThe caution and warning systems have these CMCF (Central Maintenance Computing Function) system tests:\u25cfCrew Alerting System\u25cfLanding Configuration Warning\u25cfStall Warning\u25cfTakeoff Configuration Warning.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

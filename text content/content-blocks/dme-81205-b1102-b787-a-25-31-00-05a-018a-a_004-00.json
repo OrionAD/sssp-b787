@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-31-00-05a-018a-a_004-00",
+  "ata": "25",
+  "subAta": "31",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-31-00-05A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Galley Systems \u2013 Introduction\nSystems Description Section\n787Galley Systems\nIntroduction\nDescription1.PurposeThe galleys are areas where food is stored and where flight attendants can prepare meals.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfCAP (Cabin Attendant Panel)\u25cfDC (Direct Current)\u25cfGATU (Galley Auto Transformer Unit)\u25cfGCU (Galley Cooling Unit)\u25cfGRS (Galley Refrigeration System)\u25cfICS (Integrated Cooling System)\u25cfKVA (Kilovolt Amperes)\u25cfLGV (Lavatory/Galley Ventilation)\u25cfOFV (Outflow Valve)\u25cfPED (Passenger Entry Door)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts).Figure\u00a01\u00a0\u00a0GALLEY SYSTEMS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

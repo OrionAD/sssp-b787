@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-50a-110a-a_003-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-50A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Terminal Wireless LAN Unit - Operational Test \u2013 Operation\nSystems Description Section\n787EFB - Terminal Wireless LAN Unit - Operational Test\nOperation\nDescription1.GeneralThe operational test of the TWLU (Terminal Wireless LAN Unit) has two tests:\u25cfAntenna test\u25cfGround test.Do both tests.2.Antenna Test for the TWLUEnter a flight plan into the Route (RTE) page for the FMF (Flight Management Function).NOTE:A flight plan is necessary for the TWLU (Terminal Wireless LAN Unit) antenna to make a connection.3.Ground Test for the TWLU (TWLU Op Mode Check)Do these steps:\u25cfStart the CMCF (Central Maintenance Computing Function)\u25cfSelect LINE MAINTENANCE from the CMCF (Central Maintenance Computing Function) main menu\u25cfSelect SYSTEM CONFIGURATION from the Line Maintenance menu\u25cfSelect 46 Crew Information System Services from the Select ATA System list\u25cfMake sure that the Op Mode for the TWLU (Terminal Wireless LAN Unit) is CONNECTED\u25cfVerify the MAC address.Figure\u00a01\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

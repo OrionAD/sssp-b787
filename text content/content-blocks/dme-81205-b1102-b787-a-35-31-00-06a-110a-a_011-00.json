@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-31-00-06a-110a-a_011-00",
+  "ata": "35",
+  "subAta": "31",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-31-00-06A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Portable Oxygen System \u2013 Operation\nSystems Description Section\n787Portable Oxygen System\nOperation\nDescription1.GeneralTo operate the portable oxygen system, remove the mask from the attached pouch on the cylinder and put the mask on the person to receive the oxygen. Then turn the manual shutoff valve to start the flow of oxygen to the mask.The pressure gauge shows the quantity of oxygen available.Figure\u00a01\u00a0\u00a0PORTABLE OXYGEN SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE OXYGEN SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

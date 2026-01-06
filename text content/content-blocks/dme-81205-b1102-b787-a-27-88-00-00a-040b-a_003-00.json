@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-88-00-00a-040b-a_003-00",
+  "ata": "27",
+  "subAta": "88",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-88-00-00A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Position Indication \u2013 General System Description\nSystems Description Section\n787Leading Edge Slat Position Indication\nGeneral System Description\nDescription1.IntroductionThere are two dual-channel sensors that show position of the LE (Leading Edge) slats.2.GeneralAll position sensors for the LE (Leading Edge) slats are RVDT (Rotary Variable Differential Transformer)s that operate as position transducers.Most sensors get analog excitation voltage from the SREU (Spoiler Remote Electronics Unit) and spoiler EMCU (Electric Motor Control Unit). The SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s get digital command data from the ACE (Actuator Control Electronics) modules.These sensors send analog position data to the SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s. The SREU (Spoiler Remote Electronics Unit)s and spoiler EMCU (Electric Motor Control Unit)s send digital position data to the ACE (Actuator Control Electronics)s.Some inboard sensors get analog excitation voltage directly from the ACE (Actuator Control Electronics)s. These sensors send analog position data directly back to the ACE (Actuator Control Electronics)s.The ACE (Actuator Control Electronics)s send the position data to the FCM (Flight Control Module)s.LE (Leading Edge) slat position data shows on the EICAS (Engine Indication and Crew Alerting System) display.3.LE Slat Position SensorsThere are two LE (Leading Edge) slat position sensors on each wing. Each sensor has two redundant channels.The outboard LE (Leading Edge) slat position sensors are mounted on the outboard of the LE (Leading Edge) slat drive GRA (Geared Rotary Actuator)s.4.Slat Fault DetectionThese are the non-normal conditions that the FCM (Flight Control Module)s use for slat fault detection:\u25cfSlat asymmetry\u25cfSlat uncommanded motion\u25cfSlat disagree\u25cfSlat skew.5.Slat AsymmetryThe FCM (Flight Control Module)s use the data from the LE (Leading Edge) slat position sensor on each wing to identify an asymmetry condition.6.Slat Uncommanded MotionThe FCM (Flight Control Module)s compare the position of the flap lever and the position of each LE (Leading Edge) slat through the ACE (Actuator Control Electronics)s. The FCM (Flight Control Module)s identify an uncommanded motion for one of these three conditions:\u25cfLE (Leading Edge) slats move away from commanded position\u25cfLE (Leading Edge) slats move without command input\u25cfLE (Leading Edge) slats move in the direction opposite of the command direction.7.Slat DisagreeThe FCM (Flight Control Module)s identify a slat disagree condition when the LE (Leading Edge) slats are not at the commanded position. The slats either do not move or move too slowly after the flap position command has been set.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-00a-018a-a_006-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System \u2013 Introduction\nSystems Description Section\n787Fuel Jettison System\nIntroduction\nDescription1.PurposeThe fuel jettison system removes fuel overboard to decrease the landing weight of the airplane.2.Abbreviations and Acronyms\u25cfCCS (Common Core System)\u25cfCCW (Counterclockwise)\u25cfCW (Clockwise)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFCP (Fuel Control Panel)\u25cfFQMS (Fuel Quantity Management System)\u25cfFTR (Fuel To Remain)\u25cfL (Left)\u25cfMAN (Manual)\u25cfMLG (Main Landing Gear)\u25cfMLW (Maximum Landing Weight)\u25cfMTOW (Maximum Take Off Weight)\u25cfOJ (Override/Jettison)\u25cfR (Right)\u25cfR/J (Refuel/Jettison)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-61-00-00a-055c-a_006-00",
+  "ata": "23",
+  "subAta": "61",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-61-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Static Dischargers \u2013 Component Location\nSystems Description Section\n787Static Dischargers\nComponent Location\nDescription1.Horizontal StabilizerThe horizontal stabilizer static dischargers are on the trailing edge of the horizontal stabilizer.2.Vertical StabilizerThe vertical stabilizer static dischargers are on the trailing edge of the vertical stabilizer.3.WingsThe wing static dischargers are on the trailing edge of the wings.Figure\u00a01\u00a0\u00a0STATIC DISCHARGERS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STATIC DISCHARGERS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-29a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-29A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Flight Deck Air Supply Pack Outlet Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Flight Deck Air Supply Pack Outlet Temperature Sensor\nComponent Description\nDescription1.PurposeThe flight deck air supply pack outlet temperature sensors sense the temperature of the flight deck distribution air. The air is a mixture of the pack air and the flight deck trim air. The temperature data goes to each of the two channels of the PCU (Pack Control Unit).2.GeneralThere are two flight deck air supply pack outlet temperature sensors in each pack bay. They are downstream of the connection of the flight deck air outlet of the compact mixer.The PCU (Pack Control Unit) uses the temperature data to calculate control for the flight deck zone temperature control system trim valve.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - FLIGHT DECK AIR SUPPLY PACK OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - FLIGHT DECK AIR SUPPLY PACK OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

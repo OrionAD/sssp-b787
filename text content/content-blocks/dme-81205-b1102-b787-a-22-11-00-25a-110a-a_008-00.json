@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-25a-110a-a_008-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-25A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Heading/Track Select \u2013 Operation\nSystems Description Section\n787AFDS - Heading/Track Select\nOperation\nDescription1.GeneralUse the heading/track select mode to turn the airplane to the heading or track that shows in the heading/track window. Before activation, you can preselect the heading or track. To select a heading or track before you push the SEL (Select) switch, turn the heading/track selector until the desired heading or track shows in the heading/track window.The mode is active if the AFF (Autoflight Function) will let a mode change occur and you push the heading/track SEL (Select) switch.If there is an existing, accepted, uplinked heading or track, push the heading/track transfer switch (XFR switch) to put the value in the selected heading/track window. This makes it the selected target.2.HDG TRK Toggle SwitchWhen the heading shows and you push the heading/track reference switch (the HDG TRK toggle switch), an equivalent track shows in the heading/track window. If a track shows and you push the HDG TRK switch, an equivalent heading shows.3.OperationWhen the heading/track is activated, the airplane turns in the direction of the smallest heading change to put the airplane on the selected heading or track. When the mode is active, the airplane turn direction follows that of the heading/track select.The bank angle limit in the heading/track select mode is the limit set on the bank angle limit switch. The AUTO (Automatic) setting gives a limit that is based on true airspeed.When the heading/track select mode is active, the annunciation HDG SEL (Heading Select) or TRK SEL (Track Select) shows in the roll active window on the PFD (Primary Flight Display).4.Mode DeactivationThe heading/track select deactivates during these conditions:\u25cfWhen you engage a different lateral control mode\u25cfWhen the A/P (Autopilot) disconnects and the two FD (Flight Director) engage switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - HEADING/TRACK SELECT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - HEADING/TRACK SELECT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

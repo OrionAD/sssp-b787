@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-14a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-14A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Center Guide \u2013 Component Description\nSystems Description Section\n787CHS - Center Guide\nComponent Description\nDescription1.PurposeThe center guides align the small ULD (Unit Loading Devices) (containers) and pallets during longitudinal movement in the cargo compartment and keep the small ULD (Unit Loading Devices) apart laterally from other small ULD (Unit Loading Devices).2.GeneralThe center guides are along the longitudinal centerline of the forward and aft cargo compartment floors. Their installation is structural in all areas, including the ball mat areas. When larger ULD (Unit Loading Devices) and pallets move over them, the center guides move down against a spring. The center guides have rollers and vertical restraints on their outboard sides. The guides lock down, if necessary. If a center guide is locked down, a push on a release lever causes the center guide to move up.Figure\u00a01\u00a0\u00a0CHS - CENTER GUIDE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CENTER GUIDE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-03a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System - Trim Air Muffler \u2013 Component Description\nSystems Description Section\n787Zone Temperature Control System - Trim Air Muffler\nComponent Description\nDescription1.PurposeThe trim air muffler decreases the noise from the trim air before it goes into the conditioned air supply ducts to the passenger compartment or flight compartment areas.2.GeneralThere are four passenger zone trim air mufflers (two in each pack bay). There is one for each passenger zone. The mufflers are in the pack bays. Their inlets are the outlets of the zone trim valves. Their outlets are the trim air distribution check valves. There are two flight deck air supply mufflers (one in each pack bay). There is no external control for the mufflers.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - TRIM AIR MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - TRIM AIR MUFFLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

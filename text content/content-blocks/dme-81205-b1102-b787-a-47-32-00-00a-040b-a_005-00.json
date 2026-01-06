@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-00a-040b-a_005-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Control Valves \u2013 General System Description\nSystems Description Section\n787Control Valves\nGeneral System Description\nDescription1.Components and InterfacesThe NGS (Nitrogen Generation System) control system has these components:\u25cfFlow control valve\u25cfRam air control valve\u25cfMotor cooling SOV (Shutoff Valve)\u25cfGround cooling valve.The NGS (Nitrogen Generation System) control system interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfNGS (Nitrogen Generation System) function.The NGS (Nitrogen Generation System) control system interfaces with the core network to communicate with the MCDF (Maintenance Control Display Function).2.System DescriptionWhen the NGS (Nitrogen Generation System) is on, the cabin SOV (Shutoff Valve) opens to let cabin air go to the NGS (Nitrogen Generation System) pack. The NGS (Nitrogen Generation System) pack does these functions:\u25cfCompresses the NGS (Nitrogen Generation System) air\u25cfCools the compressed air\u25cfCleans the air\u25cfSeparates nitrogen and oxygen molecules from the NGS (Nitrogen Generation System) airflow.The ram air control valve controls the amount of cooling air that goes to the HX (Heat Exchanger).The ground cooling valve opens when the airplane is on the ground. When the valve is open, external air from an auxiliary inlet supplies the cooling air.The cooling air goes to the HX (Heat Exchanger) and MDC (Motor Driven Compressor). The motor cooling SOV (Shutoff Valve) controls the quantity of cooling air.The flow control valve controls the airflow of the NEA (Nitrogen Enriched Air) to the distribution system and cooling airflow through the HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0NGS GENERATION/STORAGE, DISTRIBUTION, CONTROLLING, INDICATION (787-8) (47-10/20/30/40)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS GENERATION/STORAGE, DISTRIBUTION, CONTROLLING, INDICATION (787-8) (47-10/20/30/40)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

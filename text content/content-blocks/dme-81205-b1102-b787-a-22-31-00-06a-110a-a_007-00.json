@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-06a-110a-a_007-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-06A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Thrust Management System - CMCF Ground Tests - System Test\nOperation\nDescription1.CMCF Ground TestThere is a system test for the TMS (Thrust Management System).Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

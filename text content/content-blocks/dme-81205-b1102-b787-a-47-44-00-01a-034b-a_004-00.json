@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-44-00-01a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "44",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-44-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Temperature Sensing - Compressor Outlet Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Temperature Sensing - Compressor Outlet Temperature Sensor\nComponent Description\nDescription1.PurposeThe compressor outlet temperature sensor gives the MDC (Motor Driven Compressor) output temperature for NGS (Nitrogen Generation System) pack control and protection.2.GeneralThe sensor is a dual-element platinum resistance temperature detector. The sensor gives MDC (Motor Driven Compressor) second-stage compressor output temperature information to the NGS (Nitrogen Generation System) function in the CCS (Common Core System). The temperature data is used to monitor and limit the MDC (Motor Driven Compressor) temperature output. The MDC (Motor Driven Compressor) second-stage compressor output is limited to a maximum temperature of 435\u00b0F (224\u00b0C).The temperature control is managed through the control of the MDC (Motor Driven Compressor) speed to make sure that the output temperature is less than the maximum level.Temperature protection is primarily for the surrounding airplane composite structure. It prevents exceeding the extended maximum temperature limit of the structure in a localized area (hot spot). The MDC (Motor Driven Compressor) is speed limiting. Temperature protection for the composite structure is provided by both limiting the MDC (Motor Driven Compressor) speed and through the use of the orange insulation blankets.The sensor is in the duct after the second-stage compressor outlet in the upper portion of the NGS (Nitrogen Generation System) pack assembly.The same temperature sensor part number is used for the ASM (Air Separation Module) inlet temperature sensor and the NGS (Nitrogen Generation System) pack bay temperature sensor.Figure\u00a01\u00a0\u00a0TEMPERATURE SENSING - COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0TEMPERATURE SENSING - COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

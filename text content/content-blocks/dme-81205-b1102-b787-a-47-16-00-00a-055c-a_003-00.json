@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-16-00-00a-055c-a_003-00",
+  "ata": "47",
+  "subAta": "16",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-16-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Air Separation \u2013 Component Location\nSystems Description Section\n787Air Separation\nComponent Location\nDescription1.IntroductionThe NGS (Nitrogen Generation System) air separation system components are part of the NGS (Nitrogen Generation System) pack. The NGS (Nitrogen Generation System) pack is in the right forward wing-to-body fairing.2.GeneralThe air separation system components are at the forward end of the NGS (Nitrogen Generation System) pack. These are the components of the NGS (Nitrogen Generation System) air separation system:\u25cfFlow control valve\u25cfASM (Air Separation Module)\u25cfASM (Air Separation Module) inlet pressure sensor\u25cfASM (Air Separation Module) inlet temperature sensor\u25cfAir filter-ozone converter\u25cfNEA (Nitrogen Enriched Air) outlet duct\u25cfOxygen sensor\u25cfFlow sensor\u25cfOEA (Oxygen Enriched Air) exhaust duct.3.Flow Control ValveThe flow control valve is forward of the ASM (Air Separation Module) and the air filter-ozone converter.4.ASMThe ASM (Air Separation Module)assembly is at the forward end of NGS (Nitrogen Generation System) pack.5.ASM Inlet Pressure SensorThe ASM (Air Separation Module) inlet pressure sensor is on the inlet header of the ozone converter air filter.6.ASM Inlet Temperature SensorThe ASM (Air Separation Module) inlet temperature sensor is on the inlet header of the ozone converter-air filter.7.Air Filter-Ozone ConverterThe air filter-ozone converter is on the inlet header of the ASM (Air Separation Module) assembly.8.NEA Outlet DuctThe NEA (Nitrogen Enriched Air) outlet duct connects to the ASM (Air Separation Module) outlet header.9.Oxygen SensorThe oxygen sensor is on the forward end of the ASM (Air Separation Module) assembly. The sensor is aft of the NEA (Nitrogen Enriched Air) outlet duct connection to the ASM (Air Separation Module) outlet header.10.Flow SensorThe flow sensor is on the NEA (Nitrogen Enriched Air) outlet duct. The sensor is below the air filter ozone converter.11.OEA Outlet DuctOne end of the OEA (Oxygen Enriched Air) outlet duct connects to the aft end of the ASM (Air Separation Module) assembly, below the inlet header. The other end of the OEA (Oxygen Enriched Air) outlet duct connects to the ram exhaust duct.The outlet duct connects downstream of the ram exhaust muffler.Figure\u00a01\u00a0\u00a0AIR SEPARATION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR SEPARATION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

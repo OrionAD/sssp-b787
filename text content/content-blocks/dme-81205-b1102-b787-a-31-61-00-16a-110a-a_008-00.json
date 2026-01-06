@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-16a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-16A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CCD/MFK Cursor Selection/Control \u2013 Operation\nSystems Description Section\n787Primary Display System - CCD/MFK Cursor Selection/Control\nOperation\nDescription1.GeneralEach pilot has three controls to move the cursor or make selections on a display. These are the controls:\u25cfND (Navigation Display) cursor control on each EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel\u25cfMFD (Multi Function Display) cursor control on each MFK (Multi-Function Keypad)\u25cfCCD (Cursor Control Device).2.ND Cursor ControlThe ND (Navigation Display) cursor control lets you control the ND (Navigation Display) functions. Selectable areas on the display show a magenta highlight as you turn the selector. Push the center SEL part of the switch to make a selection.3.MFK MFD Cursor ControlUse the cursor control on the MFK (Multi-Function Keypad) to move the cursor over selectable areas on the lower HDD (Head-Down Display). You must select that HDD (Head-Down Display) on the CCD (Cursor Control Device). Use the MFK (Multi-Function Keypad) cursor control switch, a CCD (Cursor Control Device) cursor select switch, or the ENTER key on the MFK (Multi-Function Keypad) to make a selection.4.CCD Cursor ControlUse the CCD (Cursor Control Device) to control the cursor on any MFD (Multi Function Display) format or on the EFB (Electronic Flight Bag) display. You cannot use the cursor on an EICAS (Engine Indication and Crew Alerting System) display or the PFD (Primary Flight Display). The captain cursor cannot go to a display on the first officer side. The first officer cursor cannot go to a display on the captain side.Move your finger on the touchpad to cause the cursor to move.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCD/MFK CURSOR SELECTION/CONTROL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCD/MFK CURSOR SELECTION/CONTROL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

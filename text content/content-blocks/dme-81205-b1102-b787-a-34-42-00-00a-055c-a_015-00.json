@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-00a-055c-a_015-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-00A-055C-A_015-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Integrated Surveillance System \u2013 Component Location\nSystems Description Section\n787Integrated Surveillance System\nComponent Location\nDescription1.Major ComponentsThese are the ISS (Integrated Surveillance System) major components, controls, and displays in the flight compartment:\u25cfLeft outboard HDD (Head-Down Display)\u25cfLeft inboard HDD (Head-Down Display)\u25cfRight outboard HDD (Head-Down Display)\u25cfRight inboard HDD (Head-Down Display)\u25cfLower HDD (Head-Down Display)\u25cfLeft HUD (Head-Up Display) combiner and overhead projection unit\u25cfRight HUD (Head-Up Display) combiner and overhead projection unit\u25cfLeft EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)CP (Control Panel)\u25cfRight EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)CP (Control Panel)\u25cfLeft MFK (Multi-Function Keypad)\u25cfRight MFK (Multi-Function Keypad)\u25cfLeft CCD (Cursor Control Device)\u25cfRight CCD (Cursor Control Device)\u25cfATCP (Alerting and Transponder Control Panel)\u25cfLeft TCP (Tuning Control Panel)\u25cfRight TCP (Tuning Control Panel)\u25cfCenter TCP (Tuning Control Panel).2.ISSPU LocationsThe left and right ISSPU (Integrated Surveillance System Processor Unit)s are in the forward EE (Electronic Equipment) compartment on the E2 rack.3.ATC/TCAS Antenna Switching Relay LocationsThe eight ATC (Air Traffic Control)/TCAS (Traffic Alert and Collision Avoidance System) antenna switching relays are on the aft side of the E2 rack in the forward EE (Electronic Equipment) compartment. You gain access to them by removing the forward cargo compartment forward endwall panel.4.TCAS/ATC System AntennasThere are two TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas on the airplane. The top antenna is approximately at station 429. The bottom antenna is approximately at station 453.5.ISS \u2013 Weather Radar Component LocationThe WRAU (Weather Radar Antenna Unit) is mounted on the pressure bulkhead behind the radome. The WRAU (Weather Radar Antenna Unit) contains the WXR (Weather Radar) antenna drive unit, flat plate antenna, and two WXR (Weather Radar)RTM (Receiver/Transmitter Module)s:\u25cfThe WXR (Weather Radar) flat plate antenna is at station 67\u25cfThe WXR (Weather Radar) antenna drive unit is at station 74\u25cfThe WXR (Weather Radar)RTM (Receiver/Transmitter Module)s are at station 90.Figure\u00a01\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - FLIGHT DECK\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - FLIGHT DECKFigure\u00a03\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - FORWARD EE COMPARTMENT\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - FORWARD EE COMPARTMENTFigure\u00a04\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - BEHIND RADOME\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - COMPONENT LOCATION - BEHIND RADOMELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

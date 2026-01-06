@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-06a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Door Control Valve Module \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Door Control Valve Module\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) door control valve module receives open and close inputs to control hydraulic pressure for operation of the NLG (Nose Landing Gear) forward doors.2.GeneralThe NLG (Nose Landing Gear) door control valve module gives pressure to the MLG (Main Landing Gear) door actuator.Open and close solenoids operate the NLG (Nose Landing Gear) door control valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the NLG (Nose Landing Gear) door control valve module to open and close the NLG (Nose Landing Gear) forward doors. Internal springs hold the valve module in the neutral off position when there is no open or close command.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR CONTROL VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR CONTROL VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

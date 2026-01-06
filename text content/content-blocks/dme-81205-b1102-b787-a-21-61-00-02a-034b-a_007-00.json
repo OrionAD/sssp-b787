@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-02a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System - Zone Duct Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Zone Temperature Control System - Zone Duct Temperature Sensor\nComponent Description\nDescription1.PurposeThe zone duct temperature sensors measure internal air temperatures in the air distribution ducts. 2.GeneralThere are single-element and dual-element temperature sensors in the zone air distribution ducts downstream of the connection with the trim air ducts. Cabin duct temperature data goes to the CCS (Common Core System) and then to the PCU (Pack Control Unit).Zones A and B each have one dual-element sensor and one single-element sensor. Zones C and D each have two single-element sensors. The sensors are in the crown area.The PCU (Pack Control Unit) uses data from the zone duct temperature sensors to control the temperature in the ducts.The CACTCS (Cabin Air Conditioning and Temperature Control System) can also use these sensors in a backup mode of operation if the primary zone air temperature sensors have malfunctions.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

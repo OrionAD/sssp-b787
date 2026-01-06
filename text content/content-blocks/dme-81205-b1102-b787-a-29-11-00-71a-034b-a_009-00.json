@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-71a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-71A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reservoir Suction Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reservoir Suction Shutoff Valve\nComponent Description\nDescription1.PurposeThe reservoir suction shutoff valve stops the flow of hydraulic fluid from the reservoir when the reservoir quantity is low.2.Physical DescriptionThe reservoir has an internal standpipe at one end of the reservoir. A low hydraulic fluid quantity causes the reservoir piston to touch and push on the standpipe. While the standpipe continues to move, it closes the reservoir suction shutoff valve. This stops the hydraulic fluid supply (suction) to the hydraulic pump.3.GeneralThe suction shutoff valve in the left and right system reservoirs stops fluid flow to the EDP (Engine Driven Pump). The suction shutoff valve in the center system reservoir stops fluid flow to the C2 EMP (Electric Motor Pump).Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR SUCTION SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR SUCTION SHUTOFF VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR SUCTION SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR SUCTION SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

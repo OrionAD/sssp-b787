@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-00a-055c-a_008-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System \u2013 Component Location\nSystems Description Section\n787Low Range Radio Altimeter System\nComponent Location\nDescription1.LRRA TransceiverThese LRRA (Low Range Radio Altimeter) components are in the forward cargo compartment (E8 rack):\u25cfLeft LRRA (Low Range Radio Altimeter) transceiver\u25cfRight LRRA (Low Range Radio Altimeter) transceiver.2.LRRA AntennaThese LRRA (Low Range Radio Altimeter) antennas are on the bottom of the forward fuselage:\u25cfTwo LRRA (Low Range Radio Altimeter) transmit antennas\u25cfTwo LRRA (Low Range Radio Altimeter) receive antennas.Figure\u00a01\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - FORWARD CARGO COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - FORWARD CARGO COMPARTMENT - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - LRRA ANTENNA - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - LRRA ANTENNA - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

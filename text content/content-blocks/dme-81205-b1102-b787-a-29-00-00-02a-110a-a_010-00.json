@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-00-00-02a-110a-a_010-00",
+  "ata": "29",
+  "subAta": "00",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-00-00-02A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic Power - Controls and Indications \u2013 Operation\nSystems Description Section\n787Hydraulic Power - Controls and Indications\nOperation\nDescription1.Hydraulic Panel Controls and IndicationsThese hydraulic system controls and indications are on the HYDRAULIC control panel on the P5 panel:\u25cfRAM AIR TURBINE switch (momentary) \u2013 guarded switch that releases the RAT (Ram Air Turbine)\u25cfRAM AIR TURBINE PRESS (pressure) indication \u2013 a white indicator shows when the RAT (Ram Air Turbine) supplies more than 2,000 PSI (Pounds per Square Inch) of pressure\u25cfRAM AIR TURBINE UNLKD (unlocked) indication \u2013 an amber indicator shows when the RAT (Ram Air Turbine) is not up and locked\u25cfPRIMARY L ENG and R ENG switches (alternate action) \u2013 ON position sets the related EDP (Engine Driven Pump) for operation by the HYDIF (Hydraulic Interface Function)\u25cfPRIMARY L ENG and R ENG switches FAULT indications \u2013 shows when there is pump overheat, low pressure (less than 2,000 PSI (Pounds per Square Inch)), or fault condition\u25cfDEMAND L ELEC, R ELEC, C1 ELEC, and C2 ELEC selectors \u2013 ON sets the related EMP (Electric Motor Pump) to on. AUTO sets operation by the HYDIF (Hydraulic Interface Function). OFF sets the EMP (Electric Motor Pump) to off\u25cfDEMAND L ELEC, R ELEC, C1 ELEC, and C2 ELEC FAULT indications \u2013 shows when there is pump overheat, low pressure (less than 2,000 PSI (Pounds per Square Inch)), or fault condition.2.Engine Fire Panel ControlsWhen you pull an engine fire switch on the P8 engine fire control panel:\u25cfThe ESSOV (Engine Supply Shutoff Valve) closes to stop hydraulic fluid flow to the related EDP (Engine Driven Pump)\u25cfThe EDP (Engine Driven Pump) solenoid depressurization valve is energized closed.3.Status DisplayThe status display has HYDRAULIC data for each reservoir fluid quantity (QTY) and system pressure (PRESS). The quantity data shows in tank units. These are the related volumes for tank units in the left and right reservoirs:\u25cf1.00 tank units = 3.5\u00a0gal (13.2\u00a0l)\u25cf0.40 tank units = 0.8\u00a0gal (3.0\u00a0l).These are the related volumes for tank units in the center reservoir:\u25cf1.00 tank units = 6.5\u00a0gal (24.6\u00a0l)\u25cf0.40 tank units = 2.6\u00a0gal (9.8\u00a0l).The reservoir quantity can also show OF (Overfill), LO (Low), or RF (Refill) as necessary for the reservoir fluid level.NOTE:Immediately after a flight, the reservoir quantity may show below 1.00 tank units. The center system can show a quantity of 0.80 tank units or less. If servicing is done at these levels, approximately 3 hours later, the reservoir will show a quantity more than 1.00 tank units.The system pressure data shows in PSI (Pounds per Square Inch). If a system pressure signal is not valid (sensor out of range), the highest valid pump pressure for the related system shows.Figure\u00a01\u00a0\u00a0HYDRAULIC POWER - CONTROLS AND INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC POWER - CONTROLS AND INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

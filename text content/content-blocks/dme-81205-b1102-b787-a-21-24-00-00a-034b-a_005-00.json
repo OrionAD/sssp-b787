@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-24-00-00a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "24",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-24-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Personal Air Distribution System - Personal Air Outlet \u2013 Component Description\nSystems Description Section\n787Personal Air Distribution System - Personal Air Outlet\nComponent Description\nDescription1.PurposeThe PAO (Personal Air Outlet) supplies each passenger with conditioned air for passenger control from the seat.2.GeneralThere is a PAO (Personal Air Outlet) for each passenger. The PAO (Personal Air Outlet) system uses different ducts from the zone air supply ducts.Each passenger has a PAO (Personal Air Outlet) valve. The valve is manually operated to control the flow and direction of the PAO (Personal Air Outlet). Figure\u00a01\u00a0\u00a0PERSONAL AIR DISTRIBUTION SYSTEM - PERSONAL AIR OUTLET - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PERSONAL AIR DISTRIBUTION SYSTEM - PERSONAL AIR OUTLET - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

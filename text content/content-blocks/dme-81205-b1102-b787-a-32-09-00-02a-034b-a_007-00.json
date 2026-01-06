@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-02a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Air/Ground System - Air/Ground System Sensors \u2013 Component Description\nSystems Description Section\n787Air/Ground System - Air/Ground System Sensors\nComponent Description\nDescription1.PurposeAGS (Air/Ground System) sensors sense truck tilt and strut compressed conditions of the MLG (Main Landing Gear).2.GeneralMLG (Main Landing Gear) truck tilt sensor targets are in a near position when the airplane is in the air with the MLG (Main Landing Gear) truck in the tilt position. When the landing gear wheels touch the ground, the truck moves the sensor targets away from the sensors (sensor far).MLG (Main Landing Gear) strut compression sensor targets move with the torsion links to the sensor near position when the landing gear strut compresses (the airplane weight is on the wheels). The PSS (Proximity Sensing System) ground door control function sends two types of on-ground data:\u25cfFast on ground \u2013 sensor shows that the truck is not in a tilt position and the strut is not compressed\u25cfSlow on ground \u2013 sensor shows that the truck is not in a tilt position and the strut is compressed.Each AGS (Air/Ground System) proximity sensor connects to one of the four PSDC (Proximity Sensing Data Concentrator)s in the MWW (Main Wheel Well)s.The AGS (Air/Ground System) sensors on the MLG (Main Landing Gear) give on-ground indications to airplane systems.Different airplane systems use the on-ground data.The PSS (Proximity Sensing System) ground door control function has de-bounce logic to eliminate initial intermittent indications of strut compression because of a bumpy runway.Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - AIR/GROUND SYSTEM SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - AIR/GROUND SYSTEM SENSORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

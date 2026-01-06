@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-01a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-01A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System - CMCF Ground Tests \u2013 Operation\nSystems Description Section\n787Low Range Radio Altimeter System - CMCF Ground Tests\nOperation\nDescription1.GeneralThe CMCF (Central Maintenance Computing Function) ground test lets you do tests of the LRRA (Low Range Radio Altimeter) system.These are the CMCF (Central Maintenance Computing Function) ground tests for the LRRA (Low Range Radio Altimeter) system:\u25cfLRU (Line Replaceable Unit) REPLACEMENT TEST\u25cfSYSTEM TEST.Figure\u00a01\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONFigure\u00a02\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

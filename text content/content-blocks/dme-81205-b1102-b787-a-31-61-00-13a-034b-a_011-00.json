@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-13a-034b-a_011-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-13A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Graphics Generator Module \u2013 Component Description\nSystems Description Section\n787Primary Display System - Graphics Generator Module\nComponent Description\nDescription1.Graphics Generator ModulesThe GG (Graphics Generator) module makes high-quality graphics for the display devices. Each GG (Graphics Generator) has six fiber-optic outputs. One output goes to each of the five HDD (Head-Down Display)s. The sixth output goes to the HUD (Head-Up Display) projector on the side that the GG (Graphics Generator) is on. Each GG (Graphics Generator) makes two display images. A GG (Graphics Generator) uses internal switches to send the display image data to two display devices. Two of the six output buses are active at a time. Internal switches in the GG (Graphics Generator) select which buses are active. If there is a failure, the GG (Graphics Generator)s automatically reconfigure the output buses.The GG (Graphics Generator)s get graphics data from the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network). The GG (Graphics Generator)s also control the interface with the CCD (Cursor Control Device)s and the MFK (Multi-Function Keypad)s.2.Displays Maintenance Page 4 of 11The DISPLAYS maintenance page 4 of 11 shows the interface operations in real time between these components:\u25cfGG (Graphics Generator)s\u25cfHDD (Head-Down Display)s\u25cfHUD (Head-Up Display)s.As an example, the output A from GG (Graphics Generator) 1 sends display data to the left outboard HDD (Head-Down Display).To show this display, use the maintenance page selection for chapter 31. You use this page to see a fault in the display interface. Faults show on the indications for the displays and GG (Graphics Generator)s. Note that the DCAF (Display and Crew Alerting Function) software uses the label \u201cAFD (Adaptive Flight Display)\u201d for the HDD (Head-Down Display)s on this page.If one GG (Graphics Generator) does not operate, only six displays (the five HDD (Head-Down Display)s and the left HUD (Head-Up Display)) show data.If two of the GG (Graphics Generator)s do not operate, only four displays (the four upper HDD (Head-Down Display)s) show data.If three of the GG (Graphics Generator)s do not operate, only two displays (the inboard HDD (Head-Down Display)s) show data. If all four GG (Graphics Generator)s do not operate, none of the HDD (Head-Down Display)s or HUD (Head-Up Display)s show data.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - DISPLAYS MAINTENANCE PAGE 4 OF 11\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - GRAPHICS GENERATOR MODULE - DISPLAYS MAINTENANCE PAGE 4 OF 11LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

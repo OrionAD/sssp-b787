@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-06a-110a-a_006-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-06A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - ADS Manager \u2013 Operation\nSystems Description Section\n787DCMF - Manager - ADS Manager\nOperation\nDescription1.GeneralThe ADS (Automatic Dependent Surveillance) Manager page shows data for the connections with ATC (Air Traffic Control) centers and the system status. Selections are available to arm the system or turn ADS (Automatic Dependent Surveillance) mode off. There is also a selection that lets you select an emergency mode and a selection to turn off the emergency mode.2.Connections WindowUp to five ADS (Automatic Dependent Surveillance) connections can show. Only active connections show. Inactive connections show as a blank line. Connection entries contain the following:\u25cfTitle line that shows the contents of each column (TIME, FACILITY, CENTER, and DISCONNECT)\u25cfThe ADS (Automatic Dependent Surveillance) connection time\u25cfADS (Automatic Dependent Surveillance) center ID\u25cfStatus indication (ACTIVE, NEXT, or PREVIOUS center)\u25cfA selection button to stop the connection.3.Status WindowStatus messages show in the status window. The message text format shows the message and the message time. The ATC (Air Traffic Control) center associated with the message also shows (if applicable). The most recent message shows at the top of the message list.These messages can show in the status window:\u25cfCONNECTION ESTABLISHED\u25cfCONNECTION LOST\u25cfCONNECTION INHIBITED\u25cfCONNECTION ENABLED\u25cfMANUAL TERMINATION\u25cfWAYPOINT REPORT\u25cfALL ADS CONNECTIONS LOST.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - ADS MANAGER - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - ADS MANAGER - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

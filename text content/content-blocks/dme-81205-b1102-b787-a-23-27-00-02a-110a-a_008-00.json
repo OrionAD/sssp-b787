@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-02a-110a-a_008-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-02A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - VHF Manager \u2013 Operation\nSystems Description Section\n787DCMF - Manager - VHF Manager\nOperation\nDescription1.GeneralThe VHF (Very High Frequency) Manager has three pages. Page 1 is the radio control and VHF (Very High Frequency) status. Page 2 is the VHF (Very High Frequency) frequency control and Mode status. Page 3 is the Region table.2.Page 1These two exclusive selector box selections show on page 1:\u25cfDefault Radio (VHF (Very High Frequency)-C or VHF (Very High Frequency)-R (Right))\u25cfData/Voice mode for the selected default radio.The selection shows the crew selection of the boxes, and voice/data selection made on the TCP (Tuning Control Panel)s.The status message field shows below the exclusive selector boxes.3.Page 2The current VDL (VHF Data Link) Mode page 2 shows this data:\u25cfMode A, and A shows\u25cfMode 2, and 2 shows\u25cfIf no VDL (VHF Data Link) link, a dash (-) shows.In Mode A, the frequency table shows. The frequency table shows an ESB (Exclusive Selector Button) to make a selection of the frequencies for the region. The AMI (Airline Modifiable Information) defines the frequencies. The ESB (Exclusive Selector Button)s are available for the selection of the auto-tuned frequency and secondary frequency.The auto-tuned frequency value will default to the frequency received in the uplink.The SECONDARY FREQUENCY has an entry box for crew entry.If in Mode 2, the frequency table will be inhibited. The status will indicate the AOA (ACARS over AVLC) service provider and the AOA (ACARS over AVLC) frequency.4.Page 3Page 3 shows a region table subtitle. The region table is ESB (Exclusive Selector Button)s that correlate to the regions that are defined in the AMI (Airline Modifiable Information). The ESB (Exclusive Selector Button) of the current regions shows as selected. A RETURN TO AUTO NESB (Non Exclusive Selector Button) shows as selected and inhibited when in auto mode.If you make a manual selection of an ESB (Exclusive Selector Button), the system will stop the automatic mode operation. When not in the automatic mode, the RETURN TO AUTO NESB (Non Exclusive Selector Button) will be uninhibited and deselected. The selection of the NESB (Non Exclusive Selector Button) returns the system to the auto mode and inhibits the NESB (Non Exclusive Selector Button).Figure\u00a01\u00a0\u00a0DCMF - MANAGER - VHF MANAGER - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - VHF MANAGER - OPERATIONFigure\u00a02\u00a0\u00a0DCMF - MANAGER - VHF MANAGER - PAGE 2 AND 3 - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - VHF MANAGER - PAGE 2 AND 3 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

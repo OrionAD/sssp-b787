@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-03a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires - Main Landing Gear Brake \u2013 Component Description\nSystems Description Section\n787Wheels, Brakes, and Tires - Main Landing Gear Brake\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) brakes add friction to the MLG (Main Landing Gear) wheel movement to decrease wheel speed and hold the wheels for airplane parking.2.GeneralEach MLG (Main Landing Gear) brake assembly has these parts:\u25cfCarbon discs\u25cfEBA (Electric Brake Actuator) motor\u25cfEBA (Electric Brake Actuator) gear train\u25cfElectric brake wire bundle assembly.3.IndicationsThere are two brake wear indicator pins on each brake. As the brake discs wear, the pin height above the guide decreases. The brake discs are fully worn if the pins are at or below the guide. You must set the parking brake to make a correct check of the pin height.4.Physical DescriptionEach MLG (Main Landing Gear) brake assembly weighs 246\u00a0lb (112\u00a0kg).Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR BRAKE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR BRAKE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-24-00-10a-034b-a_011-00",
+  "ata": "23",
+  "subAta": "24",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-24-00-10A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ELT System - Emergency Locator Transmitter \u2013 Component Description\nSystems Description Section\n787ELT System - Emergency Locator Transmitter\nComponent Description\nDescription1.PurposeThe purpose of the ELT (Emergency Locator Transmitter) is to do these things:\u25cfSense a rapid deceleration of the airplane\u25cfSurvive the rapid deceleration\u25cfTransmit emergency signals.The ELT (Emergency Locator Transmitter) has an internal battery that gives power to the ELT (Emergency Locator Transmitter).LINE 15, 22 PRE B787-81205-SB230027-00;\n2.ELT Front Panel SwitchThe ELT (Emergency Locator Transmitter) front panel has a three-position switch. These are the switch positions:\u25cfOFF\u25cfTX\u25cfARM.The OFF position turns off the ELT (Emergency Locator Transmitter) transmitter. When you move the switch from OFF to ARM, it causes a short self-test of the ELT (Emergency Locator Transmitter) and a brief transmission.The TX position causes the transmitter to transmit an emergency signal regardless of any other switch position.The switch is in the ARMED position for normal operation. The system automatically transmits when it senses a sudden deceleration. The switch on the control panel must also be in the ARMED position.LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;\n3.ELT Front Panel SwitchThe ELT (Emergency Locator Transmitter) front panel has a two-position switch. These are the switch positions:\u25cfOFF\u25cfARM.The OFF position turns off the ELT (Emergency Locator Transmitter) transmitter. When you move the switch from OFF to ARM, it causes a short self-test of the ELT (Emergency Locator Transmitter) and a brief transmission.The switch is in the ARMED position for normal operation. The system automatically transmits when it senses a sudden deceleration. The switch on the control panel must also be in the ARMED position.LINE 15, 22 PRE B787-81205-SB230027-00;\nFigure\u00a01\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER SYSTEM - ELT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER SYSTEM - ELTLINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;\nFigure\u00a02\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER SYSTEM - ELT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER SYSTEM - ELTLINE 15, 22;LINE 15, 22 PRE B787-81205-SB230027-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

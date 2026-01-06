@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-18a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-18A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Power Drive Unit \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Power Drive Unit\nComponent Description\nDescription1.PurposeThe LE (Leading Edge) slat PDU (Power Drive Unit) turns torque tubes (transmission shafts) that cause the LE (Leading Edge) slats and Krueger flaps to extend or retract.2.GeneralThe PDU (Power Drive Unit) uses hydraulic power in the primary mode. In the secondary mode, the PDU (Power Drive Unit) uses hydraulic or electric power. In the alternate mode, the PDU (Power Drive Unit) uses electric power.Control of the hydraulic power to the PDU (Power Drive Unit) is by the flap/slat HCM (Hydraulic Control Module). Control of the electrical power to the PDU (Power Drive Unit) is by the LE (Leading Edge) slat EMCU (Electric Motor Control Unit).Depending on the HLF (High Lift Function) mode, the correct motor runs through the PDU (Power Drive Unit) gearbox. At the same time, the non-driving motor is held by a brake that engages when either electrical power or hydraulic pressure is removed from that brake.In the HLF (High Lift Function) primary mode, the PDU (Power Drive Unit) output rotational speed is 710 RPM (Revolutions Per Minute) for high speed and 82 RPM (Revolutions Per Minute) for low speed. In the HLF (High Lift Function) secondary and alternate modes, the PDU (Power Drive Unit) output speed is 98 RPM (Revolutions Per Minute).The TE (Trailing Edge) flap PDU (Power Drive Unit) and the LE (Leading Edge) slat PDU (Power Drive Unit) are the same and are interchangeable. The LE (Leading Edge) slat PDU (Power Drive Unit) has these components:\u25cfHydraulic motor\u25cfElectric motor\u25cfGearbox.3.Physical DescriptionThe LE (Leading Edge) slat PDU (Power Drive Unit) weighs 120\u00a0lb (54\u00a0kg).Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT POWER DRIVE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT POWER DRIVE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

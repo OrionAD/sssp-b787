@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-13a-040b-a_006-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-13A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "INR System - GNSS/GPS \u2013 General System Description\nSystems Description Section\n787INR System - GNSS/GPS\nGeneral System Description\nDescription1.GeneralThe GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) antennas receive signals from satellites. They send the signals to the GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) function in the INR (Integrated Navigation Radio) receivers. The GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) function uses the signals to calculate airplane position and velocity. The satellite signals also contain a very accurate time mark.The INR (Integrated Navigation Radio) receivers send 12V (Volts)DC (Direct Current) power to the two GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) antennas. The power goes through the center conductor of the coaxial cable. Amplifiers in each antenna use the power to increase the strength of the signal before they send it to the INR (Integrated Navigation Radio) receivers.The GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) function sends ARINC (Aeronautical Radio Incorporated) 429 position and velocity data to the ERS (Earth Reference System). The ERS (Earth Reference System) uses GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) data to make aided inertial position data.The INR (Integrated Navigation Radio) system sends ARINC (Aeronautical Radio Incorporated) 429 GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) data through the CDN (Common Data Network) to the FMF (Flight Management Function) for position update.The left INR (Integrated Navigation Radio) receiver also sends ARINC (Aeronautical Radio Incorporated) 429 GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) data to the left TCP (Tuning Control Panel). GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) position shows on the alternate NAV (Navigation) page on the TCP (Tuning Control Panel). The flight crew can use this page to see GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) position if the CDN (Common Data Network) or PDS (Primary Display System) fails.Both INR (Integrated Navigation Radio) receivers send an RS-422 time mark signal to the ERS (Earth Reference System) and the ISS (Integrated Surveillance System).Both INR (Integrated Navigation Radio) receivers receive ARINC (Aeronautical Radio Incorporated) 429 voted inertial data from the FCE (Flight Control Electronics)s. The GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) function uses this position data to help it acquire satellites.Figure\u00a01\u00a0\u00a0INR - GNSS/GPS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR - GNSS/GPS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

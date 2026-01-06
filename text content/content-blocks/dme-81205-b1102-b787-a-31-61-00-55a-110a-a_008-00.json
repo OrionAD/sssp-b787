@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-55a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-55A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CMCF Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - CMCF Overview\nOperation\nDescription1.GeneralYou can use one of these to show the CMCF (Central Maintenance Computing Function):\u25cfUMD (Universal Maintenance Device)\u25cfEFB (Electronic Flight Bag)\u25cfMFD (Multi Function Display).2.Central Maintenance Computing Function AccessTo show the CMCF (Central Maintenance Computing Function) main menu on an MFD (Multi Function Display), do these steps:\u25cfPush the SYS button on an MFK (Multi-Function Keypad) or an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfOn the SYS menu, select MAINT\u25cfOn the MAINT menu, select CENTRAL MAINT.Select a CMCF (Central Maintenance Computing Function) menu item to show the pull-down menu.3.CMCF Menu IndicationsThe CMCF (Central Maintenance Computing Function) has these menu selections:\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS\u25cfHELP.REPORT does not operate on the MFD (Multi Function Display).4.LINE MAINTENANCELINE MAINTENANCE gives access to these:\u25cfINBOUND FLIGHT DECK EFFECTS\u25cfEXISTING FLIGHT DECK EFFECTS\u25cfGROUND TESTS\u25cfSYSTEM CONFIGURATION\u25cfDATALOAD HISTORY.5.EXTENDED MAINTENANCEEXTENDED MAINTENANCE gives access to PRESENT LEG FAULTS and EXISTING FAULTS. The FAULT HISTORY and MAINTENANCE ENABLE/DISABLE selections do not show on the MFD (Multi Function Display).6.OTHER FUNCTIONSOTHER FUNCTIONS gives access to SPECIAL FUNCTIONS.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CMCF OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CMCF OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

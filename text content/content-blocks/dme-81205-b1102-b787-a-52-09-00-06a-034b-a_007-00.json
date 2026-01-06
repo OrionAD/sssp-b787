@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-09-00-06a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "09",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-09-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door Seals - Forward Access Door Seal \u2013 Component Description\nSystems Description Section\n787Door Seals - Forward Access Door Seal\nComponent Description\nDescription1.PurposeThe forward access door seal holds the pressure of the forward EE (Electronic Equipment) bay in flight.2.GeneralThe forward access door seal is not line-replaceable. It is riveted to the door.The seal is on the forward access door all around the outer skin. It fills the space between the door and the seal depressor mounted on the surrounding structure. It is a hollow-cell type of seal inflated by pressurization through regularly spaced holes on the internal faceFigure\u00a01\u00a0\u00a0DOOR SEALS - FORWARD ACCESS DOOR SEAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS - FORWARD ACCESS DOOR SEAL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

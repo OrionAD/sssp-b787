@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-15-00-00a-042a-a_003-00",
+  "ata": "26",
+  "subAta": "15",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-15-00-00A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "APU Fire Detection System \u2013 Description of Function\nSystems Description Section\n787APU Fire Detection System\nDescription of Function\nDescription1.GeneralThe APU (Auxiliary Power Unit) fire detection system uses three dual-channel fire detector elements installed in the APU (Auxiliary Power Unit) compartment. The fire detectors are resistance-type that detect the change in resistance to show fire condition.If the detector is exposed to high temperature and the temperature of the thermistor material increases, the electrical resistance between the two conductors and the sheath decreases. When the resistance decreases to the preset level, the PFPS (Propulsion Fire Protection System) function sends a signal to the DCAF (Display and Crew Alerting Function) and shows the APU (Auxiliary Power Unit) fire indications on the flight deck and the nose landing gear wheel well area.The fire detectors are wired in series so that all three elements from channel A form a loop and all three elements from channel B form a separate loop. In a normal condition, both channel A and channel B must detect a fire condition to indicate an APU (Auxiliary Power Unit) fire.The APU (Auxiliary Power Unit) operates in two different modes: attended mode and unattended mode. The APU (Auxiliary Power Unit) is in attended mode if the airplane is on the ground or in the air and one or both engines are operating. The APU (Auxiliary Power Unit) is in unattended mode if the airplane is on the ground and both engines are not operating.In unattended mode, if a fire condition is detected by one of the loops, channel A or channel B loop, an APU (Auxiliary Power Unit) fire is indicated.In attended mode, both channel A and channel B loops must detect a fire condition to indicate an APU (Auxiliary Power Unit) fire.If APU (Auxiliary Power Unit) fire is detected when the airplane is on the ground, these APU (Auxiliary Power Unit) fire indications show on the flight deck and in the nose landing gear area:\u25cfAPU (Auxiliary Power Unit) fire switch Fire indication shows\u25cfTwo master warning lights illuminate\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows\u25cfAural APU (Auxiliary Power Unit) fire bell sounds\u25cfP40 panel APU (Auxiliary Power Unit) fire indication shows\u25cfHorn in the nose landing gear wheel well sounds.Figure\u00a01\u00a0\u00a0APU FIRE DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE DETECTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

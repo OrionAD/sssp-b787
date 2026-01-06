@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-00a-055c-a_009-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System \u2013 Component Location\nSystems Description Section\n787APU Fuel Feed System\nComponent Location\nDescription1.Left WingThese APU (Auxiliary Power Unit) fuel feed system components are in the left wing:\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump housing\u25cfAPU (Auxiliary Power Unit) fuel feed tubes and shroud.There are only fuel tubes in this section. The shroud that goes around the tubes is in the section that goes below the passenger floor in the fuselage.2.Center Tank \u2013 Between Side-of-Body RibsThese components are in the center fuel tank area between the SOB (Side of Body) ribs.\u25cfAPU (Auxiliary Power Unit) check valve \u25cfAPU (Auxiliary Power Unit) fuel shutoff valve\u25cfAPU (Auxiliary Power Unit) fuel thermal relief valve\u25cfAPU (Auxiliary Power Unit) fuel feed tubes and shroudTo get to these parts, you must go through the access panel in the right wheel well.The shroud that goes around the tubes is in the section that goes below the passenger floor in the fuselage.3.FuselageThe APU (Auxiliary Power Unit) fuel feed tubes go from the center tank to the APU (Auxiliary Power Unit). There are sections below the floor boards in the passenger cabin. The fuel feed tube is in a shroud in this area. The shroud connects to the APU (Auxiliary Power Unit) shroud drain mast in the tailcone.4.Right Main Landing Gear Wheel WellThe shroud also connects to the APU (Auxiliary Power Unit) shroud drain valve. The drain valve is in the right main landing gear wheel well. 5.Left Main Landing Gear Wheel WellThese components are in the left main landing gear wheel well.\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve actuator\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve adapter.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0APU FUEL FEED SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

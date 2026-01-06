@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-71-00-00a-055c-a_009-00",
+  "ata": "24",
+  "subAta": "71",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-71-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Remote Power Distribution System \u2013 Component Location\nSystems Description Section\n787Remote Power Distribution System\nComponent Location\nDescription1.GeneralOdd-numbered RPDU (Remote Power Distribution Unit)s are on the left side of the airplane and even-numbered RPDU (Remote Power Distribution Unit)s are on the right side.2.FuselageRPDU (Remote Power Distribution Unit)s 21 and 22 are above ceiling panels aft of doors 2L and 2R.RPDU (Remote Power Distribution Unit)s 33 and 32 are above ceiling panels forward of doors 3L and 3R.RPDU (Remote Power Distribution Unit)s 31 and 34 are above ceiling panels aft of doors 3L and 3R.RPDU (Remote Power Distribution Unit)s 41 and 42 are above ceiling panels aft of doors 4L and 4R.3.Forward EE BayThese RPDU (Remote Power Distribution Unit)s are on the left side of the NLG (Nose Landing Gear) bay in the forward EE (Electronic Equipment) bay.\u25cfRPDU (Remote Power Distribution Unit) 71 \u2013 gateway\u25cfRPDU (Remote Power Distribution Unit) 73 \u2013 standard\u25cfRPDU (Remote Power Distribution Unit) 75 \u2013 standard.These RPDU (Remote Power Distribution Unit)s are on the right side of the NLG (Nose Landing Gear) bay in the forward EE (Electronic Equipment) bay:\u25cfRPDU (Remote Power Distribution Unit) 72 \u2013 gateway\u25cfRPDU (Remote Power Distribution Unit) 74 \u2013 standard\u25cfRPDU (Remote Power Distribution Unit) 76 \u2013 standard.4.Aft EE BayRPDU (Remote Power Distribution Unit)s 81 and 92 are in the aft EE (Electronic Equipment) bay.RPDU (Remote Power Distribution Unit) 81 is on the E3-1 equipment rack. RPDU (Remote Power Distribution Unit) 81 is a gateway RPDU (Remote Power Distribution Unit).The RPDU (Remote Power Distribution Unit) 92 is on the E4-1 equipment rack. RPDU (Remote Power Distribution Unit) 92 is a standard RPDU (Remote Power Distribution Unit).5.Aft Cargo CompartmentRPDU (Remote Power Distribution Unit) 82 is on the E10 rack. RPDU (Remote Power Distribution Unit) 82 is a gateway RPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0REMOTE POWER DISTRIBUTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0REMOTE POWER DISTRIBUTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

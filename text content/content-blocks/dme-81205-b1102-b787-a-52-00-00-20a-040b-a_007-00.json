@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-00-00-20a-040b-a_007-00",
+  "ata": "52",
+  "subAta": "00",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-00-00-20A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Doors \u2013 General System Description\nSystems Description Section\n787Doors\nGeneral System Description\nDescription1.SubsystemsThese are the subsystems of the doors system:\u25cfDoor seals\u25cfPassenger entry door system\u25cfEmergency exit door system\u25cfForward cargo door assembly\u25cfAft cargo door assembly\u25cfBulk cargo door system\u25cfEquipment compartment exterior doors\u25cfExterior service doors\u25cfInterior doors\u25cfFlight deck security door\u25cfEquipment compartment interior doors\u25cfDoor warning system.Figure\u00a01\u00a0\u00a0DOORS (52-00)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOORS (52-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

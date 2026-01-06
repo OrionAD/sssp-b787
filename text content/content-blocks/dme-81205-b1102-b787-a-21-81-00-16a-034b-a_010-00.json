@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-16a-034b-a_010-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-16A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid Temperature Sensor\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid temperature sensor measures the PECS (Power Electronics Cooling System) cooling fluid supply temperature and sends the temperature data to the CCS (Common Core System).2.General There is a dual-element temperature sensor in each PECS (Power Electronics Cooling System) loop. The temperature sensor is downstream of the junction of two ducts:\u25cfThe PECS (Power Electronics Cooling System) liquid temperature control and 3-way diverter valve (TCV (Temperature Control Valve)) bypass duct\u25cfThe duct from the ram air HX (Heat Exchanger) (PECS (Power Electronics Cooling System)HX (Heat Exchanger)), where the PECS (Power Electronics Cooling System) liquid supply check valve is.The CCS (Common Core System) uses the sensor data to calculate control of the related TCV (Temperature Control Valve). A difference between the readings of the two sensor elements of more than 15\u00b0F (8\u00b0C) causes an invalid temperature condition.Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

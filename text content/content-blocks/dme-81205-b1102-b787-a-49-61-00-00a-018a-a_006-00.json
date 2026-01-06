@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-61-00-00a-018a-a_006-00",
+  "ata": "49",
+  "subAta": "61",
+  "system": "APU",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-61-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Control System \u2013 Introduction\nSystems Description Section\n787APU Control System\nIntroduction\nDescription1.PurposeThe APU (Auxiliary Power Unit) control system controls, monitors, and gives protection for the APU (Auxiliary Power Unit) engine during APU (Auxiliary Power Unit) start, continued operation, and APU (Auxiliary Power Unit) stop.Figure\u00a01\u00a0\u00a0APU CONTROL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU CONTROL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

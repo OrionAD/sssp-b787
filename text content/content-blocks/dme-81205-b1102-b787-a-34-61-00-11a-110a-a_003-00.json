@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-11a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-11A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - PFD/HUD \u2013 Operation\nSystems Description Section\n787Flight Management Function - PFD/HUD\nOperation\nDescription1.GeneralWhen the FMF (Flight Management Function) is active, the master FMF (Flight Management Function) sends speed data. When the VNAV (Vertical Navigation) mode is active, the FMF (Flight Management Function) selected target speed/Mach shows above the speed tape.Maximum maneuver speed shows the highest speed before the start of highspeed buffet. It is a hollow amber bar.V1 is the takeoff decision speed. It shows in green. It is removed after takeoff.VR is the takeoff rotation speed. It shows in green. It is removed after takeoff.V2 is the takeoff safety speed. It shows in green. It is removed when the flaps start to retract.Magenta VNAV (Vertical Navigation) speed band display on the airspeed tape shows the permitted airspeed range for the airplane during VNAV PATH descents with flaps up.VREF is the landing reference speed. The word REF and a tick mark show adjacent to the airspeed tape. They are green.The green VREF and landing flap indication shows at the bottom right of the airspeed tape. It shows the flap/VREF selection.Two flap maneuver speed bugs for flap retraction or extension show as green tick marks with the flap setting on the speed tape. They show for the current and next flap setting.Minimum maneuver speed shows the lowest speed before the start of low speed buffet. It is a hollow amber bar.The active FMF (Flight Management Function) sends this compass data to the primary display system to show on the PFD (Primary Flight Display) and HUD (Head-Up Display):\u25cfHeading\u25cfTrack.Figure\u00a01\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - DISPLAYS - PFD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - DISPLAYS - PFD - OPERATIONFigure\u00a02\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - DISPLAYS - HUD - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - DISPLAYS - HUD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

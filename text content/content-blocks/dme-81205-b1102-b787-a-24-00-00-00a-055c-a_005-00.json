@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-00-00-00a-055c-a_005-00",
+  "ata": "24",
+  "subAta": "00",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-00-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Electrical Power \u2013 Component Location\nSystems Description Section\n787Electrical Power\nComponent Location\nDescription1.GeneralThere are electrical power components in these areas:\u25cfFlight compartment\u25cfForward fuselage\u25cfForward EE (Electronic Equipment) bay\u25cfDoor 1 left\u25cfDoor 2 left\u25cfEngine\u25cfLeft WTBF (Wing-to-Body Fairing)\u25cfRight WTBF (Wing-to-Body Fairing)\u25cfAft EE (Electronic Equipment) bay\u25cfAPU (Auxiliary Power Unit)AGB (Accessory Gear Box).2.Flight CompartmentThe EPS (Electrical Power System) control switches are on the P5 overhead panel.3.Forward FuselageThe forward external power panel is on the left side of the forward fuselage.4.Forward EE BayThese are the components in the forward EE (Electronic Equipment) bay:\u25cfP300 and P400 power distribution panels\u25cfP500 and P600 power conversion panels\u25cfMain battery\u25cfMain BCU (Battery Charger Unit)\u25cfBDM (Battery Diode Module)\u25cfRAT (Ram Air Turbine)GCU (Generator Control Unit).5.Door 1 or Door 2 LeftThe ground service switch is on the flight attendant panel by door 1 left or door 2 left.6.EngineThe VFSG (Variable Frequency Starter Generator)s are on the aft side of the engine AGB (Accessory Gear Box).The VFSG (Variable Frequency Starter Generator)AOHE (Air/Oil Heat Exchanger)s are on the inner fan case liner.7.Right Wing-to-Body FairingThe RAT (Ram Air Turbine) generator is in the right WTBF (Wing-to-Body Fairing) aft of the right main gear.8.Left Wing-to-Body FairingThe aft external power receptacle is in the WTBF (Wing-to-Body Fairing) aft of the left main gear.9.Aft EE BayThese are the components in the aft EE (Electronic Equipment) bay:\u25cfP100 and P200 power distribution panels\u25cfP150 auxiliary power panel\u25cfP700 (E5) and P800 (E6) HVDC (High Voltage DC) panels\u25cfAPU (Auxiliary Power Unit) battery\u25cfAPU (Auxiliary Power Unit) battery charger\u25cfSPU (Start Power Unit).10.APU Accessory GearboxThe ASG (APU Starter Generator)s are on the APU (Auxiliary Power Unit)AGB (Accessory Gear Box).Figure\u00a01\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a03\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - COMPONENT LOCATION - AFT EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

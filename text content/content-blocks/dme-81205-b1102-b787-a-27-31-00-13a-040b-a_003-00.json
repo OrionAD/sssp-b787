@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-13a-040b-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-13A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Elevator Control System \u2013 General System Description\nSystems Description Section\n787Elevator Control System\nGeneral System Description\nDescription1.Components and InterfacesThe elevator control system has these components:\u25cfControl column assembly\u25cfColumn position transducers (6)\u25cfREU (Remote Electronics Unit)s (4)\u25cfPCU (Power Control Unit)s (4)\u25cfColumn force transducers (2)\u25cfControl column dampers (2)\u25cfColumn torque tubes (2)\u25cfColumn breakout mechanisms (2)\u25cfElevator feel and centering mechanism\u25cfElevator feel actuators (2)\u25cfElevator surface panels (2).The elevator control system has these interfaces:\u25cfLeft, center, and right hydraulic systems\u25cfStick shakers (2)\u25cfFCE (Flight Control Electronics) cabinets\u25cfCDN (Common Data Network).2.System DescriptionEach control column connects through a torque tube assembly and control rod to an elevator feel and centering unit. Each torque tube assembly has a stick shaker and a column damper. The captain and first officer control columns connect together through a bus shaft that has a breakout mechanism. If a control column assembly has a jam, the breakout mechanism lets the other control column assembly continue to move for pitch control.The control columns turn the position transducers that are RVDT (Rotary Variable Differential Transformer). There are two RVDT (Rotary Variable Differential Transformer) clusters with three RVDT (Rotary Variable Differential Transformer)s in each cluster. The RVDT (Rotary Variable Differential Transformer)s in each cluster send analog signals to the FCE (Flight Control Electronics) cabinets.The FCE (Flight Control Electronics) cabinets send position command data to an REU (Remote Electronics Unit) at each of the four elevator PCU (Power Control Unit)s. The REU (Remote Electronics Unit) supplies servo control of the related elevator PCU (Power Control Unit). The PCU (Power Control Unit)s hydraulically move the elevator surface panels.The column force transducers measure the total force from the captain and first officer control columns. The transducers send an analog signal to the FCE (Flight Control Electronics) cabinets. The FCE (Flight Control Electronics) cabinets use the signal for flight data recording and column position sensing.The elevator feel and centering mechanism supplies feel forces to the control column assemblies. It also returns the control column assemblies to the neutral position.The feel actuators change the angle of the elevator feel units in proportion to airspeed. The change in angle changes the feel force at the control columns. Stick shaker actuators cause the control columns to shake when the airplane is near a stall condition.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

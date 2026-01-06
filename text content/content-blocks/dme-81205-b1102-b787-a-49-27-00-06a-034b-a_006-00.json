@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-06a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Oil Pressure Relief Valve \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Oil Pressure Relief Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil pressure relief valve opens to let oil go around the supply oil filter if the filter gets clogged.2.GeneralThe valve opens when the differential pressure across the filter is 72.5\u00a0psid (500\u00a0kPa). The valve closes at a minimum differential pressure of 50\u00a0psid (345\u00a0kPa). There is also a dual oil pressure P1/P2 sensor that sends a signal before the pressure relief valve opens. When the differential pressure across the filter element is more than 55\u00a0psid (379\u00a0kPa), the sensor sends a signal to the APUC (Auxiliary Power Unit Controller). Cold oil can also cause a high pressure drop across the filter. Because of this, the APUC (Auxiliary Power Unit Controller) ignores this signal when the oil temperature is less than 85\u00b0F (29\u00b0C).The APU (Auxiliary Power Unit) oil pressure relief valve is on the lower left front of the gearbox.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PRESSURE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PRESSURE RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

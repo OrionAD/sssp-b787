@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-00a-018a-a_009-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-00A-018A-A_009-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Standby Power \u2013 Introduction\nSystems Description Section\n787Standby Power\nIntroduction\nDescription1.GeneralThe standby power system operates when the normal electrical power sources do not supply power to the instrument buses.The Ram Air Turbine (RAT) generator is the normal source of standby power.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAPU (Auxiliary Power Unit)\u25cfATU (Autotransformer Unit)\u25cfATUC (Autotransformer Unit Contactor)\u25cfBB (Backup Bus)ISLN (Isolation)\u25cfBPCU (Bus Power Control Unit)\u25cfCAPT (Captain)\u25cfCCR (Common Computing Resource)\u25cfCIT (Captain Instrument Tie)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEE (Electronic Equipment)\u25cfF/O (First Officer)\u25cfHBB (Hot Battery Bus)\u25cfHYDIF (Hydraulic Interface Function)\u25cfNLG (Nose Landing Gear)\u25cfPOR (Point of Regulation)\u25cfPMG (Permanent Magnetic Generator)\u25cfRAT (Ram Air Turbine)\u25cfRCB (RAT Control Breaker)\u25cfRPDU (Remote Power Distribution Unit)\u25cfTAT (Total Air Temperature)\u25cfTRU (Transformer Rectifier Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0STANDBY POWER - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

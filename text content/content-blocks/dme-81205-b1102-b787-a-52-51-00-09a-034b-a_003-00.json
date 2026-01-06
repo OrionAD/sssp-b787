@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-51-00-09a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "51",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-51-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Security Door - Flight Deck Door Power Switch \u2013 Component Description\nSystems Description Section\n787Flight Deck Security Door - Flight Deck Door Power Switch\nComponent Description\nDescription1.PurposeThe flight deck door power (FD DOOR POWER) switch removes power from the electric door strike. The switch keeps the flight deck door unlocked during ground operations.2.GeneralThe FD DOOR POWER switch is on the WINDOW HEAT/EMER LIGHTS panel on the P5 overhead panel. It is a guarded pushbutton switch.Figure\u00a01\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR POWER SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR POWER SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

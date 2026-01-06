@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-31-00-12a-034b-a_001-00",
+  "ata": "25",
+  "subAta": "31",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-31-00-12A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Galley Systems - Flexible Galley \u2013 Component Description\nSystems Description Section\n787Galley Systems - Flexible Galley\nComponent Description\nDescription1.PurposeThe cabin crew use the center and outboard flexible galleys to stow and prepare passenger meals.2.GeneralThe flexible galleys can be at different locations in the adaptable galley zones. They can be moved forward or aft if the configuration of the passenger cabin changes.The GCU (Galley Cooling Unit) is above the center flexible galley. The GCU (Galley Cooling Unit) is a part of the galley refrigeration system that supplies cold air to the galley food carts. The outboard flexible galleys do not have active refrigeration.Figure\u00a01\u00a0\u00a0GALLEY SYSTEMS - CENTER FLEXIBLE GALLEY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - CENTER FLEXIBLE GALLEY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0GALLEY SYSTEMS - OUTBOARD FLEXIBLE GALLEY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - OUTBOARD FLEXIBLE GALLEY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

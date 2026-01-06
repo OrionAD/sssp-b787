@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-19a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-19A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Torque Tube \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Torque Tube\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap torque tubes transmit torque from the TE (Trailing Edge) flap PDU (Power Drive Unit) through gearboxes to the flap rotary actuators.2.GeneralThere are different lengths of torque tubes in the flap drive system. The torque tubes connect to gearboxes and rotary actuators through diaphragm couplings or universal joints.The TE (Trailing Edge) flap torque tube segments are made of CFRP (Carbon Fiber Reinforced Plastic).Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP TORQUE TUBE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

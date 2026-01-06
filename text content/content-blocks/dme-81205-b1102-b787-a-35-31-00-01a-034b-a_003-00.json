@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-31-00-01a-034b-a_003-00",
+  "ata": "35",
+  "subAta": "31",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-31-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Portable Oxygen System - Portable Oxygen Mask \u2013 Component Description\nSystems Description Section\n787Portable Oxygen System - Portable Oxygen Mask\nComponent Description\nDescription1.GeneralThe single-user portable oxygen cylinder mask is stored in a pouch attached to the cylinder.The portable oxygen cylinder mask has these parts:\u25cfA face cone\u25cfAdjustable headband\u25cfInhalation and exhalation valves\u25cfFlexible hose connected to the low pressure manifold.Figure\u00a01\u00a0\u00a0PORTABLE OXYGEN SYSTEM - PORTABLE OXYGEN MASK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE OXYGEN SYSTEM - PORTABLE OXYGEN MASK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

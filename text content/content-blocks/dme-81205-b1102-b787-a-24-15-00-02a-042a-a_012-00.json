@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-02a-042a-a_012-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-02A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "CMSC System - CMSC Operational Modes \u2013 Description of Function\nSystems Description Section\n787CMSC System - CMSC Operational Modes\nDescription of Function\nDescription1.GeneralThe CMSC (Common Motor Start Controller) can operate in these modes:\u25cfCAC (Cabin Air Compressor)\u25cfHydraulic EMP (Electric Motor Pump)\u25cfNGS (Nitrogen Generation System) compressor\u25cfMES (Main Engine Start)\u25cfAES (APU Engine Start).The CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller)s can also supply power to the left and right RAF (Ram Air Fan)s.The L1 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller) can be used for these operations:\u25cfL1 CAC (Cabin Air Compressor) operation\u25cfAES (APU Engine Start)\u2013 to supply power to the left ASG (APU Starter Generator)\u25cfMES (Main Engine Start)\u2013 to supply power to the L1 VFSG (Variable Frequency Starter Generator).The L2 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller) can be used for these operations:\u25cfL2 CAC (Cabin Air Compressor) operation\u25cfLeft RAF (Ram Air Fan) operation\u25cfRight RAF (Ram Air Fan) operation\u25cfMES (Main Engine Start)\u2013 to supply power to the R1 VFSG (Variable Frequency Starter Generator).NOTE:The L2 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller) can supply power to both the left and right RAF (Ram Air Fan)s at the same time. This normally occurs during taxi.The R1 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller) can be used for these operations:\u25cfR1 CAC (Cabin Air Compressor) operation\u25cfLeft RAF (Ram Air Fan) operation\u25cfMES (Main Engine Start)\u2013 to supply power to the L2 VFSG (Variable Frequency Starter Generator).The R2 CAC (Cabin Air Compressor)CMSC (Common Motor Start Controller) can be used for these operations:\u25cf R2 CAC (Cabin Air Compressor) operation\u25cfNGS (Nitrogen Generation System) operation\u25cfRight RAF (Ram Air Fan) operation\u25cfAES (APU Engine Start)\u2013 to supply power to the right ASG (APU Starter Generator)\u25cfMES (Main Engine Start)\u2013 to supply power to the R2 VFSG (Variable Frequency Starter Generator).The L1, L2, and R1 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller)s operate in the EMP (Electric Motor Pump) mode only.The R2 EMP (Electric Motor Pump)CMSC (Common Motor Start Controller) can be used for these operations:\u25cfLeft EMP (Electric Motor Pump) operation\u25cfNGS (Nitrogen Generation System) operation\u25cfAES (APU Engine Start)\u2013 to supply power to the right ASG (APU Starter Generator).Figure\u00a01\u00a0\u00a0CMSC SYSTEM - CMSC OPERATIONAL MODES - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - CMSC OPERATIONAL MODES - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

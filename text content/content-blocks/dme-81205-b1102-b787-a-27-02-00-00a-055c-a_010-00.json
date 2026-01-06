@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-00a-055c-a_010-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Primary Flight Control Function \u2013 Component Location\nSystems Description Section\n787Primary Flight Control Function\nComponent Location\nDescription1.Flight Deck, P5 Overhead PanelThe PFC (Primary Flight Control) disconnect switch is in the flight deck on the P5 overhead panel. It is labeled PRIMARY FLIGHT COMPUTERS.2.Forward Equipment CenterThese PFCF (Primary Flight Control Function) components are in the forward EE (Electronic Equipment) bay:\u25cfFCE (Flight Control Electronics) cabinet L (left)\u25cfFCE (Flight Control Electronics) cabinet C1 (center 1)\u25cfFCE (Flight Control Electronics) cabinet C2\u25cfFCE (Flight Control Electronics) battery (adjacent to FCE (Flight Control Electronics) cabinet L).FCE (Flight Control Electronics) cabinets L and C1 have these components:\u25cfACE (Actuator Control Electronics) module\u25cfPCM (Power Conditioning Module)\u25cfFCM (Flight Control Module).FCE (Flight Control Electronics) cabinet C2 has these components:\u25cfACE (Actuator Control Electronics) module\u25cfPCM (Power Conditioning Module).3.Aft Equipment CenterFCE (Flight Control Electronics) cabinet R is in the aft EE (Electronic Equipment) bay. It has these components:\u25cfACE (Actuator Control Electronics) module\u25cfPCM (Power Conditioning Module)\u25cfFCM (Flight Control Module).\u25cfFCE (Flight Control Electronics) battery (adjacent to R (Right)FCE (Flight Control Electronics) cabinet).4.Forward Cargo CompartmentThe four DMRS (Direct Mode Rate Sensor) are in the forward cargo compartment (mix bay area).5.Horizontal Stabilizer CompartmentThese PFCF (Primary Flight Control Function) components are on the left side in the horizontal stabilizer compartment:\u25cfRudder hydraulic fuse\u25cfHydraulic check valve.6.Left Aft Wing SparThese PFCF (Primary Flight Control Function) components are on the left aft wing spar:\u25cfWing hydraulic fuses \u2013 one below spoiler 1 and one below spoiler 3\u25cfWing hydraulic check valves \u2013 one below spoiler 1 and one below spoiler 3.7.Right Aft Wing SparThese PFCF (Primary Flight Control Function) components are on the right aft wing spar:\u25cfWing hydraulic fuses \u2013 one below spoiler 12 and one below spoiler 14\u25cfHydraulic check valves \u2013 one below spoiler 11 and one below spoiler 14.Figure\u00a01\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - COMPONENT LOCATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - COMPONENT LOCATION - 1Figure\u00a02\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - COMPONENT LOCATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - COMPONENT LOCATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

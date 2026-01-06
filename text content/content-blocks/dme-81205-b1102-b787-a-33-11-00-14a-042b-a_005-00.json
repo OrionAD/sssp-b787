@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-14a-042b-a_005-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-14A-042B-A_005-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination - Miscellaneous Light Power Control Unit \u2013 Description of Interface\nSystems Description Section\n787Flight Compartment Illumination - Miscellaneous Light Power Control Unit\nDescription of Interface\nDescription1.ControlThese light controls for the flight deck lights have an interface with the Miscellaneous Light PCU (Power Control Unit):\u25cfCHART (HEATERS panel P13)\u25cfCHART (HEATERS panel P14)\u25cfWORK TABLE (HEATERS panel P13)\u25cfWORK TABLE (HEATERS panel P14)\u25cfMAP (captain glareshield panel on P7)\u25cfMAP (first officer glareshield panel on P7)\u25cfFLOOR LIGHTS (observer audio control panel on P8).2.PowerThe R (Right) bus sends 28V (Volts)DC (Direct Current) power to these RPDU (Remote Power Distribution Unit)s:\u25cfRPDU (Remote Power Distribution Unit) 76\u25cfRPDU (Remote Power Distribution Unit) 75.The L (Left) bus sends 28V (Volts)DC (Direct Current) power to RPDU (Remote Power Distribution Unit) 71.The Miscellaneous Light PCU (Power Control Unit) sends power to these lights:\u25cfFloor lights\u25cfFootwell lights\u25cfTable lights\u25cfChart lights\u25cfMap lights.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - MISCELLANEOUS LIGHT POWER CONTROL UNIT - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - MISCELLANEOUS LIGHT POWER CONTROL UNIT - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

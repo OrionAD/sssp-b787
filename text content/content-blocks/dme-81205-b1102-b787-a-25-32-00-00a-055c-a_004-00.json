@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-32-00-00a-055c-a_004-00",
+  "ata": "25",
+  "subAta": "32",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-32-00-00A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Galley Equipment \u2013 Component Location\nSystems Description Section\n787Galley Equipment\nComponent Location\nDescription1.LocationsThe galley equipment is in each of the galleys. The trash compactor is below the galley work deck.Figure\u00a01\u00a0\u00a0GALLEY EQUIPMENT- COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY EQUIPMENT- COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

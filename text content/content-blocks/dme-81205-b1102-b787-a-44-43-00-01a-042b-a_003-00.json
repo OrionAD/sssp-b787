@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-01a-042b-a_003-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-01A-042B-A_003-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System \u2013 Description of Interface\nSystems Description Section\n787Ground Crew Call System\nDescription of Interface\nDescription1.GeneralThe ground crew call system uses the CSSC (Cabin Services System Controller) and the DCAF (Display and Crew Alerting Function) to send signals between the flight crew and the ground crew. Software in the CCR (Common Computing Resource) cabinet and a SSPC (Solid State Power Controller) in the SPDU (Secondary Power Distribution Unit) is used to power the ground crew call horn.2.Cabin Services System ControllerThe nose gear P40 panel sends a flight deck call discrete to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a flight call signal to the ACP (Audio Control Panel) and gets a flight call reset signal from the ACP (Audio Control Panel). The TCP (Tuning Control Panel) or FDH (Flight Deck Handset) sends dial code information to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a flight deck call signal to the DCAF (Display and Crew Alerting Function) in the CCR (Common Computing Resource) cabinet.3.Display and Crew Alerting FunctionThe DCAF (Display and Crew Alerting Function) makes a chime come on using the comm/warning speaker connected to the ACP (Audio Control Panel) and shows a message on EICAS (Engine Indication and Crew Alerting System).4.Ground Crew Call Horn FunctionSmall applications software in the CCR (Common Computing Resource) cabinets make the ground crew call sound using a SSPC (Solid State Power Controller) in the SPDU (Secondary Power Distribution Unit) in the P300 panel.5.P300 PanelRelays in the P300 panel and a discrete output from the IRU (Inertial Reference Unit) and AHRU (Attitude and Heading Reference Unit) make the ground crew call horn sound when the IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) is on secondary power.Figure\u00a01\u00a0\u00a0GROUND CREW CALL SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

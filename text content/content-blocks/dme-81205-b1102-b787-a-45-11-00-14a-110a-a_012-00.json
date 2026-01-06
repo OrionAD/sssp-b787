@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-14a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-14A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Main Menu Selections \u2013 Operation\nSystems Description Section\n787CMCF - Main Menu Selections\nOperation\nDescription1.GeneralThe CMCF (Central Maintenance Computing Function) has menus that show below the main menu selections. These menus are drop-down menus. The drop-down menus give access to functions that are related to a task. A maximum of four CMCF (Central Maintenance Computing Function) sessions can operate at the same time.2.Main Menu SelectionYou use these devices to use the CMCF (Central Maintenance Computing Function):\u25cfUMD (Universal Maintenance Device)\u25cfMFD (Multi Function Display)\u25cfEFB (Electronic Flight Bag)DU (Display Unit).These are the CMCF (Central Maintenance Computing Function) main menu selections:\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS\u25cfHELP\u25cfREPORT.The HELP and REPORT selections are not available on the MFD (Multi Function Display).3.Line Maintenance SelectionThe LINE MAINTENANCE selection shows menus that help with maintenance that you normally do when the airplane is at a gate. When you select LINE MAINTENANCE, a drop-down menu shows. These are the selections available on that menu:\u25cfINBOUND FLIGHT DECK EFFECTS\u25cfEXISTING FLIGHT DECK EFFECTS\u25cfGROUND TESTS\u25cfSYSTEM CONFIGURATION\u25cfDATALOAD HISTORY\u25cfEXIT MAINTENANCE.4.Extended Maintenance SelectionThe EXTENDED MAINTENANCE selection gives access to functions that you usually do when more ground time is available.When you select EXTENDED MAINTENANCE, a drop-down menu shows. These are the selections available on that menu:\u25cfPRESENT LEG FAULTS\u25cfEXISTING FAULTS\u25cfFAULT HISTORY\u25cfMAINTENANCE ENABLE/DISABLE\u25cfEXIT MAINTENANCE.5.Other Functions SelectionThe OTHER FUNCTIONS selection gives access to more complex maintenance functions.When you select OTHER FUNCTIONS, a menu shows. These are the selections available on that menu:\u25cfINPUT MONITORING\u25cfENGINE BALANCING\u25cfSHOP FAULTS\u25cfPROXIMITY SENSOR RIGGING\u25cfCENTRAL MAINTENANCE COMPUTER SWITCH CONTROL\u25cfSPECIAL FUNCTIONS\u25cfEXIT MAINTENANCE.6.Help SelectionThe HELP selection gives access to SCREEN HELP or GENERAL HELP. The help that is available is defined in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information). The HELP selection is not active when CMCF (Central Maintenance Computing Function) shows on the MFD (Multi Function Display).7.Report SelectionThe REPORT selection lets you send reports to these locations:\u25cfFlight deck printer\u25cfCore network FSM (File Server Module)s\u25cfData link to a ground station.These are the selections available on the REPORT menu:\u25cfREPORT PAGE DATA\u25cfPRESENT LEG FAULTS SUMMARY REPORT\u25cfDETAILED PRESENT LEG FAULTS SUMMARY REPORT\u25cfFAULT HISTORY SUMMARY REPORT\u25cfEXISTING FAULTS SUMMARY REPORT\u25cfALL SYSTEMS CONFIGURATION SUMMARY REPORT\u25cfCABIN SERVICES SYSTEM FAULT SUMMARY REPORT\u25cfOUTPUT STATUS.The REPORT selection is not active when CMCF (Central Maintenance Computing Function) shows on the MFD (Multi Function Display).Figure\u00a01\u00a0\u00a0CMCF - CMCF MAIN MENU SELECTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - CMCF MAIN MENU SELECTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

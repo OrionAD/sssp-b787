@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-08a-034b-a_005-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-08A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Isolation Valve Adapter \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Isolation Valve Adapter\nComponent Description\nDescription1.PurposeThe isolation valve adapter connects the isolation valve actuator to the front wing spar and the isolation valve driveshaft.2.GeneralThe isolation valve adapter is a platform to install the isolation valve actuator and provides coupling for the actuator and driveshaft. There is an isolation valve adapter for each tank on the forward wing spar.Alignment pins on the adapter align the isolation valve actuator to the isolation valve adapter during installation.Position indication marks on the adapter use the driveshaft slot to show the position of the isolation valve body. The isolation valves can be manually moved to either the open or closed positions.Access to the isolation valve adapters is on the forward wing spar:\u25cfLeft tank \u2013 leading edge to forward wing spar access panel 511FB\u25cfCenter tank \u2013 leading edge to forward wing access panel 611CB\u25cfRight tank \u2013 leading edge to forward wing access panel 611FB.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE ADAPTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE ADAPTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

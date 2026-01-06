@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-31-00-00a-110a-a_005-00",
+  "ata": "56",
+  "subAta": "31",
+  "system": "Windows",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-31-00-00A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Door-Mounted Windows \u2013 Operation\nSystems Description Section\n787Door-Mounted Windows\nOperation\nDescription1.GeneralAn EDW (Electrically Dimmable Window) switch/controller in the liner above the window lets the flight attendants control the quantity of light that comes through the window.2.OperationThe door-mounted EDW (Electrically Dimmable Window) switch/controller has two light settings: clear and dark. The flight attendant uses a switch/controller above the window to choose the light setting. The switch/controller has an upper half, a lower half, and five blue LED (Light Emitting Diode)s. The upper half of the switch is for making the window clear, and the lower half is for making the window dark. When the window is clear, no LED (Light Emitting Diode)s are on. When the window is dark, the lowest LED (Light Emitting Diode) is on. When the window is changing from one state to the other, the same LED (Light Emitting Diode) pulses.If one half of the switch/controller fails, you override it by pushing and holding the other half of the switch for 10 seconds. For example, if the window is dark and pushing the upper half of the switch fails to make the window clear, push and hold the lower half of the switch for 10 seconds.Figure\u00a01\u00a0\u00a0DOOR-MOUNTED WINDOWS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED WINDOWS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

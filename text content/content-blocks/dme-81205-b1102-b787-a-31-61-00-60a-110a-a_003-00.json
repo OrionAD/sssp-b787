@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-60a-110a-a_003-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-60A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Heading Reference Switch \u2013 Operation\nSystems Description Section\n787Primary Display System - Heading Reference Switch\nOperation\nDescription1.Heading Reference SwitchThe heading reference switch is on the PFC (Primary Flight Control)/IRS (Inertial Reference System)/HR (Heading Reference) control panel. You use the heading reference switch to change between a magnetic heading reference and a true heading reference for the display system.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEADING REFERENCE SWITCH - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEADING REFERENCE SWITCH - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

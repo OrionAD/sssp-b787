@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-08a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-08A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Control Panel \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Control Panel\nComponent Description\nDescription1.PurposeThe FCP (Fuel Control Panel) gives inputs and indications for control of the following:\u25cfBoost pumps\u25cfOJ (Override/Jettison) pumps\u25cfFuel crossfeed valve\u25cfFuel balance function.2.GeneralThe FCP (Fuel Control Panel) is in the P5 overhead panel and has eight switches for system control. The switches give inputs to the CCS (Common Core System)FQMS (Fuel Quantity Management System) function. The CCS (Common Core System)FQMS (Fuel Quantity Management System) gives outputs through RDC (Remote Data Concentrator)s for control of a valve or a pump. The following switches are on the FCP (Fuel Control Panel):\u25cfPUMPS FWD and PUMPS AFT (left and right, four total) \u2013 control the main tank boost pumps\u25cfCENTER PUMPS (left and right, two total) \u2013 control the center tank OJ (Override/Jettison) pumps\u25cfCROSSFEED \u2013 controls the crossfeed valve \u25cfBALANCE \u2013 controls the fuel balance function.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

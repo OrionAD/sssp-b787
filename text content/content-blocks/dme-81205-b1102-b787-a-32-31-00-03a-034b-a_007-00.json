@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-03a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - NLG Bypass/Auto-off Valve Module \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - NLG Bypass/Auto-off Valve Module\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) bypass/auto-off valve module opens and closes center hydraulic system pressure to the NLG (Nose Landing Gear) extension/retraction components.2.GeneralEnable solenoids operate the NLG (Nose Landing Gear) bypass/auto-off valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function closes the NLG (Nose Landing Gear) bypass/auto-off valve module after an NLG (Nose Landing Gear) retraction sequence in normal flight. An internal spring holds the valve module closed.The bypass/auto-off valve is sized for the maximum flow rate required to operate the NLG (Nose Landing Gear) and NLG (Nose Landing Gear) doors.3.LocationThe NLG (Nose Landing Gear) bypass/auto-off valves are in the NWW (Nose Wheel Well).4.Functional DescriptionThe valve is a two-position valve (enable and bypass) and controlled by a dual-coil solenoid. If the solenoids are energized and center hydraulic system pressure is available, the valve is pressure-driven to the enable position and supplies pressure to the NLG (Nose Landing Gear) normal actuation system. When electrical power is removed from the enable solenoids, the valve is spring-driven to the bypass/auto-off position.The valve will be de-energized 10 seconds after the landing gear is retracted and the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) software agrees. The valve will also de-energize when the alternate extension system is used (to include ground door operation).Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - NLG BYPASS/AUTO-OFF VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - NLG BYPASS/AUTO-OFF VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

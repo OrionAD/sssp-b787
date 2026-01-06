@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-13a-034b-a_013-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-13A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - Engine Anti-Ice Controller Air Cooler \u2013 Component Description\nSystems Description Section\n787Engine Anti-Ice - Engine Anti-Ice Controller Air Cooler\nComponent Description\nDescription1.PurposeThe EAI (Engine Anti-Ice)CAC (Controller Air Cooler) decreases the temperature of the muscle air supply that goes to the EAI (Engine Anti-Ice) valve controller.2.GeneralThe CAC (Controller Air Cooler) has four openings for air. There are two air inlets. One of the inlets is for hot, high-pressure air. The other inlet is for cool fan air. There are two outlets. One is for the cool, high-pressure air that goes to the EAI (Engine Anti-Ice) valve controller. The other outlet is for the exhaust of the used fan air. There is no control of the CAC (Controller Air Cooler).Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE CONTROLLER AIR COOLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE CONTROLLER AIR COOLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

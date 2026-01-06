@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-21a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-21A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Fan Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Fan Pressure Sensor\nComponent Description\nDescription1.PurposeThe RAF (Ram Air Fan) pressure sensor senses pressure on both sides of the RAF (Ram Air Fan) to prevent damage to the RAF (Ram Air Fan).2.GeneralEach RAF (Ram Air Fan) has a pressure sensor to monitor for ram air blockage and surge conditions to prevent damage to the RAF (Ram Air Fan). The sensors are installed forward of the RAF (Ram Air Fan) on the ram air outlet header. A low pressure port is on the ram air outlet header. A tube connects from the low pressure port on the ram air outlet header to the low pressure input of the pressure sensor. A high pressure port is on the outlet end of the RAF (Ram Air Fan). A tube connects the high pressure port on the RAF (Ram Air Fan) to the high pressure input of the pressure sensor.Pressure data is sent to the PCU (Pack Control Unit). The PCU (Pack Control Unit) uses pressure data to control the operational speed of the RAF (Ram Air Fan). When the airplane is on the ground and a ram air blockage is detected, the PCU (Pack Control Unit) reduces the RAF (Ram Air Fan) speed to 7,000 RPM (Revolutions Per Minute) to prevent RAF (Ram Air Fan) damage. Pack flow will also be reduced to prevent the CAC (Cabin Air Compressor) motor from overheating. A maintenance message will be generated when a RAF (Ram Air Fan) blockage is detected.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR FAN PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15;\nLINE 22 POST-001~POST-999 B787-81205-SB210056-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

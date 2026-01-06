@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-30a-110a-a_013-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-30A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Day/Night Modes \u2013 Operation\nSystems Description Section\n787EFB - Day/Night Modes\nOperation\nDescription1.GeneralThe EFB (Electronic Flight Bag)DU (Display Unit) has day and night modes, which make it easier to see the EFB (Electronic Flight Bag) display for day or night operations. To do this, the EFB (Electronic Flight Bag) lets you change how the display shows documents and diagrams. The day mode shows a white background and black text on the display. The night mode shows a black background and white text on the display.To change the display mode, select DOCUMENTS on the EFB (Electronic Flight Bag) MAIN MENU page. A document or diagram must show on the display before you can change the display mode. Select any document or diagram. On the DOCUMENTS VIEW CONTENT page, select the MENU button. A submenu shows EFB (Electronic Flight Bag) options for that document or diagram. If the document on the EFB (Electronic Flight Bag) is in the night mode, select DAY MODE to change to the day mode. If the document on the EFB (Electronic Flight Bag) is in the day mode, select NIGHT MODE to change to the night mode. Select HIDE MENU to close the submenus and return the HIDE MENU button back to MENU.Figure\u00a01\u00a0\u00a0EFB - DAY/NIGHT MODES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - DAY/NIGHT MODES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

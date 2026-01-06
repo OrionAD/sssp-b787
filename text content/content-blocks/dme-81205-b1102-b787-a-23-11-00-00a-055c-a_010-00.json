@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-00a-055c-a_010-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "High Frequency Communication System \u2013 Component Location\nSystems Description Section\n787High Frequency Communication System\nComponent Location\nDescription1.Aft Cargo BayThe two HF (High Frequency) transceivers are in the E-11 rack forward of the aft cargo door. The top transceiver is the left HF (High Frequency) transceiver. The bottom transceiver is the right HF (High Frequency) transceiver.2.Vertical StabilizerThese HF (High Frequency) communication system components are on the vertical stabilizer:\u25cfHF (High Frequency) communication antenna\u25cfLeft HF (High Frequency) coupler\u25cfRight HF (High Frequency) coupler.The components are in the middle of the leading edge of the vertical stabilizer.Figure\u00a01\u00a0\u00a0HIGH FREQUENCY COMMUNICATION SYSTEM - COMPONENT LOCATION - AFT CARGO BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH FREQUENCY COMMUNICATION SYSTEM - COMPONENT LOCATION - AFT CARGO BAYFigure\u00a02\u00a0\u00a0HIGH FREQUENCY COMMUNICATION SYSTEM - COMPONENT LOCATION - VERTICAL STABILIZER\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH FREQUENCY COMMUNICATION SYSTEM - COMPONENT LOCATION - VERTICAL STABILIZERLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

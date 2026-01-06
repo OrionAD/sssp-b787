@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-11a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-11A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Skin, Stringer and Ribs Structure \u2013 General System Description\nSystems Description Section\n787Wings - Skin, Stringer and Ribs Structure\nGeneral System Description\nDescription1.GeneralThe wing box panels form the upper and lower aerodynamic surface of the wing. They support the vertical and chordwise bending, shear caused by torsion, and local aerodynamic pressure loads. Also, the panels react local attachment loads from the leading and trailing edge high-lift devices as well as nacelle and main landing gear support fittings. The panel construction is co-bonded with I-stiffened skins. Each upper and lower panel is a one-piece cover. The material used for the panels is BMS 8-276, form 3, grade 190 tape. The spars form the forward and aft boundaries of the wing box. The spars carry primarily vertical and torsional shear in the webs. The chords carry vertical and chordwise bending loads. Also, the spars react local attachment loads from the leading and trailing edge high lift devices and the nacelle and main landing gear support fittings. Similar to the wing panels, the spars and spar stiffeners are made of BMS 8-276, form 3, grad 190, carbon fiber reinforced plastic (CFRP) tape. The spars are one-piece channel sections.The wing ribs provide support for the panels as the wing bends. Also, the ribs resist fuel tank pressures and external air-loads. Almost all of the ribs are integrally machined parts made from 7000 series aluminum plate.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - SKIN, STRINGER AND RIBS STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - SKIN, STRINGER AND RIBS STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-30a-042b-a_007-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-30A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Blower - Power \u2013 Description of Interface\nSystems Description Section\n787Vacuum Waste System - Vacuum Blower - Power\nDescription of Interface\nDescription1.GeneralThe vacuum blower motor operates on 235V (Volts)AC (Alternating Current), 3-phase, 360 to 800 Hz (Hertz) power. The P100 panel supplies 235V (Volts)AC (Alternating Current) power to the left vacuum blower. The P200 panel supplies 235V (Volts)AC (Alternating Current) power to the right vacuum blower.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER - POWER - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER - POWER - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

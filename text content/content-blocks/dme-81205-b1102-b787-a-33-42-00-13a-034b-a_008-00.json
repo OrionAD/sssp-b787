@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-13a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-13A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights - Double Power Supply \u2013 Component Description\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights - Double Power Supply\nComponent Description\nDescription1.PurposeThe double power supply gives power to the NLG (Nose Landing Gear) landing and taxi lights.2.Physical DescriptionThe double power supply has two channels. One channel gives power to one NLG (Nose Landing Gear) landing light. One channel gives power to one NLG (Nose Landing Gear) taxi light.The double power supply is in the forward EE (Electronic Equipment) compartment.Figure\u00a01\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DOUBLE POWER SUPPLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DOUBLE POWER SUPPLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

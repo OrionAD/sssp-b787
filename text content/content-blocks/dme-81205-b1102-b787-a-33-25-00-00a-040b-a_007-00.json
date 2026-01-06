@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-25-00-00a-040b-a_007-00",
+  "ata": "33",
+  "subAta": "25",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-25-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Lavatory Call Lights and Master Call Light Modules \u2013 General System Description\nSystems Description Section\n787Lavatory Call Lights and Master Call Light Modules\nGeneral System Description\nDescription1.GeneralThe lavatory call switches are in each lavatory. The lavatory call lights are above the door on the exterior of each lavatory.The lavatory call switch sends a signal through the CSS (Cabin Services System) to show the call light. The CSS (Cabin Services System) shows the light on the MCL (Master Call Light) modules.2.Components and InterfacesThe lavatory call light does these functions:\u25cfCall\u25cfOccupied\u25cfReset.The lavatory call switch and lights interface with the CSS (Cabin Services System) to show the MCL (Master Call Light) modules. The CSS (Cabin Services System) shows the lavatory-occupied lights on the exterior of the lavatory. The CSS (Cabin Services System) shows the lavatory-occupied indication on the cabin signs.3.System DescriptionThe lavatory call switch sends a signal through the CSS (Cabin Services System) to the lavatory call light, MCL (Master Call Light) modules, and the CAP (Cabin Attendant Panel) menu.The CSS (Cabin Services System) sends a signal when the lavatory door is locked. The cabin signs and lavatory call light show occupied.Figure\u00a01\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

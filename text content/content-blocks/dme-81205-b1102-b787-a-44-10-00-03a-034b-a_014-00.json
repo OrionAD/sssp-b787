@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-03a-034b-a_014-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-03A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Speaker Drive Module \u2013 Component Description\nSystems Description Section\n787Cabin Core Systems - Speaker Drive Module\nComponent Description\nDescription1.PurposeThe SDM (Speaker Drive Module) changes digital audio to analog signals that operate the cabin speakers.2.GeneralInternal software controls the SDM (Speaker Drive Module) volume level settings independently for each of one to four speakers.The SDM (Speaker Drive Module) gets 28V (Volts)DC (Direct Current) power from a RPDU (Remote Power Distribution Unit).These are the physical characteristics of the SDM (Speaker Drive Module):\u25cfWidth: 6.54\u00a0in. (166.12\u00a0mm)\u25cfLength: 6.57\u00a0in. (166.88\u00a0mm)\u25cfHeight: 2.27\u00a0in. (57.66\u00a0mm)\u25cfWeight: 1.39\u00a0lb (0.63\u00a0kg) (maximum).These are the connectors on the SDM (Speaker Drive Module):\u25cfJ1: data input/output\u25cfJ2: audio out\u25cfJ3: not used.The SDM (Speaker Drive Module) has two LED (Light Emitting Diode)s:\u25cfGreen \u2013 power\u25cfAmber \u2013LAN (Local Area Network).Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - SPEAKER DRIVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - SPEAKER DRIVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

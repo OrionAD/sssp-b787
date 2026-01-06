@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-01a-042a-a_011-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-01A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System \u2013 Description of Function\nSystems Description Section\n787Ground Crew Call System\nDescription of Function\nDescription1.PowerElectrical power to operate the ground crew call horn module comes from the P300 power distribution panel. When normal electrical power is on, an SPDU (Secondary Power Distribution Unit) connects 28V (Volts)DC (Direct Current) power to the ground crew call horn module for these conditions:\u25cfGround crew call\u25cfLoss of equipment cooling\u25cfAPU (Auxiliary Power Unit) fire.To use the software and the SSPC (Solid State Power Controller) to activate and power the horn, there must be power on the DC (Direct Current) buses. HBB (Hot Battery Bus) power connects to the ground crew call horn module when the ERS (Earth Reference System) is on battery power.2.Ground Crew to Flight Deck FunctionThe ground crew uses the FLIGHT DECK CALL SW (switch) on the P40 panel to make a flight deck call. The switch connects a ground discrete through a RDC (Remote Data Concentrator) to the CDN (Common Data Network). The CSSC (Cabin Services System Controller) uses the CDN (Common Data Network) data to cause these flight deck indications:\u25cfFLT CALL light on the ACP (Audio Control Panel)\u25cfChime\u25cfEICAS (Engine Indication and Crew Alerting System) message.3.Flight Deck to Ground Crew Call FunctionYou can use the TCP (Tuning Control Panel) or the FDH (Flight Deck Handset) to make a ground crew call from the flight compartment. The cabin interphone menu on the TCP (Tuning Control Panel) sends data through an RDC (Remote Data Concentrator) to the CDN (Common Data Network). The CSSC (Cabin Services System Controller) uses CDN (Common Data Network) data to cause the CCS (Common Core System) to send a ground crew call command to the P300 power panel. The P300 panel then connects 28V (Volts)DC (Direct Current) power to the ground crew call horn for 3 seconds.If you use the FDH (Flight Deck Handset) to make the ground crew call, the data goes through the forward CZU (Cabin Zone Unit) to the CSSC (Cabin Services System Controller).4.System Alert to Ground Crew Call FunctionThe ECS (Equipment Cooling System) function in the CCS (Common Core System) sends data on the CDN (Common Data Network) when there is a low flow in the forward or aft ECS (Equipment Cooling System)s. This causes the ground crew call horn to come on continuously.The PFPS (Propulsion Fire Protection System) function in the CCS (Common Core System) sends data on the CDN (Common Data Network) when there is an APU (Auxiliary Power Unit) fire. This causes the ground crew call horn to come on at 1 Hz (Hertz) intervals.The ERS (Earth Reference System) energizes a relay in the P300 power panel if the ERS (Earth Reference System) is on battery power. This causes the ground crew call horn to come on continuously.Figure\u00a01\u00a0\u00a0GROUND CREW CALL - GROUND CREW CALL HORN - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL - GROUND CREW CALL HORN - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

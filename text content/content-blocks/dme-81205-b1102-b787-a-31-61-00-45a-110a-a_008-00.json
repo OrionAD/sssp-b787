@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-45a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-45A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Page Auto/Manual Events \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Page Auto/Manual Events\nOperation\nDescription1.GeneralSystem snapshot data for various systems shows in the MANUAL and AUTO columns on the maintenance data pages. Use the DISPLAY and SHOW LIST selections in these columns to see the snapshot data for the system listed on the left.DISPLAY shows when one MANUAL or AUTO snapshot is in memory.SHOW LIST shows when there is more than one snapshot for the system.When you select SHOW LIST, a menu shows a list of the snapshots that are in memory for the system. The date and time for each snapshot shows. AUTO event snapshots also show the associated message. Select DISPLAY to show the snapshot data you want to see.There can be a maximum of five MANUAL and five AUTO snapshots in memory. If there are five MANUAL snapshots in memory and you make another MANUAL snapshot, the new snapshot replaces the oldest one. If there are five AUTO snapshots in memory, no more AUTO snapshots for the system can occur.Use ERASE SELECTION to erase MANUAL and AUTO snapshot data.To make a manual event snapshot, do one of these:\u25cfPush the EICAS EVENT RCD (record) switch on the aisle stand \u2013 takes a snapshot of all maintenance pages\u25cfSelect RECORD at the bottom of the real-time maintenance page \u2013 takes a snapshot of only the maintenance pages in the selected ATA chapter.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE AUTO/MANUAL EVENTS - OPERATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE AUTO/MANUAL EVENTS - OPERATION - 1Figure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE AUTO/MANUAL EVENTS - OPERATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE AUTO/MANUAL EVENTS - OPERATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

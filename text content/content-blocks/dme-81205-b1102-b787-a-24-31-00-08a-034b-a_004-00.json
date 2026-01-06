@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-08a-034b-a_004-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-08A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Enclosure Door \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Enclosure Door\nComponent Description\nDescription1.PurposeThe battery enclosure door seals the battery enclosure. There are 45 bolts, with nuts and washers, that hold it to the battery enclosure. The battery connection is part of the enclosure door.Figure\u00a01\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY ENCLOSURE DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

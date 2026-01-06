@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-25-00-02a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "25",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-25-00-02A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Autotransformer Unit - ATU \u2013 Component Description\nSystems Description Section\n787Autotransformer Unit - ATU\nComponent Description\nDescription1.GeneralThe ATU (Autotransformer Unit) is a transformer that operates in two directions. When there is 235V (Volts)AC (Alternating Current) available, it changes the 235V (Volts)AC (Alternating Current) variable frequency power to 115V (Volts)AC (Alternating Current) variable frequency power.On the ground with forward external power connected, the ATU (Autotransformer Unit) converts 115V (Volts)AC (Alternating Current) power to 235V (Volts)AC (Alternating Current) power.The forward equipment cooling system normally supplies cooling for the ATU (Autotransformer Unit)s.These are the KW (Kilowatt) rates for the ATU (Autotransformer Unit)s:\u25cf90 KW (Kilowatt) (continuous)\u25cf135 KW (Kilowatt) (5 minutes)\u25cf180 KW (Kilowatt) (5 seconds).If there is an equipment cooling system failure, the ATU (Autotransformer Unit)s are rated at 20 KW (Kilowatt) for 345 minutes. This is to satisfy the ETOPS (Extended Twin Operations) requirement.2.Physical CharacteristicsThese are the properties of the ATU (Autotransformer Unit):\u25cfWeight: 44.0\u00a0lb (20.0\u00a0kg) (approximate)\u25cfLength: 12.85\u00a0in. (32.6\u00a0cm)\u25cfWidth: 10.5\u00a0in. (26.7\u00a0cm)\u25cfHeight: 5.12\u00a0in. (13.0\u00a0cm).There are three high voltage terminals on the front for the 235V (Volts)AC (Alternating Current) variable frequency 3-phase power.There are three terminals for the low voltage 115V (Volts)AC (Alternating Current) variable frequency 3-phase power plus a neutral terminal on the lower front of the ATU (Autotransformer Unit).The J1 connector is at the top front of the ATU (Autotransformer Unit) assembly and is the ATU (Autotransformer Unit) current transformer output.Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER UNIT - ATU - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - ATU - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

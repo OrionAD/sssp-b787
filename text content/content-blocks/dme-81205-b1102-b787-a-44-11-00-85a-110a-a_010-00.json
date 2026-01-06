@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-85a-110a-a_010-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-85A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Configuration Database Reports - CSSC \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Configuration Database Reports - CSSC\nOperation\nDescription1.GeneralTo see data for the CSSC (Cabin Services System Controller) discretes, do these steps:\u25cfSelect the CSS CONTROLLER (CSSC) button from the CONFIGURATION DATABASE REPORTS menu.\u25cfSelect the DISCRETES button.The CONFIGURATION DATABASE REPORT FOR CSS CONTROLLER (CSSC) - DISCRETES screen shows.To see data for the CSSC (Cabin Services System Controller)RDC (Remote Data Concentrator) discretes, do these steps:\u25cfSelect the CSS CONTROLLER (CSSC) button from the CONFIGURATION DATABASE REPORTS menu.\u25cfSelect the RDC DISCRETES button.The CONFIGURATION DATABASE REPORT FOR CSS CONTROLLER (CSSC) - RDC screen shows.These report screens show this data for the CSSC (Cabin Services System Controller):\u25cfAddress\u25cfLocation\u25cfPorts associated with the CSSC (Cabin Services System Controller).NOTE:Use the CONFIGURATION DATABASE REPORTS menu to find the address for the COMMANDED OUTPUT functions.2.Scroll OperationThe list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - CSSC - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - CSSC - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

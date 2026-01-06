@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-02a-034b-a_006-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Control Valves - Ram Air Control Valve \u2013 Component Description\nSystems Description Section\n787Control Valves - Ram Air Control Valve\nComponent Description\nDescription1.PurposeThe ram air control valve controls the airflow through the HX (Heat Exchanger) intercooling and main cooling circuits. This controls the temperature of the compressed air that goes to the ASM (Air Separation Module) from the MDC (Motor Driven Compressor).2.GeneralThe ram air control valve uses a rotary actuator to control a butterfly valve. The butterfly valve has an internal bypass. The internal bypass makes sure that there is always airflow in the motor cooler circuit of the HX (Heat Exchanger) to maximize cooling to the air bearings on the MDC (Motor Driven Compressor). The rotary actuator and butterfly valve are connected together with a shaft. The rotary actuator is moved by a brushless 28V (Volts)DC (Direct Current) motor and contains an internal MC (Motor Controller) that controls the speed and torque.The NGS (Nitrogen Generation System) function in the CCS (Common Core System) gives commands to the actuator to control the valve through RDC (Remote Data Concentrator) 21. It uses ASM (Air Separation Module) inlet temperature data to move the ram air control valve to control the quantity of cooling air flow into the HX (Heat Exchanger). Valve position feedback to the NGS (Nitrogen Generation System) function is from a resolver in the actuator.The ram air control valve gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 22. The resolver gives position feedback to the NGS (Nitrogen Generation System) function through RDC (Remote Data Concentrator) 21.The ram air control valve controls the quantity of cool ram air to the HX (Heat Exchanger) intercooling and main cooling circuits to hold 185\u00b0F (85\u00b0C) at the ASM (Air Separation Module) inlet. The ASM (Air Separation Module) inlet temperature sensor measures this temperature. If the ram air control valve cannot control the temperature, MDC (Motor Driven Compressor) power will be decreased when the temperature gets to 205\u00b0F (96\u00b0C). The power input cannot be decreased to less than 5 KW (Kilowatt). The NGS (Nitrogen Generation System) will be shut down to prevent damage to the ASM (Air Separation Module) if the ASM (Air Separation Module) inlet temperature is 245\u00b0F (118\u00b0C) for 5 seconds, 235\u00b0F (113\u00b0C) for 60 seconds, or 220\u00b0F (104\u00b0C) for 10 minutes. Cooling airflow to the HX (Heat Exchanger) is from the ECS (Environmental Control System) ram air or through the ground cooling valve.Position indicators and a manual override handle on the valve actuator give visual reference to valve position and permit manual operation. Valve position is shown by two visual indicators. One indicator is on top of the actuator and the other indicator is on the bottom of the valve shaft. To use the manual override knob, push the knob in to connect to the manual drive mechanism. When the knob is pushed in, turn the knob to move the butterfly plate to the required position.The valve is on the upper section of the NGS (Nitrogen Generation System) pack assembly in the ram air duct before the HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0CONTROL VALVES - RAM AIR CONTROL VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - RAM AIR CONTROL VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - RAM AIR CONTROL VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - RAM AIR CONTROL VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

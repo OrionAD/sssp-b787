@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-52-00-04a-034b-a_015-00",
+  "ata": "25",
+  "subAta": "52",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-52-00-04A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "OFAR - Forward Bunk Module \u2013 Component Description\nSystems Description Section\n787OFAR - Forward Bunk Module\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) forward bunk module gives the flight attendants a place to rest during flight.2.GeneralThe OFAR (Overhead Flight Attendant Rest) forward bunk module is forward of the entrance enclosure module. There are three bunks in the OFAR (Overhead Flight Attendant Rest) forward bunk module:\u25cfBunk 1\u25cfBunk 2\u25cfBunk 3.There is an emergency escape hatch below bunk 3 on the right side of the OFAR (Overhead Flight Attendant Rest) forward bunk module.Figure\u00a01\u00a0\u00a0OFAR - FORWARD BUNK MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OFAR - FORWARD BUNK MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

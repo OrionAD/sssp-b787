@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-25-00-02a-034b-a_009-00",
+  "ata": "33",
+  "subAta": "25",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-25-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Call Lights and Master Call Light Modules - Master Call Light Module \u2013 Component Description\nSystems Description Section\n787Lavatory Call Lights and Master Call Light Modules - Master Call Light Module\nComponent Description\nDescription1.PurposeThe MCL (Master Call Light) module does these functions:\u25cfShows pink for a flight deck interphone call\u25cfShows amber for a lavatory call\u25cfShows blue for a passenger seat call.The software in the CSSC (Cabin Services System Controller) sets the operation of the MCL (Master Call Light) module. Additional indications can be set by changing the software.2.Physical DescriptionMCL (Master Call Light) modules are on the ceiling near galleys and doors. MCL (Master Call Light) modules are on the bottom of EXIT locator signs.The light has a LED (Light Emitting Diode) module and a lens.If the light fails, you must replace the LED (Light Emitting Diode) module.Figure\u00a01\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - CABIN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - CABIN - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - LAVATORY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - LAVATORY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

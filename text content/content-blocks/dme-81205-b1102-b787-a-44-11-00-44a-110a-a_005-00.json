@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-44a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-44A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - 485 - LRU \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - 485 - LRU\nOperation\nDescription1.GeneralThe INPUT/OUTPUT MONITOR - 485 - LRU function shows the condition of the applicable 485 LRU (Line Replaceable Unit) data.The screen has two columns. The DESCRIPTION column is a list of the input and output ports. The STATE column shows the condition of the port.The Warning - Function in Progress pop-up window shows if you start the INPUT/OUTPUT MONITOR function and a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.The screen has these indications:\u25cfThe previously selected numbers show in the Zone, Column, and Drop boxes.\u25cf\u201c0\u201d shows in the Port and 5th Address boxes.\u25cfUp and down arrows show in the Zone, Column, and Drop boxes.\u25cfThe CONTINUE button shows.To show the condition of the data for the 485 LRU (Line Replaceable Unit), do these steps:\u25cfEnter the applicable numbers in the Zone, Column, and Drop boxes.\u25cfPush the CONTINUE button.If there is not a 485 LRU (Line Replaceable Unit) at the address, no data shows.The function starts in the RUN mode.2.RUN ModeThese are the indications when the RUN mode starts:\u25cfThe Zone, Column, Drop, Port, and 5th Address boxes show the applicable 485 LRU (Line Replaceable Unit).\u25cfA list of the 485 LRU (Line Replaceable Unit) inputs and outputs shows.\u25cfThe condition of the data shows.\u25cfData updates show.\u25cfScroll arrows show.\u25cfA scroll box shows.\u25cfA green status indicator shows.\u25cfThe RUN button shows.\u25cfThe FREEZE button operates.\u25cfThe BACK TO SELECTION SCREEN button shows.Push the BACK TO SELECTION SCREEN button to go back to the address selection screen.These buttons do not operate during the RUN mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.Push the FREEZE button to start the FREEZE mode.3.FREEZE ModeThese are the indications when the FREEZE mode starts:\u25cfThe applicable 485 LRU (Line Replaceable Unit) shows in the Zone, Column, Drop, Port, and 5th Address boxes.\u25cfData does not update.\u25cfThe FREEZE button does not operate.\u25cfThe status indicator is gray.These buttons operate during the FREEZE mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.4.Scroll OperationThe up and down scroll arrows operate in two modes.The list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - 485 - LRU - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - 485 - LRU - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

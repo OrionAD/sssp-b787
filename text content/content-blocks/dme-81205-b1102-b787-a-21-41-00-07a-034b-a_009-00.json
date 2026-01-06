@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-07a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System - OFAR Ambient Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Heating System - OFAR Ambient Temperature Sensor\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) ambient temperature sensor senses the internal air temperature of the OFAR (Overhead Flight Attendant Rest) and sends the data to the CCS (Common Core System).2.GeneralThe ambient temperature data is part of the temperature control system of the OFAR (Overhead Flight Attendant Rest). The CCS (Common Core System) compares the ambient temperature data in the OFAR (Overhead Flight Attendant Rest) with the supply air temperature data from the duct temperature sensor and the temperature selector control panel data for control of the temperature in the OFAR (Overhead Flight Attendant Rest).The OFAR (Overhead Flight Attendant Rest) ambient temperature sensor is in a small plenum that has a duct connected to the lavatory/galley ventilation system. This continuously pulls air from the area around the sensor in the OFAR (Overhead Flight Attendant Rest)to make sure that the temperature measurement is correct.Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR AMBIENT TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OFAR AMBIENT TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

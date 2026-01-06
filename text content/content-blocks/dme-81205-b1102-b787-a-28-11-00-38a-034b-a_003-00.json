@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-38a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-38A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Wing Dry Bay Access Panel \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Wing Dry Bay Access Panel\nComponent Description\nDescription1.GeneralThe fuel tanks are sealed parts of the wing structure. Access panels give access to different sections of the wing tanks. Wing ribs or other structures divide the sections.2.Wing Dry Bay Access PanelThe wing dry bays, between rib 9 and rib 10, do not normally hold fuel. The dry bays prevent a fuel leak from the fuel tank if an engine rotor burst occurs. Access panels on the inboard side of each dry bay give entry for an inspection.Figure\u00a01\u00a0\u00a0FUEL TANKS - WING DRY BAY ACCESS PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - WING DRY BAY ACCESS PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

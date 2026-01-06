@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-14a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-14A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Girt Bar Mechanism \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Girt Bar Mechanism\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) girt bar mechanism holds the emergency slide girt bar to the bottom of the door in the DISARMED mode and releases the girt bar into the floor fittings in the ARMED mode. There are girt bar mechanisms on the lower forward and lower aft corners of the door. The forward mechanism assembly is connected to the mode select mechanism with the push and pull cable. The aft mechanism assembly includes a proximity sensor to show when the girt bar is engaged.2.GeneralWhen there is an emergency door opening, the PED (Passenger Entry Door) moves to a lifted position with the girt bar still latched to the floor. As the PED (Passenger Entry Door) opens, a fabric girt between the girt bar and escape slide/raft pulls the escape slide/raft out of the packboard and starts the inflation sequence. Within a few seconds, the PED (Passenger Entry Door) is powered to the full open position, the escape slide/raft is fully deployed, and the PED (Passenger Entry Door) functions as an emergency exit.An interlock in the forward and aft girt bar mechanism prevents girt bar rotation or movement of the mode select handle when the PED (Passenger Entry Door) is not in the closed and latched position. When the PED (Passenger Entry Door) is in the closed and latched position, the door threshold floor fitting pushes on the interlock to rotate it clear of the lock tab.The aft girt bar mechanism has a sensor that shows when the girt bar is engaged in the door threshold floor fittings and free from the door. The sensor target is on a spring-loaded swing arm that contacts a protrusion of the rotating aft crank of the girt bar. The girt bar sensor in the near condition provides one of the necessary steps for emergency door operation (others are the mode select sensor in the far position, safety switch in normal position, and the door handle full open). The girt bar engaged signal goes to the EPAS (Emergency Power Assist System) module, which activates the indicator light at the mode select handle. The EPAS (Emergency Power Assist System) module also sends the signal to the flight deck and cabin attendant panel.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR MECHANISM - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

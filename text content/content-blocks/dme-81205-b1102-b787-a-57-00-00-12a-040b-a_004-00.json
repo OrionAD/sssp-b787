@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-12a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-12A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Leading Edge Structure \u2013 General System Description\nSystems Description Section\n787Wings - Leading Edge Structure\nGeneral System Description\nDescription1.GeneralThe leading edge inboard of the nacelle strut includes all of the structure forward of the front spar and inboard of the nacelle strut, including the nacelle gap cover area. The area includes an inboard slat and a small Krueger seal flap that is between the outboard end of the inboard slat and the nacelle.The leading edge outboard of the nacelle strut includes all of the structure forward of the wing front spar and outboard of the nacelle. Each outboard slat is supported by 2 movable main tracks with the exception of Slat 1, which has 3 movable tracks. These tracks are supported and mechanically positioned similar to the driven inboard slat. The slat to main track connection has an adjustable link which restrains the slat from pitching about its main attachment axis. The angle of the outboard slats is determined by the position of the slat main tracks and the rigging of the assembly.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - LEADING EDGE STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - LEADING EDGE STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

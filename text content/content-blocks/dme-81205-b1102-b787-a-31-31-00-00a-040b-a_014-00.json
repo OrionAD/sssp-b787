@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-00a-040b-a_014-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-00A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flight Recorder System \u2013 General System Description\nSystems Description Section\n787Flight Recorder System\nGeneral System Description\nDescription1.GeneralThe FRS (Flight Recorder System) has two FR (Flight Recorder)s.The FR (Flight Recorder)s do these functions:\u25cfFR (Flight Recorder) function\u25cfCVR (Cockpit Voice Recorder) function\u25cfDatalink recorder for CNS (Communication/Navigation/Surveillance)/ATM (Air Traffic Management) function\u25cfDFDAF (Digital Flight Data Acquisition Function).2.ComponentsThe FRS (Flight Recorder System) has these components:\u25cfForward FR (Flight Recorder) with ULB (Underwater Locator Beacon)\u25cfAft FR (Flight Recorder) with ULB (Underwater Locator Beacon)\u25cfRIPS (Recorder Independent Power Supply)\u25cfFlight compartment area microphone.3.InterfacesThe FRS (Flight Recorder System) has these interfaces:\u25cfCVR (Cockpit Voice Recorder) control panel\u25cfACP (Audio Control Panel)\u25cfP40 panel\u25cfCDN (Common Data Network)\u25cfIDN (Isolated Data Network).The FRS (Flight Recorder System) has an interface with the CCS (Common Core System) to process airplane system parameters.The FRS (Flight Recorder System) has an interface with the core network to communicate with the UMD (Universal Maintenance Device).The two FR (Flight Recorder)s get this data from the CDN (Common Data Network) through fiber-optic cables:\u25cfDigital audio\u25cfAirplane data.There is an application that lets the UMD (Universal Maintenance Device) do these things:\u25cfDownload data from the CPM (Crash-Protected Memory)\u25cfMonitor real-time data from the forward FR (Flight Recorder).Audio from the flight deck area microphone also goes to a headphone connector on the P40 panel.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

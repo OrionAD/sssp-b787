@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-06a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Geared Rotary Actuator \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Geared Rotary Actuator\nComponent Description\nDescription1.PurposeThe LE (Leading Edge) slat GRA (Geared Rotary Actuator)s turn pinion gears that extend and retract the LE (Leading Edge) slats and Krueger flaps.2.GeneralThere are 26 GRA (Geared Rotary Actuator)s in the LE (Leading Edge) slat drive system:\u25cfTwo GRA (Geared Rotary Actuator)s for each LE (Leading Edge) slat (12 per wing)\u25cfOne GRA (Geared Rotary Actuator) for each Krueger flap (1 per wing).The GRA (Geared Rotary Actuator)s for LE (Leading Edge) slats and the GRA (Geared Rotary Actuator)s for the Krueger flaps have different part numbers and are not interchangeable.The GRA (Geared Rotary Actuator)s take the high-speed rotation of the LE (Leading Edge) slat torque tubes, slow the speed down, and increase the torque of the torque tube, transferring the torque to a pinion gear that drives a sector gear that is attached to the slat main track. The GRA (Geared Rotary Actuator)s for the inboard LE (Leading Edge) slats are designed to support higher torque loads than the GRA (Geared Rotary Actuator)s for the outboard slats. The GRA (Geared Rotary Actuator)s for the inboard and outboard slats are not interchangeable. All other functions for all of the GRA (Geared Rotary Actuator)s are the same.LINE 15, 22 PRE B787-81205-SB270055-00;\nThe GRA (Geared Rotary Actuator)s have a no-back brake that prevents inadvertent slat movement due to vibration or air loads. To protect against a jam, each gearbox contains an internal mechanical shearout device.LINE 15, 22 POST-001~POST-999 B787-81205-SB270055-00;\nThere are two types of GRA (Geared Rotary Actuator)s on the leading edge slats. Both types of the GRA (Geared Rotary Actuator)s have a no-back brake that prevents inadvertent slat movement due to vibration or air loads. To protect against a jam, each GRA (Geared Rotary Actuator) uses either an internal mechanical shearout mechanism or an internal lockout mechanism. The GRA (Geared Rotary Actuator)s that have an internal mechanical shearout mechansim are on slats 1, 3, 5, 8, 10, and 12. The GRA (Geared Rotary Actuator)s that have an internal lockout mechanism are on slats 2, 4, 9, and 11. The two different types of GRA (Geared Rotary Actuator)s for the leading edge slats have different part numbers, are not interchangeable, and can be installed only on the LE (Leading Edge) slats specified.LINE 15, 22;\nThere are no external jam indicators.3.AccessAccess to the GRA (Geared Rotary Actuator)s is through the LE (Leading Edge) access panels under the wing leading edge.One GRA (Geared Rotary Actuator) is at the inboard end of each slat, and one GRA (Geared Rotary Actuator) is at the outboard end. The Krueger flap GRA (Geared Rotary Actuator) is in the driveline between the inboard slats and the Krueger flap.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT GEARED ROTARY ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT GEARED ROTARY ACTUATOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT GEARED ROTARY ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT GEARED ROTARY ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;LINE 15, 22 PRE B787-81205-SB270055-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB270055-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

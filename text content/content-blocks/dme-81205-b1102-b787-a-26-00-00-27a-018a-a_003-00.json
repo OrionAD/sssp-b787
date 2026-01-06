@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-00-00-27a-018a-a_003-00",
+  "ata": "26",
+  "subAta": "00",
+  "system": "Fire Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-00-00-27A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Fire Protection \u2013 Introduction\nSystems Description Section\n787Fire Protection\nIntroduction\nDescription1.GeneralThe fire protection system monitors the airplane for these conditions:\u25cfFire\u25cfOverheat\u25cfSmoke.The fire protection system includes fire detection, extinguishing, and suppression systems.2.Abbreviations and Acronyms\u25cfAPU (Auxiliary Power Unit)\u25cfCCS (Common Core System)\u25cfCFPS (Cargo Fire Protection System)\u25cfGPM (General Processing Module)\u25cfMLG (Main Landing Gear)\u25cfVFSG (Variable Frequency Starter Generator)Figure\u00a01\u00a0\u00a0FIRE PROTECTION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FIRE PROTECTION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

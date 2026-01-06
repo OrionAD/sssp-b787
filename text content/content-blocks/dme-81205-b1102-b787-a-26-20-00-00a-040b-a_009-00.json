@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-20-00-00a-040b-a_009-00",
+  "ata": "26",
+  "subAta": "20",
+  "system": "Fire Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-20-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Extinguishing \u2013 General System Description\nSystems Description Section\n787Extinguishing\nGeneral System Description\nDescription1.GeneralThe fire extinguishing system removes fires in these areas:\u25cfEngines\u25cfAPU (Auxiliary Power Unit)\u25cfCargo compartments\u25cfLavatory waste compartments.2.Components and InterfacesThe fire extinguishing system has these components:\u25cfEngine fire extinguishing bottles, squibs, and discharge nozzles\u25cfAPU (Auxiliary Power Unit) fire extinguishing bottle, squib, and discharge nozzle\u25cfLavatory waste compartment fire extinguisher\u25cfCargo compartments fire extinguishing bottles, squibs, and discharge nozzles.The fire extinguishing system has these interfaces:\u25cfNGS (Nitrogen Generation System)\u25cfCDN (Common Data Network) through RDC (Remote Data Concentrator)s\u25cfEquipment cooling system\u25cfCabin pressurization system\u25cfCargo temperature control system.3.System DescriptionThere are fire extinguishing systems in these areas: \u25cfEngines\u25cfAPU (Auxiliary Power Unit)\u25cfCargo compartments\u25cfLavatories.These are the fire extinguishing modes of operation:\u25cfEngines \u2013 manual only\u25cfLavatories \u2013 automatic only\u25cfAPU (Auxiliary Power Unit)\u2013 manual or automatic\u25cfCargo compartments \u2013 manual or automatic.Figure\u00a01\u00a0\u00a0EXTINGUISHING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0EXTINGUISHING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

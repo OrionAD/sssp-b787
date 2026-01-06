@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-60-00-00a-040b-a_015-00",
+  "ata": "25",
+  "subAta": "60",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-60-00-00A-040B-A_015-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Emergency \u2013 General System Description\nSystems Description Section\n787Emergency\nGeneral System Description\nDescription1.GeneralThese are the primary components of the emergency system:\u25cfDetachable emergency equipment \u25cfDoor-mounted escape system (refer to section 25-66)\u25cfEmergency signaling equipment (refer to section 25-63)\u25cfEscape devices (refer to section 25-61)\u25cfOverwater survival equipment.2.Detachable Emergency Equipment There is emergency equipment at different locations in the flight deck and in the passenger cabin.The flight deck has this baseline detachable emergency equipment:\u25cfOne crash axe\u25cfOne fire extinguisher\u25cfOne pair protective gloves\u25cfTwo flashlights \u25cfOne PBE (Protective Breathing Equipment).The passenger compartment emergency equipment is dependent on the airplane configuration and the specific equipment selected.3.Door-Mounted Escape SystemA door-mounted escape slide pack on each PED (Passenger Entry Door) opens if the PED (Passenger Entry Door) opens in the armed position. The pack at each PED (Passenger Entry Door) opens into the slide configuration necessary for that location. The extended slide is also a raft.4.Emergency Signaling EquipmentA portable ELT (Emergency Locator Transmitter) is necessary only for overwater flights.A decompression warning horn gives a cabin decompression alert to the flight crew in the OFCR (Overhead Flight Crew Rest).A decompression warning horn gives a cabin decompression alert to the flight attendants in the OFAR (Overhead Flight Attendant Rest).An emergency evacuation system gives an audio evacuation alert in the passenger cabin.5.Escape DevicesThe emergency descent devices are in a compartment above the first observer seat in the flight deck. You hold one of these descent devices to go through the flight deck overhead (crew escape) door. An inertial reel in the descent device decreases the rate of descent.6.Overwater Survival EquipmentThe airplane is capable of accommodating installation of portable ELT (Emergency Locator Transmitter)s, passenger and flight crew life vests, and reasonable quantities of infant and spare life vests in the passenger compartment.Figure\u00a01\u00a0\u00a0SYNOPTIC - EMERGENCY (787-8) (25-60)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - EMERGENCY (787-8) (25-60)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

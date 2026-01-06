@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-00a-018a-a_011-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-00A-018A-A_011-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Batteries \u2013 Introduction\nSystems Description Section\n787Batteries\nIntroduction\nDescription1.GeneralThere are two lithium-ion batteries on the airplane. They supply power to essential loads when the Ram Air Turbine (RAT) deploys and to start the Auxiliary Power Unit (APU).The batteries can be used for towing operations.2.Abbreviations and Acronyms\u25cfAGCU (APU Generator Control Unit)\u25cfAPU (Auxiliary Power Unit)\u25cfASG (APU Starter Generator)\u25cfBC (Battery Charger)\u25cfBCU (Battery Charger Unit)\u25cfBDM (Battery Diode Module)\u25cfBMU (Battery Monitoring Unit)\u25cfBPCU (Bus Power Control Unit)\u25cfCAC (Cabin Air Compressor)\u25cfCAPT (Captain)\u25cfCCR (Common Computing Resource)\u25cfCDN (Common Data Network)\u25cfCHGR (Charger)\u25cfCIT (Captain Instrument Tie)\u25cfCMSC (Common Motor Start Controller)\u25cfDC (Direct Current)LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfE-BDI (Electric Burst Disk Indicator)LINE 15, 22;\n\u25cfEBPSU (Electric Brake Power Supply Unit)\u25cfEE (Electronic Equipment)\u25cfEMP (Electric Motor Pump)\u25cfEXT (External)\u25cfFIT (First Officer Instrument Tie)\u25cfF/O (First Officer)\u25cfHBB (Hot Battery Bus)\u25cfINST (Instrument)\u25cfMBR (Main Battery Relay)\u25cfNLG (Nose Landing Gear)\u25cfPCM (Power Conditioning Module)\u25cfPRIM (Primary)\u25cfRAT (Ram Air Turbine)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSOC (State Of Charge)\u25cfSPU (Start Power Unit)\u25cfSPUC (SPU Contactor)\u25cfTerm Blk (Terminal Block)\u25cfV (Volts).Figure\u00a01\u00a0\u00a0BATTERIES - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - INTRODUCTIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-06a-034b-a_006-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Crew Oxygen Mask and Stowage Box \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Crew Oxygen Mask and Stowage Box\nComponent Description\nDescription1.PurposeThe crew oxygen mask supplies oxygen from the supply system at the correct pressure and flow rate to the flight crew and observers in the flight compartment.The stowage box contains the oxygen mask when it is not in use.2.GeneralThere is a full-face mask and stowage box for each of the four flight compartment crew positions. Each mask is the same. The harness inflates to help the crew members to put the mask on quickly.There is a valve in the box that lets oxygen flow to the mask. Two doors open when the flight crew member removes the mask from the stowage box. Opening the doors causes the valve to open. The open valve permits immediate flow of oxygen to the mask demand regulator. The doors can be closed and oxygen will continue to flow to the mask. A test/reset slide control on the stowage box resets (closes) the valve.A PRESS TO TEST AND RESET slide control and flow indicator is on the left door of the stowage box. This lets you test and reset the crew oxygen mask and stowage box.The mask and demand regulator include these controls:\u25cfRed harness inflation levers inflate the quick-donning harness\u25cfN/100 percent toggle controls oxygen dilution\u25cfEmergency/PRESS TO TEST slide control controls oxygen mask pressure and tests the regulator.For high-altitude hypoxia protection, the mask has automatic pressure breathing. Automatic pressure breathing provides positive pressure in the mask. This protective step occurs when cabin pressure altitude increases above 34,000\u00a0ft (10\u00a0km).Smoke goggles are normally attached to the full-face mask. For comfort, or when not necessary, the goggles can be removed.The quick-donning harness has an inflatable hose attached to the mask.A microphone is inside the mask. When you remove the mask from the stowage box, a switch changes from the boom microphone to the mask microphone. When you close the left door of the stowage box and push the PRESS TO TEST AND RESET slide control, the boom microphone is operational again.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN MASK AND STOWAGE BOX - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN MASK AND STOWAGE BOX - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

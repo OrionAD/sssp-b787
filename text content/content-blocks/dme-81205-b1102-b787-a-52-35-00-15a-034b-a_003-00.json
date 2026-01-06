@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-15a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-15A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Aft Cargo Door Wiring Straps \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Aft Cargo Door Wiring Straps\nComponent Description\nDescription1.GeneralThe aft cargo door wiring strap contains the wires that connect to the lights and sensors in the aft cargo door. The wiring strap does two functions:\u25cfProtects the wires.\u25cfLets the door open and close freely.The two springs put tension on the strap. This keeps the strap out of the way when the door is open.Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR WIRING STRAPS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR WIRING STRAPS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

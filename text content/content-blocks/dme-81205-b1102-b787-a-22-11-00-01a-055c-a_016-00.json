@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-01a-055c-a_016-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-01A-055C-A_016-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Autopilot Flight Director System \u2013 Component Location\nSystems Description Section\n787Autopilot Flight Director System\nComponent Location\nDescription1.Flight CompartmentThese components of the AFDS (Autopilot Flight Director System) are in the flight compartment:\u25cfMCP (Mode Control Panel)\u25cfA/P (Autopilot) disconnect switches\u25cfTO/GA (Takeoff/Go-Around) switches.The AFDS (Autopilot Flight Director System) has interfaces with these components in the flight compartment:\u25cfHDG (Heading) reference switch\u25cfPFD (Primary Flight Display)\u2013HDD (Head-Down Display), HUD (Head-Up Display)\u25cfMaster warning lights\u25cfDCMF (Data Communication Management Function) Accept, Cancel, Recall switches\u25cfCOMM (Communication)/warning speakers.2.Forward EE BayThese AFDS (Autopilot Flight Director System) components are in the forward EE (Electronic Equipment) bay:\u25cfL (Left)FCE (Flight Control Electronics) cabinet\u25cfC (Center)1 FCE (Flight Control Electronics) cabinet.\u25cfC2 FCE (Flight Control Electronics).The L (Left) and C1 FCE (Flight Control Electronics) cabinets have these components:\u25cfPCM (Power Conditioning Module)\u25cfACE (Actuator Control Electronics)\u25cfFCM (Flight Control Module).The C2 FCE (Flight Control Electronics) cabinet has these components:\u25cfPCM (Power Conditioning Module)\u25cfACE (Actuator Control Electronics).3.Backdrive ActuatorsThese are the three BDA (Backdrive Actuator)s:\u25cfControl column\u25cfC/W (Control Wheel)\u25cfRudder pedal.The three BDA (Backdrive Actuator)s are in the forward right side of the forward EE (Electronic Equipment) bay. They are on the flight controls.4.Aft EE BayThe R (Right)FCE (Flight Control Electronics) cabinet is in the aft EE (Electronic Equipment) bay.Figure\u00a01\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a03\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - BACKDRIVE ACTUATORS\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - BACKDRIVE ACTUATORSFigure\u00a04\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOPILOT FLIGHT DIRECTOR SYSTEM - COMPONENT LOCATION - AFT EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

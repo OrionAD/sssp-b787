@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-32-00-01a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "32",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-32-00-01A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "DC power - Transformer Rectifier Unit \u2013 Component Description\nSystems Description Section\n787DC power - Transformer Rectifier Unit\nComponent Description\nDescription1.GeneralThe TRU (Transformer Rectifier Unit) converts 235V (Volts)AC (Alternating Current) variable frequency power to 32V (Volts)DC (Direct Current) power. The TRU (Transformer Rectifier Unit) output voltage is variable and relates to the AC (Alternating Current) input voltage and the load on the TRU (Transformer Rectifier Unit).The TRU (Transformer Rectifier Unit)s are normally cooled with the forward equipment cooling system. These are the TRU (Transformer Rectifier Unit) ratings:\u25cf240 AMP (Ampere) (continuous)\u25cf360 AMP (Ampere) (5 minutes)\u25cf480 AMP (Ampere) (5 seconds).If there is an equipment cooling system failure, the TRU (Transformer Rectifier Unit)s are rated at 120 AMP (Ampere) for 345 minutes. This is to satisfy the ETOPS (Extended Twin Operations) requirement.2.Physical CharacteristicsThese are the properties of the TRU (Transformer Rectifier Unit):\u25cfWeight: 20.9\u00a0lb (9.5\u00a0kg) (approximate)\u25cfLength: 8.6\u00a0in. (21.8\u00a0cm)\u25cfWidth: 6.9\u00a0in. (17.5\u00a0cm) \u25cfHeight: 13.3\u00a0in. (33.8\u00a0cm).There are two DC (Direct Current) output terminals at the top front of the TRU (Transformer Rectifier Unit).The J1 connector has the TRU (Transformer Rectifier Unit) current transformer outputs.The J2 connector has the 235V (Volts)AC (Alternating Current) power inputs.Figure\u00a01\u00a0\u00a0DC POWER - TRANSFORMER RECTIFIER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DC POWER - TRANSFORMER RECTIFIER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

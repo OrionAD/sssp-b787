@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-34a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-34A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Elevator Control System - Column Damper \u2013 Component Description\nSystems Description Section\n787Elevator Control System - Column Damper\nComponent Description\nDescription1.PurposeThe column damper decreases control column vibrations and causes the elevator system to stop with minimum oscillation.2.GeneralThere is a column damper on each control column. The dampers are sealed and have internal hydraulic fluid. A window on the damper shows fluid level.\u25cfGreen indicates serviceable\u25cfRed indicates service required.See the AMM (Aircraft Maintenance Manual) for proper fluid check quantities.The column damper cannot be serviced on the airplane. These components have the same part number:\u25cfWheel damper\u25cfRudder pedal damper\u25cfColumn damper.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN DAMPER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN DAMPER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

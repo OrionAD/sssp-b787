@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-00a-040b-a_008-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs \u2013 General System Description\nSystems Description Section\n787Lavatory Lights and Signs\nGeneral System Description\nDescription1.GeneralThe lavatory lights are in the ceiling and on the sidewall of the lavatories.There are lavatory-occupied signs in each zone in the cabin.2.Components and InterfacesThese are the components of the lavatory lights system:\u25cfLavatory call light\u25cfSky light\u25cfMirror light\u25cfCabinet counter light\u25cfLavatory call switch.The lavatory lights have these interfaces:\u25cfCSS (Cabin Services System)\u25cfCZU (Cabin Zone Unit)s\u25cfPSM (Passenger Service Module).3.System DescriptionThe lavatory call switch sends a signal through the CSS (Cabin Services System) to the lavatory call light, MCL (Master Call Light) modules, and the CAP (Cabin Attendant Panel) menu.The CSSC (Cabin Services System Controller) controls the lavatory lights through the CZU (Cabin Zone Unit)s. The CSSC (Cabin Services System Controller) sends a signal when the lavatory door is locked. The sky light and mirror lights go bright. When you close and lock the lavatory door, the lavatory locked switch sends a discrete to the RDC (Remote Data Concentrator). The CDN (Common Data Network) sends the controls data to the CSSC (Cabin Services System Controller), which enables the lavatory light to come on bright and the lavatory occupied sign light to come on.Figure\u00a01\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

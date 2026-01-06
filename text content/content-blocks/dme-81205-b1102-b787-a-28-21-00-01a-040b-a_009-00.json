@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-01a-040b-a_009-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-01A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System \u2013 General System Description\nSystems Description Section\n787Pressure Refueling System\nGeneral System Description\nDescription1.Components and InterfacesThe pressure refueling system has these components:\u25cfRCP (Refuel Control Panel)\u25cfRefuel door proximity sensor\u25cfRefuel adapters (2)\u25cfR/J (Refuel/Jettison) manifold drain valves (2)\u25cfRefuel valve body and driveshafts (6)\u25cfRefuel valve actuators (6)\u25cfRefuel valve adapters (6)\u25cfR/J (Refuel/Jettison) manifold components.The pressure refueling system interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFQMS (Fuel Quantity Management System) function.It also interfaces with the FCP (Fuel Control Panel) of the engine fuel feed system (P5 panel).2.System DescriptionYou operate the pressure refuel system with the RCP (Refuel Control Panel). Selections of fuel load data and the positions of the refuel valve switches go to the FQMS (Fuel Quantity Management System) function.The refuel door proximity sensor gives a signal that the RCP (Refuel Control Panel) door is open. This signal gives power to the RCP (Refuel Control Panel).The FQMS (Fuel Quantity Management System) controls the pressure refueling system. The FQMS (Fuel Quantity Management System) function receives the RCP (Refuel Control Panel) and fuel quantity data. The FQMS (Fuel Quantity Management System) function controls the refuel valve body and driveshaft.The FQMS (Fuel Quantity Management System) function sends data to open and close the refuel valve body and driveshaft with the refuel valve actuators. The refuel valve adapters give a mechanical connection between the refuel valve actuators and the refuel valve body and driveshaft. The R/J (Refuel/Jettison) manifold drain valves let the fuel drain from the manifold to the center tank. This increases usable fuel on the airplane when all these conditions exist:\u25cfFuel level in the center tank is below the valve\u25cfNo pressure on the manifold\u25cfAn outboard refuel valve is open in flight with a fuel level of less than 720\u00a0gal (2725\u00a0l). This is approximately 5000\u00a0lb (2268\u00a0kg).During flight, the FQMS (Fuel Quantity Management System) commands an outboard refuel valve open that corresponds to the first main tank that has a fuel level of less than 720\u00a0gal (2725\u00a0l).The refuel adapters connect the fueling nozzles to the R/J (Refuel/Jettison) manifold components.The R/J (Refuel/Jettison) manifold components include these parts:\u25cfTubes\u25cfCouplings\u25cfFittings\u25cfFCS (Fuel Compensator Sensor)manifold\u25cfFDS (Fuel Density Sensor) bracket.Fuel from the R/J (Refuel/Jettison) manifold tubes goes to the refuel valve body and driveshaft. The valve bodies open to let fuel go into the tanks and close to stop the fuel.The FCS (Fuel Compensator Sensor) manifold gives new fuel across the FCS (Fuel Compensator Sensor) during refueling.The FDS (Fuel Density Sensor) bracket gives new fuel across the FDS (Fuel Density Sensor) during refueling.To transfer fuel from one tank to a different tank, you use the RCP (Refuel Control Panel) and the FCP (Fuel Control Panel).Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

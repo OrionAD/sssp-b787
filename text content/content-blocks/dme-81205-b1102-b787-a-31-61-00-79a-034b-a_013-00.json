@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-79a-034b-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-79A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - EFIS/DSP Control Panel \u2013 Component Description\nSystems Description Section\n787Primary Display System - EFIS/DSP Control Panel\nComponent Description\nDescription1.PurposeThe EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel has an EFIS (Electronic Flight Instrument System) area on the outboard side and a DSP (Display Select Panel) area on the inboard side.The EFIS (Electronic Flight Instrument System) area has controls for the onside PFD (Primary Flight Display), ND (Navigation Display), and HUD (Head-Up Display). The upper part of the EFIS (Electronic Flight Instrument System) area has controls for the PFD (Primary Flight Display), and the lower part has controls for the ND (Navigation Display).The DSP (Display Select Panel) area has controls for the onside inboard MFD (Multi Function Display).2.Controls and IndicationsThe EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel has these controls for the PFD (Primary Flight Display):\u25cfMINS (minimums) reference selector\u25cfFPV (flight path vector) switch\u25cfMTRS (meters) switch\u25cfBAROSET (barometric) reference selector.The EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel has these controls for the ND (Navigation Display):\u25cfPLAN (ND (Navigation Display) mode) selector\u25cfRANGE selector\u25cfMap switches.The EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel has these controls and indications for the MFD (Multi Function Display):\u25cfMFD L (Left) and R (Right) switches and annunciator lights\u25cfEICAS (Engine Indication and Crew Alerting System) transfer switch\u25cfCANC/RCL (cancel/recall) switch\u25cfENG (Engine) display switch\u25cfSix display switches.The MFD L (Left) and R (Right) switches select the left or right side of the inboard MFD (Multi Function Display). The green annunciator light shows which side of the display will respond to switch selections.The six display switches let you select the display format for the MFD (Multi Function Display). These are the switches:\u25cfSYS (system)\u25cfCDU (Control Display Unit)\u25cfInfo (Information)\u25cfCHKL (Checklist)\u25cfCOMM (Communication)\u25cfND (Navigation Display).The white box on the switch shows which display format will be used when initial airplane power is applied.3.Functional DescriptionThe left EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel gets 28 V (Volts)DC (Direct Current) power from the captain instrument bus through RPDU (Remote Power Distribution Unit) 73. The right EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel gets 28V (Volts)DC (Direct Current) power from the 28V (Volts)DC (Direct Current) right main DC (Direct Current) bus through RPDU (Remote Power Distribution Unit) 74.The EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panels process switch inputs and send the data to RDC (Remote Data Concentrator)s on ARINC (Aeronautical Radio Incorporated) 429 data buses.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EFIS/DSP CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EFIS/DSP CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

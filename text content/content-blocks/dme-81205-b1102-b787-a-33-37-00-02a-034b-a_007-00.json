@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-37-00-02a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "37",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-37-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Lights - Interior Light \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Lights - Interior Light\nComponent Description\nDescription1.PurposeThe interior cargo compartment lights give light to the cargo compartments.2.Physical DescriptionThe interior lights are LED (Light Emitting Diode) assemblies. There are light assemblies on the ceiling in the cargo compartments. There is one light assembly on the wall in the bulk cargo compartment. All the lights are the same. Control of the lights is by switches in or near the compartment.If a light fails, you must change the assembly.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT LIGHTS - INTERIOR LIGHT - FORWARD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT LIGHTS - INTERIOR LIGHT - FORWARD - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CARGO COMPARTMENT LIGHTS - INTERIOR LIGHT - AFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT LIGHTS - INTERIOR LIGHT - AFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

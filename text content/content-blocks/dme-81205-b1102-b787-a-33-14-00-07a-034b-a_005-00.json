@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-07a-034b-a_005-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-07A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Miscellaneous Light Power Control Unit \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Miscellaneous Light Power Control Unit\nComponent Description\nDescription1.PurposeThe Miscellaneous Light PCU (Power Control Unit) gives power to the flight deck lights.The Miscellaneous Light PCU (Power Control Unit) uses analog signals for light control.2.Miscellaneous Light PCUThe Miscellaneous Light PCU (Power Control Unit) sends and receives analog signals.The Miscellaneous Light PCU (Power Control Unit) supplies power to these lights:\u25cfCAPT (Captain) map\u25cfCAPT (Captain) chart\u25cfCAPT (Captain) worktable\u25cfF/O (First Officer) map\u25cfF/O (First Officer) chart\u25cfF/O (First Officer) worktable\u25cfFirst OBS (Observer) map\u25cfSecond OBS (Observer) map\u25cfAisle stand floor lights\u25cfOutboard floor\u25cfFootwell.The Miscellaneous Light PCU (Power Control Unit) gets analog signals from potentiometer and switch inputs. The Miscellaneous Light PCU (Power Control Unit) gets 28V (Volts)DC (Direct Current) power from the RPDU (Remote Power Distribution Unit)s.During loss of CDN (Common Data Network) network default settings, analog task lights operate normally because the Miscellaneous Light PCU (Power Control Unit) has no CDN (Common Data Network) connections.During towing, analog task lights are not available.During standby/battery, analog task lights are not available.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MISCELLANEOUS LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MISCELLANEOUS LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MISCELLANEOUS LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - MISCELLANEOUS LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-00a-040b-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System \u2013 General System Description\nSystems Description Section\n787Equipment Cooling System\nGeneral System Description\nDescription1.GeneralThe equipment cooling system uses a flow of cooling air to remove heat from electronic units. There are three EE (Electronic Equipment) cooling systems:\u25cfMiscellaneous EE (Electronic Equipment) cooling system\u25cfForward EE (Electronic Equipment) cooling system\u25cfAft EE (Electronic Equipment) cooling system.There are different, non-normal modes of operation for the forward and aft EE (Electronic Equipment) cooling systems. The miscellaneous EE (Electronic Equipment) cooling system also gives some ventilation of the forward passenger crown area. The miscellaneous EE (Electronic Equipment) cooling system exhaust air goes into the mix bay area. This is part of the supply air for the lower recirculation air system.2.Components and InterfacesThese are the components of the equipment cooling system:\u25cfFilters (2) \u2013 one for each forward and aft EE (Electronic Equipment) cooling system \u25cfSupply fans (4) \u2013 two for each forward and aft EE (Electronic Equipment) cooling system \u25cfOverride valves (2) \u2013 one for each forward and aft EE (Electronic Equipment) cooling system \u25cfSmoke detectors (5) \u2013 two for each forward and aft EE (Electronic Equipment) cooling system and one for the miscellaneous EE (Electronic Equipment) cooling system \u25cfFlow/temperature sensors (4) \u2013two for each forward and aft EE (Electronic Equipment) cooling system\u25cfExhaust fans (3) \u2013 one for each of the three EE (Electronic Equipment) cooling systems\u25cfOverboard exhaust valves (2) \u2013 different types, one for each forward and aft EE (Electronic Equipment) cooling system.There is an interface with the CCS (Common Core System) for control and indication.Figure\u00a01\u00a0\u00a0AFT EQUIPMENT COOLING SYSTEM\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT EQUIPMENT COOLING SYSTEMFigure\u00a02\u00a0\u00a0SYNOPTIC - FORWARD EQUIPMENT COOLING SYSTEM (21-27)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FORWARD EQUIPMENT COOLING SYSTEM (21-27)Figure\u00a03\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

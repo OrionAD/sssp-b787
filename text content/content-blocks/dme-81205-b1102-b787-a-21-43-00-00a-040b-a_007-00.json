@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-00a-040b-a_007-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System \u2013 General System Description\nSystems Description Section\n787Forward Cargo Compartment Heating System\nGeneral System Description\nDescription1.GeneralThe forward cargo compartment heating system makes sure that the temperature in the cargo compartment does not go too low.2.System DescriptionThe forward cargo compartment uses hot exhaust air from the forward EE (Electronic Equipment) cooling system to control the cargo compartment temperature. The air flow from the forward EE (Electronic Equipment) cooling system exhaust fan goes to a duct and barrier filter below the forward cargo compartment floor. The FCAC (Forward Cargo Air Conditioning) system boost fan pulls the air through a barrier filter. The air goes to a refrigeration unit and a downstream in-line heater. The heater increases the temperature of the air. A duct temperature sensor and two area temperature sensors send data to the CCS (Common Core System). The CCS (Common Core System) uses this data to control the heater. Figure\u00a01\u00a0\u00a0SYNOPTIC - FORWARD CARGO HEATING SYSTEM 787-8 (21-43)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FORWARD CARGO HEATING SYSTEM 787-8 (21-43)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

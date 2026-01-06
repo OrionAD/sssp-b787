@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-05a-042a-a_010-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-05A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Electrical Power Generation and Start System - Tie Bus \u2013 Description of Function\nSystems Description Section\n787Electrical Power Generation and Start System - Tie Bus\nDescription of Function\nDescription1.GeneralThe GCU (Generator Control Unit)s control the BTB (Bus Tie Breaker)s. The GCU (Generator Control Unit)s and BTB (Bus Tie Breaker)s are in the P100 and P200 power distribution panels.The L (Left) 1 GCU (Generator Control Unit) controls the L (Left)1 BTB (Bus Tie Breaker). The L (Left)2 GCU (Generator Control Unit) controls the L (Left)2 BTB (Bus Tie Breaker). The L (Left)1 GCU (Generator Control Unit) is the primary control and the L (Left)2 GCU (Generator Control Unit) is the secondary control for the L (Left)3 BTB (Bus Tie Breaker).The R (Right) 1 GCU (Generator Control Unit) controls the R (Right)1 BTB (Bus Tie Breaker). The R (Right)2 GCU (Generator Control Unit) controls the R (Right)R (Right)2 BTB (Bus Tie Breaker). The R (Right)1 GCU (Generator Control Unit) is the primary control and the R (Right)2 GCU (Generator Control Unit) is the secondary control for the R (Right)3 BTB (Bus Tie Breaker).2.BTB ControlThe GCU (Generator Control Unit)s coordinate with the BPCU (Bus Power Control Unit) to control the related BTB (Bus Tie Breaker)s to make sure that there is a power source supplied to a main 235V (Volts)AC (Alternating Current) bus.The BPCU (Bus Power Control Unit)s tell the related GCU (Generator Control Unit) to energize or de-energize the BTB (Bus Tie Breaker)s to give the correct electrical power configuration.The BTB (Bus Tie Breaker)s close to make sure that power goes to a related bus when its normal source of power is not available.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER AND GENERATION AND START SYSTEM - TIE BUS - DESCRIPTION OF FUNCTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER AND GENERATION AND START SYSTEM - TIE BUS - DESCRIPTION OF FUNCTION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

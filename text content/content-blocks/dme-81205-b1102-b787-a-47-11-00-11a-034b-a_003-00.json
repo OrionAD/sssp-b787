@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-11a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System - Nitrogen Generation System Pack Insulation \u2013 Component Description\nSystems Description Section\n787Nitrogen Generation System - Nitrogen Generation System Pack Insulation\nComponent Description\nDescription1.PurposeThe NGS (Nitrogen Generation System) pack LRU (Line Replaceable Unit)s have insulation blankets to prevent heat buildup in the NGS (Nitrogen Generation System) pack compartment.2.Physical DescriptionThe insulation blankets are made of a silicone rubber-coated glass cloth.The insulation blankets are tightly installed to the LRU (Line Replaceable Unit)s by hook-and-loop strips.Insulation blankets are on these LRU (Line Replaceable Unit)s:\u25cfPrimary HX (Heat Exchanger)\u25cfMDC (Motor Driven Compressor) first stage\u25cfMDC (Motor Driven Compressor) second stage\u25cfMDC (Motor Driven Compressor) electric motor housing\u25cfSecond stage compressor inlet duct\u25cfSecond stage compressor outlet duct\u25cfPrimary HX (Heat Exchanger) inlet duct\u25cfPrimary HX (Heat Exchanger) outlet duct\u25cfASM (Air Separation Module) filter inlet duct\u25cfFlow control valve ejector inlet tube\u25cfEjector supply tube\u25cfHX (Heat Exchanger) motor cooling outlet duct\u25cfO2 (Oxygen) outlet duct\u25cfFirst stage compressor outlet duct\u25cfIntercooler inlet duct\u25cfBearing/rotor/stator cooling split duct\u25cfMotor cooling exhaust duct.Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - NITROGEN GENERATION SYSTEM PACK INSULATION - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - NITROGEN GENERATION SYSTEM PACK INSULATION - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

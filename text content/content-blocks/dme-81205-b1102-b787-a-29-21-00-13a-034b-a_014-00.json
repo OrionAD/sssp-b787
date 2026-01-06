@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-13a-034b-a_014-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-13A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine\nComponent Description\nDescription1.GeneralThese components are part of the RAT (Ram Air Turbine) assembly:\u25cfTurbine and blades\u25cfLower gearbox\u25cfBlade alignment pin\u25cfStrut\u25cfGenerator and heaters.2.Turbine and BladesThe RAT (Ram Air Turbine) is powered by a 50\u00a0in. (127\u00a0cm)) diameter, variable pitch, turbine blade. A proportional governor varies the blade pitch to maintain a rotational speed between 3,755 and 5,098 RPM (Revolutions Per Minute) throughout the airplane speed range. Minimum airplane speed needed is 120 KTS (Knots). When turbine speed increases, the governor, inside the turbine, rotates the turbine blades to change the pitch position. This causes the turbine drive torque to increase. Drive torque is used to control turbine speed.3.Lower GearboxTo operate the RAT (Ram Air Turbine) on the ground, a hydraulic motor is attached to the RAT (Ram Air Turbine) lower gearbox.4.Blade Alignment PinA blade indexing pin locks the turbine with the blades aligned with the strut for deploying and stowing when the RAT (Ram Air Turbine) is retracted more than 12 degrees from the deployed position.5.StrutThe strut connects the turbine assembly with the generator.6.Generator and HeatersThe RAT (Ram Air Turbine) generator is an air-cooled AC (Alternating Current) generator that converts mechanical power from the RAT (Ram Air Turbine) to electrical power for the airplane BB (Backup Bus). The RAT (Ram Air Turbine)GCU (Generator Control Unit), in the forward EE (Electronic Equipment) bay, controls the output voltage of the generator. The RAT (Ram Air Turbine) generator is forced air cooled by the airstream when deployed.The generator can supply 10 KVA (Kilovolt Amperes) at 235V (Volts)AC (Alternating Current) in three phases with variable frequency electrical power.The RAT (Ram Air Turbine) generator has two electric heaters. One heater is required to maintain the temperature inside the generator above freezing when the RAT (Ram Air Turbine) is stowed. This prevents the moisture inside the generator from forming ice, which could prevent the RAT (Ram Air Turbine) from spinning. The heaters are controlled by the HYDIF (Hydraulic Interface Function). In the air, only one heater is active at a time, and the second heater is for backup. In extreme cold startup conditions, both heaters will operate at the same time on the ground. A heater is commanded ON if the TAT (Total Air Temperature) is less than 36\u00b0F (2\u00b0C) and the RAT (Ram Air Turbine) is in the stowed position.If both RAT (Ram Air Turbine) heater elements fail or do not have power, the applicable alert message shows on the EICAS (Engine Indication and Crew Alerting System) display.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

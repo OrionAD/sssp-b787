@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-01a-034b-a_008-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System - Passenger Compartment Windows \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Window System - Passenger Compartment Windows\nComponent Description\nDescription1.PurposePassenger compartment windows let light in and give passengers a view out of the airplane.2.GeneralEach passenger compartment window (structural outer pane) is a laminated acrylic pressure pane with a beveled outer edge and a rubber seal. The seal goes around the window and between the window and the composite window frame.The window frame is mechanically attached to the fuselage skin and has 12 nut plates attached to it. Twelve spring clips and retention receptacle clips are attached to the passenger compartment window (pressure pane). Screws fasten the spring clips to the nut plates to hold the window in position. The retention receptacle clips fit into the 12 plug clips on the EDW (Electrically Dimmable Window) to hold the EDW (Electrically Dimmable Window) in position.The inner and outer surfaces of the pressure pane have a hard coating to help protect the acrylic from damage. A metallic coating is also applied to the inner surface of the pressure pane for thermal and electromagnetic requirements.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT WINDOWS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT WINDOWS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT WINDOWS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT WINDOWS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

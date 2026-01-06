@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-04a-055c-a_005-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-04A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Rudder Control System \u2013 Component Location\nSystems Description Section\n787Rudder Control System\nComponent Location\nDescription1.Flight CompartmentThese components of the rudder control system are in the flight compartment:\u25cfRudder pedal assemblies (2)\u25cfRudder pedal adjustment mechanisms (2)\u25cfRudder trim module.2.Forward EE BayThese components of the rudder control system are in the forward EE (Electronic Equipment) bay:\u25cfRudder pedal position transducer (two canisters of three RVDT (Rotary Variable Differential Transformer)s each)\u25cfRudder pedal yaw force transducers (2)\u25cfRudder pedal damper\u25cfRudder trim actuator\u25cfBreakout mechanism\u25cfFeel and centering unit\u25cfRudder trim position transducers (2).3.Vertical StabilizerThe two gust suppression pressure transducers are in the vertical stabilizer.These components of the rudder control system are on the trailing edge of the vertical stabilizer:\u25cfREU (Remote Electronics Unit)s (3)\u25cfPCU (Power Control Unit)s (3)\u25cfRudder.4.Aft Cargo CompartmentTwo aft MSA (Modal Suppression Accelerometer)s are in the bulk cargo compartment, aft of the bulkhead.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT LOCATION - EMPENNAGE SECTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT LOCATION - EMPENNAGE SECTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

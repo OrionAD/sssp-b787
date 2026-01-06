@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-11a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-11A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Ident Page \u2013 Operation\nSystems Description Section\n787EFB - Ident Page\nOperation\nDescription1.GeneralYou use the IDENT selection on the EFB (Electronic Flight Bag) MAIN MENU page to go to the IDENT page.This data shows on the IDENT page:\u25cfAirplane major and minor model\u25cfAirplane tail number\u25cfCurrent date and time\u25cfEFB (Electronic Flight Bag) effectivity configuration.2.EFB Effectivity ConfigurationThe EFB (Electronic Flight Bag) effectivity configuration gives you a table of EFB (Electronic Flight Bag) data files that are date controlled. This can be flight crew maps, instructions, or other data. The table shows this data:\u25cfPart name\u25cfPart number\u25cfEffective date\u25cfExpiration date.Parts that are white are serviceable. Parts that are amber are unserviceable.The table updates when you select INITIALIZE FLIGHT from the EFB (Electronic Flight Bag) main menu.Figure\u00a01\u00a0\u00a0EFB - IDENT PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - IDENT PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

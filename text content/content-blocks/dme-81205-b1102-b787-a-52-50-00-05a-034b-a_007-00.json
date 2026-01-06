@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-05a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Interior Doors - Flight Deck Door Deadbolt \u2013 Component Description\nSystems Description Section\n787Interior Doors - Flight Deck Door Deadbolt\nComponent Description\nDescription1.PurposeThe flight deck door deadbolt prevents unapproved access to the flight deck. It prevents access by an intruder with a key.2.GeneralThe deadbolt is in the latch post and separate from the door strike mechanism. The deadbolt assembly has these components:\u25cfCabin side key lock\u25cfLock bolt\u25cfLock housing\u25cfKnob/indicator (flight deck side).The cabin side key lock cannot override the flight deck deadbolt when the deadbolt was locked from the flight deck side. The key lock can lock or unlock only from the cabin side to an intermediate position. It can fully lock or unlock only from the flight deck.The lock bolt extends into the door for positive lock engagement.The knob shows the status of the lock:\u25cfUnlocked\u25cfLocked with a key from the passenger cabin (intermediate position)\u25cfFully locked from the flight deck.Figure\u00a01\u00a0\u00a0INTERIOR DOORS - FLIGHT DECK DOOR DEADBOLT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS - FLIGHT DECK DOOR DEADBOLT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

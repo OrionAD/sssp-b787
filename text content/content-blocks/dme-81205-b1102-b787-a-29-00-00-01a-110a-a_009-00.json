@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-00-00-01a-110a-a_009-00",
+  "ata": "29",
+  "subAta": "00",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-00-00-01A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic Power - Synoptic Display \u2013 Operation\nSystems Description Section\n787Hydraulic Power - Synoptic Display\nOperation\nDescription1.GeneralThis system data shows at the bottom of hydraulic synoptic:\u25cfHydraulic reservoir fluid quantity (tank units)\u25cfHydraulic system pressure in PSI (Pounds per Square Inch)\u2013 more than 2,000 PSI (Pounds per Square Inch) is white. Less than 2,000 PSI (Pounds per Square Inch) is amber.NOTE: If a system pressure signal is not valid (sensor out-of-range), the highest valid pump pressure for the related system shows.These are the related volumes for tank units in the left and right reservoirs:\u25cf1.20 tank units \u2013 4.1\u00a0gal (15.5\u00a0l)\u25cf1.00 tank units \u2013 3.5\u00a0gal (13.2\u00a0l)\u25cf0.40 tank units \u2013 0.8\u00a0gal (3.0\u00a0l).These are the related volumes of tank units in the center reservoir:\u25cf1.20 tank units \u2013 7.6\u00a0gal (28.8\u00a0l)\u25cf1.00 tank units \u2013 6.5\u00a0gal (24.6\u00a0l)\u25cf0.40 tank units \u2013 2.6\u00a0gal (9.8\u00a0l).The reservoir quantity can also show OF (Overfill), LO (Low), or RF (Refill) when necessary for the reservoir fluid level.Hydraulic pump symbols are boxes that can show these hydraulic pump conditions:\u25cfGreen box \u2013 pump has an on command and an output pressure of more than 2,000 PSI (Pounds per Square Inch)\u25cfWhite box \u2013 pump is off and has an output pressure less than 2,000 PSI (Pounds per Square Inch)\u25cfAmber OVHT adjacent to green box \u2013 pump has an overheat condition\u25cfAmber X in amber box \u2013 pump has an on command and an output pressure of less than 2,000 PSI (Pounds per Square Inch) (and engine in operation for EDP (Engine Driven Pump))\u25cfLOAD SHED adjacent to white box \u2013 pump is off because of a load shed condition.Hydraulic isolation valve symbols are circles that can show these conditions:\u25cfGreen open \u2013 valve is open and pressure is more than 2,000 PSI (Pounds per Square Inch)\u25cfWhite closed \u2013 valve is closed and pressure is less than 2,000 PSI (Pounds per Square Inch)\u25cfAmber X \u2013 valve has a failure.Hydraulic system pressure shows as green flow lines. The flow lines show between the reservoir symbols and the airplane system symbols when there is hydraulic pressure. The flow lines go through the pump and valve symbols.Figure\u00a01\u00a0\u00a0HYDRAULIC POWER - SYNOPTIC DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC POWER - SYNOPTIC DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

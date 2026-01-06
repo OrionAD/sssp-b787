@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-14-00-04a-110a-a_004-00",
+  "ata": "44",
+  "subAta": "14",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-14-00-04A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CIS - Passenger Cabin \u2013 Operation\nSystems Description Section\n787CIS - Passenger Cabin\nOperation\nDescription1.Flight Attendant CallsThe flight attendants use the CIS (Cabin Interphone System) to make calls to the other flight attendants or to the flight deck.The CAH (Cabin Attendant Handset)s are in several areas in the passenger compartment.The CAH (Cabin Attendant Handset)s have a LCD (Liquid Crystal Display) that shows the dial codes for the other attendant stations and the flight deck. Push the step up/step down switch to go to the correct station. Then use the select switch to start the call. You can also manually enter a dial code. An INVALID ENTRY message shows if you make a mistake. Use the RESET switch to start a new call.To answer a call, lift the handset and talk. The dial code and description for the call shows on the LCD (Liquid Crystal Display). Use the RESET switch or put the handset back in the cradle to end the call.Figure\u00a01\u00a0\u00a0CIS - OPERATION - PASSENGER CABIN\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CIS - OPERATION - PASSENGER CABINLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

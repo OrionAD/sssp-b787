@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-20-00-00a-018a-a_006-00",
+  "ata": "32",
+  "subAta": "20",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-20-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Nose Gear and Doors \u2013 Introduction\nSystems Description Section\n787Nose Gear and Doors\nIntroduction\nDescription1.PurposeThe Nose Landing Gear (NLG) absorbs landing forces and holds the forward part of the airplane weight when the airplane is on the ground. The NLG also turns to give low-speed directional control of the airplane during movement on the ground. The NLG doors open and close for extension or retraction of the landing gear.2.Abbreviations and Acronyms\u25cfNLG (Nose Landing Gear)\u25cfNWS (Nose Wheel Steering)\u25cfNWW (Nose Wheel Well)Figure\u00a01\u00a0\u00a0NOSE GEAR AND DOORS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE GEAR AND DOORS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

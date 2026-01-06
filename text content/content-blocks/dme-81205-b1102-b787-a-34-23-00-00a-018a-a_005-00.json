@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-23-00-00a-018a-a_005-00",
+  "ata": "34",
+  "subAta": "23",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-23-00-00A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Standby Magnetic Compass System \u2013 Introduction\nSystems Description Section\n787Standby Magnetic Compass System\nIntroduction\nDescription1.PurposeThe standby magnetic compass supplies a backup magnetic heading reference.2.Abbreviations and Acronyms\u25cfDC (Direct Current)\u25cfHBB (Hot Battery Bus)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0STANDBY MAGNETIC COMPASS SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY MAGNETIC COMPASS SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

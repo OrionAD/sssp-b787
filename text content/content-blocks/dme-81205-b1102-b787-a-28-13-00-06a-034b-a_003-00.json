@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-06a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Surge Tank Vent Flame Arrestor \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Surge Tank Vent Flame Arrestor\nComponent Description\nDescription1.PurposeThe surge tank vent flame arrestor prevents an ignition source from entering the fuel tanks through the vent system. If a flame arrestor becomes blocked, pressure relief valves in the surge tank open to make a vent.2.GeneralThere is one flame arrestor attached to an access panel with a vent scoop in each surge tank. It is attached to the vent scoop inside the panel.The flame arrestor is made of stainless steel, which removes heat from the flame.Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK VENT FLAME ARRESTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK VENT FLAME ARRESTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

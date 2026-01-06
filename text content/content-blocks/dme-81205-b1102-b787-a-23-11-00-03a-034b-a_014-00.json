@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-03a-034b-a_014-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-03A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "HF Communication System - HF Communication Antenna Coupler \u2013 Component Description\nSystems Description Section\n787HF Communication System - HF Communication Antenna Coupler\nComponent Description\nDescription1.PurposeThere are two antenna couplers. They connect to the HF (High Frequency) transceivers for voice and data communications. The HF (High Frequency) transceivers supply electrical power to the antenna couplers.On the front face of the coupler are two connections: J1 and J2. J1 is a 16-pin control interconnection with the transceiver. J2 is an N-type RF (Radio Frequency) connection to the transceiver.There is also a pneumatic tank valve connection. Use it to fill the coupler with inert gas and for pressure relief.When the coupler gets a tune signal, the coupler measures and finds the transmitter RF (Radio Frequency) frequency of operation.If the frequency matches a frequency stored in memory as a quick tune (and quick tunes are enabled), the antenna coupler sets its tune elements for the optimal antenna impedance match.The transceiver checks the VSWR (Voltage Standing Wave Ratio) of the tune signal with a burst of RF (Radio Frequency). If the VSWR (Voltage Standing Wave Ratio) during the tune mode is within limits, the system goes into the operate mode. If the tune VSWR (Voltage Standing Wave Ratio) is more than the limits, a full tune cycle starts. Then the coupler stores the subsequent tune element values as quick tune data for that frequency.The couplers make isolated tuning adjustments to match the antenna impedance to the transceiver at each frequency. This gives fast tuning and improved BIT (Built-In-Test) capability.These are the functions of the coupler:\u25cfAn impedance measuring discriminator measures antenna impedance and standing wave ratios as the antenna is tuned\u25cfA microprocessor controller executes tuning algorithms using relay-switched tuning elements\u25cfThe antenna coupler tunes by vacuum relays that switch inductance and capacitance in or out to obtain the required impedance at the selected frequency\u25cfThe processor also provides BIT (Built-In-Test) capability and fault detection.The coupler stores in its memory a maximum of 100 of the most recent previously tuned frequencies. This is the learned preset tuning function. The learned preset tuning feature lets the coupler almost immediately tune to a frequency that the coupler previously tuned to.The couplers produce a 1-kHz (kilohertz) tone while tuning.During transmit, the active coupler sends a signal to prevent the other system from transmitting or receiving using the crosstalk bus.A coupler can normally tune any frequency in the HF (High Frequency) band within 1 second.The couplers get single-phase 115V (Volts)AC (Alternating Current) power from the HF (High Frequency) transceiver.Figure\u00a01\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - FRONT VIEW\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - FRONT VIEWFigure\u00a03\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - AFT VIEW\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA COUPLER - AFT VIEWLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

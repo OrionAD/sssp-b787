@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-57-00-00a-042a-a_014-00",
+  "ata": "34",
+  "subAta": "57",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-57-00-00A-042A-A_014-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Automatic Direction Finder System \u2013 Description of Function\nSystems Description Section\n787Automatic Direction Finder System\nDescription of Function\nDescription1.Antenna InputsThe receiver circuits get RF (Radio Frequency) signals from the antenna. The antenna amplifier receives 12V (Volts)DC (Direct Current) power from the antenna control circuits in the ADF (Automatic Direction Finder) receiver.The RF (Radio Frequency) signals from the antenna elements go through amplifiers and transformers and then to the receiver circuits.2.Tuning InputsThe ADF (Automatic Direction Finder)\u00a0receiver input/output data processor receives manual tune inputs from the FMF (Flight Management Function)CDU (Control Display Unit)s.3.Receiver OperationThe data processor sends the tune frequencies to the receiver circuits. For normal operation, the receiver circuit removes the audio signal from the RF (Radio Frequency) signal and sends it to the audio processor. The audio goes through an audio amplifier. The audio processor sends the Morse code station identifier to the Morse decoder circuits. When there is an identifier, the identifier replaces the frequency on the ND (Navigation Display)s.The receiver circuits send the bearing part of the RF (Radio Frequency) signal to the bearing computer circuit. The bearing circuit compares the inputs of the loop-and-sense antenna elements to calculate bearing to the ADF (Automatic Direction Finder) station.Bearing data goes to an ARINC (Aeronautical Radio Incorporated) 429 transmitter. For the left ADF (Automatic Direction Finder) receiver, output goes to RDC (Remote Data Concentrator) 1. For the right ADF (Automatic Direction Finder) receiver, output goes to RDC (Remote Data Concentrator) 2. The RDC (Remote Data Concentrator) changes the ARINC (Aeronautical Radio Incorporated) 429 data to ARINC (Aeronautical Radio Incorporated) 664 and puts it on the CDN (Common Data Network), where it goes to the CCR (Common Computing Resource) cabinets.The ADF (Automatic Direction Finder) data shows on the mini-map of the PFD (Primary Flight Display)s.4.Program Pin InputsThe ADF (Automatic Direction Finder) receiver gets discretes from program pin selections.The bearing computer circuit uses QEC (Quadrangle Error Correction) program pin inputs to adjust for signal distortion caused by airplane structures.The SDI (Source Destination Identifier) discrete identifies the ADF (Automatic Direction Finder) receiver as the left or right receiver.Figure\u00a01\u00a0\u00a0SYNOPTIC - AUTOMATIC DIRECTION FINDER SYSTEM (34-57)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AUTOMATIC DIRECTION FINDER SYSTEM (34-57)Figure\u00a02\u00a0\u00a0AUTOMATIC DIRECTION FINDER SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOMATIC DIRECTION FINDER SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

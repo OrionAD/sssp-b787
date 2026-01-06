@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-25a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-25A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Fan Motor Controller \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Fan Motor Controller\nComponent Description\nDescription1.PurposeThe RFMC (Ram Fan Motor Controller) controls power to the ram air fan to control its speed during specified conditions.2.GeneralThere is a RFMC (Ram Fan Motor Controller) in the P700 HVDC (High Voltage DC) power panel and another one in the P800 HVDC (High Voltage DC) power panel. The MC (Motor Controller)s give power and protection for the ram air fans. The ram air fan speed sensor data goes to the related MC (Motor Controller). Control and indication data goes from the MC (Motor Controller) to the PCU (Pack Control Unit). The PCU (Pack Control Unit) uses this data with airplane data from the CCS (Cabin Core System) and data from the pack sensors and actuators to control the ram air fan.The PCU (Pack Control Unit) causes the RFMC (Ram Fan Motor Controller) to operate the ram air fan for any of these conditions:\u25cfThe airplane is in the air\u25cfGround operations with ambient temperature less than 40\u00b0F (4\u00b0C)\u25cfGround operations with PECS (Power Electronics Cooling System) cooling fluid temperature more than 155\u00b0F (68\u00b0C)\u25cfAirplane power comes from one or two external power sources\u25cfThere is no CMSC (Common Motor Start Controller) power source to operate the ram air fan\u25cfMES (Main Engine Start) occurs.The PECS (Power Electronics Cooling System) cools the RFMC (Ram Fan Motor Controller).The RFMC (Ram Fan Motor Controller) is rated at 7.5 KW (Kilowatt). This is the output of the RFMC (Ram Fan Motor Controller):\u25cf3-phase AC (Alternating Current) power\u25cf0 to 235 volts\u25cf0 to 450 Hz (Hertz).3.Physical CharacteristicsThe dry weight of the RFMC (Ram Fan Motor Controller) is approximately 26\u00a0lb (12\u00a0kg). The RFMC (Ram Fan Motor Controller) is 19.5\u00a0in. (49.5\u00a0cm) long, 10.9\u00a0in. (27.7\u00a0cm) wide, and 7.1\u00a0in. (18.0\u00a0cm) high.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM FAN MOTOR CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM FAN MOTOR CONTROLLER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM FAN MOTOR CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM FAN MOTOR CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

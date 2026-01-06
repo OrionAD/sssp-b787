@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-01a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Air Conditioning Pack Heat Exchanger Assembly \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Air Conditioning Pack Heat Exchanger Assembly\nComponent Description\nDescription1.PurposeThe air conditioning pack HX (Heat Exchanger) assembly uses several HX (Heat Exchanger)s for cooling.The primary HX (Heat Exchanger) decreases the temperature of the hot CAC (Cabin Air Compressor) supply air. The secondary HX (Heat Exchanger) decreases the temperature of the air from the ACM (Air Cycle Machine) compressor.The PECS (Power Electronics Cooling System)HX (Heat Exchanger) cools the PECS (Power Electronics Cooling System) cooling fluid.The FCAC (Forward Cargo Air Conditioning)HX (Heat Exchanger) cools the FCAC (Forward Cargo Air Conditioning) cooling fluid.2.GeneralThe air conditioning pack HX (Heat Exchanger) assembly in each pack supplies these types of cooling:\u25cfAir-to-air cooling in the primary and secondary HX (Heat Exchanger)s\u25cfLiquid-to-air cooling for the FCAC (Forward Cargo Air Conditioning) liquid cooling fluid in the HX (Heat Exchanger)\u25cfLiquid-to-air cooling for the PECS (Power Electronics Cooling System) liquid cooling fluid in the PECS (Power Electronics Cooling System)HX (Heat Exchanger).The HX (Heat Exchanger) assembly in the aft end of each pack bay has all the ram air HX (Heat Exchanger)s. The ram air flows through the parallel installation of the secondary HX (Heat Exchanger) and PECS (Power Electronics Cooling System)HX (Heat Exchanger) first. The primary HX (Heat Exchanger) uses the exhaust air out of the upstream HX (Heat Exchanger)s for its cooling air. The cooling air flow through the HX (Heat Exchanger) assembly uses the RAI (Ram Air Inlet) and outlet doors for control of the quantity of the air flow. The HX (Heat Exchanger)s in the HX (Heat Exchanger) assembly use cold, external ram air to flow through their cores to decrease the temperature of the hot fluids (air or liquid) that flow around the cores. There are no external controls of the HX (Heat Exchanger)s.The PCU (Pack Control Unit) monitors the temperature of the pack air out of the secondary HX (Heat Exchanger) to make sure that it is 45\u00b0F (7\u00b0C). It also controls ram air flow to control the temperature.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CONDITIONING PACK HEAT EXCHANGER ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CONDITIONING PACK HEAT EXCHANGER ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

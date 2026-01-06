@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-05a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-05A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - CDU INIT/REF Index Page \u2013 Operation\nSystems Description Section\n787Flight Management Function - CDU INIT/REF Index Page\nOperation\nDescription1.GeneralThe INIT/REF (initialization/reference) INDEX page gives access to these:\u25cfFMF (Flight Management Function) display pages that do not have a CDU (Control Display Unit) mode key\u25cfPages used for preflight initialization of the FMF (Flight Management Function) and ERS (Earth Reference System)\u25cfReference information pages.2.Page AccessSelect the INIT/REF mode key on the CDU (Control Display Unit) to show the INIT/REF INDEX page. You can also access the INIT/REF INDEX page from any of these CDU (Control Display Unit) pages:\u25cfIDENT (identification)\u25cfPOS INIT (position initialization)\u25cfPOS REF (position reference)\u25cfPERF INIT (performance initialization)\u25cfTHRUST LIM (thrust limit)\u25cfTAKEOFF REF (takeoff reference)\u25cfAPPROACH REF (approach reference)\u25cfREF NAV DATA (reference navigation data)\u25cfALTN (alternate)\u25cfSUPP NAV (supplemental navigation)\u25cfMISSED APPROACH\u25cfMAINTENANCE INDEX3.Page InformationThe INIT/REF INDEX shows no airplane information. Use the INIT/REF INDEX page to go to other CDU (Control Display Unit) pages.4.Page OperationSelect the LSK (Line Select Key) adjacent to the CDU (Control Display Unit) page title to go to that page. The MAINT INDEX page (6R) is available only on the ground.Figure\u00a01\u00a0\u00a0FMF SYSTEM - OPERATION - CDU INIT/REF INDEX PAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FMF SYSTEM - OPERATION - CDU INIT/REF INDEX PAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

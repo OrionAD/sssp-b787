@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-09a-034b-a_012-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-09A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFAR Area Light Switch Panel \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFAR Area Light Switch Panel\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) area light switch panels give control of the lighting systems.2.Physical DescriptionThere are different kinds of ASP (Attendant Switch Panel)s in different locations.These are the kinds of ASP (Attendant Switch Panel)s:\u25cfASP (Attendant Switch Panel)1\u25cfASP (Attendant Switch Panel)2\u25cfSeat ASP (Attendant Switch Panel)\u25cfPSU (Passenger Service Unit) switch panels.3.ASP1ASP (Attendant Switch Panel)1 has these controls:\u25cfLIGHTS MASTER switch\u25cfAREA LIGHT switch\u25cfHORN SHUT OFF switch.There is one ASP (Attendant Switch Panel)1 panel at the entrance stairs.4.ASP2ASP (Attendant Switch Panel)2 has these controls:\u25cfAREA LIGHT switch\u25cfBUNK 1 LIGHT switch\u25cfBUNK 2 LIGHT switch\u25cfHANDSET indicator.There is one ASP (Attendant Switch Panel)2 in the entrance module.5.Seat ASPThe seat ASP (Attendant Switch Panel) has these controls:\u25cfAREA LIGHT switch\u25cfREADING LIGHT ON/OFF switch\u25cfREADING LIGHT UP intensity switch\u25cfREADING LIGHT DOWN intensity switch\u25cfHANDSET indicator.There is one seat ASP (Attendant Switch Panel) near each seat.6.PSU Switch PanelThe PSU (Passenger Service Unit) switch panel has these controls:\u25cfAREA LIGHT switch\u25cfREADING LIGHT ON/OFF switch\u25cfREADING LIGHT UP intensity switch\u25cfREADING LIGHT DOWN intensity switch\u25cfHANDSET indicator.There is one PSU (Passenger Service Unit) switch panel near each bunk.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR AREA LIGHT SWITCH PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR AREA LIGHT SWITCH PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

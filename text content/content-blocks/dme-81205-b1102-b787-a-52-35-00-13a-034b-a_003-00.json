@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-13a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-13A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Internal Cargo Door Control Switch \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Internal Cargo Door Control Switch\nComponent Description\nDescription1.GeneralThere is an internal cargo door control switch for maintenance or servicing in the cargo compartment ceiling, inboard of the door. There is no internal lock handle. The door must be locked and unlocked externally.Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - INTERNAL CARGO DOOR CONTROL SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - INTERNAL CARGO DOOR CONTROL SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-04a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - Forward and Aft Zonal Dryers Electric Heater \u2013 Component Description\nSystems Description Section\n787Crown Dehumidification System - Forward and Aft Zonal Dryers Electric Heater\nComponent Description\nDescription1.PurposeThe forward and aft zonal dryers electric heaters increase the temperature of a small part (20 percent) of the air volume in a divided flow from the fan. This added temperature increases the capacity of the heated air to absorb moisture from the desiccant of the absorption rotor on the wheel where air flows through it.2.GeneralEach zonal dryer has an electric heater. The heater is a 3-phase 115V (Volts)AC (Alternating Current) heater. The 20 percent part of the air volume goes from the fan exhaust to the heater inlet. The heater outlet sends the heated air to the absorption rotor to remove moisture from the desiccant. The heater increases the temperature of the air to approximately 130\u00b0F (54\u00b0C). The temperature limit is 185\u00b0F (85\u00b0C).The zonal dryer controller controls the heater. The temperature data from the heater area goes to the zonal dryer controller. The zonal dryer goes off for these two conditions:\u25cfThe temperature of the airflow to the heater is too hot\u25cfThe temperature of the heater is too hot.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS ELECTRIC HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS ELECTRIC HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

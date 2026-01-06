@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-01a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System - Zone Air Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Zone Temperature Control System - Zone Air Temperature Sensor\nComponent Description\nDescription1.PurposeZone air temperature sensors measure the air temperature in the passenger cabin zones and flight deck. Temperature data goes to the CCS (Common Core System).2.GeneralThere are temperature sensors in each zone and in the flight deck. In passenger zones A and B there are two sets of temperature sensors. The temperature sensors are in small plenums. The LGV (Lavatory/Galley Ventilation) system pulls air from the cabin area into the plenum and around the sensor to make sure that temperature data is precise. The PCU (Pack Control Unit) gets temperature data from the CCS (Common Core System) to calculate control of the related trim valve position to control temperature in the related zone. The CCS (Common Core System) calculates the control of the zonal duct heaters to make sure that the full zone A and zone B air temperatures are as selected.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE AIR TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE AIR TEMPERATURE SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE AIR TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - ZONE AIR TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-11-00-08a-110a-a_003-00",
+  "ata": "25",
+  "subAta": "11",
+  "system": "Equipment & Furnishings",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-11-00-08A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Compartment Seats - Captain and First Officer Seat \u2013 Operation\nSystems Description Section\n787Flight Compartment Seats - Captain and First Officer Seat\nOperation\nDescription1.GeneralThe captain and first officer seats are the same and have the same controls.2.Electrical ControlsThe captain and first officer seats have these electrical controls:\u25cfHorizontal power switch (right side) \u2013 normal control for forward and aft movement of the seat\u25cfVertical power switch (right side) \u2013 normal control for up and down movement of the seat\u25cfFwd/aft rocker switch (top of back) \u2013 secondary control for forward and aft movement of the seat\u25cfPower cutoff switch (right side, near armrest) \u2013 removes the electrical power to the seat.All electrical controls operate the seat through an ECU (Electronic Control Unit) below the seat.3.ECUThe ECU (Electronic Control Unit) has two switches:\u25cfThe seat type switch\u25cfThe maintenance switch.Both of these switches are used for maintenance. They are on the rear face of the ECU (Electronic Control Unit). You get access to them from behind the seat.The seat type switch has these positions:\u25cfPILOT \u2013 selects the captain seat\u25cfCOPILOT \u2013 selects the first officer seat.The maintenance switch has these positions:\u25cfRUN \u2013 normal operation\u25cfCALIBRATION \u2013 used in the seat installation procedure\u25cfUPLOAD \u2013 not used in normal line and base procedures.4.Manual ControlsThe captain and first officer seats have these manual controls on the right side:\u25cfHarness reel lock control (near armrest) \u2013 releases the harness lock mechanism\u25cfLumbar in/out control (knob) \u2013 turns to move the lumbar support forward or aft\u25cfSeat pan tilt control (lever) \u2013 pushes down to let the tilt of the seat pan change\u25cfForward/aft lever control \u2013 pushes down to let the horizontal position of the seat change.The captain and first officer seats have these manual controls on the left side:\u25cfLumbar up/down control (knob) \u2013 turns to move the lumbar support up or down\u25cfManual recline control (lever) \u2013 pushes down to let the position of the seat back change\u25cfThigh support control (knob) \u2013 turns to increase or decrease the tension of the thigh pad\u25cfVertical manual control (lever) \u2013 pushes down to let the vertical position of the seat change.An armrest adjustment knob on the bottom of the left and right armrests turns to move the armrest up or down.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT SEATS - CAPTAIN AND FIRST OFFICER SEAT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT SEATS - CAPTAIN AND FIRST OFFICER SEAT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

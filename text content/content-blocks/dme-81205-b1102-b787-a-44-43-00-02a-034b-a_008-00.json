@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-02a-034b-a_008-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System - Ground Crew Call Horn \u2013 Component Description\nSystems Description Section\n787Ground Crew Call System - Ground Crew Call Horn\nComponent Description\nDescription1.PurposeThe ground crew call horn makes a sound for these conditions:\u25cfFor 3 seconds when there is a call from the flight compartment\u25cfWhen there is an APU (Auxiliary Power Unit) fire indication or when the fire and overheat detection system is tested manually\u25cfIf the forward or aft equipment cooling system is inoperative\u25cfWhen the ERS (Earth Reference System) is on battery power. The horn is disabled in flight.Figure\u00a01\u00a0\u00a0GROUND CREW CALL SYSTEM - GROUND CREW CALL HORN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL SYSTEM - GROUND CREW CALL HORN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

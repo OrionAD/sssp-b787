@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-12a-034b-a_012-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-12A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid ICS and SCU Supply Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid ICS and SCU Supply Shutoff Valve\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) supply SOV (Shutoff Valve) in each system closes to keep PECS (Power Electronics Cooling System) cooling fluid from flowing through the related ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) loop. This lets the CCS (Common Core System) isolate that loop, if necessary. This gives control of fluid leakage in the system.2.GeneralThe SOV (Shutoff Valve) is in line with the PECS (Power Electronics Cooling System) supply line to the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) loop and downstream of where the primary supply line divides into these two parallel PECS (Power Electronics Cooling System) cooling loops:\u25cfSupply to the HVDC (High Voltage DC) racks \u2013 P700(E5)/P800(E6)\u25cfSupply to the ICS (Integrated Cooling System) devices.The SOV (Shutoff Valve) gets 28V (Volts)DC (Direct Current) electrical power from a RPDU (Remote Power Distribution Unit). The inlet to the SOV (Shutoff Valve) is the PECS (Power Electronics Cooling System) cooling fluid that comes from the connection of the outlets of the ram air liquid-to-air HX (Heat Exchanger) (PECS (Power Electronics Cooling System)HX (Heat Exchanger)) and the PECS (Power Electronics Cooling System) liquid temperature control and 3-way diverter valve (TCV (Temperature Control Valve)). The outlet of the SOV (Shutoff Valve) goes to the related ICS (Integrated Cooling System) devices.The control of the SOV (Shutoff Valve) is from the CCS (Common Core System). The CCS (Common Core System) opens the valve for these conditions:\u25cfThe CCS (Common Core System) finds that there is a leak in the PECS (Power Electronics Cooling System) ram air cooling system and there is no leak in the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) loop\u25cfThe specified period has passed after MES (Main Engine Start).The CCS (Common Core System) closes the valve for these conditions:\u25cfAft cargo fire\u25cfMES (Main Engine Start).There is a faster control of the valve to the closed position when a leak is detected in the ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) loop.Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID ICS AND SCU SUPPLY SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

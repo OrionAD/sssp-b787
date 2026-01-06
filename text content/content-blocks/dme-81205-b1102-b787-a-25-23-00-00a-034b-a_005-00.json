@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-23-00-00a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "23",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-23-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Service Unit \u2013 Component Description\nSystems Description Section\n787Passenger Service Unit\nComponent Description\nDescription1.PurposePSU (Passenger Service Unit)s give the passengers different services, such as light, ventilation, information, and emergency oxygen.2.GeneralThese are the different types of PSU (Passenger Service Unit)s:\u25cfFiller panel \u2013 blank spacer\u25cfTemperature sensor panel \u2013 monitors cabin temperature (refer to Temperature Control)\u25cfInformation sign panel\u25cfOxygen panel \u2013 holds passenger oxygen masks and related components (refer to Passenger Oxygen System)\u25cfReading light panel\u25cfPAO (Personal Air Outlet) panel\u25cfVideo panel \u2013 holds overhead panels (refer to In-flight Entertainment System)\u25cfMedical outlet panel \u2013 at the first PSU (Passenger Service Unit) location forward of doors 2L and 4L\u25cfPSM (Passenger Service Module) panel (refer to Cabin Core Systems).The medical outlet panels have a universal AC (Alternating Current) receptacle and a 28V (Volts)DC (Direct Current) receptacle. The customer selects the voltage and frequency at the AC (Alternating Current) receptacle.Seat and row indicators are on the PSU (Passenger Service Unit)s.Outboard PSU (Passenger Service Unit)s include sidewall wash lights.The configuration of the different types of PSU (Passenger Service Unit)s is set by the cabin configuration. Outboard and center PSU (Passenger Service Unit) modules are not interchangeable. All components of a PSU (Passenger Service Unit) are interchangeable with another PSU (Passenger Service Unit) of the same type.There are PSU (Passenger Service Unit)s in the OFCR (Overhead Flight Crew Rest).The OFCR (Overhead Flight Crew Rest)PSU (Passenger Service Unit)s are similar to the other PSU (Passenger Service Unit)s.There are PSU (Passenger Service Unit)s in the OFAR (Overhead Flight Attendant Rest). The OFAR (Overhead Flight Attendant Rest)PSU (Passenger Service Unit)s are similar to the other PSU (Passenger Service Unit)s.Figure\u00a01\u00a0\u00a0PASSENGER SERVICE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER SERVICE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

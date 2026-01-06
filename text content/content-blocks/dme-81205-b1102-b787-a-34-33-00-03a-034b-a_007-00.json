@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-03a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "LRRA System - LRRA Antenna \u2013 Component Description\nSystems Description Section\n787LRRA System - LRRA Antenna\nComponent Description\nDescription1.PurposeThe transmit antennas transmit the RF (Radio Frequency) signal from the airplane to the ground.The receive antennas receive the reflected reply and send it to the RA (Radio Altitude) transceivers.2.DescriptionThese are the antenna dimensions and weight:\u25cfLength: 4.15\u00a0in. (10.54\u00a0cm)\u25cfWidth: 3.55\u00a0in. (9.02\u00a0cm)\u25cfHeight: 0.15\u00a0in. (0.38\u00a0cm)\u25cfWeight: 0.35\u00a0lb (0.2\u00a0kg).The LRRA (Low Range Radio Altimeter) antenna is a laminated microstrip type of antenna. The radiating elements are bonded to an aluminum base plate. A Teflon glass radome is bonded to the antenna assembly.The LRRA (Low Range Radio Altimeter) antenna is designed to operate both in transmit or receive mode at the frequency range of 4200 MHz (Megahertz) to 4400 MHz (Megahertz).Each antenna is a linearly polarized, directional, microstrip type antenna. They have a beam width of 45 DEG (Degree) in the roll pattern, and 30 DEG (Degree) in the pitch pattern.To compensate for the length of the signal path between the receivers and the antennas and the height above the runway at landing gear wheel contact, the AID (Aircraft Installation Delay) program pins are configured for an AID (Aircraft Installation Delay) of 80 feet. This calibrates the system so that the RA (Radio Altitude) shows zero feet when the main landing gear touches the runway at landing.Figure\u00a01\u00a0\u00a0LRRA SYSTEM - LRRA ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LRRA SYSTEM - LRRA ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

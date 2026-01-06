@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-14a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-14A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Scavenge Isolation Valve \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Scavenge Isolation Valve\nComponent Description\nDescription1.PurposeThe fuel scavenge isolation valve controls scavenge flow from the center tank. The isolation valve opens to let motive fuel go to operate the fuel scavenge jet pump. The open valve also lets the output of the fuel scavenge jet pump go to the main tank.2.GeneralThere are two isolation valves, one for each main tank. The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) controls the valve. 3.Physical DescriptionThe fuel scavenge isolation valve is a motor-operated ball valve. It has a short driveshaft that connects through the rear spar. The vendor refers to this type of valve as a pedestal type valve.The valve body is in the fuel tank. An electrical actuator moves the valve. The actuator attaches to the valve with an adapter. The adapter lets the actuator turn the valve.The actuator and adapter are on the rear spar of the center tank, in the left MLG (Main Landing Gear) wheel well. You must remove the actuator and the adapter before you can remove the valve.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL SCAVENGE ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

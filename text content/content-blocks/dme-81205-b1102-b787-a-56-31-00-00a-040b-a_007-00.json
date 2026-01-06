@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-31-00-00a-040b-a_007-00",
+  "ata": "56",
+  "subAta": "31",
+  "system": "Windows",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-31-00-00A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Door-Mounted Windows \u2013 General System Description\nSystems Description Section\n787Door-Mounted Windows\nGeneral System Description\nDescription1.GeneralAll the door-mounted windows in the PED (Passenger Entry Door)s have EDW (Electrically Dimmable Window)s. The window assembly does not have a vent hole. The windows in the PED (Passenger Entry Door)s are approximately 1.5\u00a0in. (3.8\u00a0cm) longer and 2\u00a0in. (5\u00a0cm) narrower than the windows in the passenger compartment.2.System DescriptionEach door-mounted window has three panes:\u25cfA plastic inner pane, which is part of the window reveal - main handle panel assembly\u25cfA door-mounted EDW (Electrically Dimmable Window) middle pane, also known simply as an EDW (Electrically Dimmable Window)\u25cfA structural plastic outer pane. The correct name for this pane is a passenger entry door window. The entire window assembly is also sometimes called a passenger entry door window.There is a seal around the edge of the window. The seal is between the structural outer pane and window frame. All three panes must be removed and installed from inside the airplane. The structural outer pane (passenger entry door window) has three layers of acrylic. The outer layer is thicker and stiffer than the other two layers. The inner layer is the fail-safe pane. The inner and outer layers are treated with polysiloxane for hardness and UV (Ultraviolet) protection. The structural outer pane is attached to the window frame using screws through these nut plates. The nut plate attachments hold window clips. These 10 window clips fit into the foam mount assembly on the EDW (Electrically Dimmable Window) middle pane.The plastic inner pane is part of the window reveal - main handle panel assembly, which is attached to the PED (Passenger Entry Door) with six latches. The EDW (Electrically Dimmable Window) has a design life of 70,000 opaque/transparent cycles. It takes less than 60 seconds to fully darken the window.Figure\u00a01\u00a0\u00a0DOOR-MOUNTED WINDOWS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED WINDOWS - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0WINDOWS (56-00)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOWS (56-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

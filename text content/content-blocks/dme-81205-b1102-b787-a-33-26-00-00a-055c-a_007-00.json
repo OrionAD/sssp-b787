@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs \u2013 Component Location\nSystems Description Section\n787Lavatory Lights and Signs\nComponent Location\nDescription1.LavatoryThese components of the lavatory lights and signs system are in each lavatory:\u25cfReturn-to-seat sign\u25cfLavatory light LED (Light Emitting Diode).There is LED (Light Emitting Diode) lighting around the mirror and in the ceiling area.2.Passenger CompartmentThere are lavatory-occupied signs in the passenger compartment.The smart signs show lavatory-occupied indications.Figure\u00a01\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY RETURN-TO-SEAT SIGN - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY RETURN-TO-SEAT SIGN - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY LED LIGHT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY LED LIGHT - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

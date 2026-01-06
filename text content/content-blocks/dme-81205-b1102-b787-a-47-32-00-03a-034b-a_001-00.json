@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-03a-034b-a_001-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-03A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Control Valves - Total Air Temperature Aspiration Valve \u2013 Component Description\nSystems Description Section\n787Control Valves - Total Air Temperature Aspiration Valve\nComponent Description\nDescription1.PurposeThe TAT (Total Air Temperature) aspiration valve was installed to provide aspiration for the TAT (Total Air Temperature) probe during ground operations, but this function has been disabled. The valve is disabled in the NGS (Nitrogen Generation System) function in the CCS (Common Core System) and pneumatically stowed. At the NGS (Nitrogen Generation System) pack and TAT (Total Air Temperature) aspiration valve interface, there is a plugged union. The TAT (Total Air Temperature) aspiration valve wiring has been disconnected from the valve. The wiring is now used for the MDC (Motor Driven Compressor) thermal switches.2.General The TAT (Total Air Temperature) aspiration valve is in the NGS (Nitrogen Generation System) pack bay downstream of the HX (Heat Exchanger) and upstream of the ASM (Air Separation Module) filter.Figure\u00a01\u00a0\u00a0CONTROL VALVES - TOTAL AIR TEMPERATURE ASPIRATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - TOTAL AIR TEMPERATURE ASPIRATION VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - TOTAL AIR TEMPERATURE ASPIRATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - TOTAL AIR TEMPERATURE ASPIRATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

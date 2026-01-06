@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-40-00-00a-055c-a_007-00",
+  "ata": "47",
+  "subAta": "40",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-40-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "NGS Indicating \u2013 Component Location\nSystems Description Section\n787NGS Indicating\nComponent Location\nDescription1.FuselageThese NGS (Nitrogen Generation System) indicating system components are in the fuselage, underneath the right wing-to-body fairing:\u25cfFlow sensor\u25cfOxygen sensor\u25cfASM (Air Separation Module) inlet pressure sensor\u25cfCompressor outlet temperature sensor\u25cfASM (Air Separation Module) inlet temperature sensor\u25cfPack bay temperature sensor\u25cfOverheat detection temperature sensor.Figure\u00a01\u00a0\u00a0NGS INDICATING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS INDICATING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

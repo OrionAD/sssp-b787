@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-31-00-00a-042a-a_008-00",
+  "ata": "56",
+  "subAta": "31",
+  "system": "Windows",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-31-00-00A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Door-Mounted Windows \u2013 Description of Function\nSystems Description Section\n787Door-Mounted Windows\nDescription of Function\nDescription1.Functional DescriptionIn the transparent state, the VLT (Visible Light Transmittance) is 45 percent. In the fully darkened state, the VLT (Visible Light Transmittance) is 0.01 percent. Even in the fully darkened state, an external fire can easily be recognized. If there is a power failure, the windows will be transparent.When the lower half of the EDW (Electrically Dimmable Window) switch/controller is pushed, the RPDU (Remote Power Distribution Unit) supplies 28V (Volts)DC (Direct Current) power to the EDW (Electrically Dimmable Window) switch/controller. The switch/controller supplies a voltage to the EDW (Electrically Dimmable Window) to dim the window.Figure\u00a01\u00a0\u00a0DOOR-MOUNTED WINDOWS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED WINDOWS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

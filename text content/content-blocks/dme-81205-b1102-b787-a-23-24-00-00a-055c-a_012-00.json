@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-24-00-00a-055c-a_012-00",
+  "ata": "23",
+  "subAta": "24",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-24-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Emergency Locator Transmitter System \u2013 Component Location\nSystems Description Section\n787Emergency Locator Transmitter System\nComponent Location\nDescription1.Flight CompartmentThe ELT (Emergency Locator Transmitter) control panel is in the flight compartment.2.Crown AreaThese ELT (Emergency Locator Transmitter) components are in the crown area:\u25cfELT (Emergency Locator Transmitter) transmitterLINE 15, 22 PRE B787-81205-SB230027-00;\n\u25cfELT (Emergency Locator Transmitter)AIM (Aircraft Identification Module)LINE 15, 22;\n\u25cfELT (Emergency Locator Transmitter) program switch module.3.Top FuselageThe ELT (Emergency Locator Transmitter) antenna is on top of the fuselage.LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;\nFigure\u00a01\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER - LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER - LOCATIONLINE 15, 22 PRE B787-81205-SB230027-00;\nFigure\u00a02\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER - LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LOCATOR TRANSMITTER - LOCATIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;LINE 15, 22 PRE B787-81205-SB230027-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

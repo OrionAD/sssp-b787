@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-01a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Supply Valve \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Supply Valve\nComponent Description\nDescription1.PurposeThe forward cargo heat supply valve opens to let the warm cooling system exhaust air go to the forward cargo compartment.2.GeneralThe valve is downstream of the equipment cooling exhaust fan and smoke detector and below the cargo compartment floor. The inlet to the valve is the warm air from the EE (Electronic Equipment) cooling system exhaust fan. The outlet is the air supply duct system of the cargo compartment. Control of the valve is from the CCS (Common Core System) through a RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT SUPPLY VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT SUPPLY VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

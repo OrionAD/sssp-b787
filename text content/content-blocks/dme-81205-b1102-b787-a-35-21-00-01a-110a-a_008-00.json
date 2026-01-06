@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-01a-110a-a_008-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-01A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System \u2013 Operation\nSystems Description Section\n787Passenger Oxygen System\nOperation\nDescription1.GeneralThe operation of the passenger oxygen system is from the CCS (Common Core System) through oxygen controllers in PSU (Passenger Service Unit)s. The PSU (Passenger Service Unit)s are divided into nine oxygen electrical power zones. The CCS (Common Core System) uses data from airplane systems to cause the passenger oxygen system to operate automatically at a cabin pressure altitude of more than 15,000\u00a0ft (4572\u00a0m). The CCS (Common Core System) can also use data from the flight crew for manual operation of the passenger oxygen system when the PASS OXYGEN switch is pushed on the P5 panel. The oxygen system cannot operate when the airplane is on the ground or when the airspeed is less than 80 KTS (Knots).The CCS (Common Core System) starts the oxygen system when it sends start data to the RPDU (Remote Power Distribution Unit)s to electrically energize the oxygen controllers in the PSU (Passenger Service Unit)s. Until this occurs, there is no electrical power to the oxygen controllers. When energized, the oxygen controllers unlatch the door and the oxygen masks deploy. The oxygen controllers then release pulses of oxygen of sufficient quantity for the cabin altitude from the cylinders with each user breath.2.P5 Control PanelThe manual control (PASS OXYGEN) is a guarded pushbutton switch on the P5 panel in the flight compartment. You can use this switch to manually deploy the passenger oxygen masks.3.Head-Down DisplayThe HDD (Head-Down Display) shows EICAS (Engine Indication and Crew Alerting System) messages for system conditions.4.Flow/BIT DisplayThere are LED (Light Emitting Diode)s in the PSU (Passenger Service Unit) for each mask. These LED (Light Emitting Diode)s are on when normal oxygen flow occurs for the user during the operation mode. During BIT (Built-In-Test) mode, the LED (Light Emitting Diode)s show the BIT (Built-In-Test) operation result when the PSU (Passenger Service Unit) door is closed.The BIT (Built-In-Test) operation makes sure that the oxygen system can operate if necessary. The test starts on command as a maintenance activity from the CMCF (Central Maintenance Computing Function). The BIT (Built-In-Test) operation starts from either an UMD (Universal Maintenance Device) or the MFD (Multi Function Display). The test can operate all nine zones or one zone. The airplane must be on the ground and the Ground Test Enable switch must be in either the Data Load or the Enable position to operate the BIT (Built-In-Test). BIT (Built-In-Test) power goes to each zone before operational power to prevent mask deployment. When the BIT (Built-In-Test) is complete, the oxygen controller reports the functional status to the HA (Hosted Application) through the CDN (Common Data Network). The LED (Light Emitting Diode) indications stay on until you stop the BIT (Built-In-Test). This lets you see the oxygen controller status with the LED (Light Emitting Diode) indication.5.EICASThe passenger oxygen system can show either advisory-level alert messages or status messages.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0PASSENGER OXYGEN SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

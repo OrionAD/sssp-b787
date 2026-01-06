@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-10a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Flow Valve Squib \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Flow Valve Squib\nComponent Description\nDescription1.PurposeThe flow valve squib breaks a seal inside the flow valve to release the extinguishing agent.2.LocationThe flow valve squib is attached to the flow valve body.3.Physical DescriptionThe squib is an electrically operated explosive device. It is near a diaphragm (safety relief rupture disc) that can break. The diaphragm seals the flow valve inlet port.You can remove and replace the squib without removing the flow valve assembly.4.Functional DescriptionWhen the squib activates, it makes a hole in the diaphragm. This diaphragm also breaks if there is too much pressure in the HRD (High Rate Discharge) manifold. This occurs if there is too much pressure in the HRD (High Rate Discharge) bottle and the bottle diaphragm is broken. For either condition (squib operation or pressure rupture), the agent releases into the forward or aft cargo compartment.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FLOW VALVE SQUIB - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING FLOW VALVE SQUIB - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

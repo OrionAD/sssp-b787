@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-61-00-02a-034b-a_007-00",
+  "ata": "23",
+  "subAta": "61",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-61-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Static Dischargers - Static Discharger \u2013 Component Description\nSystems Description Section\n787Static Dischargers - Static Discharger\nComponent Description\nDescription1.PurposeThe static dischargers decrease the quantity of static electricity from airplane surfaces. This makes sure that there is little or no interference with communication system antennas.Figure\u00a01\u00a0\u00a0STATIC DISCHARGERS - STATIC DISCHARGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STATIC DISCHARGERS - STATIC DISCHARGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

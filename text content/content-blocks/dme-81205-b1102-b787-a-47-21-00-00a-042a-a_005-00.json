@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-00a-042a-a_005-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-00A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Drain Valve \u2013 Description of Function\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Drain Valve\nDescription of Function\nDescription1.IntroductionThe NGS (Nitrogen Generation System)NEA (Nitrogen Enriched Air)distribution system drain valve is a low-point type.The valve shows when fuel or accumulated moisture can go into the NGS (Nitrogen Generation System) pack.2.GeneralThe NEA (Nitrogen Enriched Air) drain valve is below the NGS (Nitrogen Generation System) pack.The drain valve connects to the NEA (Nitrogen Enriched Air) distribution line with a flexible hose.The drain valve is on the support frame structure for the lower right wing-to-body fairing.Access to the drain valve is through a hole in the lower right wing-to-body fairing.3.Functional DescriptionThe NEA (Nitrogen Enriched Air) drain valve is a spring-loaded closed, poppet-type drain valve. The valve opens when pushed against the internal spring pressure.The valve connects to the NEA (Nitrogen Enriched Air) distribution line, between the ASM (Air Separation Module) and NEA (Nitrogen Enriched Air) check valves and isolation valves.The drain valve is at a level below the three fuel tanks.Failure of a check valve or isolation valve can cause a reverse flow of fuel through the NEA (Nitrogen Enriched Air) distribution line. This fuel can enter the NGS (Nitrogen Generation System) pack through the ASM (Air Separation Module). This can cause damage to the ASM (Air Separation Module) and to other NGS (Nitrogen Generation System) components in the NGS (Nitrogen Generation System) pack.Fuel leaking back into the NGS (Nitrogen Generation System) pack components can also cause a fire.Fuel leakage is contained in the flex line that connects the drain valve to the NEA (Nitrogen Enriched Air) distribution line.NOTE:There is a periodic requirement to inspect the NEA (Nitrogen Enriched Air) drain for any liquids accumulation.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-07a-110a-a_005-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-07A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Engine Fuel Feed System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThese are the system tests for the FQMS (Fuel Quantity Management System):\u25cfAPU (Auxiliary Power Unit) valve and pump\u25cfBoost and override jettison pumps\u25cfLeft override jettison pump GFI (Ground Fault Interrupter)\u25cfRefuel valves\u25cfRight override jettison pump GFI (Ground Fault Interrupter)\u25cfCrossfeed, defuel, scavenge, jettison isolation valves\u25cfM2821001 \u2013 Rigging history refueling panel.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

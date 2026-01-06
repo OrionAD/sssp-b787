@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-05a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - Forward and Aft Zonal Dryers Fan \u2013 Component Description\nSystems Description Section\n787Crown Dehumidification System - Forward and Aft Zonal Dryers Fan\nComponent Description\nDescription1.PurposeThe forward and aft zonal dryer fans pull air into the zonal dryer from the passenger compartment crown area.2.GeneralEach zonal dryer has an electric fan. The air from the zonal dryer filter outlet goes into the fan inlet. The air from the fan goes through a routing system that divides the air into two parts of 80 percent and 20 percent of the total inlet air volume. The larger part of the air volume flows through the desiccant rotor with a silica gel that absorbs moisture from the air. The smaller part of the air volume divides to flow through the in-line heater and then to a different area of the desiccant rotor to remove the moisture. The hot, moist air then goes out through the regeneration duct to the mix bay.The related zonal dryer controller controls the fan.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

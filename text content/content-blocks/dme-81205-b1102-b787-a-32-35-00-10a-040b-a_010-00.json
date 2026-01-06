@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-10a-040b-a_010-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-10A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System \u2013 General System Description\nSystems Description Section\n787Landing Gear Alternate Extension System\nGeneral System Description\nDescription1.GeneralThese are the components that are used for landing gear alternate extension:\u25cfAlternate gear switch\u25cfMLG (Main Landing Gear) bypass/off relays (2)\u25cfMLG (Main Landing Gear) door close relays (2)\u25cfNLG (Nose Landing Gear) bypass/off relays (2)\u25cfNLG (Nose Landing Gear) door close relays (2)\u25cfAlternate extend relays A and B\u25cfAlternate extend power pack.After alternate landing gear extension, the landing gear doors remain in the open position.The alternate landing gear extension system is used to open the landing gear doors on the ground for maintenance. After maintenance, the landing gear doors must be closed and the landing gear lever set to UP to reset the landing gear system to normal operation.2.Alternate Extend General DescriptionFor alternate extension, select the ALTN GEAR switch momentarily to the DOWN position. The alternate extend power pack pressurizes center system hydraulic fluid from the oversize tube. This pressurized fluid goes to the alternate release actuators for the NLG (Nose Landing Gear) and MLG (Main Landing Gear) doors. The door alternate release actuators also make sure that the doors release before the pressurized fluid goes to the NLG (Nose Landing Gear) and MLG (Main Landing Gear) strut alternate release actuators.28V (Volts)DC (Direct Current)HBB (Hot Battery Bus) power goes to these alternate extension system components:\u25cfAlternate extend relays A and B\u25cfAlternate extend power pack\u25cfThe MLG (Main Landing Gear) bypass/off relays\u25cfThe MLG (Main Landing Gear) door close relays\u25cfTheNLG (Nose Landing Gear) bypass/off relays\u25cfThe NLG (Nose Landing Gear) door close relays\u25cfRDC (Remote Data Concentrator)s.Relays energize to inhibit door and gear operation. The doors must be closed and the gear handle raised to reset these relays.3.Landing Gear All Doors OpenUse switches on the P56 panel to open all landing gear doors on the ground. The P56 panel is in the right aft wing-to-body fairing, aft of the right MWW (Main Wheel Well). The P56 panel has a DOORS switch and a control switch. The arm switch has an OFF and an ARM DOORS position. The control switch has three positions:\u25cfOFF\u25cfALL DOORS OPEN\u25cfMLG DOORS CLOSE.Relays energize to inhibit door and gear operation. The doors must be closed and the gear handle raised to reset these relays.Figure\u00a01\u00a0\u00a0SYNOPTIC - LG ALTERNATE EXTENSION AND DOOR RELEASE - SAFETY (787-8) (32-35)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LG ALTERNATE EXTENSION AND DOOR RELEASE - SAFETY (787-8) (32-35)Figure\u00a02\u00a0\u00a0SYNOPTIC - LG ALTERNATE EXTENSION AND DOOR RELEASE - ACTUATION (32-35)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LG ALTERNATE EXTENSION AND DOOR RELEASE - ACTUATION (32-35)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

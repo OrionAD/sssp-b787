@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-05a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door Lock Mechanism \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door Lock Mechanism\nComponent Description\nDescription1.PurposeThe forward cargo door lock mechanism locks the forward cargo door latch mechanism.2.GeneralThe door locks manually by the lock handle when it is closed and flush with the door skin. Lock sectors turn around the latch cams and then close the vent door that holds cabin pressurization.The lock mechanism has these parts:\u25cfA manually operated lock handle on the external side of the door\u25cfFive latch lock segments\u25cfA lock torque tube along the bottom of the door\u25cfA vent door\u25cfBellcranks and pushrods that connect the vent door to the lock torque tube.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR LOCK MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR LOCK MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

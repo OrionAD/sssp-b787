@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-32-00-03a-034b-a_003-00",
+  "ata": "29",
+  "subAta": "32",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-32-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic Fluid Temperature Indicating System - (Electric Motor Pump) Temperature Transducer \u2013 Component Description\nSystems Description Section\n787Hydraulic Fluid Temperature Indicating System - (Electric Motor Pump) Temperature Transducer\nComponent Description\nDescription1.PurposeThe EMP (Electric Motor Pump) temperature transducer measures the temperature at the related EMP (Electric Motor Pump).Figure\u00a01\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - (ELECTRIC MOTOR PUMP) TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - (ELECTRIC MOTOR PUMP) TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - ELECTRIC MOTOR PUMP TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - ELECTRIC MOTOR PUMP TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - ELECTRIC MOTOR PUMP TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC FLUID TEMPERATURE INDICATING SYSTEM - ELECTRIC MOTOR PUMP TEMPERATURE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

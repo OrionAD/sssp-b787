@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-01a-018a-a_008-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-01A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System \u2013 Introduction\nSystems Description Section\n787Ground Crew Call System\nIntroduction\nDescription1.PurposeThe ground crew call system gives aural indications for these conditions:\u25cfGround crew call to the flight deck \u2013 flight deck chime\u25cfFlight deck call to the ground crew \u2013 nose wheel well horn\u25cfEarth Reference System (ERS) on battery power \u2013 nose wheel well horn\u25cfEquipment cooling failure \u2013 nose wheel well horn\u25cfAuxiliary Power Unit (APU) fire \u2013 nose wheel well horn.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfAPU (Auxiliary Power Unit)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEE (Electronic Equipment)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfERS (Earth Reference System)\u25cfFDH (Flight Deck Handset)\u25cfPFPS (Propulsion Fire Protection System)\u25cfRDC (Remote Data Concentrator)\u25cfSPDU (Secondary Power Distribution Unit)\u25cfTCP (Tuning Control Panel).Figure\u00a01\u00a0\u00a0GROUND CREW CALL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

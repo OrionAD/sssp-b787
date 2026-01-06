@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-26a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-26A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Delete LSAP Function \u2013 Operation\nSystems Description Section\n787EFB - Delete LSAP Function\nOperation\nDescription1.GeneralDo this to go to the DELETE LSAP page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect LOAD MODE on the EFB MAINTENANCE page\u25cfSelect DELETE LSAP on the LOAD MODE page.The DELETE LSAP function lets you erase LSAP (Loadable Software Airplane Part)s from the EU (Electronic Unit).NOTE:It is recommended that you use the delete LSAP (Loadable Software Airplane Part) functions only when specified by a maintenance action.2.DELETE LSAP PageWhen you push the LSK (Line Select Key) adjacent to DELETE LSAP, the DU (Display Unit) shows a list of available LSAP (Loadable Software Airplane Part)s. Use the PGUP and PGDN keys to see the full list.The DELETE LSAP page shows these functions:\u25cfSELECT PAGE\u25cfDELETE PARTS\u25cfSELECT ALL.Push the SELECT ALL button one time to use all the LSAP (Loadable Software Airplane Part)s. Push the button again to use none of the LSAP (Loadable Software Airplane Part)s.Push the SELECT PAGE button one time to use all the LSAP (Loadable Software Airplane Part)s on that page. Push the button again to use none of the LSAP (Loadable Software Airplane Part)s on the page.Push the DELETE PARTS button to remove the LSAP (Loadable Software Airplane Part).To exit the DELETE LSAP page without changes, push the back button or MENU LSK.3.Operation of the DELETE LSAP FunctionYou can use the delete LSAP function to erase one LSAP (Loadable Software Airplane Part) or all the LSAP (Loadable Software Airplane Part)s. There can be more than one page of LSAP (Loadable Software Airplane Part)s.Push the LSK (Line Select Key) adjacent to an LSAP (Loadable Software Airplane Part) to select the part.Use the touchscreen of the LSAP (Loadable Software Airplane Part) to select the part.After you select one or more LSAP (Loadable Software Airplane Part)s to delete, delete them by pushing the LSK (Line Select Key) adjacent to DELETE PARTS or by using the touchscreen. A confirmation message then shows. To complete the procedure, push the LSK (Line Select Key) adjacent to CONFIRM.To stop the procedure, push the LSK (Line Select Key) adjacent to CANCEL.NOTE:When the EU (Electronic Unit) is in load mode, the touchscreen buttons do not operate. You must push the bezel key adjacent to your selection to make a selection.The DELETE LSAP function does not erase specified necessary parts. To erase these parts, use the REIMAGE LINUX or REIMAGE WINDOWS functions.Figure\u00a01\u00a0\u00a0EFB - DELETE LSAP FUNCTION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - DELETE LSAP FUNCTION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

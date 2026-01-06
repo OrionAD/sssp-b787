@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-05a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel/Jettison Manifold Drain Valve \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel/Jettison Manifold Drain Valve\nComponent Description\nDescription1.PurposeThe refuel/jettison manifold drain valve drains the refuel/jettison manifold after a refuel or jettison operation. This increases the quantity of usable fuel.2.General The drain valve lets the fuel drain from the manifold into the center fuel tank when all of these conditions exist:\u25cfFuel pressure decreases in the refuel/jettison manifold\u25cfFuel is in the center tank below the valve\u25cfAn outboard refuel valve is open in flight below a fuel level of 720\u00a0gal (2725\u00a0l). This is approximately 5000\u00a0lb (2268\u00a0kg).There is a drain valve at the bottom of the manifold in each side of the center fuel tank. The valve is between theSOB (Side of Body) rib and rib 2 in each wing.3.Physical DescriptionThe valve is a poppet-type valve that is spring-loaded to the open position. When there is no pressure in the manifold, the open valve lets the remaining fuel drain into the fuel tank. During refuel or jettison operations, the higher pressure of the fuel in the manifold closes the poppet valve. Then fuel does not go through the drain valve into the tank.There is also a swing check valve on the outlet that is spring-loaded closed. The swing check valve prevents an opposite flow of fuel from the tank to the manifold.Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

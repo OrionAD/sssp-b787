@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-13a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-13A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Cargo Handling System Lock \u2013 Component Description\nSystems Description Section\n787CHS - Cargo Handling System Lock\nComponent Description\nDescription1.PurposeThe CHS (Cargo Handling System) locks hold ULD (Unit Loading Devices) (containers) and pallets in place in the cargo compartment.2.GeneralThere are two types of CHS (Cargo Handling System) locks:\u25cfContainer locks, which are yellow and which are used to restrain containers\u25cfPallet locks, which are red and which are used to restrain pallets.Most CHS (Cargo Handling System) locks give vertical restraint and longitudinal restraint. A few of them give vertical restraint and lateral restraint. Some of the pallet locks are double locks that hold the forward end of one pallet and the aft end of another pallet.The CHS (Cargo Handling System) locks are installed in the roller trays and in the ball mats. The installation in the ball mat area is structural. The CHS (Cargo Handling System) locks are attached with retaining pins.Figure\u00a01\u00a0\u00a0CHS - CARGO HANDLING SYSTEM LOCK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CARGO HANDLING SYSTEM LOCK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

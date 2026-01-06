@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-11-00-05a-042a-a_005-00",
+  "ata": "56",
+  "subAta": "11",
+  "system": "Windows",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-11-00-05A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Flight Compartment Window System \u2013 Description of Function\nSystems Description Section\n787Flight Compartment Window System\nDescription of Function\nDescription1.GeneralThe flight deck windows are composite laminate structures. Each window has two plies of stretched acrylic and an outer ply or faceply of strengthened glass. The windows cannot be opened. They are bolted and sealed in position.2.Functional DescriptionFlight deck windows have retainer rings and moisture seals. The sealant (aerosmoother) holds the retainer rings and window together as an assembly. Bolts go through the retainer rings and windows to attach the assembly to the airplane structure.Heating each forward window is done in two ways:\u25cfAn anti-ice coating on the inner surface of the glass faceply. There are two temperature sensors for anti-ice heating control. One is the primary sensor and the other is the backup sensor.\u25cfA defog coating on the inner surface of the outer acrylic ply. There is one temperature sensor for anti-fog heating control.Heating each side window is done by a defog coating on the inner surface of the outer acrylic ply. There is one temperature sensor for anti-fog heating control. A wire bundle and electrical connectors connect the temperature sensors and the heaters to the WHPU (Window Heat Protection Unit)s.Because the windows do not open, the crew must exit the flight deck through the flight deck overhead (crew escape) door in an emergency. The windows must be cleaned from outside the flight deck.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-42-00-01a-034b-a_004-00",
+  "ata": "30",
+  "subAta": "42",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-42-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Windshield Wiper System - Windshield Wiper Motor/Converter \u2013 Component Description\nSystems Description Section\n787Windshield Wiper System - Windshield Wiper Motor/Converter\nComponent Description\nDescription1.PurposeThe windshield wiper motor/converter gives mechanical movement to the windshield wiper through the jackshaft and wiper arm.2.GeneralThere is a windshield wiper motor/converter for each wiper installation. The motor/converter is an electrical-mechanical device that causes a shaft to turn at the necessary speed and then changes that movement for correct wiper operation. It gets power and control from the WWECU (Windshield Wiper Electronic Controller Unit). It gives status data to the WWECU (Windshield Wiper Electronic Controller Unit).Figure\u00a01\u00a0\u00a0WINDSHIELD WIPER SYSTEM - WINDSHIELD WIPER MOTOR/CONVERTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WIPER SYSTEM - WINDSHIELD WIPER MOTOR/CONVERTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-01a-034b-a_011-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-01A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Standby Power - RAT Generator \u2013 Component Description\nSystems Description Section\n787Standby Power - RAT Generator\nComponent Description\nDescription1.GeneralThe RAT (Ram Air Turbine) supplies electrical power if the primary electrical power system on the airplane stops operation. The generator supplies 235V (Volts)AC (Alternating Current) power at a maximum capacity of 10 KVA (Kilovolt Amperes) to a maximum of 43,000 feet altitude.NOTE:The RAT (Ram Air Turbine) generator does not supply electrical power if the airplane airspeed is less than 120 knots.It has a hydraulic pump to give hydraulic power if the center hydraulic system does not operate.The RAT (Ram Air Turbine) is deployed manually or automatically. It does not deploy automatically when the airplane is on the ground.The turbine gearbox assembly has a variable pitch two-blade propeller. The turbine has a mechanical governor that adjusts the hub assembly. This adjusts the pitch angle of the turbine blade to control the generator output frequency.The propeller supplies the mechanical input power to the gearbox, and this drives a shaft in the strut assembly.This driveshaft turns the generator assembly, which makes the electrical power. The hydraulic pump connects to a driveshaft on the generator assembly.2.Physical CharacteristicsThe RAT (Ram Air Turbine) weighs approximately 279.6\u00a0lb (126.8\u00a0kg).When it is stowed, these are the dimensions of the RAT (Ram Air Turbine):\u25cfLength: 98.4\u00a0in. (249.9\u00a0cm)\u25cfWidth: 19.5\u00a0in. (49.5\u00a0cm)\u25cfHeight: 19.7\u00a0in. (50.0\u00a0cm).When it is deployed, these are the dimensions of the RAT (Ram Air Turbine):\u25cfLength: 58.1\u00a0in. (147.6\u00a0cm)\u25cfWidth: 19.5\u00a0in. (49.5\u00a0cm)\u25cfHeight: 79.3\u00a0in. (201.4\u00a0cm).The blade diameter is 50.2\u00a0in. (127.5\u00a0cm).Figure\u00a01\u00a0\u00a0STANDBY POWER - RAT GENERATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - RAT GENERATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-73-00-00a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "73",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-73-00-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Ozone Control - Ozone Converter \u2013 Component Description\nSystems Description Section\n787Ozone Control - Ozone Converter\nComponent Description\nDescription1.PurposeThe ozone converter removes ozone molecules from the supply air for the packs and the temperature control trim air system.2.GeneralThere is an ozone converter in each pack bay. It has a catalytic core of a palladium-based lining that must be cleaned at intervals and inspected in a shop. The catalyst life is 24,000 hours.The outlet air of the CAC (Cabin Air Compressor)s goes through the ozone converter. The air from the ozone converter goes through a common connection of the inlet to the TAPRV (Trim Air Pressure Regulator Valve) of the trim air system and the air conditioning pack through the primary HX (Heat Exchanger). The ozone converter has no external control.3.Ozone RemovalThe ozone converter decreases the level of ozone in the air from the CAC (Cabin Air Compressor)s through a catalytic procedure. The procedure causes the catalytic element to continuously decrease. The air from the outlet of the ozone converter goes to the trim air system and the air conditioning pack HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0OZONE CONTROL - OZONE CONVERTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OZONE CONTROL - OZONE CONVERTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

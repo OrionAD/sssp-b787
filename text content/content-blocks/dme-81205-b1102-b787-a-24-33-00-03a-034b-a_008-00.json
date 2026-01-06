@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-03a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Standby Power - RAT Control Breaker \u2013 Component Description\nSystems Description Section\n787Standby Power - RAT Control Breaker\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) control breaker connects the output of the RAT (Ram Air Turbine) generator to the BB (Backup Bus).2.GeneralThe RAT (Ram Air Turbine)GCU (Generator Control Unit) controls the operation of the RAT (Ram Air Turbine) control breaker.Figure\u00a01\u00a0\u00a0STANDBY POWER - RAT CONTROL BREAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - RAT CONTROL BREAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

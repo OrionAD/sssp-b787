@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-67a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-67A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reservoir Depressurization Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reservoir Depressurization Valve\nComponent Description\nDescription1.PurposeThe reservoir depressurization valve releases pressure in the HP (High-Pressure) chamber of the reservoir to remove pressure in the reservoir.2.GeneralThe reservoir depressurization or HP (High-Pressure) relief valve can operate automatically or manually.The valve opens automatically to limit the pressure in the HP (High-Pressure) chamber of the reservoir to make the LP (Low-Pressure) chamber of the reservoir less than 94 PSI (Pounds per Square Inch) during normal conditions. The valve opens to release pressure from the HP (High-Pressure) to the LP (Low-Pressure) chambers of the reservoir.The valve is opened manually to depressurize the reservoir. When the depressurization valve button is pushed, the valve opens to equalize the pressure between the HP (High-Pressure) and LP (Low-Pressure) chambers of the reservoir.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR DEPRESSURIZATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR DEPRESSURIZATION VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR DEPRESSURIZATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR DEPRESSURIZATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

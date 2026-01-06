@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-39a-034b-a_011-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-39A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AFDS - Backdrive Actuator \u2013 Component Description\nSystems Description Section\n787AFDS - Backdrive Actuator\nComponent Description\nDescription1.GeneralThe BDA (Backdrive Actuator)s are variable torque motors. They move these controls during A/P (Autopilot) operation:\u25cfControl wheels\u25cfControl columns\u25cfRudder pedals.These are the characteristics of the BDA (Backdrive Actuator):\u25cfLength: 9.14\u00a0in. (232.2\u00a0mm) maximum\u25cfWidth: 5.75\u00a0in. (146.0\u00a0mm) maximum\u25cfHeight: 4.21\u00a0in. (106.9\u00a0mm) maximum\u25cfWeight: 8.2\u00a0lb (3.7\u00a0kg) maximum.The BDA (Backdrive Actuator) has these components:\u25cfTwo tachometers\u25cf28V (Volts)DC (Direct Current) motor\u25cfReduction gears\u25cfEngage clutch\u25cfSlip clutch.2.OperationThe backdrive servo drive in ACE (Actuator Control Electronics) C2 sends the clutch engage and motor drive commands to the BDA (Backdrive Actuator). The clutch engage signal causes the clutch to connect the reduction gears to the output shaft through the slip clutch. The motor command signals cause the motor to turn. This causes the output shaft to turn. The tachometers send rate feedback to the backdrive servo drive.The slip clutch lets the pilot override the BDA (Backdrive Actuator) if it jams.When the BDA (Backdrive Actuator) causes the controls to move, it gives the flight crew an indication of the A/P (Autopilot) commands that go to the PFC (Primary Flight Control) surfaces.The FCE (Flight Control Electronics) compare the position of these flight compartment controls with the positions from the A/P (Autopilot) commands:\u25cfControl wheels\u25cfControl columns\u25cfRudder pedals.An override occurs when the position value is more than a threshold for a specified interval. Two error thresholds, lower and higher, are specified for each control.When the value of the compare operation is more than the lower threshold, the FCE (Flight Control Electronics) find a fault of the related BDA (Backdrive Actuator). This causes the related BDA (Backdrive Actuator) to disengage. The A/P (Autopilot) and other BDA (Backdrive Actuator)s stay engaged.When the A/P (Autopilot) is engaged with a disabled BDA (Backdrive Actuator), the override monitor uses the neutral position of that controller for the reference position. The FCE (Flight Control Electronics) continue to compare for the higher error threshold for the override detection.When the value of the compare operation is more than the higher threshold, the FCE (Flight Control Electronics) see this as the flight crew override of the BDA (Backdrive Actuator). This causes the A/P (Autopilot) to disengage.During manual control, PFCF (Primary Flight Control Function)BAP (Bank Angle Protection) engages the BDA (Backdrive Actuator) for the control wheel and applies a torque to the control wheels in the direction opposite to the bank. This cues the pilot to move the wheel toward the wings-level position and protects the airplane from excessive bank angles.Figure\u00a01\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - COMPONENT DESCRIPTIONFigure\u00a04\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - BACKDRIVE ACTUATOR - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

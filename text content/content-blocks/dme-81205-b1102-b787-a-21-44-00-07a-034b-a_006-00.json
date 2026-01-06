@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-07a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Fan \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Fan\nComponent Description\nDescription1.PurposeThe bulk cargo heat supply fan pulls air from the right cheek area of the cargo compartment through the FOD (Foreign Object Damage) screen. The fan sends the air through the in-line bulk cargo heat electric heater.2.GeneralThe supply fan is in the right cheek area of the cargo compartment. The inlet to the supply fan is the duct from the FOD (Foreign Object Damage) screen. The outlet of the fan is the duct to the in-line electric heater. The fan assembly includes a check valve. The control of the fan is from the CCS (Common Core System) through an RPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

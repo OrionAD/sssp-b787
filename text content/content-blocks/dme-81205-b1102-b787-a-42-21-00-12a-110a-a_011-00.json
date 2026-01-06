@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-12a-110a-a_011-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-12A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Common Core System - CDN LRU Maintenance Pages \u2013 Operation\nSystems Description Section\n787Common Core System - CDN LRU Maintenance Pages\nOperation\nDescription1.GeneralThe CCS (Common Core System) maintenance pages 9, 10, and 11 show the connection status of other airplane system components.2.AccessDo this to show the maintenance pages:\u25cfSelect SYS on one of the two EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s\u25cfSelect SYS on one of the two MFK (Multi-Function Keypad)s\u25cfUse the CCD (Cursor Control Device) to select MAINT and then MAINT DATA PGS.Use the NEXT or PREV PAGE to navigate through the CCS (Common Core System) maintenance pages.CCS (Common Core System) left/right page 9 of 11 shows the connection status for these LRU (Line Replaceable Unit)s:\u25cfEEC (Engine Electronic Controller)\u25cfEMU (Engine Monitoring Unit)\u25cfFCM (Flight Control Module)\u25cfISS (Integrated Surveillance System).Page 10 of 11 shows the connection status for these LRU (Line Replaceable Unit)s:\u25cfRPDU (Remote Power Distribution Unit) 71, 72, 81, and 82\u25cfFlight interphone.Page 11 of 11 shows the connection status for these LRU (Line Replaceable Unit)s:\u25cfFlight recorder\u25cfExternal power\u25cfCabin service\u25cfCore network\u25cfGG (Graphics Generator)s.The WIPS (Wing Ice Protection System) is not used at this time.Figure\u00a01\u00a0\u00a0Common Core System - Operation - CDN LRU Maintenance Pages\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Common Core System - Operation - CDN LRU Maintenance PagesLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

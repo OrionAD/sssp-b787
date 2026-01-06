@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-00a-018a-a_007-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Cabin Services System \u2013 Introduction\nSystems Description Section\n787Cabin Services System\nIntroduction\nDescription1.PurposeThe flight attendants use the Cabin Services System (CSS) to monitor and control these functions:\u25cfPassenger Service System (PSS)\u25cfPassenger Address (PA)\u25cfCabin Interphone System (CIS)\u25cfCabin lighting\u25cfCabin monitor and control\u25cfSoftware download\u25cfConfiguration Database (CDB)\u25cfHealth Management (HM)\u25cfNetwork addressing.The CSS is used to control cabin systems and to do maintenance.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfCAP (Cabin Attendant Panel)\u25cfCAPT (Captain)\u25cfCCS (Cabin Core System)\u25cfCCS (Common Core System)\u25cfCDB (Configuration Database)\u25cfCHS (CSS Handset)\u25cfCIS (Cabin Interphone System)\u25cfCLM (Cabin Lighting Module)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfEDW (Electrically Dimmable Window)\u25cfEE (Electronic Equipment)\u25cfF/O (First Officer)\u25cfFDH (Flight Deck Handset)\u25cfGLS (General Lighting System)\u25cfHMD (Health Management Database)\u25cfIDN (Isolated Data Network)\u25cfIFE (In-Flight Entertainment)\u25cfINST (Instrument)\u25cfIP (Internet Protocol)\u25cfLAN (Local Area Network)\u25cfLCD (Liquid Crystal Display)\u25cfLDB (Lighting Database)\u25cfLOPA (Layout of Passenger Arrangements)\u25cfLRU (Line Replaceable Unit)\u25cfLSAP (Loadable Software Airplane Part)\u25cfLSK (Line Select Key)\u25cfMAC (Media Access Control)\u25cfMCL (Master Call Light)\u25cfMSD (Mass Storage Device)\u25cfNVM (Non Volatile Memory)\u25cfODN (Open Data Network)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOPS (Operational Program Software)\u25cfPA (Passenger Address)\u25cfPAS (Passenger Address System)\u25cfPSM (Passenger Service Module)\u25cfPSS (Passenger Service System)\u25cfPSU (Passenger Service Unit)\u25cfRDA (Recorded Digital Audio)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRSC (Request Synchronous Command)\u25cfSDM (Speaker Drive Module)\u25cfSLID (Software Location Identifier)\u25cfSSC (Start Scene Command)\u25cfTCP (Tuning Control Panel)\u25cfUMD (Universal Maintenance Device)\u25cfUSB (Universal Serial Bus)Figure\u00a01\u00a0\u00a0CABIN SERVICES SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN SERVICES SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

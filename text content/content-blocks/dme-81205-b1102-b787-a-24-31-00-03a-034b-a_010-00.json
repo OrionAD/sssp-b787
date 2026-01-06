@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-03a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-03A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Charger Unit \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Charger Unit\nComponent Description\nDescription1.PurposeThe BCU (Battery Charger Unit) does these functions for the related battery:\u25cfCharges the battery\u25cfOverheat protection\u25cfMonitors battery status\u25cfReports battery status to the CCR (Common Computing Resource) cabinets.The main BCU (Battery Charger Unit) and the APU (Auxiliary Power Unit)BCU (Battery Charger Unit) are interchangeable.2.Physical CharacteristicsThe BCU (Battery Charger Unit)s have a nominal output voltage of 31.9V (Volts)DC (Direct Current) and a maximum of 46 AMP (Ampere).Each battery charger has these components on the front cover:\u25cfTerm Blk (Terminal Block)\u25cfElectrical connector\u25cfHandle.The TB1 is the 28V (Volts)DC (Direct Current) input. The TB2 is the 31.9V (Volts)DC (Direct Current) output. The TB3 is the ground. The J1 connector connects the control signals and status signals to the battery and the BPCU (Bus Power Control Unit).These are the properties of the BCU (Battery Charger Unit):\u25cfWeight: 10.4\u00a0lb (4.7\u00a0kg) (approximate)\u25cfLength: 12.8\u00a0in. (32.5\u00a0cm)\u25cfWidth: 5.1\u00a0in. (13.0\u00a0cm)\u25cfHeight: 7.9\u00a0in. (20.1\u00a0cm).Figure\u00a01\u00a0\u00a0BATTERIES - BATTERY CHARGER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY CHARGER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

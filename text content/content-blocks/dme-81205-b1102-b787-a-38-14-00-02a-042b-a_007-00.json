@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-14-00-02a-042b-a_007-00",
+  "ata": "38",
+  "subAta": "14",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-14-00-02A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Water Quantity Indication - Water Service Panel Module - Power \u2013 Description of Interface\nSystems Description Section\n787Water Quantity Indication - Water Service Panel Module - Power\nDescription of Interface\nDescription1.GeneralThe potable water service panel gets power from the L (Left) 28V (Volts)DC (Direct Current) bus through RPDU (Remote Power Distribution Unit) 21.Figure\u00a01\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - POWER - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER QUANTITY INDICATION - WATER SERVICE PANEL MODULE - POWER - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

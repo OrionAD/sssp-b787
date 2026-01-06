@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-21-00-05a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "21",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-21-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Air Distribution - Cabin Air Supply Ground Connection \u2013 Component Description\nSystems Description Section\n787Main Air Distribution - Cabin Air Supply Ground Connection\nComponent Description\nDescription1.PurposeThe cabin air supply ground connection lets ground service A/C (Air Conditioning) systems connect to the airplane A/C (Air Conditioning) distribution system to send conditioning air to the occupied areas.2.GeneralThere is one ground cart connection with an access panel on the left side of the airplane. The ground connection connects through a check valve to the A/C (Air Conditioning) distribution system. The ground connection has no external control. Figure\u00a01\u00a0\u00a0MAIN AIR DISTRIBUTION - CABIN AIR SUPPLY GROUND CONNECTION - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN AIR DISTRIBUTION - CABIN AIR SUPPLY GROUND CONNECTION - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-02a-034b-a_009-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Extend Power Pack \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Extend Power Pack\nComponent Description\nDescription1.GeneralThe landing gear alternate extend power pack sends hydraulic pressure to these components during landing gear alternate extension:\u25cfNWW (Nose Wheel Well) door alternate release actuator\u25cfNLG (Nose Landing Gear) alternate release actuator\u25cfMWW (Main Wheel Well) door alternate release actuators (2)\u25cfMLG (Main Landing Gear) alternate release actuators (2).The alternate extend power pack operates with 28V (Volts)DC (Direct Current) power from the HBB (Hot Battery Bus). The power pack pressurizes center hydraulic system fluid from the oversize tube.2.LocationThe power pack is on the keel beam in the forward part of the left MWW (Main Wheel Well). 3.DescriptionThe alternate extend power pack has a 28V (Volts)DC (Direct Current) brushless motor that turns a five-piston rotary pump.The normal pressurized fluid output of the power pack is 3,000 PSI (Pounds per Square Inch).The power pack has a pump discharge check valve and an internal PRV (Pressure Relief Valve). The valves prevent a reverse flow of fluid through the pump back to the oversize tube.Excess pump discharge pressure causes the internal PRV (Pressure Relief Valve) to open. When the PRV (Pressure Relief Valve) is open, excess fluid goes to the inlet side of the rotary pump.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND POWER PACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND POWER PACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

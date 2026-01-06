@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-57-00-02a-034b-a_015-00",
+  "ata": "34",
+  "subAta": "57",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-57-00-02A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ADF System - ADF Receiver \u2013 Component Description\nSystems Description Section\n787ADF System - ADF Receiver\nComponent Description\nDescription1.PurposeThe ADF (Automatic Direction Finder) receiver processes the ADF (Automatic Direction Finder) signals from tuned radio signals in the 190 to 1750 kHz (kilohertz) range. It has these functions:\u25cfReceive ADF (Automatic Direction Finder) signals from the ADF (Automatic Direction Finder) antenna\u25cfReceive standard AM (Amplitude Modulation) radio broadcast stations\u25cfCalculate the bearing to NDB (Non-Directional Beacon) ground stations\u25cfProcess ground station audio signals.The receiver sends the bearing data to the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network). ADF (Automatic Direction Finder) audio signals also include voice and range (range is the Morse code identifier). The receiver sends analog audio signals to an AGU (Audio Gateway Unit):\u25cfLeft ADF (Automatic Direction Finder) sends signal to AGU (Audio Gateway Unit)L (Left)\u25cfRight ADF (Automatic Direction Finder) sends signal to AGU (Audio Gateway Unit)R (Right) forward.Program pins show left or right receiver position.2.Controls and IndicationsThe ADF (Automatic Direction Finder) receiver has a LED (Light Emitting Diode) and a test button on the front panel. You do not use the test button on the front panel on the 787. Use the CMCF (Central Maintenance Computing Function) to do the test and fault isolation operations for the ADF (Automatic Direction Finder) system.Figure\u00a01\u00a0\u00a0ADF - ADF RECEIVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADF - ADF RECEIVER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ADF - ADF RECEIVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ADF - ADF RECEIVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

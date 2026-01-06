@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-03a-110a-a_003-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-03A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Window Heat System - Operational Test \u2013 Operation\nSystems Description Section\n787Window Heat System - Operational Test\nOperation\nDescription1.GeneralThese are the window heat operational tests available in the CMCF (Central Maintenance Computing Function).Figure\u00a01\u00a0\u00a0WINDOW HEAT SYSTEM - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOW HEAT SYSTEM - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

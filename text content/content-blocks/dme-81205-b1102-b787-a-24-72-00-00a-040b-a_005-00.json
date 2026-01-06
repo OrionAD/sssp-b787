@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-72-00-00a-040b-a_005-00",
+  "ata": "24",
+  "subAta": "72",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-72-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Current Return Network \u2013 General System Description\nSystems Description Section\n787Current Return Network\nGeneral System Description\nDescription1.GeneralThe CRN (Current Return Network) does these functions:\u25cfReturn path for component power returns\u25cfReturn path for AC (Alternating Current) and DC (Direct Current) fault currents\u25cfHIRF (High Intensity Radiation Frequency) protection.The CRN (Current Return Network) in the fuselage is made up of multiple paths connected electrically in parallel for redundancy purposes. The CRN (Current Return Network) uses the airplane metallic structure wherever possible.The CRN (Current Return Network) in the wings and stabilizers is made up of two cable multiple paths connected in parallel for redundancy purposes.Figure\u00a01\u00a0\u00a0CURRENT RETURN NETWORK - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CURRENT RETURN NETWORK - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

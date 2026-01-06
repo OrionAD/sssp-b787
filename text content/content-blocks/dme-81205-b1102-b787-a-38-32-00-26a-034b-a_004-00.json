@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-26a-034b-a_004-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-26A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Tank Inlet and Diverter \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Tank Inlet and Diverter\nComponent Description\nDescription1.PurposeThe waste tank inlet and diverter lets waste material go into the waste tank.2.GeneralEach waste tank has a waste tank inlet and diverter. The waste tank inlet connects to the waste drain line that drains these devices:\u25cfToilets\u25cfLavatory sinks \u25cfGalley sinks\u25cfGalley waste disposal unit. There is no external control of the waste tank inlets.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK INLET AND DIVERTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK INLET AND DIVERTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

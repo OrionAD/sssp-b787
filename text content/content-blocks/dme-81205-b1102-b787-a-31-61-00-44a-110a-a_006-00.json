@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-44a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-44A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Page Display Selections \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Page Display Selections\nOperation\nDescription1.GeneralThe DISPLAY menu gives you access to real-time information, manual, or auto snapshots. These are the display selections:\u25cfSHOW DISPLAY \u2013 shows real-time data for a system. It also shows if there is only one MANUAL or AUTO snapshot in memory for that system\u25cfSHOW LIST \u2013 shows if there is more than one MANUAL or AUTO snapshot in memory for a system. A blank area shows if there are no MANUAL or AUTO snapshots in memory for a system.2.Maintenance Page SelectionsThere are three pages of maintenance page selections. They show in ATA (Air Transport Association) sequence. Use the scroll bar at the right side of the display to go to a page. You can go directly to the page or use the up and down arrows to navigate. The up arrow is not available if you are on page 1. The down arrow is not available if you are on page 3. A green highlight shows for the current selection.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE DISPLAY SELECTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE DISPLAY SELECTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

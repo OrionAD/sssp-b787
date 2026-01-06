@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-02a-034b-a_013-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-02A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System - Passenger Compartment Electrically Dimmable Window \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Window System - Passenger Compartment Electrically Dimmable Window\nComponent Description\nDescription1.GeneralEach passenger compartment window has an EDW (Electrically Dimmable Window) and a switch/controller. You can set the quantity of light that comes through the EDW (Electrically Dimmable Window). The EDW (Electrically Dimmable Window) can be set to one of five light levels, from transparent to opaque (dark), with three settings in between.2.Components and InterfacesThe EDW (Electrically Dimmable Window)s have interfaces with these components:\u25cfCAP (Cabin Attendant Panel)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfRPDU (Remote Power Distribution Unit).3.System DescriptionThe EDW (Electrically Dimmable Window) has two thin layers of glass with an electrochromic polymer gel in between. Each glass layer has a conductive coating on the inside. Epoxy bonds the glass layers together and seals the polymer gel between them. There are two leads on opposite sides of the window that supply power to the electrochromic gel to dim the window. When a voltage is applied to the gel, the gel is chemically reduced on the cathode and oxidized on the anode. The oxidization of the gel causes the windows to darken. The maximum voltage to the EDW (Electrically Dimmable Window) is 1.2V (Volts)DC (Direct Current). When there is no power, the organic material is unaffected and the EDW (Electrically Dimmable Window) is transparent. A foam mount assembly holds the EDW (Electrically Dimmable Window) in position and protects the glass on the EDW (Electrically Dimmable Window). These are the ways to control the quantity of light that comes through the EDW (Electrically Dimmable Window)s:\u25cfUse a switch/controller in the window reveal below each window.\u25cfUse the CAP (Cabin Attendant Panel).Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT ELECTRICALLY DIMMABLE WINDOW - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - PASSENGER COMPARTMENT ELECTRICALLY DIMMABLE WINDOW - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

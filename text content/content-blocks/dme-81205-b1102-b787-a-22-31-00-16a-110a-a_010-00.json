@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-16a-110a-a_010-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-16A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Go Around \u2013 Operation\nSystems Description Section\n787Thrust Management System - Go Around\nOperation\nDescription1.GeneralYou use a G/A (Go-Around) to abort an approach or during windshear conditions. G/A (Go-Around) can operate in a reduced thrust mode or a full thrust mode.2.Mode SelectionThe G/A (Go-Around) mode engages during these conditions:\u25cfA/T (Auto throttle) arm (A/T ARM) switches on\u25cfAirplane in the air\u25cfG/S (Glideslope) active (engaged) or flaps not zero\u25cfThrust limit mode not T/O (Take Off)\u25cfOne of the two TO/GA (Takeoff/Go-Around) switches is pushed.3.Reduced Thrust OperationThe G/A (Go-Around) mode arms in approach when the flaps are down or when G/S (Glideslope) is active. Push one of the two TO/GA (Takeoff/Go-Around) switches one time to start the reduced thrust G/A (Go-Around) mode.These will be the indications:\u25cfThe thrust limit mode on the EICAS (Engine Indication and Crew Alerting System) display shows G/A (Go-Around)\u25cfThe A/T (Auto throttle) mode annunciation on the FMA (Flight Mode Annunciator) shows THR (Thrust).The TMS (Thrust Management System) commands the A/T (Auto throttle) servo control motors to move the TL (Thrust Lever)s and control the airplane to 2,000 FPM (Feet Per Minute) vertical speed.4.Full Thrust OperationPush one of the two TO/GA (Takeoff/Go-Around) switches two times to start a full thrust G/A (Go-Around). The TMS (Thrust Management System) commands the A/T (Auto throttle) servo control motors to move the throttles to the full G/A (Go-Around) thrust limit that shows on the EICAS (Engine Indication and Crew Alerting System) display.These will be the indications:\u25cfThe thrust limit mode on the EICAS (Engine Indication and Crew Alerting System) display shows G/A (Go-Around)\u25cfThe A/T (Auto throttle) mode annunciation on the FMA (Flight Mode Annunciator) shows THR REF (Thrust Reference).Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GO AROUND - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GO AROUND - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

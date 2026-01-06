@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-20-00-00a-055c-a_014-00",
+  "ata": "21",
+  "subAta": "20",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-20-00-00A-055C-A_014-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Air Conditioning Distribution \u2013 Component Location\nSystems Description Section\n787Air Conditioning Distribution\nComponent Location\nDescription1.General The ducts are throughout the airplane.2.Mix BayThe plenum/manifold is in the mix bay.3.Crown AreaAir distribution duct flow control orifices are in several locations in the crown area.Figure\u00a01\u00a0\u00a0AIR CONDITIONING DISTRIBUTION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR CONDITIONING DISTRIBUTION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

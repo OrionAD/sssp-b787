@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-05a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-05A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ERS - Control \u2013 Operation\nSystems Description Section\n787ERS - Control\nOperation\nDescription1.Control Display UnitYou use the CDU (Control Display Unit) to enter position initialization data into the FMF (Flight Management Function). If GNSS (Global Navigation Satellite System) data is available, position entry is optional. The ERS (Earth Reference System) automatically initializes to the GNSS (Global Navigation Satellite System) position.On the ground, stationary alignment is possible between north 78.25 DEG (Degree) and south 78.25 DEG (Degree) latitude. A TIME TO ALIGN indication shows on each ND (Navigation Display). When alignment is complete, the ERS (Earth Reference System) goes into the navigation mode and the TIME TO ALIGN indication goes away.If necessary, the ERS (Earth Reference System) can align when the aircraft is in motion. This occurs only if GNSS (Global Navigation Satellite System) data is available and the airplane is in the air or ground speed is more than 30 KTS (Knots). The align time can be as long as 20 minutes for the AIM (Align In Motion) function.If the airplane is on the ground and the ERS (Earth Reference System) is in the navigation mode, the ERS (Earth Reference System) can go into the AR (Automatic Realignment) mode. In this mode, the ERS (Earth Reference System) estimates attitude, heading, and velocity errors. It automatically applies these estimates to the current navigation calculation.Figure\u00a01\u00a0\u00a0ERS - OPERATION - ALIGN\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - OPERATION - ALIGNLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

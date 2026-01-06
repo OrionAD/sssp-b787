@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-25-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "25",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-25-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Lavatory Call Lights and Master Call Light Modules \u2013 Component Location\nSystems Description Section\n787Lavatory Call Lights and Master Call Light Modules\nComponent Location\nDescription1.LavatoryThe lavatory call light is outside each lavatory, above the door. The lavatory call light switch is inside each lavatory, below the counter.The lavatory call light and call light switch are part of each lavatory.2.Passenger CompartmentThe MCL (Master Call Light) modules are near passenger entry locations and exit locators.The MCL (Master Call Light) modules are mounted to ceiling panels and exit locator signs.Figure\u00a01\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - COMPONENT LOCATION - LAVATORY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - COMPONENT LOCATION - LAVATORYFigure\u00a02\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - COMPONENT LOCATION - CABIN\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES - COMPONENT LOCATION - CABINLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

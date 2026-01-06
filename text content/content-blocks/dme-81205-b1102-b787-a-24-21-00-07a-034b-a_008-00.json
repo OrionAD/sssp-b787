@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-07a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-07A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EPGSS - VFSG Quick Attach/Detach Coupling \u2013 Component Description\nSystems Description Section\n787EPGSS - VFSG Quick Attach/Detach Coupling\nComponent Description\nDescription1.GeneralThe QAD (Quick Attach/Detach) couplings attach the VFSG (Variable Frequency Starter Generator) to the engine AGB (Accessory Gear Box).The QAD (Quick Attach/Detach) coupling has these parts:\u25cfEngine adapter plate\u25cfRing\u25cfTension bolt.Twelve screws hold the QAD (Quick Attach/Detach) adapter plate to the engine AGB (Accessory Gear Box). The adapter plate has a dowel pin that aligns with the dowel pin hole on the AGB (Accessory Gear Box) pad.The QAD (Quick Attach/Detach) ring holds the VFSG (Variable Frequency Starter Generator) to the QAD (Quick Attach/Detach) adapter plate. The ring has clamp track areas that push against the VFSG (Variable Frequency Starter Generator) lugs. The tension bolt holds the ring in place on the engine adapter plate. The tension bolt goes through a boss on the ring and fits into a boss on the engine adapter plate.When a new QAD (Quick Attach/Detach) coupling is unlocked, the ring index mark aligns with the adapter plate index mark. When a VFSG (Variable Frequency Starter Generator) is being installed, it should be turned so that the VFSG (Variable Frequency Starter Generator) index mark aligns with the ring index mark. This should align the VFSG (Variable Frequency Starter Generator) index pin with the QAD (Quick Attach/Detach) coupling index pinhole.When the tension bolt is rotated, it turns the ring on the edge of the adapter plate. When the ring turns, the clamp track areas on the ring engage with the mounting flanges of the VFSG (Variable Frequency Starter Generator). When the torque on the tension bolt is increased, the ring tightens against the VFSG (Variable Frequency Starter Generator). When the specified torque has been reached, the VFSG (Variable Frequency Starter Generator) is correctly installed on the adapter plate.Figure\u00a01\u00a0\u00a0EPGSS - VFSG QUICK ATTACH/DETACH COUPLING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EPGSS - VFSG QUICK ATTACH/DETACH COUPLING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-76a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-76A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Quick Test Fault \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Quick Test Fault\nOperation\nDescription1.GeneralThe CABIN FAULTS REPORTS - QUICK TEST FAULTS function does not do a test of the CSS (Cabin Services System). It gets the data that the system monitors and shows it in a maximum of 5 seconds.This is the data that shows at the top of the screen:\u25cfTest date\u25cfTest time\u25cfCDB (Configuration Database) part number\u25cfFault X of Y: X is the number of the applicable fault, Y is the total number of faults.This is the data that shows for a fault:\u25cfName and address of the LRU (Line Replaceable Unit) with the fault\u25cfName and address of the LRU (Line Replaceable Unit) that found the fault\u25cfMaintenance messages that go with the fault\u25cfLatched condition\u25cfRecommended maintenance action\u25cfPossible causes of the fault.These buttons operate:\u25cfSAVE\u25cfPRINT.The CSS (Cabin Services System) keeps the results of the last QUICK TEST during power cycles.The screen shows \u201cNo fault to display\u201d if the system did not find a fault.2.Scroll OperationThe list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - QUICK TEST FAULTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - QUICK TEST FAULTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

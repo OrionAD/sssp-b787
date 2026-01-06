@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-15-00-03a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "15",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-15-00-03A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "APU Fire Detection System - Indication \u2013 Operation\nSystems Description Section\n787APU Fire Detection System - Indication\nOperation\nDescription1.GeneralThese are the flight deck indications for an APU (Auxiliary Power Unit) fire condition:\u25cfAPU (Auxiliary Power Unit) fire switch light comes on\u25cfAPU (Auxiliary Power Unit) fire switch unlocking solenoid unlocks\u25cfMaster warning lights\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows\u25cfAural fire bell sounds.The master warning lights and fire bell are inhibited during a segment of the takeoff. When the inhibit is removed, the master warning lights and fire bell operate if the APU (Auxiliary Power Unit) fire condition continues.During APU (Auxiliary Power Unit) ground operations with two engines off, a fire condition detected from one of the two APU (Auxiliary Power Unit) loops causes the fire indications to show and the horn in the nose landing gear wheel well to sound.If an APU (Auxiliary Power Unit) fire condition is detected during flight or on the ground, the APU (Auxiliary Power Unit) automatically shuts down.Figure\u00a01\u00a0\u00a0APU FIRE DETECTION SYSTEM - INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE DETECTION SYSTEM - INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

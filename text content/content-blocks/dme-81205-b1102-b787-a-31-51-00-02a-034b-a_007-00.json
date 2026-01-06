@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-02a-034b-a_007-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Nose Gear Pressure Transducer \u2013 Component Description\nSystems Description Section\n787Caution and Warning Systems - Nose Gear Pressure Transducer\nComponent Description\nDescription1.PurposeThe nose gear pressure transducer gives a cross check of the data the crew enters into the CDU (Control Display Unit). The nose gear pressure transducers sense and send NLG (Nose Landing Gear) strut pressure data to the DCAF (Display and Crew Alerting Function).The DCAF (Display and Crew Alerting Function) uses the data to verify the calculated position of the stabilizer greenband.The transducers make sure that the pilots do not enter incorrect weight or CG (Center of Gravity) data or that the airplane is loaded incorrectly. This could cause an incorrect stabilizer setting for takeoff. If the transducer signal does not agree with the greenband calculations, the advisory message STAB GREENBAND shows.2.GeneralThe nose gear pressure transducer has one electrical connector. The nose gear pressure transducer goes into the NLG (Nose Landing Gear) pressure transducer manifold.Use the shutoff valve and nose gear service valve to remove pressure from the NLG (Nose Landing Gear) pressure manifold for maintenance.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - NOSE GEAR PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - NOSE GEAR PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

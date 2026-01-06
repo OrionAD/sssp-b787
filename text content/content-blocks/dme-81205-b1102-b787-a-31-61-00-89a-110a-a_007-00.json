@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-89a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-89A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Clock Switch \u2013 Operation\nSystems Description Section\n787Primary Display System - Clock Switch\nOperation\nDescription1.GeneralThere are two clock switches, one for the captain and one for the first officer. The switches are momentary pushbutton-type. The switches are on the clock/mic control panels on the glareshield. Use the switches to control the onside clock operation.2.Clock Control and IndicationsAt airplane power-up, the clock indications do not show. When you push a clock switch one time, this occurs:\u25cfThe analog and digital clock indications show in the AUX area on the onside PFD (Primary Flight Display)\u25cfThe analog dial indication moves\u25cfThe digital indication shows the time in hours, minutes, and seconds since you last pushed the clock switch.The clock digital indication is not the same as the ELAPSED TIME indication.Push the clock switch again to stop the clock.Push the clock switch again to remove the analog and digital clock indications from the display.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CLOCK SWITCH - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CLOCK SWITCH - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

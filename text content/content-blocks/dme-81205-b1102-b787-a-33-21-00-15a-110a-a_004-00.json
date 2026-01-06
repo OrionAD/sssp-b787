@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-15a-110a-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-15A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Cabin Attendant Panel \u2013 Operation\nSystems Description Section\n787Passenger Compartment Illumination - Cabin Attendant Panel\nOperation\nDescription1.GeneralUse the CAP (Cabin Attendant Panel) to control the passenger compartment lights. The cabin lighting menu on the CAP (Cabin Attendant Panel) sets the area to control the intensity and the color of the cabin area lighting.2.CAPSelect the cabin lighting menu to show the lighting control menu. The area select indicator lets you select the area of the cabin to control. The CDB (Configuration Database) that is loaded in the CSS (Cabin Services System) supplies this lighting information:\u25cfName of area\u25cfNumber of area segments\u25cfLighting controls.The lighting operation is set by selecting a scene. A scene is a programmed sequence of light effects. Each scene can be a fixed intensity and color or it can change over time. The selection data goes from the CSSC (Cabin Services System Controller) to the CZU (Cabin Zone Unit)s. The scenes are modified through the LDB (Lighting Database). You change the scenes available with the maintenance software load.The airplane has 11 full-color-range lighting scenes and four white light settings.These are the full-color-range scenes:\u25cfBoarding/Disembark\u25cfSafety video\u25cfTaxi-Takeoff-Ascent\u25cfCruising\u25cfBeverage\u25cfMeal\u25cfAfter meal\u25cfSleep\u25cfWake-Refresh\u25cfPre-Landing\u25cfLanding.These are the white light settings:\u25cfHigh\u25cfMedium\u25cfLow\u25cfNight.To select a scene, scroll through the list using the up and down arrows or touch the desired scene description. The scene then shows in the CURRENT SCENE box.Touch START SCENE to start the selected scene.HOLD SCENE pauses the current scene.RESUME SCENE continues the scene.The TIME REMAINING box shows the time remaining for the scene. If the scene is cyclical, the TIME REMAINING box shows the total time for all cycles.Touch START SCENE to cancel the previous scene and start a new scene.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CABIN ATTENDANT PANEL - OPERATION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - CABIN ATTENDANT PANEL - OPERATION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-71-00-05a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "71",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-71-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Humidification System - Humidifier Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Humidification System - Humidifier Shutoff Valve\nComponent Description\nDescription1.PurposeThe humidifier SOV (Shutoff Valve) opens to connect the humidifier to the potable water system.2.GeneralThe humidifier SOV (Shutoff Valve) is electrically controlled by data from the HIU (Humidifier Interface Unit). There is a lever to manually shut off the potable water supply.The humidifier SOV (Shutoff Valve) for the OFAR (Overhead Flight Attendant Rest) humidifier is attached to the humidifier unit. The humidifier SOV (Shutoff Valve) for the OFCR (Overhead Flight Crew Rest) humidifier is attached to the humidifier unit. The humidifier SOV (Shutoff Valve) for the flight deck humidifier is above the humidifier in the left sidewall. Figure\u00a01\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - HUMIDIFIER SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

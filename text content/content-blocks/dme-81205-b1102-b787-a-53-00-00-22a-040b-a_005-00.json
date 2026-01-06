@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-22a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-22A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Section 41 Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Section 41 Structure\nGeneral System Description\nDescription1.GeneralSection 41 structure spans from STA (Station) 63.55 to STA (Station) 597. The materials and construction methods for section 41 are similar to the rest of the fuselage, with the exception of the orientation of the circumferential frames. Due to the unique geometry of PED (Passenger Entry Door) number 1, the frame flanges are oriented forward instead of the standard aft direction.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 41 STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 41 STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

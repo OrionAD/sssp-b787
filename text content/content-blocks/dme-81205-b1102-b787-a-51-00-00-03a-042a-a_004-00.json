@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-51-00-00-03a-042a-a_004-00",
+  "ata": "51",
+  "subAta": "00",
+  "system": "Standard Practices",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-51-00-00-03A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Standard Practices and Structures - General - General Description - Material Usage \u2013 Description of Function\nSystems Description Section\n787Standard Practices and Structures - General - General Description - Material Usage\nDescription of Function\nDescription1.Material UsageThe 787 structure is different from other models. Almost the entire fuselage, wing, and empennage is composite material.The most common composite structure on the 787 has layers of carbon fibers in an epoxy resin. Most of the other composites are fiberglass.Figure\u00a01\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - GENERAL DESCRIPTION - MATERIAL USAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - GENERAL DESCRIPTION - MATERIAL USAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

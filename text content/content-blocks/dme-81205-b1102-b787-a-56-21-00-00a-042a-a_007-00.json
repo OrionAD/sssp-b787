@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-21-00-00a-042a-a_007-00",
+  "ata": "56",
+  "subAta": "21",
+  "system": "Windows",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-21-00-00A-042A-A_007-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Window System \u2013 Description of Function\nSystems Description Section\n787Passenger Compartment Window System\nDescription of Function\nDescription1.Functional DescriptionIn the transparent state, the VLT (Visible Light Transmittance) is 45 percent. In the fully darkened state, the VLT (Visible Light Transmittance) is 0.01 percent. Even in the fully darkened state, an external fire can easily be recognized. If there is a power failure, the windows will be transparent. If an EDW (Electrically Dimmable Window) fails in flight, a flight attendant can paste a tinted film over the plastic inner pane. There is a customer option to automatically make the windows transparent at an airline-specified altitude during descent.When a flight attendant makes a window-dimming selection at a CAP (Cabin Attendant Panel), a signal is sent to the CZU (Cabin Zone Unit) and then to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a control command to the RPDU (Remote Power Distribution Unit) to supply 28V (Volts)DC (Direct Current) power to the EDW (Electrically Dimmable Window) switch/controller. The switch/controller supplies a voltage to the EDW (Electrically Dimmable Window) to dim the window.When the lower half of an EDW (Electrically Dimmable Window) switch/controller is pushed, a signal is sent to the CZU (Cabin Zone Unit) and then to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) sends a control command to the RPDU (Remote Power Distribution Unit) to supply 28V (Volts)DC (Direct Current) power to the EDW (Electrically Dimmable Window) switch/controller. The switch/controller supplies a voltage to the EDW (Electrically Dimmable Window) to dim the window.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT WINDOW SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

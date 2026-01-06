@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-71-00-09a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "71",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-71-00-09A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door Warning System - Flight Compartment Overhead Crew Escape Door Warning System \u2013 Component Description\nSystems Description Section\n787Door Warning System - Flight Compartment Overhead Crew Escape Door Warning System\nComponent Description\nDescription1.PurposeThe flight compartment overhead crew escape door warning system supplies data to the common core network for indication of door conditions.2.GeneralThe flight deck overhead crew escape door closed and latched indication proximity sensor is on a latch pin.Figure\u00a01\u00a0\u00a0DOOR WARNING SYSTEM - FLIGHT COMPARTMENT OVERHEAD CREW ESCAPE DOOR WARNING SYSTEM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - FLIGHT COMPARTMENT OVERHEAD CREW ESCAPE DOOR WARNING SYSTEM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

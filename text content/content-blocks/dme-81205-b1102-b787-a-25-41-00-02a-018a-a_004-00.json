@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-41-00-02a-018a-a_004-00",
+  "ata": "25",
+  "subAta": "41",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-41-00-02A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Lavatory \u2013 Introduction\nSystems Description Section\n787Lavatory\nIntroduction\nDescription1.PurposeLavatories give passengers and crew personal hygiene accommodations.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfDC (Direct Current)\u25cfEDW (Electrically Dimmable Window)\u25cfPED (Passenger Entry Door)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0LAVATORY - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

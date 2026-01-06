@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-14a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-14A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Equipment Center Bulkhead Panel \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Equipment Center Bulkhead Panel\nComponent Description\nDescription1.PurposeAlong with the cargo compartment linings and other panels, the equipment center bulkhead panels supply Class C fire protection to the forward and aft EE (Electronic Equipment) bays and are part of the cargo compartment isolation system.2.GeneralThere are equipment center bulkhead panels at the forward end of the forward cargo compartment and at the forward end of the aft cargo compartment. The panels are made of rigid composite honeycomb and are attached with quick-release fasteners. They are the main component of the forward equipment center bulkhead and the aft equipment center bulkhead. Each bulkhead also contains decompression panels, and each bulkhead has a removable panel to give access to the EE (Electronic Equipment) bay on the other side.Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - EQUIPMENT CENTER BULKHEAD PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - EQUIPMENT CENTER BULKHEAD PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

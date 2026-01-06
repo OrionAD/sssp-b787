@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-02a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System - Fuel Jettison Nozzle Valve \u2013 Component Description\nSystems Description Section\n787Fuel Jettison System - Fuel Jettison Nozzle Valve\nComponent Description\nDescription1.PurposeThe fuel jettison nozzle valve lets fuel go from the refuel/jettison manifold off the airplane through a jettison nozzle. The fuel goes off the airplane in a rear direction from the wing trailing edge.2.GeneralThere are two fuel jettison nozzle valves. They are on the fixed trailing edge, inboard of the surge tank on each wing.A fuel jettison nozzle valve actuator moves the fuel jettison nozzle valve. The valve is not the same as the other fuel valves. It does not use an actuator adapter.The valve opens by manually selecting the fuel jettison switches on the P5 fuel control panel.3.Fuel Jettison Nozzle ValveThe valve is a 2\u00a0in. (5\u00a0cm) diameter ball valve. A valve actuator moves the valve.The valve has an aluminum alloy body. The valve ball is plastic for lightning protection.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON NOZZLE VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON NOZZLE VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

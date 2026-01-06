@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-05a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Oxygen Box Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Oxygen Box Light\nComponent Description\nDescription1.PurposeThe oxygen box light gives light to the mask storage box area. The light has a fixed intensity and a fixed aim. The light is on under all power conditions except towing.There are two oxygen box lights in the flight deck:\u25cfCAPT (Captain)\u25cfF/O (First Officer).2.Physical DescriptionEach oxygen box light is a LED (Light Emitting Diode) assembly. If the light fails, you must replace the module.The oxygen box lights get control from the CAN (Controller Area Network) 1 Right PCU (Power Control Unit).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - OXYGEN BOX LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - OXYGEN BOX LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

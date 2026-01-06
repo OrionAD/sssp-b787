@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-03a-034b-a_010-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-03A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - Forward and Aft Zonal Dryers Controller \u2013 Component Description\nSystems Description Section\n787Crown Dehumidification System - Forward and Aft Zonal Dryers Controller\nComponent Description\nDescription1.PurposeThe forward and aft zonal dryer controllers control and monitor these components:\u25cfRelated zonal dryer fan\u25cfRelated zonal dryer heater\u25cfRelated crew rest humidifier\u25cfRelated zonal dryer rotor.\u25cfFlight deck humidifier (forward zonal dryer controller only).2.GeneralThe controller uses data from the CCS (Common Core System) to calculate control of the related equipment. The controller sends operational and functional data to the CCS (Common Core System) for display.The CCS (Common Core System) controls the zonal dryer through the controller. The controller changes the 115V (Volts)AC (Alternating Current) variable frequency electrical power from a RPDU (Remote Power Distribution Unit) to 400 Hz (Hertz) frequency.The controller uses this power to operate the fan and the desiccant rotor motor. The controller lets the zonal dryer fan and rotor continue to operate for a short time after the controller receives stop data. This delay lets the dryer internal temperature decrease to reduce the possibility of internal damage.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

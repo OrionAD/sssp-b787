@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-63-00-02a-040b-a_001-00",
+  "ata": "25",
+  "subAta": "63",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-63-00-02A-040B-A_001-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Emergency Signaling Equipment - Emergency Evacuation Signal System \u2013 General System Description\nSystems Description Section\n787Emergency Signaling Equipment - Emergency Evacuation Signal System\nGeneral System Description\nDescription1.GeneralThe EES (Emergency Evacuation Signal) system lets the flight crew alert the cabin crew of an emergency evacuation through visual and aural indications. The EES (Emergency Evacuation Signal) system includes these switch panels:\u25cfAn evacuation command switch\u25cfAn ASP (Attendant Switch Panel).2.Evacuation Command SwitchThe EES (Emergency Evacuation Signal) system has an EVAC (Evacuation) COMMAND switch on the observer audio override control panel in the flight deck. The EVAC (Evacuation) COMMAND switch has three position commands:\u25cfON: starts evacuation horn sounds at the PED (Passenger Entry Door)s\u25cfARM: gives control of the evacuation horn to the flight attendant stations in the passenger cabin\u25cfOFF (guarded): stops the evacuation horn.The EVAC (Evacuation) COMMAND switch has a guard to prevent accidental movement to ON.3.Attendant Switch PanelSome ASP (Attendant Switch Panel)s on the attendant seats near the PED (Passenger Entry Door) have these emergency evacuation controls and indications:\u25cfHORN SHUT OFF switch and indicator: stops the evacuation horn sound in the related PED (Passenger Entry Door) area. A red light comes on when you push the switch.\u25cfEVAC (Evacuation) COMMAND switch and indicator (guarded): starts the evacuation horn sounds if the EVAC (Evacuation) COMMAND switch in the flight deck is in the ARM position. A red light comes on when you push the switch.\u25cfEVAC (Evacuation) indicator: a red light flashes when the EVAC (Evacuation) COMMAND switch in the flight deck is set to ON or when a flight attendant pushes an EVAC (Evacuation) COMMAND switch on one of the ASP (Attendant Switch Panel)s.4.OperationTo operate the EES (Emergency Evacuation Signal) system from the flight deck, lift the guard and set the EVAC (Evacuation) COMMAND switch to ON. To operate the EES (Emergency Evacuation Signal) system from an ASP (Attendant Switch Panel), set the flight deck EVAC (Evacuation) COMMAND switch to ARM. Then push the EVAC (Evacuation) COMMAND switch on one of the ASP (Attendant Switch Panel)s.When the EES (Emergency Evacuation Signal) system operates, the horns operate throughout the airplane and the evacuation lights flash on all ASP (Attendant Switch Panel)s.Use the horn shutoff switch on the ASP (Attendant Switch Panel) to cancel the horn. The horn stops only in the PED (Passenger Entry Door) area where you use the horn shutoff switch.The EES (Emergency Evacuation Signal) system can be deactivated only from the EVAC (Evacuation) COMMAND switch in the flight compartment or from the ASP (Attendant Switch Panel) that activated the system. The EVAC (Evacuation) COMMAND switch removes power from all ASP (Attendant Switch Panel)s when it is set to OFF.The EVAC (Evacuation) COMMAND switch operates the evacuation horn only when the airplane is on the ground. The system inhibits the operation of the evacuation horn when the airplane is in the air.Figure\u00a01\u00a0\u00a0EMERGENCY SIGNALING EQUIPMENT - EMERGENCY EVACUATION SIGNAL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY SIGNALING EQUIPMENT - EMERGENCY EVACUATION SIGNAL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

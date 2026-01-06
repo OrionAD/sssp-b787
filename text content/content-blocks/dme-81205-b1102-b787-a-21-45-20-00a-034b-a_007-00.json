@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-20-00a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-20-00A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Entry Door Area Floor Panel Surface Heater \u2013 Component Description\nSystems Description Section\n787Passenger Entry Door Area Floor Panel Surface Heater\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) area floor panel surface heater increases the temperature of the air at the PED (Passenger Entry Door).2.GeneralThere is a floor panel surface heater at each PED (Passenger Entry Door). The heater is an electric radiant heater. The control of the heater is by an internal microprocessor controller. Control of the power to the heater comes from the CCS (Common Core System). Overheat protection comes from the internal temperature switches with data sent to the CCS (Common Core System) through an RDC (Remote Data Concentrator).The floor panel is a 1/2-inch-thick composite structure with a titanium skin covering a heater element.The panel electronic controller can report ground fault interruptions (GFI).Heater power is off for these conditions:\u25cfThe airplane is on the ground and the SAT (Static Air Temperature) is above 55\u00b0F (13\u00b0C)\u25cfThe AVS (Alternate Ventilation System) is on.A thermostat removes power (and fault is reported) if the panel temperature goes to 150\u00b0F (66\u00b0C) (resets automatically at 115\u00b0F (46\u00b0C)).The surface temperature is self-regulated to 110\u00b0F (43\u00b0C) when operating and limited to 135\u00b0F (57\u00b0C) (by the controller \u2013 no fault is reported).Figure\u00a01\u00a0\u00a0PASSENGER ENTRY DOOR AREA FLOOR PANEL SURFACE HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ENTRY DOOR AREA FLOOR PANEL SURFACE HEATER - COMPONENT DESCRIPTIONLINE 15, 22 PRE B787-81205-SB530081-00 AND PRE B787-81205-SB530087-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

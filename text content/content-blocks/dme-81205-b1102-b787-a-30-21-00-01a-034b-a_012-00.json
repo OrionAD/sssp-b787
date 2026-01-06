@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-01a-034b-a_012-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-01A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - Engine Anti-Ice Duct \u2013 Component Description\nSystems Description Section\n787Engine Anti-Ice - Engine Anti-Ice Duct\nComponent Description\nDescription1.PurposeThe EAI (Engine Anti-Ice) duct assembly supplies hot bleed air from the engine to the engine inlet cowl. The duct connects the different components with each other and the engine inlet cowl. The duct assembly has parts with insulation and parts that do not have insulation. These ducts move four types of air: \u25cfHot high-pressure bleed air for anti-ice function in the engine inlet cowl\u25cfHot high-pressure muscle air for EAI (Engine Anti-Ice) control function (before it becomes cool)\u25cfCool high-pressure muscle air for EAI (Engine Anti-Ice) control function\u25cfCool fan air to decrease the temperature of the muscle air.The ducts in the core areas of the engine have insulation to give protection to the fuel and electrical parts. The duct has a 2-inch ball joint and a 2-inch axial bellows to make connections easier.2.GeneralHot high-pressure bleed air for anti-ice in the cowl uses a 2-inch duct in three parts:\u25cfFrom the engine high-pressure bleed port to the EAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve)\u25cfFrom the PRSOV (Pressure Regulating and Shutoff Valve) to the PRV (Pressure Regulating Valve)\u25cfFrom the PRV (Pressure Regulating Valve) to the engine inlet cowl (insulated duct).These other types of air use different ducts to connect to and from the CAC (Controller Air Cooler) and the EAI (Engine Anti-Ice) valve controller:\u25cfHot high-pressure muscle air from the inlet of the PRSOV (Pressure Regulating and Shutoff Valve) to the CAC (Controller Air Cooler)\u25cfCool high-pressure muscle air from the CAC (Controller Air Cooler) to the EAI (Engine Anti-Ice) valve controller\u25cfCool fan air to the CAC (Controller Air Cooler)\u25cfControlled quantities of cool high-pressure muscle air from the EAI (Engine Anti-Ice) valve controller to the PRSOV (Pressure Regulating and Shutoff Valve).Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE DUCT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE DUCT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

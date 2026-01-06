@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-06a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-06A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System - Cabin Pressure Control Panel \u2013 Component Description\nSystems Description Section\n787Cabin Pressure Control System - Cabin Pressure Control Panel\nComponent Description\nDescription1.GeneralThe cabin pressure control panel is on the P5 panel. It has these manual controls:\u25cfForward outflow valve AUTO/MAN selection\u25cfAft outflow valve AUTO/MAN selection\u25cfThree-position manual toggle switch for open/close control during a forward OFV (Outflow Valve) MAN selection\u25cfThree-position manual toggle switch for open/close control during an aft OFV (Outflow Valve) MAN selection\u25cfManual landing field elevation LDG ALT set switch.Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - CABIN PRESSURE CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - CABIN PRESSURE CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

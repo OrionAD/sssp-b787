@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-81-00-00a-110a-a_007-00",
+  "ata": "30",
+  "subAta": "81",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-81-00-00A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Ice Detection System \u2013 Operation\nSystems Description Section\n787Primary Ice Detection System\nOperation\nDescription1.GeneralThe two ice detectors operate independently of external controls. When the airplane is on the ground, the detectors do not operate. The PIDS (Primary Ice Detection System) gives ice condition data to the CCS (Common Core System) for use by these airplane systems that use the data for ice protection:\u25cfWIPS (Wing Ice Protection System)\u25cfEAI (Engine Anti-Ice) system\u25cfCIPS (CAC Inlet Ice Protection System).2.Head-Down DisplayA system advisory message shows when the two ice detectors fail. Status messages show when one or the other ice detector fails. There are different maintenance messages for other ice detector malfunctions that show on the HDD (Head-Down Display).Figure\u00a01\u00a0\u00a0PIDS - DISPLAYS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PIDS - DISPLAYSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

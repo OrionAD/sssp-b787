@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-30-00-15a-034b-a_010-00",
+  "ata": "27",
+  "subAta": "30",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-30-00-15A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pitch Control - Control Column \u2013 Component Description\nSystems Description Section\n787Pitch Control - Control Column\nComponent Description\nDescription1.PurposeThe control column supplies control inputs for pitch control of the airplane.2.GeneralThere are two control columns. The pilots use the control columns to control airplane pitch during manual flight.Figure\u00a01\u00a0\u00a0PITCH CONTROL - CONTROL COLUMN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITCH CONTROL - CONTROL COLUMN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

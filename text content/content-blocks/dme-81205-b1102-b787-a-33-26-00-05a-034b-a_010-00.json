@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-05a-034b-a_010-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs - Lavatory LED Light \u2013 Component Description\nSystems Description Section\n787Lavatory Lights and Signs - Lavatory LED Light\nComponent Description\nDescription1.PurposeThe lavatory LED (Light Emitting Diode) lights give light to the lavatory area. The lights go bright and dim when the door is locked and unlocked.2.Physical DescriptionThere are LED (Light Emitting Diode) lights in these areas:\u25cfCeiling skylight\u25cfMirror\u25cfCabinet counter.The ceiling skylight has two light assemblies.The mirror has three light assemblies.The cabinet counter has two light assemblies.If a light fails, you must replace the assembly.Figure\u00a01\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY LED LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY LED LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

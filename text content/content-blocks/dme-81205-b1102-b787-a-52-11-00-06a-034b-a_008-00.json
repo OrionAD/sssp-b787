@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-06a-034b-a_008-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Latch Mechanism \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Latch Mechanism\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) latch mechanism does these functions:\u25cfLocks and unlocks the door\u25cfLatches and unlatches the door\u25cfOpens and closes the vent flap\u25cfLifts and moves the door and stops around the stop fittings.2.GeneralWhen the PED (Passenger Entry Door) opens, the handle cam operates the lock mechanism. This movement opens the vent flap and unlocks the latch mechanism. The handle cam operates the latch mechanism, which drives the main shaft. The aft crank and the forward crank at the ends of the main shaft unlatch the PED (Passenger Entry Door) from the latch fittings.When the PED (Passenger Entry Door) closes, the handle cam operates the latch mechanism. This movement drives the main shaft. The aft crank and the forward crank at the ends of the main shaft latch the PED (Passenger Entry Door) into the latch fittings. The handle cam operates the lock mechanism and closes the vent flap.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR LATCH MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR LATCH MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

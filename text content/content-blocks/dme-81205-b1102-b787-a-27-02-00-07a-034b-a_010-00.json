@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-07a-034b-a_010-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-07A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Flight Control Electronics Batteries \u2013 Component Description\nSystems Description Section\n787PFCF - Flight Control Electronics Batteries\nComponent Description\nDescription1.PurposeThe FCE (Flight Control Electronics) dedicated batteries provide backup and fill-in power for the L (Left) and R (Right)FCE (Flight Control Electronics) cabinets for a minimum of 10 minutes.2.GeneralThe FCE (Flight Control Electronics) batteries are lithium ion and provide fill-in power during power switching transients or provide a backup source if all power sources are lost until the RAT (Ram Air Turbine) is deployed.The battery management function and charger logic function inside the PCM (Power Conditioning Module)s monitor FCE (Flight Control Electronics) battery cell voltage and temperature. The logic function also controls a battery safety system by disabling the battery charger and/or disconnecting the FCE (Flight Control Electronics) battery source if failures occur.3.MaintenanceA new FCE (Flight Control Electronics) battery (from spare parts storage) is normally charged to approximately 20 percent.This is how long it takes to charge an FCE (Flight Control Electronics) battery after you install it:\u25cfApproximately 4 to 8 hours, to charge the battery to the level necessary for the normal operation of the airplane\u25cfApproximately 10 hours, to fully charge the battery.If the FCE (Flight Control Electronics) battery is less than 0.3 AMP (Ampere) and 27.3V (Volts), it is necessary to replace the FCE (Flight Control Electronics) battery. The FCE (Flight Control Electronics) battery status is on Flight Controls Maintenance page 4.When electrical power is removed from the airplane, disconnect the FCE (Flight Control Electronics) battery if the airplane will be stored for more than 3 days.Figure\u00a01\u00a0\u00a0PFCF - FLIGHT CONTROL ELECTRONICS BATTERIES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - FLIGHT CONTROL ELECTRONICS BATTERIES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-22a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-22A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Pump and Control Module Assembly \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Pump and Control Module Assembly\nComponent Description\nDescription1.GeneralThe RAT (Ram Air Turbine) pump and control module assembly supplies emergency source of hydraulic pressure for the primary flight controls. The assembly has a hydraulic pump and a control module. The control module has these components:\u25cfCheck valves\u25cfBypass fuse\u25cfPressure transducer\u25cfRelief valve\u25cfFilter.2.PumpThe RAT (Ram Air Turbine) pump mechanically connects to the RAT (Ram Air Turbine) and converts mechanical input shaft power into hydraulic power. The RAT (Ram Air Turbine) pump is an axial piston, variable displacement, pressure-compensating pump. The pump can supply 10 to 19 GPM (Gallons Per Minute) at 2,700 to 4,850 PSI (Pounds per Square Inch). When the RAT (Ram Air Turbine) pump pressure increases to 2,000 PSIG (Pounds per Square Inch Gauge), the RAT (Ram Air Turbine) control module pressure transducer sends an input to the HYDIF (Hydraulic Interface Function).3.Check ValvesThe check valves prevent reverse flow and preserve downstream pressure.4.Bypass FuseA startup quantity bypass fuse in the RAT (Ram Air Turbine) control module lets a certain amount of hydraulic fluid pass through so that the RAT (Ram Air Turbine) can increase speed with no load restriction.5.Relief ValveA PRV (Pressure Relief Valve) in the control module lets high RAT (Ram Air Turbine) output pressure be vented to the return line. It is used as a system relief valve if there is excessive pressure in the center system PFC (Primary Flight Control) circuit.6.FilterThe RAT (Ram Air Turbine) pressure line is filtered by a non-bypassable, non-cleanable filter. It has no differential pressure indications. This filter is in the RAT (Ram Air Turbine) control module.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PUMP AND CONTROL MODULE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PUMP AND CONTROL MODULE ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PUMP AND CONTROL MODULE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PUMP AND CONTROL MODULE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-10a-034b-a_014-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-10A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "SATCOM System - Diplexer Low Noise Amplifier Module \u2013 Component Description\nSystems Description Section\n787SATCOM System - Diplexer Low Noise Amplifier Module\nComponent Description\nDescription1.GeneralThe DLNA (Diplexer Low Noise Amplifier) module lets the SATCOM (Satellite Communication) system receive and transmit signals at the same time. The DLNA (Diplexer Low Noise Amplifier) module also amplifies low-level signals from a satellite.The DLNA (Diplexer Low Noise Amplifier) module gets power from the 115V (Volts)AC (Alternating Current)L (Left) main bus through RPDU (Remote Power Distribution Unit) 31.2.PropertiesThese are the properties of the DLNA (Diplexer Low Noise Amplifier):\u25cfHeight: 1.85\u00a0in. (46.99\u00a0mm)\u25cfWidth: 7.75\u00a0in. (196.85\u00a0mm)\u25cfLength: 11\u00a0in. (279\u00a0mm)\u25cfWeight: 5.73\u00a0lb (2.60\u00a0kg).Figure\u00a01\u00a0\u00a0SATCOM SYSTEM - DIPLEXER LOW NOISE AMPLIFIER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - DIPLEXER LOW NOISE AMPLIFIER MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SATCOM SYSTEM - DIPLEXER LOW NOISE AMPLIFIER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - DIPLEXER LOW NOISE AMPLIFIER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

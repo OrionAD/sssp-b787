@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-89-00-04a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "89",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-89-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Skew Detection System - Outboard Leading Edge Slat Skew Mechanism and Lanyard \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat Skew Detection System - Outboard Leading Edge Slat Skew Mechanism and Lanyard\nComponent Description\nDescription1.IntroductionThere are proximity sensors that are part of the two DMA (Detection Mechanism Assembly).2.GeneralThe DMA (Detection Mechanism Assembly) proximity sensors are used for skew detection of the outboard LE (Leading Edge) slats.3.Component LocationThe cable lanyards connect to the inboard end of LE (Leading Edge) slat 1 in the left wing and LE (Leading Edge) slat 12 in the right wing.The DMA (Detection Mechanism Assembly)s are at the outboard end of LE (Leading Edge) slat 5 in the left wing and LE (Leading Edge) slat 8 in the right wing.4.Description of Slat Skew DMAThe slat skew DMA (Detection Mechanism Assembly) has these components:\u25cfAluminum housing\u25cfProximity sensor\u25cfSteel target\u25cfAluminum plunger\u25cfSpring\u25cfEnd cap\u25cfShear rivets\u25cfCable lanyard assembly.For normal conditions, the target is near the proximity sensor. The identification of a skew condition occurs when the target moves a sufficient distance away from the sensor.The target moves far from the proximity sensor for an outboard slat skew condition. The target can also move far from the sensor for a slat loss, which can break the cable lanyard.5.Functional DescriptionWhen the LE (Leading Edge) slats in a wing (slats 1 through 5 in the left wing or slats 9 through 12 in the right wing) are aligned with each other, and the cable lanyard is at the correct tension, a spring holds the target near the proximity sensor.A turnbuckle and index marks are used to set the cable lanyard to the proper tension.During a skew condition, one or more of the outboard slats moves out of alignment with the remaining outboard slats. This increases the tension on the cable lanyard. The increased tension pulls on the spring in the DMA (Detection Mechanism Assembly). The spring moves the target outboard and away from the proximity sensor. The applicable ACE (Actuator Control Electronics) module monitors the proximity sensor and sends the data to the FCM (Flight Control Module). The circuit for the left wing is in FCE (Flight Control Electronics) cabinet L. The circuit for the right wing is in FCE (Flight Control Electronics) cabinet C2. The FCM (Flight Control Module) identifies the condition as a slat skew condition.When the slats in a wing are all aligned again, the cable tension lets the spring move the target back to a near position with the sensor. This is part of the process to reset the slat skew fault.The loss of an outboard LE (Leading Edge) slat will cause the cable lanyard to break. When the lanyard breaks, the spring in the DMA (Detection Mechanism Assembly) loses tension, and becomes at rest.The spring at rest moves the target inboard, far from the proximity sensor.The target far from the sensor shows as a skew condition.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT SKEW MECHANISM AND LANYARD - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT SKEW MECHANISM AND LANYARD - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT SKEW MECHANISM AND LANYARD - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - OUTBOARD LEADING EDGE SLAT SKEW MECHANISM AND LANYARD - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

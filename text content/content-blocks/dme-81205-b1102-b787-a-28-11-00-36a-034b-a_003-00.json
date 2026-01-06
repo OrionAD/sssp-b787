@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-36a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-36A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Center Tank Access Panel \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Center Tank Access Panel\nComponent Description\nDescription1.GeneralThe fuel tanks are sealed parts of the wing structure. Access panels give access to different sections of the wing tanks. Wing ribs or other structures divide the sections.There are two types of center tank access panels. The two types are underwing and rear spar.2.Center Tank Access PanelAccess to the wing center section in the fuselage is through an access panel. The wing center section is the area between the SOB (Side of Body) ribs. This access panel is on the rear spar in the right wheel well.Access to the wing section of the center fuel tank is through 10 panels in the lower wing surfaces. There are five panels between the SOB (Side of Body) rib and rib 9 in each wing.Spanwise beams in the center wing section have baffle doors. To get access to each bay, you must remove the baffle door for that bay.Figure\u00a01\u00a0\u00a0FUEL TANKS - CENTER TANK ACCESS PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - CENTER TANK ACCESS PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

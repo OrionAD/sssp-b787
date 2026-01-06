@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-22a-034b-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-22A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Miscellaneous EE Cooling Exhaust Fan Smoke Detector \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Miscellaneous EE Cooling Exhaust Fan Smoke Detector\nComponent Description\nDescription1.PurposeThe miscellaneous EE (Electronic Equipment) cooling exhaust fan smoke detector at the fan outlet senses smoke in the cooling air pulled from the IFE (In-Flight Entertainment) and the air from the passenger cabin crown area and sends smoke data to the CCS (Common Core System).2.GeneralThe smoke detector inlet is downstream of the miscellaneous EE (Electronic Equipment) cooling exhaust fan. The smoke detector uses two different light sources and an internal microprocessor-controlled photodiode to sense if there is smoke. A smoke alarm causes data to go to the CCS (Common Core System) to control the cooling system. The smoke detectors get a 30-second BIT (Built-In-Test) when each flight completes to make sure that the smoke detector can sense a low airflow condition.The outlet of the smoke detector is the inlet of the exhaust fan. 28V (Volts)DC (Direct Current) power from a RPDU (Remote Power Distribution Unit) goes to the smoke detector. Smoke data from the detector goes to the CCS (Common Core System) to calculate control of the miscellaneous EE (Electronic Equipment) cooling system fan.Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - MISCELLANEOUS EE COOLING EXHAUST FAN SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - MISCELLANEOUS EE COOLING EXHAUST FAN SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

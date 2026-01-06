@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-70-00-03a-018a-a_006-00",
+  "ata": "49",
+  "subAta": "70",
+  "system": "APU",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-70-00-03A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Indicating \u2013 Introduction\nSystems Description Section\n787APU Indicating\nIntroduction\nDescription1.PurposeThe APU (Auxiliary Power Unit) indicating system supplies APU (Auxiliary Power Unit) speed and EGT (Exhaust Gas Temperature) to the APUC (Auxiliary Power Unit Controller).Figure\u00a01\u00a0\u00a0APU INDICATING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU INDICATING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

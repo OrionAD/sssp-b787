@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-32a-110a-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-32A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Waste System Service Panel \u2013 Operation\nSystems Description Section\n787Vacuum Waste System - Vacuum Waste System Service Panel\nOperation\nDescription1.GeneralThe waste water system is used for gray water and waste water systems. The water/waste control function in the CCR (Common Computing Resource) cabinets does system calculations and controls the waste water system. The water/waste control function does the following:\u25cfMonitors sensor and switch inputs and data from other airplane systems\u25cfControls the vacuum blowers\u25cfSends an enable or disable signal to the toilet flush control assembly\u25cfSends a signal to operate the GWIV (Gray Water Interface Valve)s.To control the system, the CCS (Common Core System) receives this data:\u25cfPoint level sensor (tank full)\u25cfContinuous level sensors (tank quantity)\u25cfWaste drain ball valve position switch\u25cfReservoir status (from sink GWIV (Gray Water Interface Valve)s)\u25cfDifferential pressure data\u25cfFault data.The software does not let onside toilets or sinks send more waste materials to a tank for these conditions:\u25cfWaste tank full\u25cfNo vacuum pressure in tank\u25cfWaste drain ball valve open\u25cfWaste tank or drain ball valve status is not known.2.Waste Service PanelThe waste service panel gives access to these components:\u25cfDrain fitting cap (gives access to the drain valve assembly)\u25cfPUSH-TO-OPEN lever on the drain valve assembly\u25cfDrain ball valve handles (opens and closes the ball valves)\u25cfRinse fittings (used to rinse the tanks or add precharge).Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM WASTE SYSTEM SERVICE PANEL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM WASTE SYSTEM SERVICE PANEL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

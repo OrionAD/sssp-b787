@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-04a-110a-a_014-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-04A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - SATCOM Manager \u2013 Operation\nSystems Description Section\n787DCMF - Manager - SATCOM Manager\nOperation\nDescription1.GeneralThe SATCOM (Satellite Communications System) Manager shows the condition of the data link that is in operation. The ACARS (Aircraft Communications Addressing And Reporting System) link status and the ATN (Aeronautical Telecommunications Network) link status show in the upper portion of the display. The SATCOM (Satellite Communications System)ATN (Aeronautical Telecommunications Network) link status shows when the ATN (Aeronautical Telecommunications Network) is enabled in the OSS (Option Selections Software).2.Status Message FieldThe SATCOM (Satellite Communications System) Manager status field shows the most recent 19 SATCOM (Satellite Communications System) status messages.Each status message shows this data:\u25cfThe time that the message was generated\u25cfThe message text.3.Command ButtonsThe LINK TEST button shows when a SATCOM (Satellite Communications System) link is in operation. The LINK TEST button starts a link test.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - SATCOM MANAGER - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - SATCOM MANAGER - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-09a-040b-a_003-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-09A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "INR System - Marker Beacon \u2013 General System Description\nSystems Description Section\n787INR System - Marker Beacon\nGeneral System Description\nDescription1.GeneralThe MB (Marker Beacon) function gives reference points along the glide path during approach and along airways.On approach, the airplane normally flies over three MB (Marker Beacon)s. This is the distance from the runway threshold for the three beacons:\u25cf4 miles OM (Outer Marker)\u25cf1/2 mile MM (Middle Marker)\u25cf1/10 mile IM (Inner Marker).All MB (Marker Beacon)s transmit at 75 MHz (Megahertz). Each marker makes a different visual and audio indication in the flight deck.2.OperationThe two INR (Integrated Navigation Radio) receivers have a MB (Marker Beacon) receiver function. The MB (Marker Beacon) antenna connects to the left INR (Integrated Navigation Radio) receiver. The program pins that connect to the left INR (Integrated Navigation Radio) receiver cause the MB (Marker Beacon) function to operate.The MB (Marker Beacon) antenna receives the MB (Marker Beacon) signal and sends it to the left INR (Integrated Navigation Radio) receiver. The MB (Marker Beacon) function processes the signal. The left INR (Integrated Navigation Radio) sends the visual indication data through the CDN (Common Data Network) to the DCAF (Display and Crew Alerting Function). The DCAF (Display and Crew Alerting Function) is in the CCR (Common Computing Resource) cabinets. The MB (Marker Beacon) indications show on the PFD (Primary Flight Display) and HUD (Head-Up Display). The left INR (Integrated Navigation Radio) sends the analog audio signal to the AGU (Audio Gateway Unit).The AGU (Audio Gateway Unit) changes the analog audio to digital audio. The AGU (Audio Gateway Unit) sends the digital audio on the CDN (Common Data Network) to the ACP (Audio Control Panel). The ACP (Audio Control Panel) changes the digital audio to analog audio for the audio devices.Figure\u00a01\u00a0\u00a0INR - MARKER BEACON - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR - MARKER BEACON - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-26-00-00a-055c-a_006-00",
+  "ata": "28",
+  "subAta": "26",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-26-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Defueling \u2013 Component Location\nSystems Description Section\n787Defueling\nComponent Location\nDescription1.WingThere is a defuel/isolation valve body and driveshaft in each wing. There is a defuel/isolation valve actuator and a defuel/isolation valve adapter on the rear spar of each wing.Figure\u00a01\u00a0\u00a0DEFUELING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

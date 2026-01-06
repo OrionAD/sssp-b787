@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-17a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-17A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Emergency Power Assist System Squib \u2013 Component Description\nSystems Description Section\n787PED System - Emergency Power Assist System Squib\nComponent Description\nDescription1.General The EPAS (Emergency Power Assist System) squib is a small electro-explosive device that breaks a diaphragm in the EPAS (Emergency Power Assist System) pressure bottle assembly to let the nitrogen empty into the EPAS (Emergency Power Assist System) actuator.The squib fires when the EPAS (Emergency Power Assist System) is armed and you lift the PED (Passenger Entry Door) handle. The squib is fired by a capacitor in the EPAS (Emergency Power Assist System) module. The squib releases the pneumatic pressure from the pressure bottle assembly into the EPAS (Emergency Power Assist System) actuator.This action helps the PED (Passenger Entry Door) open during emergency conditions. The disc will also self-rupture in a fire or when internal pressure is more than 5,500 PSIG (Pounds per Square Inch Gauge).Electrical current through the bridge wire activates the primer to fire the squib. The squib punctures the rupture disc to release the nitrogen gas to the discharge outlet.A transducer attached to the bottle sends a signal through the EPAS (Emergency Power Assist System) module to show the pressure in the bottle. The transducer is temperature-compensated so that it accurately measures the pressure in the storage vessel and also shows whether that pressure data is correct for the ambient temperature of the pressure reservoir.Figure\u00a01\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM SQUIB - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM SQUIB - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

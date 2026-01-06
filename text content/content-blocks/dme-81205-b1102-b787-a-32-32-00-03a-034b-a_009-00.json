@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-03a-034b-a_009-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Control Valve Module \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Control Valve Module\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) control valve module sends center system hydraulic pressure to these components for MLG (Main Landing Gear) retraction and extension:\u25cfMLG (Main Landing Gear) drag brace downlock actuator\u25cfMLG (Main Landing Gear) side brace downlock actuator\u25cfMLG (Main Landing Gear) truck positioner actuator\u25cfMLG (Main Landing Gear) retract actuator\u25cfMLG (Main Landing Gear) uplock actuator.2.GeneralThe MLG (Main Landing Gear) control valve module is a three-position, solenoid valve operated, hydraulic valve. The solenoid valves operate with 28V (Volts)DC (Direct Current) electrical power.3.DescriptionThe MLG (Main Landing Gear) control valve module gives pressure to these MLG (Main Landing Gear) actuators:\u25cfRetract actuators\u25cfUplock actuators\u25cfDrag brace downlock actuators\u25cfSide brace downlock actuators.UP and DOWN solenoids operate the MLG (Main Landing Gear) control valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the MLG (Main Landing Gear) control valve module to bring MLG (Main Landing Gear) up or down.Internal springs hold the valve in neutral when there is no UP or DOWN command.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG CONTROL VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG CONTROL VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-05a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Zone Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Zone Temperature Sensor\nComponent Description\nDescription1.PurposeThe forward cargo heat zone temperature sensor senses the temperature in the forward cargo compartment.2.GeneralThere are two zone temperature sensors in the forward cargo compartment. The cargo heat exhaust fan pulls air from the cargo compartment into the sensor plenums and around the temperature sensors. This makes the temperature measurement more accurate.Temperature sensor data goes to the CCS (Common Core System) for calculation of control of the forward cargo heat system. The two temperature sensors give temperature data from two locations in the forward cargo compartment. The CCS (Common Core System) uses the average of the two sensors to calculate control of the heater. If one sensor fails, the CCS (Common Core System) uses the good sensor data.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT ZONE TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT ZONE TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

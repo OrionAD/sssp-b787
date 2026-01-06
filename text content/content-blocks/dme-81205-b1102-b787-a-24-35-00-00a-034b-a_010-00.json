@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-35-00-00a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "35",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-35-00-00A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Autotransformer Rectifier Unit \u2013 Component Description\nSystems Description Section\n787Autotransformer Rectifier Unit\nComponent Description\nDescription1.GeneralThe ATRU (Auto Transformer Rectifier Unit) changes 115V (Volts)AC (Alternating Current) variable frequency power or 235V (Volts)AC (Alternating Current) variable frequency power to +/-270V (Volts)DC (Direct Current) power.The PECS (Power Electronics Cooling System) normally cools the ATRU (Auto Transformer Rectifier Unit)s.With an input of 235V (Volts)AC (Alternating Current) power, these are the ratings for the ATRU (Auto Transformer Rectifier Unit)s:\u25cf150 KW (Kilowatt) (continuous)\u25cf187.5 KW (Kilowatt) (5 minutes)\u25cf200 KW (Kilowatt) (30 seconds)\u25cf245 KW (Kilowatt) (5 seconds every 60 minutes).\u00a0\u00a0With an input of 115V (Volts)AC (Alternating Current) power, these are the ratings for the ATRU (Auto Transformer Rectifier Unit)s:\u25cf65 KW (Kilowatt) (continuous)\u25cf80 KW (Kilowatt) (5 minutes every 60 minutes)\u25cf85 KW (Kilowatt) (5 seconds).2.Physical CharacteristicsThese are the properties of the ATRU (Auto Transformer Rectifier Unit):\u25cfWeight: 108\u00a0lb (49\u00a0kg) (approximate)\u25cfLength: 24.4\u00a0in. (62.0\u00a0cm)\u25cfWidth: 19.0\u00a0in. (48.3\u00a0cm)\u25cfHeight: 25.2\u00a0in. (64.0\u00a0cm).Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

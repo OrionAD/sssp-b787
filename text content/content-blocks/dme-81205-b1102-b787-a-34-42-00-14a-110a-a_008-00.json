@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-14a-110a-a_008-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-14A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - Terrain Awareness and Warning System - Control \u2013 Operation\nSystems Description Section\n787ISS - Terrain Awareness and Warning System - Control\nOperation\nDescription1.GeneralThe EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s, TCP (Tuning Control Panel)s, and the ATCP (Alerting and Transponder Control Panel) give the control interface for the TAWS (Terrain Awareness Warning System).You use the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) panel to show the TAWS (Terrain Awareness Warning System) terrain display and to control the display range of the terrain map. The EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s send selection information to the flight deck RDC (Remote Data Concentrator)s. The RDC (Remote Data Concentrator)s send the selection data to the CDN (Common Data Network) for the display function in the CCR (Common Computing Resource) cabinet to show the TAWS (Terrain Awareness Warning System) terrain data and send terrain display selection and range information to the TAWS (Terrain Awareness Warning System) function in the ISSPU (Integrated Surveillance System Processor Unit)s.The ATCP (Alerting and Transponder Control Panel) sends Mode 5 alert (excessive deviation below glideslope) inhibit commands for TAWS (Terrain Awareness Warning System) to the TCP (Tuning Control Panel)s. The TCP (Tuning Control Panel)s combine the inhibit command from the ATCP (Alerting and Transponder Control Panel) with other TCP (Tuning Control Panel) control selections for TAWS (Terrain Awareness Warning System) and send the data through RDC (Remote Data Concentrator)s to the CDN (Common Data Network) and ISSPU (Integrated Surveillance System Processor Unit)s.You use the GPWS (Ground Proximity Warning System) button on the TCP (Tuning Control Panel) to select the GPWS (Ground Proximity Warning System) menu. The GPWS (Ground Proximity Warning System) menu has the selections that override the operation of some TAWS (Terrain Awareness Warning System) modes. These are the selections:\u25cfFlaps override\u25cfGear override\u25cfTerrain override.You also use the GPWS (Ground Proximity Warning System) menu on the TCP (Tuning Control Panel)s to select which ISSPU (Integrated Surveillance System Processor Unit) is active for the TAWS (Terrain Awareness Warning System) function.NOTE:The GPWS (Ground Proximity Warning System) and TAWS (Terrain Awareness Warning System) have the same system functions with different names. The name of the system is a trademark registered by the vendors that produce them. The maintenance documentation for the 787 refers to the related system functions in the ISS (Integrated Surveillance System) as TAWS (Terrain Awareness Warning System), but the flight deck controls and indications use GPWS (Ground Proximity Warning System) as the name for the system. This allows for a common type rating between models for flight crews and reduces flight crew conversion training time.Figure\u00a01\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - CONTROL - OPERATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - CONTROL - OPERATION - 1Figure\u00a02\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - CONTROL - OPERATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - CONTROL - OPERATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

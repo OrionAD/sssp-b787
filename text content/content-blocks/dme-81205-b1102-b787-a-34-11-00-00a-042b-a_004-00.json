@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-11-00-00a-042b-a_004-00",
+  "ata": "34",
+  "subAta": "11",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-11-00-00A-042B-A_004-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Pitot-Static System \u2013 Description of Interface\nSystems Description Section\n787Pitot-Static System\nDescription of Interface\nDescription1.PurposeThe pitot probes and static ports send air pressure through pressure lines to the ADM (Air Data Module)s. The ADM (Air Data Module)s change the air pressures into data. The data goes on ARINC (Aeronautical Radio Incorporated) 429 buses to these components:\u25cfADRF (Air Data Reference Function)\u25cfISFD (Integrated Standby Flight Display).The ADRF (Air Data Reference Function) is in the FCE (Flight Control Electronics) cabinets. The left ADM (Air Data Module)s interface with the left FCE (Flight Control Electronics). The right ADM (Air Data Module)s interface with the right FCE (Flight Control Electronics). The center ADM (Air Data Module)s interface with the center FCE (Flight Control Electronics).The center pitot and static ADM (Air Data Module)s send data to the ISFD (Integrated Standby Flight Display).Figure\u00a01\u00a0\u00a0PITOT-STATIC SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-04a-040b-a_009-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-04A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Electrical Power Generation and Start System \u2013 General System Description\nSystems Description Section\n787Electrical Power Generation and Start System\nGeneral System Description\nDescription1.GeneralThe VFSG (Variable Frequency Starter Generator) and ASG (APU Starter Generator) supply 235V (Volts)AC (Alternating Current) power to the main 235V (Volts)AC (Alternating Current) buses.2.VFSG PowerEach VFSG (Variable Frequency Starter Generator) normally supplies power to its AC (Alternating Current) bus. These are the four power channels:\u25cfL (Left)1\u25cfL (Left)2\u25cfR (Right)1\u25cfR (Right)2.Each VFSG (Variable Frequency Starter Generator) has a related GCU (Generator Control Unit). The GCU (Generator Control Unit)s do these functions for the VFSG (Variable Frequency Starter Generator) power system:\u25cfControl\u25cfMonitor\u25cfProtect.The GCU (Generator Control Unit)s use these components to control and protect:\u25cfGCB (Generator Control Breaker)\u25cfBTB (Bus Tie Breaker)\u25cfGNR (Generator Neutral Relay).Each GCU (Generator Control Unit) gets an input from the related GCS (Generator Control Switch). When the GCS (Generator Control Switch) is in the ON position, the GCU (Generator Control Unit) automatically controls the GCB (Generator Control Breaker). When the switch is in the OFF position, the GCU (Generator Control Unit) opens the GCB (Generator Control Breaker) and opens the field of the generator.The OFF light comes on when the switch is in the OFF position or when the GCB (Generator Control Breaker) is open because of a fault.3.ASG PowerThe ASG (APU Starter Generator)s supply power through the APB (Auxiliary Power Breaker)s to the left and the right AC (Alternating Current) tie buses. The GCU (Generator Control Unit)s use the GCB (Generator Control Breaker)s and the BTB (Bus Tie Breaker)s to transfer power between the main AC (Alternating Current) buses when there is a failure of a VFSG (Variable Frequency Starter Generator) power supply.Each ASG (APU Starter Generator) has a related AGCU (APU Generator Control Unit). The AGCU (APU Generator Control Unit)s do these functions for the APU (Auxiliary Power Unit) power system:\u25cfControl\u25cfMonitor\u25cfProtect.The AGCU (APU Generator Control Unit)s use the APB (Auxiliary Power Breaker)s and the GNR (Generator Neutral Relay)s for the control and protection functions.Each AGCU (APU Generator Control Unit) gets an input from its APU (Auxiliary Power Unit) generator control switch. When the switch is in the ON position, the AGCU (APU Generator Control Unit) automatically controls the APB (Auxiliary Power Breaker).When the switch is in the OFF position, the GCU (Generator Control Unit) opens the APB (Auxiliary Power Breaker) and opens the field of the generator.The OFF light comes on when the switch is in the OFF position or when the APB (Auxiliary Power Breaker) is open because of a fault.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

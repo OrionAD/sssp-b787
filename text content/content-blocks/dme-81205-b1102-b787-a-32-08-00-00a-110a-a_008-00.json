@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-08-00-00a-110a-a_008-00",
+  "ata": "32",
+  "subAta": "08",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-08-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Proximity Sensing System - Operational Test \u2013 Operation\nSystems Description Section\n787Proximity Sensing System - Operational Test\nOperation\nDescription1.GeneralThese are the 32 PSS (Proximity Sensing System) - Operational Tests.You can simulate the air or ground modes as follows:\u25cfUse the CMCF (Central Maintenance Computing Function) to put the air/ground system in the air mode or the ground mode, or to stop the simulation (recommended procedure)\u25cfUse the actuator/deactuator set, SPL-12900, on the main landing gear to put the air/ground system in the air or ground mode (alternative procedure)\u25cfUse the airplane jacks to put the air/ground system in the air or ground mode (alternative procedure).2.OperationThese CMCF (Central Maintenance Computing Function) tests let you do an in-air or on-ground simulation during maintenance:\u25cfSimulate in air\u25cfSimulate on ground\u25cfStop air/ground simulation.The terminal wireless system goes off when the air mode simulation starts. Thus, you cannot do a restoration from a UMD (Universal Maintenance Device) without a hardwired connection. If you do an air mode simulation from a UMD (Universal Maintenance Device) with a wireless connection, a disconnect occurs when the simulation goes from ground to air. Access to the flight deck will be necessary to do the restoration.Figure\u00a01\u00a0\u00a0PROXIMITY SENSING SYSTEM - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PROXIMITY SENSING SYSTEM - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

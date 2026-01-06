@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-32-00-02a-042a-a_009-00",
+  "ata": "24",
+  "subAta": "32",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-32-00-02A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "DC Power - DC Tie Relay \u2013 Description of Function\nSystems Description Section\n787DC Power - DC Tie Relay\nDescription of Function\nDescription1.GeneralThe left DCTR (DC Tie Relay) and the right DCTR (DC Tie Relay) connect the left and right main 28V (Volts)DC (Direct Current) buses together during certain modes of airplane operation.The left and right DCTR (DC Tie Relay)s are normally open relays and are energized to close.The BPCU (Bus Power Control Unit)s control the DCTR (DC Tie Relay)s. The left BPCU (Bus Power Control Unit) controls the left DCTR (DC Tie Relay). The right BPCU (Bus Power Control Unit) controls the right DCTR (DC Tie Relay).The BPCU (Bus Power Control Unit)s monitor voltages on these buses:\u25cfLeft main 28V (Volts)DC (Direct Current) bus\u25cfRight main 28V (Volts)DC (Direct Current) bus\u25cfDC (Direct Current) tie bus.There is a HES (Hall Effect Sense) on the output of the left and right TRU (Transformer Rectifier Unit). They measure the DC (Direct Current) current.2.Left DCTR OperationThe default state for the left DCTR (DC Tie Relay) is open and the left main 28V (Volts)DC (Direct Current) bus is isolated from the DC (Direct Current) tie bus.The left DCTR (DC Tie Relay) is energized closed during these conditions:\u25cfLeft main 28V (Volts)DC (Direct Current) bus voltage less than 24 V (Volts)\u25cfRight main 28V (Volts)DC (Direct Current) bus voltage less than 24 V (Volts)\u25cfMES (Main Engine Start) using three external power sources\u25cfLeft TRU (Transformer Rectifier Unit) relay is isolated using the ESIC (Electrical System Indication and Control) function\u25cfRight TRU (Transformer Rectifier Unit) relay is isolated using the ESIC (Electrical System Indication and Control) function\u25cfSystem power transfer pending.3.Right DCTR OperationThe default state for the right DCTR (DC Tie Relay) is closed and the right main 28V (Volts)DC (Direct Current) bus is connected to the DC (Direct Current) tie bus.The right DCTR (DC Tie Relay) is energized closed for these conditions:\u25cfLeft main 28V (Volts)DC (Direct Current) bus voltage less than 24 V (Volts)\u25cfRight main 28V (Volts)DC (Direct Current) bus voltage less than 24 V (Volts)\u25cfRight TRU (Transformer Rectifier Unit) relay is closed\u25cfSystem power transfer pending.Figure\u00a01\u00a0\u00a0DC POWER - DC TIE RELAY - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DC POWER - DC TIE RELAY - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

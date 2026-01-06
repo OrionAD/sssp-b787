@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-59a-110a-a_010-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-59A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load - Pop-Ups \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load - Pop-Ups\nOperation\nDescription1.GeneralThese pop-up windows show during the CABIN DATA LOAD operations:\u25cfStop an Installation Warning\u25cfCSS Circuit Breaker Off\u25cfOPS-DB (OPS (Operational Program Software)-DB (Database)) COMPATIBILITY\u25cfREGISTRY ERROR NOTICES\u25cfRegistry Updated But Not Installed\u25cfDelete Function Warning.2.Stop an Installation Warning Pop-UpThis pop-up window shows if a software installation is in operation and you select the STOP INSTALLATION button on the SOFTWARE INSTALLATION screen.3.CSS Circuit Breaker Off Pop-UpThis pop-up window shows if a software installation is in operation and an applicable circuit breaker is off.4.OPS-DB COMPATIBILITY Pop-UpThis pop-up window shows when you select one of the DB (Database)IVN (Interface Version Number) links in the REGISTRY SET-UP screen. There are four versions of this pop-up window:\u25cfOPS (Operational Program Software)-CDB (Configuration Database)\u25cfOPS (Operational Program Software)-HMD (Health Management Database)\u25cfOPS (Operational Program Software)-LDB (Lighting Database)\u25cfOPS (Operational Program Software)-PDB (PAX Database).5.REGISTRY ERROR NOTICES Pop-UpThis pop-up window shows during these conditions:\u25cfThe Registry Update process completes.\u25cfThere are errors in the registry.\u25cfYou push the REGISTRY ERROR NOTICES button on the REGISTRY SET-UP screen.6.Registry Updated But Not Installed Pop-UpThis pop-up window shows if you select the MAIN MENU button or the SOFTWARE INSTALLATION on the REGISTRY SET-UP screen during these conditions:\u25cfRegistry is updated\u25cfRegistry is not installed.7.Delete Function Warning Pop-UpThis pop-up window shows if you select the DELETE button in one of these screens:\u25cfMANAGE CSS MSD\u25cfMANAGE CAP STORAGE DEVICE.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - POP-UPS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - POP-UPS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSSP Test UI - Boeing 787</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .config-section {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .config-section label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #495057;
+        }
+
+        .config-section input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #dee2e6;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .config-section input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #dee2e6;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: #6c757d;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .tab:hover {
+            color: #667eea;
+        }
+
+        .tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin: 5px;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .button:active {
+            transform: translateY(0);
+        }
+
+        .button.secondary {
+            background: #6c757d;
+        }
+
+        .button.danger {
+            background: #dc3545;
+        }
+
+        .status {
+            padding: 15px;
+            border-radius: 6px;
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        .status.loading {
+            background: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+
+        .results {
+            margin-top: 20px;
+        }
+
+        .results pre {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 15px;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .synoptic-list {
+            display: grid;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .synoptic-card {
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 15px;
+            background: #f8f9fa;
+            transition: all 0.3s;
+        }
+
+        .synoptic-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .synoptic-card h3 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+
+        .synoptic-card p {
+            color: #6c757d;
+            margin: 5px 0;
+        }
+
+        .svg-container {
+            margin-top: 20px;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 20px;
+            background: white;
+            max-height: 600px;
+            overflow: auto;
+        }
+
+        .svg-container svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #495057;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #dee2e6;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        .stat-card p {
+            opacity: 0.9;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛫 SSSP Test UI</h1>
+            <p>Smart Synoptic Systems Platform - Boeing 787</p>
+        </div>
+
+        <div class="config-section">
+            <label for="apiUrl">API Base URL:</label>
+            <input type="text" id="apiUrl" value="http://localhost:8000" placeholder="http://localhost:8000">
+        </div>
+
+        <div class="content">
+            <div class="tabs">
+                <button class="tab active" onclick="switchTab('health')">Health Check</button>
+                <button class="tab" onclick="switchTab('synoptics')">Synoptics</button>
+                <button class="tab" onclick="switchTab('ingestion')">Ingestion</button>
+            </div>
+
+            <!-- Health Check Tab -->
+            <div id="health" class="tab-content active">
+                <h2>API Health Check</h2>
+                <button class="button" onclick="checkHealth()">Check Health</button>
+                <button class="button secondary" onclick="checkRoot()">Get API Info</button>
+                <div id="health-results" class="results"></div>
+            </div>
+
+            <!-- Synoptics Tab -->
+            <div id="synoptics" class="tab-content">
+                <h2>Synoptics Browser</h2>
+                <div class="form-group">
+                    <label for="ataChapter">ATA Chapter (optional):</label>
+                    <input type="text" id="ataChapter" placeholder="e.g., 21">
+                </div>
+                <div class="form-group">
+                    <label for="limit">Limit:</label>
+                    <input type="number" id="limit" value="10" min="1" max="100">
+                </div>
+                <button class="button" onclick="listSynoptics()">List Synoptics</button>
+                <div id="synoptics-results" class="results"></div>
+            </div>
+
+            <!-- Ingestion Tab -->
+            <div id="ingestion" class="tab-content">
+                <h2>Ingestion Status & Control</h2>
+                <button class="button" onclick="getIngestionStatus()">Get Status</button>
+                <div id="ingestion-status-results" class="results"></div>
+                
+                <h3 style="margin-top: 30px;">Start Asset Ingestion</h3>
+                <div class="form-group">
+                    <label for="assetAtaChapter">ATA Chapter (optional):</label>
+                    <input type="text" id="assetAtaChapter" placeholder="e.g., 21">
+                </div>
+                <div class="form-group">
+                    <label for="limitSvgs">Limit SVGs:</label>
+                    <input type="number" id="limitSvgs" value="10" min="1">
+                </div>
+                <div class="form-group">
+                    <label for="limitPhotos">Limit Photos:</label>
+                    <input type="number" id="limitPhotos" value="20" min="1">
+                </div>
+                <button class="button" onclick="startAssetIngestion()">Start Asset Ingestion</button>
+                
+                <h3 style="margin-top: 30px;">Start Content Ingestion</h3>
+                <div class="form-group">
+                    <label for="contentAtaChapter">ATA Chapter (optional):</label>
+                    <input type="text" id="contentAtaChapter" placeholder="e.g., 21">
+                </div>
+                <div class="form-group">
+                    <label for="limitContent">Limit Content Blocks:</label>
+                    <input type="number" id="limitContent" value="50" min="1">
+                </div>
+                <button class="button" onclick="startContentIngestion()">Start Content Ingestion</button>
+                <div id="ingestion-results" class="results"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = document.getElementById('apiUrl');
+
+        function getApiUrl() {
+            return API_URL.value.replace(/\/$/, '');
+        }
+
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Show selected tab
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        function showStatus(elementId, message, type = 'info') {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+
+        function showResults(elementId, data) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+        }
+
+        async function checkHealth() {
+            showStatus('health-results', 'Checking health...', 'loading');
+            try {
+                const response = await fetch(`${getApiUrl()}/health`);
+                const data = await response.json();
+                if (response.ok) {
+                    showStatus('health-results', `✅ Health Check: ${data.status}`, 'success');
+                    showResults('health-results', data);
+                } else {
+                    showStatus('health-results', `❌ Health Check Failed: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showStatus('health-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function checkRoot() {
+            showStatus('health-results', 'Fetching API info...', 'loading');
+            try {
+                const response = await fetch(`${getApiUrl()}/`);
+                const data = await response.json();
+                if (response.ok) {
+                    showStatus('health-results', '✅ API Info Retrieved', 'success');
+                    showResults('health-results', data);
+                } else {
+                    showStatus('health-results', `❌ Failed: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showStatus('health-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function listSynoptics() {
+            showStatus('synoptics-results', 'Loading synoptics...', 'loading');
+            try {
+                const ataChapter = document.getElementById('ataChapter').value;
+                const limit = document.getElementById('limit').value;
+                let url = `${getApiUrl()}/synoptics/list?limit=${limit}`;
+                if (ataChapter) {
+                    url += `&ata_chapter=${ataChapter}`;
+                }
+
+                const response = await fetch(url);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('synoptics-results', `✅ Found ${data.total} synoptic(s)`, 'success');
+                    
+                    // Display as cards
+                    if (data.synoptics && data.synoptics.length > 0) {
+                        let html = '<div class="synoptic-list">';
+                        data.synoptics.forEach(synoptic => {
+                            html += `
+                                <div class="synoptic-card">
+                                    <h3>${synoptic.title || synoptic.dm_code}</h3>
+                                    <p><strong>DM Code:</strong> ${synoptic.dm_code}</p>
+                                    <p><strong>System:</strong> ${synoptic.system?.name || 'N/A'}</p>
+                                    <p><strong>ATA Chapter:</strong> ${synoptic.system?.ata_chapter_id || 'N/A'}</p>
+                                    <button class="button" onclick="viewSynoptic('${synoptic.id}')">View Details</button>
+                                </div>
+                            `;
+                        });
+                        html += '</div>';
+                        document.getElementById('synoptics-results').innerHTML += html;
+                    }
+                    
+                    // Also show raw JSON
+                    showResults('synoptics-results', data);
+                } else {
+                    showStatus('synoptics-results', `❌ Failed: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showStatus('synoptics-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function viewSynoptic(synopticId) {
+            showStatus('synoptics-results', 'Loading synoptic details...', 'loading');
+            try {
+                const response = await fetch(`${getApiUrl()}/synoptics/${synopticId}`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    let html = '<div class="status success">✅ Synoptic Details Loaded</div>';
+                    html += `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+                    
+                    // Display SVG if available
+                    if (data.svg_content) {
+                        html += '<div class="svg-container">';
+                        html += '<h3>SVG Diagram:</h3>';
+                        html += data.svg_content;
+                        html += '</div>';
+                    }
+                    
+                    document.getElementById('synoptics-results').innerHTML = html;
+                } else {
+                    showStatus('synoptics-results', `❌ Failed: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showStatus('synoptics-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function getIngestionStatus() {
+            showStatus('ingestion-status-results', 'Fetching ingestion status...', 'loading');
+            try {
+                const response = await fetch(`${getApiUrl()}/ingestion/status`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    const counts = data.counts;
+                    let html = '<div class="status success">✅ Ingestion Status</div>';
+                    html += '<div class="stats-grid">';
+                    html += `<div class="stat-card"><h3>${counts.synoptics || 0}</h3><p>Synoptics</p></div>`;
+                    html += `<div class="stat-card"><h3>${counts.photos || 0}</h3><p>Photos</p></div>`;
+                    html += `<div class="stat-card"><h3>${counts.content_blocks || 0}</h3><p>Content Blocks</p></div>`;
+                    html += `<div class="stat-card"><h3>${counts.components || 0}</h3><p>Components</p></div>`;
+                    html += `<div class="stat-card"><h3>${counts.systems || 0}</h3><p>Systems</p></div>`;
+                    html += '</div>';
+                    html += `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+                    document.getElementById('ingestion-status-results').innerHTML = html;
+                } else {
+                    showStatus('ingestion-status-results', `❌ Failed: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showStatus('ingestion-status-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function startAssetIngestion() {
+            showStatus('ingestion-results', 'Starting asset ingestion...', 'loading');
+            try {
+                const ataChapter = document.getElementById('assetAtaChapter').value;
+                const limitSvgs = parseInt(document.getElementById('limitSvgs').value);
+                const limitPhotos = parseInt(document.getElementById('limitPhotos').value);
+                
+                const body = {
+                    limit_svgs: limitSvgs,
+                    limit_photos: limitPhotos
+                };
+                
+                if (ataChapter) {
+                    body.ata_chapter_filter = ataChapter;
+                }
+
+                const response = await fetch(`${getApiUrl()}/ingestion/assets/start`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(body)
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('ingestion-results', '✅ Asset ingestion started successfully!', 'success');
+                    showResults('ingestion-results', data);
+                } else {
+                    showStatus('ingestion-results', `❌ Failed: ${response.status}`, 'error');
+                    showResults('ingestion-results', data);
+                }
+            } catch (error) {
+                showStatus('ingestion-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function startContentIngestion() {
+            showStatus('ingestion-results', 'Starting content ingestion...', 'loading');
+            try {
+                const ataChapter = document.getElementById('contentAtaChapter').value;
+                const limit = parseInt(document.getElementById('limitContent').value);
+                
+                const body = {
+                    limit: limit
+                };
+                
+                if (ataChapter) {
+                    body.ata_chapter_filter = ataChapter;
+                }
+
+                const response = await fetch(`${getApiUrl()}/ingestion/content/start`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(body)
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('ingestion-results', '✅ Content ingestion started successfully!', 'success');
+                    showResults('ingestion-results', data);
+                } else {
+                    showStatus('ingestion-results', `❌ Failed: ${response.status}`, 'error');
+                    showResults('ingestion-results', data);
+                }
+            } catch (error) {
+                showStatus('ingestion-results', `❌ Error: ${error.message}`, 'error');
+            }
+        }
+
+        // Auto-check health on load
+        window.addEventListener('load', () => {
+            checkHealth();
+        });
+    </script>
+</body>
+</html>

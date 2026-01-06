@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-21-00-07a-042a-a_005-00",
+  "ata": "26",
+  "subAta": "21",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-21-00-07A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Engine Fire Extinguishing System \u2013 Description of Function\nSystems Description Section\n787Engine Fire Extinguishing System\nDescription of Function\nDescription1.Description of FunctionEach engine has six fire detector assemblies. All these detectors are in areas where fluid leakage and ignition sources could occur.The two detecting elements connect in loops (loop A and loop B), which operate independently Each loop connects to an isolated fire/overheat detection circuit to make redundant systems.During normal operation, the detecting elements operate in an AND logic mode. In this mode, both loops must detect the fire or the overheat condition to send the related alert signal. The fire detection signal goes through the MEDC (Main Engine Data Concentrator) to the CDN (Common Data Network) to the PFPS (Propulsion Fire Protection System) function in the CCS (Common Core System).The PFPS (Propulsion Fire Protection System) function sends data to the DCAF (Display and Crew Alerting Function) to make the flight deck effects.When a fire occurs, a solenoid electrically unlocks the related fire switch. When the related fire switch is unlocked, you can pull the handle up.To unlock the switch manually, push the fire override switch. When the related fuel control switch is in the CUTOFF position, the engine fire switch is also unlocked.There are two fire extinguishing bottles for engine fire extinguishing. Each bottle has two explosive squibs and related tubing to release the extinguishing agent into one of the two engine nacelles. There are two fire switches (fire handles) in the flight deck. The LEFT fire switch is for a left engine fire. The RIGHT fire switch is for a right engine fire. Pull a fire switch to arm. Turn switch to the DISCH 1 or DISCH 2 position to send power to the set squib.This sends 28V (Volts)DC (Direct Current) power from the HBB (Hot Battery Bus) to the squib. The squib makes a hole in a disc in the bottle discharge port. The fire bottle then releases into the engine nacelle. After discharge, an EICAS (Engine Indication and Crew Alerting System) advisory message shows and the related engine bottle discharge light comes on. The EICAS (Engine Indication and Crew Alerting System) advisory message also shows and the engine bottle discharge light comes on when pressure in the bottle is low.Figure\u00a01\u00a0\u00a0ENGINE FIRE EXTINGUISHING SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE EXTINGUISHING SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

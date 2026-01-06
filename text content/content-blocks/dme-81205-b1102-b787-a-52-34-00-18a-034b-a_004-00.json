@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-18a-034b-a_004-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-18A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door Hydraulic Control Valve \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door Hydraulic Control Valve\nComponent Description\nDescription1.PurposeThe forward cargo door hydraulic control valve sends hydraulic fluid to the open and close the circuits of the door system.2.GeneralThe door control valve is on the door control panel, aft of the power pack. The control valve has two solenoid-operated valves, one for door open and the other for door closed. Each valve is spring-loaded to return when de-energized. The commanded solenoid valve sends the pressurized fluid from the power pack to the door open or door close circuit on the door. It also lets the return fluid flow back to the reservoir through the uncommanded valve. Each valve includes a mechanical actuation plunger that extends to the door control panel. This is used for manual door operation. A rocker switch mechanically operates the open and close solenoid valves in the control valve.The power pack and control valve can be electrically operated when the airplane is on the ground and neither engine is running.RPDU (Remote Power Distribution Unit)s control the 28 V (Volts)DC (Direct Current) power to the open and close solenoids in the control valve. A RDC (Remote Data Concentrator) controls the circuit ground for the control valve when the door is commanded to operate.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR HYDRAULIC CONTROL VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR HYDRAULIC CONTROL VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

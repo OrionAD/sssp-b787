@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-00-00-05a-110a-a_005-00",
+  "ata": "47",
+  "subAta": "00",
+  "system": "Nitrogen Generation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-00-00-05A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Inert Gas System - Displays \u2013 Operation\nSystems Description Section\n787Inert Gas System - Displays\nOperation\nDescription1.IntroductionIndication for the NGS (Nitrogen Generation System) shows as a status message on the EICAS (Engine Indication and Crew Alerting System) systems page.Maintenance and fault messages show on the CMCF (Central Maintenance Computing Function) pages.2.GeneralThe status message NITROGEN GENERATION SYS shows in the STATUS MESSAGES block of the EICAS (Engine Indication and Crew Alerting System) systems page when the NGS (Nitrogen Generation System) does not operate.This status message goes off, or cancels, when the NGS (Nitrogen Generation System) operates after a normal shutdown.Two other status messages can show for faults of the cabin SOV (Shutoff Valve) and ground cooling valve.NOTE:An NGS (Nitrogen Generation System) status message shows if the airplane refueling panel door is open. The NGS (Nitrogen Generation System) status message will not cancel for 5 minutes after the refueling panel door is closed.A non-normal shutdown of the NGS (Nitrogen Generation System) will cause a latched status message to show. For latched status messages, the fault must be cleared before the status message can be erased.An NGS (Nitrogen Generation System) status message shows for NGS (Nitrogen Generation System) system-related protective shutdown.NOTE:There are no maintenance pages for the NGS (Nitrogen Generation System).3.Normal NGS ShutdownThese are the conditions that cause a normal shutdown of the NGS (Nitrogen Generation System):\u25cfTen minutes at the gate, after taxi-in with engines and APU (Auxiliary Power Unit) off\u25cfBoth air conditioning packs off\u25cfRefueling panel access door open\u25cfAPU (Auxiliary Power Unit) start\u25cfMES (Main Engine Start)\u25cfTakeoff\u25cfAirplane test equipment active\u25cfOn descent with any main fuel tank quantity less than 28,140\u00a0lb (12,764\u00a0kg) (4200\u00a0gal (15,899\u00a0l).4.Non-Normal NGS ShutdownThese are the NGS (Nitrogen Generation System) non-normal conditions that can cause a protective shutdown:\u25cfNGS (Nitrogen Generation System) pack bay overtemperature from the NGS (Nitrogen Generation System) pack bay temperature sensor\u25cfNGS (Nitrogen Generation System) pack bay overtemperature from the ODS (Overheat Detection System) detector loops\u25cfASM (Air Separation Module) inlet overtemperature\u25cfMDC (Motor Driven Compressor) discharge overtemperature\u25cfMDC (Motor Driven Compressor) overtemperature\u25cfCabin SOV (Shutoff Valve) fault\u25cfFlow control valve fault\u25cfRam air control valve fault\u25cfGround cooling valve fault.These are the airplane non-normal conditions that can cause a NGS (Nitrogen Generation System) shutdown:\u25cfCargo compartment fire alarm\u25cfForward cargo compartment fire detection system active\u25cfBPCU (Bus Power Control Unit)NGS (Nitrogen Generation System) shutdown command\u25cfEither engine shut down in flight\u25cfCMSC (Common Motor Start Controller) fault\u25cfCCS (Common Core System) shutdown or fault\u25cfRPDU (Remote Power Distribution Unit) circuits for the NGS (Nitrogen Generation System) manually open in override\u25cfPECS (Power Electronics Cooling System) load shed.Figure\u00a01\u00a0\u00a0INERT GAS SYSTEM - DISPLAYS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INERT GAS SYSTEM - DISPLAYS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

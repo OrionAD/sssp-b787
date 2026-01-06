@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-10-00-24a-040b-a_016-00",
+  "ata": "38",
+  "subAta": "10",
+  "system": "Water/Waste",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-10-00-24A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Potable Water System \u2013 General System Description\nSystems Description Section\n787Potable Water System\nGeneral System Description\nDescription1.GeneralThe potable water system uses a loop supply line with heaters and continuous movement of the water to prevent the water from freezing and bacterial growth. An electric pump pressurizes the water lines for circulation. The two unpressurized tanks aft of the bulk cargo compartment are the water supply source. Potable water goes to these components in the lavatory:\u25cfWater heater (for the hot water faucet)\u25cfCold water faucets\u25cfToilet rinse valve.Potable water goes to the galley for the sink faucet.2.Components and InterfacesThese are the components of the potable water system:\u25cfPotable water tanks (2)\u25cfForward drain valve\u25cfMid drain valve\u25cfAft drain valve\u25cfFill/drain valve\u25cfFill/supply valve\u25cfVent/overflow valve\u25cfFill/drain fitting service panel\u25cfFill line vent valve\u25cfLavatory water SOV (Shutoff Valve)\u25cfLavatory washbasin\u25cfFill/drain line strainer\u25cfWater tank vent screen\u25cfUV (Ultraviolet) water treatment module\u25cfWater flow orifice\u25cfWater heater\u25cfWater tank level sensors (2)\u25cfService panel mode select and quantity indication system\u25cfWater pumps (2)\u25cfPressure sensor\u25cfFill orifices (2).3.System DescriptionWater flows by gravity from two storage tanks to two water pumps. One pump normally operates. If the operating pump fails, the second pump will automatically come on. From the pump, water moves through the supply lines to the equipment that uses potable water. The water circulates through the system and back to the water tanks. The water/waste HA (Hosted Application) in the CCR (Common Computing Resource) cabinets controls the potable water system. There are six MOV (Motor Operated Valve)s in the system. The HA (Hosted Application) controls the pumps and valves for operating modes such as FILL, DRAIN, and FLIGHT. There is a service panel on the bottom of the fuselage for ground service operations to fill, drain, or flush the system.The six MOV (Motor Operated Valve)s connect to 28V (Volts)DC (Direct Current) power through RPDU (Remote Power Distribution Unit)s. Control signals from the HA (Hosted Application) command the valves to the open or closed position. In flight, the HA (Hosted Application) sends a signal to the RPDU (Remote Power Distribution Unit)s to remove power from the valves.Figure\u00a01\u00a0\u00a0SYNOPTIC - POTABLE WATER SYSTEM (38-10)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - POTABLE WATER SYSTEM (38-10)Figure\u00a02\u00a0\u00a0POTABLE WATER SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0POTABLE WATER SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-88-00-00a-018a-a_003-00",
+  "ata": "27",
+  "subAta": "88",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-88-00-00A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Position Indication \u2013 Introduction\nSystems Description Section\n787Leading Edge Slat Position Indication\nIntroduction\nDescription1.IntroductionThe high lift system consists of Leading Edge (LE) slats and Krueger flaps.LE slat position sensors monitor the slat drive position.Krueger flaps do not have position or skew sensors.2.PurposeThe slat position sensors monitor the position of all slats for position indication and fault reporting. They send signals to the Flight Control Electronics (FCE) cabinets.3.Abbreviations and Acronyms\u25cfACE (Actuator Control Electronics)\u25cfCCR (Common Computing Resource)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDMA (Detection Mechanism Assembly)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEMCU (Electric Motor Control Unit)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfGRA (Geared Rotary Actuator)\u25cfHLF (High Lift Function)\u25cfLE (Leading Edge)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfSREU (Spoiler Remote Electronics Unit)Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

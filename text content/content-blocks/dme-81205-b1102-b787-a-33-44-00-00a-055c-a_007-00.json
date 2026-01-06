@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-44-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "44",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-44-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Anti-Collision Lights \u2013 Component Location\nSystems Description Section\n787Anti-Collision Lights\nComponent Location\nDescription1.Body Anti-Collision LightsThere are two body anti-collision lights.There is a red body anti-collision light on the top of the fuselage. There is a red body anti-collision light on the bottom of the fuselage.2.Wing Anti-Collision LightsThere are two wing anti-collision lights. There is a white wing anti-collision light on the leading edge of each wingtip.3.Tailcone Anti-Collision LightsThere are two tailcone anti-collision lights. There is a white tailcone anti-collision light on each side of the tailcone.Figure\u00a01\u00a0\u00a0ANTI-COLLISION LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ANTI-COLLISION LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

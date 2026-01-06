@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-39a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-39A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Indication \u2013 Operation\nSystems Description Section\n787Rudder Control System - Rudder Indication\nOperation\nDescription1.GeneralThe flight controls (FCTL) synoptic page shows the positions of the primary control surfaces.The rudder PCU (Power Control Unit) actuator piston is also a LVDT (Linear Variable Differential Transformer) that sends actuator position feedback signals to the REU (Remote Electronics Unit) and the FCE (Flight Control Electronics) cabinets.Under normal conditions, the indicators are white pointers. The pointers (indicator arrows) will move right and left to reflect the actual surface movement.Rudder trim indication shows on the flight controls synoptic page as a triangle moving left or right alongside a horizontal line. 0.0 indicates no trim and 17.0 is the maximum for left or right trim indication.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

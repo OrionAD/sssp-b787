@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-07a-034b-a_008-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-07A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - Marker Beacon Antenna \u2013 Component Description\nSystems Description Section\n787INR System - Marker Beacon Antenna\nComponent Description\nDescription1.PurposeThe MB (Marker Beacon) antenna is horizontally polarized and has a downward-looking beam. It receives signals from approach marker beacons and from airway marker beacons.2.GeneralThe MB (Marker Beacon) antenna connects to the left INR (Integrated Navigation Radio) receiver.Figure\u00a01\u00a0\u00a0INR SYSTEM - MARKER BEACON ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - MARKER BEACON ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - MARKER BEACON ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - MARKER BEACON ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-02a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Dome Ring Light \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Dome Ring Light\nComponent Description\nDescription1.PurposeThe dome ring light is above the door 1 entry area. The light gives full-color light to the passenger entry area.2.Physical DescriptionThe lights are in two decorative valances: the left forward valance and the right forward valance.Each valance has lights of these lengths:\u25cf12\u00a0in. (30\u00a0cm)\u25cf18\u00a0in. (46\u00a0cm).Four 12-inch lights are in each valance. Two 18-inch lights are in the cross-bin ceiling light fixtures on the dome support structure for each valance.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - DOME RING LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - DOME RING LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-00a-018a-a_008-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-00A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Fuel Quantity Indicating System \u2013 Introduction\nSystems Description Section\n787Fuel Quantity Indicating System\nIntroduction\nDescription1.PurposeThe Fuel Quantity Indicating System (FQIS) measures and supplies these indications:\u25cfFuel quantity\u25cfFuel temperature.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfBIT (Built-In-Test)\u25cfBPCU (Bus Power Control Unit)\u25cfC (Celsius)\u25cfC (Center)\u25cfCAN (Controller Area Network)\u25cfCBIT (Continuous Built-In-Test)\u25cfCCA (Circuit Card Assembly)\u25cfCCS (Common Core System)\u25cfCCW (Counterclockwise)\u25cfCDN (Common Data Network)\u25cfCW (Clockwise)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDSP (Digital Signal Processor)\u25cfDSSP (Density Sensor Software Program)\u25cfEMI (Electro-Magnetic Interference)\u25cfFCS (Fuel Compensator Sensor)\u25cfFDS (Fuel Density Sensor)\u25cfFHS (Fuel Height Sensor)\u25cfFHTS (Fuel Height/Temperature Sensor)\u25cfFMS (Flight Management System)\u25cfFMS (Fuel Management System)\u25cfFQDC (Fuel Quantity Data Concentrator)\u25cfFQIS (Fuel Quantity Indication System)\u25cfFQMS (Fuel Quantity Management System)\u25cfFTR (Fuel To Remain)\u25cfHDD (Head-Down Display)\u25cfI/O (Input/Output)\u25cfID (Inside Diameter)\u25cfL (Left)\u25cfMAN (Manual)\u25cfMCD (Maintenance Control Display)\u25cfMLW (Maximum Landing Weight)\u25cfOD (Outside Diameter)\u25cfPIC (Peripheral Interface Controller)\u25cfR (Right)\u25cfRCP (Refuel Control Panel)\u25cfRDC (Remote Data Concentrator)\u25cfRTD (Resistive Temperature Device)\u25cfSAT (Static Air Temperature)\u25cfTEMP (Temperature)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0FUEL QUANTITY INDICATING SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL QUANTITY INDICATING SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

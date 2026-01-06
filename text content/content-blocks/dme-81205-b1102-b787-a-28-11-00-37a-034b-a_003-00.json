@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-37a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-37A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Surge Tank Access Panel \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Surge Tank Access Panel\nComponent Description\nDescription1.GeneralThe fuel tanks are sealed parts of the wing structure. Access panels let you access different sections of the wing tanks. Wing ribs or other structures divide the sections.2.Surge Tank Access PanelThe surge tanks are between rib 32 and rib 35 in each wing. A wing rib divides each surge tank into three fuel bays. There are three access panels to the surge tanks. One access panel is the same as the main tank access panels. One access panel has a flame arrestor and vent scoop. One access panel has a pressure relief valve.Figure\u00a01\u00a0\u00a0FUEL TANKS - SURGE TANK ACCESS PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - SURGE TANK ACCESS PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

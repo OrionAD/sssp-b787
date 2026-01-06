@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-52-00-00a-110a-a_006-00",
+  "ata": "23",
+  "subAta": "52",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-52-00-00A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Service Interphone System \u2013 Operation\nSystems Description Section\n787Service Interphone System\nOperation\nDescription1.GeneralThe ACP (Audio Control Panel)s process the flight interphone audio and send the audio to the AGU (Audio Gateway Unit)s. The AGU (Audio Gateway Unit)s process the service interphone audio and send the audio to the ACP (Audio Control Panel)s.When the service interphone switch is ON, this occurs:\u25cfThe AGU (Audio Gateway Unit)s decode the flight interphone audio and send it to the service interphone jacks\u25cfThe ACP (Audio Control Panel)s decode the service interphone audio and send it to the selected flight interphone headsets and comm/warning speakers.The CDN (Common Data Network) is the interface between these components:\u25cfACP (Audio Control Panel)s\u25cfAGU (Audio Gateway Unit)s\u25cfFlight deck switch.The PFD (Primary Flight Display) AUX display area shows FLT when you select the flight interphone on the applicable ACP (Audio Control Panel).Figure\u00a01\u00a0\u00a0SERVICE INTERPHONE SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE INTERPHONE SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

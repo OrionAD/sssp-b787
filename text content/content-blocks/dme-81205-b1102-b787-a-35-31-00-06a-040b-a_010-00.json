@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-31-00-06a-040b-a_010-00",
+  "ata": "35",
+  "subAta": "31",
+  "system": "Oxygen",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-31-00-06A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Portable Oxygen System \u2013 General System Description\nSystems Description Section\n787Portable Oxygen System\nGeneral System Description\nDescription1.GeneralThe portable gaseous oxygen system has pressurized oxygen cylinders in different locations on the airplane. The cabin crew uses these cylinders in emergencies. The cabin crew members use these cylinders so that they can move around the airplane while using oxygen. The cylinders can also be used for medical emergencies. Oxygen starts to flow when a user opens the shutoff valve and starts to breathe through the mask. A carry strap is available for hands-free operation. The pressure gauge on the cylinder shows the quantity of oxygen available.2.Components and InterfacesThese components are on each portable oxygen cylinder:\u25cfCylinder\u25cfRegulator\u25cfShutoff valve\u25cfPressure gauge\u25cfMask and hose.There is no interface with any other system on the airplane.Figure\u00a01\u00a0\u00a0PORTABLE OXYGEN SYSTEM - AVOX - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE OXYGEN SYSTEM - AVOX - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-02a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "LRRA System - LRRA Transceiver \u2013 Component Description\nSystems Description Section\n787LRRA System - LRRA Transceiver\nComponent Description\nDescription1.PurposeThe LRRA (Low Range Radio Altimeter) transceiver is used during approach to calculate airplane altitude above the terrain.2.DescriptionThese are the transceiver dimensions and weight:\u25cfLength: 14.04\u00a0in. (35.66\u00a0cm)\u25cfWidth: 3.56\u00a0in. (9.04\u00a0cm)\u25cfHeight: 7.64\u00a0in. (19.41\u00a0cm)\u25cfWeight: 8.6\u00a0lb (3.9\u00a0kg).The transceiver does these things:\u25cfMakes the RA (Radio Altitude) transmit signal and sends it to the transmit antennas\u25cfReceives the reflected RA (Radio Altitude) signal from the receive antennas\u25cfCalculates airplane RA (Radio Altitude).Each transceiver supplies fail-passive, high-integrity data. After the loss of one transceiver during an autoland, the remaining unit can support an autoland in a fail-passive (Autoland LAND 2) manner.The transceivers send a frequency modulated/continuous wave signal through the transmit antennas. The signal is a continuous wave carrier that sweeps from 4235 MHz (Megahertz) to 4365 MHz (Megahertz), 145 times a second.The transmit signal reflects from the ground and is received by the receive antennas. The frequency of the received signal is different from the frequency transmitted at that time. The higher the airplane, the larger the difference between the frequency of the received signals and the transmitted signal. The receivers mix the transmit and receive signals to make a difference frequency. The altitude processors change the difference frequency to RA (Radio Altitude) data.3.CoolingThe LRRA (Low Range Radio Altimeter) transceivers are forced-air cooled.4.Program PinsThe LRRA (Low Range Radio Altimeter) transceivers are the same. Program pins at the airplane connector give the transceiver its left or right position.The transceivers also use the program pin code to set different modulation frequencies for the left and right transceivers. This prevents interference between the left and right LRRA (Low Range Radio Altimeter) system.To compensate for the length of the signal path between the receivers and the antennas and the height above the runway at landing gear wheel contact, the AID (Aircraft Installation Delay) program pins are configured for an AID (Aircraft Installation Delay) of 80 feet. This calibrates the system so that the RA (Radio Altitude) shows zero feet when the MLG (Main Landing Gear) touches the runway at landing.Figure\u00a01\u00a0\u00a0LRRA SYSTEM - LRRA TRANSCEIVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LRRA SYSTEM - LRRA TRANSCEIVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

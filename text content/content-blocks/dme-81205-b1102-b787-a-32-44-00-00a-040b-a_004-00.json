@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-44-00-00a-040b-a_004-00",
+  "ata": "32",
+  "subAta": "44",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-44-00-00A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Parking Brake System \u2013 General System Description\nSystems Description Section\n787Parking Brake System\nGeneral System Description\nDescription1.ComponentsThese are the parking brake system components:\u25cfParking brake lever\u25cfParking brake lever switches\u25cfCaptain's and first officer\u2019s brake pedal sensors\u25cfNose gear brake status indication lights.2.GeneralThe parking brake is provided to maintain the position of the airplane on the ground. The parking brakes are set by fully pushing the brake pedals and pulling the parking brake lever fully aft, and then releasing the pedals. The BSCU (Brake System Control Unit)s will then command the EBAC (Electric Brake Actuator Controller)s to apply a minimum of 25 percent clamping force and set the friction brakes.The BSCU (Brake System Control Unit)s keep braking power ON for 60 minutes. This lets the EBAC (Electric Brake Actuator Controller)s adjust the EBA (Electric Brake Actuator)s for thermal changes in the brakes. If airplane power goes OFF, the BSCU (Brake System Control Unit)s and EBPSU (Electric Brake Power Supply Unit)s use power from the main battery for the remaining part of the 60-minute period.To unlatch the parking brake handle, the brake pedals must be fully pushed and then the parking brake handle will automatically unlatch with an audible click, releasing the parking brake.On the ground, the status of the brakes, including the parking brake, is visually shown by the brake status indication lights to the ground/towing crew at the NLG (Nose Landing Gear) of the airplane.Figure\u00a01\u00a0\u00a0PARKING BRAKE SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PARKING BRAKE SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

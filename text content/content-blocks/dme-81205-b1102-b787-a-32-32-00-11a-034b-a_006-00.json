@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-11a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-11A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Door Actuator \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Door Actuator\nComponent Description\nDescription1.GeneralEach MLG (Main Landing Gear) has a door actuator. The MLG (Main Landing Gear) door actuator opens and closes the related MLG (Main Landing Gear) body door.2.DescriptionA restrictor in the MLG (Main Landing Gear) door actuator rod-end port controls the rate of actuator operation. There are snubber rings at the rod end and head end of the actuator. The rod-end snubber ring sets a flow limit for the initial 1.2\u00a0in. (3.0\u00a0cm) of actuator stroke to prevent a high flow demand when the MLG (Main Landing Gear) body door closes.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

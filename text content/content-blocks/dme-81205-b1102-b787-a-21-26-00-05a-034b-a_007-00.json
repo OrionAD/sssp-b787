@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-05a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Fan \u2013 Component Description\nSystems Description Section\n787Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation Fan\nComponent Description\nDescription1.PurposeThe LGV (Lavatory/Galley Ventilation) fan pulls air through the LGV (Lavatory/Galley Ventilation) system and the PECS (Power Electronics Cooling System) Liquid HX (Heat Exchanger).2.GeneralThere are two LGV (Lavatory/Galley Ventilation) fans. Only one fan operates at a time in normal conditions. Fan 1 is the primary fan and operates until it fails. Then fan 2 will operate.Both fans operate at the same time during an engine rotorburst or when the AVS (Alternate Ventilation System) is on. The LGV (Lavatory/Galley Ventilation) fan keeps a minimum air flow of 900 CFM (Cubic Feet per Minute) through the LGV (Lavatory/Galley Ventilation) system. This makes sure that the HX (Heat Exchanger) can correctly decrease the PECS (Power Electronics Cooling System) cooling fluid temperature. The control for the fan is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

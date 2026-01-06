@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-04a-018a-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-04A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Rudder Control System \u2013 Introduction\nSystems Description Section\n787Rudder Control System\nIntroduction\nDescription1.PurposeThe yaw control system uses the rudder control system to give the primary yaw control around the airplane vertical axis. 2.Abbreviations and Acronyms\u25cfACE (Actuator Control Electronics)\u25cfAFF (Autoflight Function)\u25cfAMM (Aircraft Maintenance Manual)\u25cfBDA (Backdrive Actuator)\u25cfC (Center)\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfEE (Electronic Equipment)\u25cfEHSV (Electro-Hydraulic Servo Valve)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFDR (Flight Data Recorder)\u25cfFLA (Fin Load Alleviation)\u25cfITAC (Inertial Thrust Asymmetry Compensation)\u25cfLRU (Line Replaceable Unit)\u25cfLVDT (Linear Variable Differential Transformer)\u25cfMSA (Modal Suppression Accelerometer)\u25cfPCU (Power Control Unit)\u25cfPFCF (Primary Flight Control Function)\u25cfREU (Remote Electronics Unit)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfTAC (Thrust Asymmetry Compensation)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

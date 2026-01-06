@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-00a-040b-a_015-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-00A-040B-A_015-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Ram Air Turbine System \u2013 General System Description\nSystems Description Section\n787Ram Air Turbine System\nGeneral System Description\nDescription1.Components and InterfacesThe RAT (Ram Air Turbine) system has these components:\u25cfRAT (Ram Air Turbine)\u25cfTurbine blades\u25cfPressure switch\u25cfDeployment actuator\u25cfHydraulic pump and control module assembly\u25cfControl module filter element\u25cfCompartment door\u25cfStow switch.The RAT (Ram Air Turbine) has interfaces with these components:\u25cfRDC (Remote Data Concentrator)s\u25cfRPDU (Remote Power Distribution Unit)s\u25cfEPS (Electrical Power System).The RAT (Ram Air Turbine) has an interface with the HYDIF (Hydraulic Interface Function) in the CCR (Common Computing Resource) cabinets.The RAT (Ram Air Turbine)GCU (Generator Control Unit), in the forward EE (Electronic Equipment) bay, controls the output voltage of the generator.2.DescriptionThe RAT (Ram Air Turbine) supplies hydraulic and electrical power for primary flight controls and BB (Backup Bus).The RAT (Ram Air Turbine) extends when commanded and uses the ram air to rotate two large turbine blades.The RAT (Ram Air Turbine) turbine blades drive an electrical generator and a hydraulic pump. The generator can provide 10 KVA (Kilovolt Amperes) at 235 V (Volts)AC (Alternating Current). The hydraulic pump can provide 10 GPM (Gallons Per Minute) at 4,850 PSIG (Pounds per Square Inch Gauge).The HYDIF (Hydraulic Interface Function) or the BPCU (Bus Power Control Unit) automatically extends the RAT (Ram Air Turbine).You can also use the RAM AIR TURBINE switch on the HYDRAULIC control panel to extend the RAT (Ram Air Turbine) manually. An internal uplock assembly holds the RAT (Ram Air Turbine) in the stowed position. A spring in the RAT (Ram Air Turbine) deployment actuator extends the RAT (Ram Air Turbine). The force of the ram air rotates the RAT (Ram Air Turbine) blades that turn a hydraulic pump and an electric generator.When the RAT (Ram Air Turbine) extends, it stays extended until you retract it on the ground. You retract the RAT (Ram Air Turbine) with a RAT (Ram Air Turbine) stow switch on the hydraulic ground servicing station. Center hydraulic system pressure is necessary.Figure\u00a01\u00a0\u00a0SYNOPTIC - RAM AIR TURBINE (RAT) SYSTEM (29-21)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - RAM AIR TURBINE (RAT) SYSTEM (29-21)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

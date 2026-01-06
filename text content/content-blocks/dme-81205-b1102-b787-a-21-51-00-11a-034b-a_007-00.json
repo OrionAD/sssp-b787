@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-11a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-11A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Air Conditioning Control Panel \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Air Conditioning Control Panel\nComponent Description\nDescription1.PurposeThe air conditioning control panel gives these air conditioning cooling subsystem controls:\u25cfLeft/right pack \u2013 automatic (AUTO) or OFF\u25cfLower recirculation fans \u2013 ON or OFF\u25cfAir conditioning reset (AIR COND RESET).Other P5 air conditioning control panel controls are for these air conditioning functions:\u25cfVentilation \u2013 normal (NORM) or alternate (ALTN)\u25cfTrim air system \u2013 ON or FAULT\u25cfFlight compartment temperature (FLT DECK TEMP)\u25cfPassenger compartment master temperature (CABIN TEMP)\u25cfForward/aft equipment cooling \u2013 automatic (AUTO) or OVRD\u25cfUpper and lower recirculation fans \u2013 ON or OFF.2.GeneralThe air conditioning control panel is on the P5 overhead panel.The controls send data through the CCS (Common Core System) to the PCU (Pack Control Unit) to control the air conditioning cooling subsystem and the trim air system for temperature control. The controls also send data to the CCS (Common Core System) for direct control of these air conditioning functions:\u25cfVentilation (control of the AVS (Alternate Ventilation System))\u25cfForward and aft equipment cooling systems\u25cfUpper recirculation fan.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - AIR CONDITIONING CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - AIR CONDITIONING CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-37a-040b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-37A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System \u2013 General System Description\nSystems Description Section\n787Aileron and Flaperon Control System\nGeneral System Description\nDescription1.Components and InterfacesThe aileron and flaperon control system has these components:\u25cfControl wheels (2)\u25cfWheel position transducers (2)\u25cfWheel force transducers (2)\u25cfWheel damper\u25cfForce limiter\u25cfREU (Remote Electronics Unit)s (8)\u25cfAileron PCU (Power Control Unit)s (4)\u25cfFlaperon PCU (Power Control Unit)s (4)\u25cfFlaperon manifolds (4)\u25cfFlaperon fixed hinge panels (2)\u25cfAilerons (2)\u25cfFlaperons (2).The aileron and flaperon control system has these interfaces:\u25cfLeft, center, and right hydraulic systems\u25cfFCE (Flight Control Electronics) cabinets\u25cfCDN (Common Data Network).2.System DescriptionEach control wheel connects through a linkage and bell crank and shaft to an assembly. The assemblies connect together through a force limiter, the jam override pogo. If a control wheel assembly has a jam, the force limiter lets the other control wheel assembly continue to move for roll control. A damper on the first officer control wheel assembly decreases wheel vibrations.The control wheels turn the wheel position transducers that are RVDT (Rotary Variable Differential Transformer)s. There are two RVDT (Rotary Variable Differential Transformer) clusters with four RVDT (Rotary Variable Differential Transformer)s in each cluster. Three of the RVDT (Rotary Variable Differential Transformer)s in each cluster send analog signals to the FCE (Flight Control Electronics) cabinets. The other RVDT (Rotary Variable Differential Transformer) in each cluster connects directly to a spoiler EMCU (Electric Motor Control Unit) for spoiler backup control if there is a loss of FCE (Flight Control Electronics) cabinets.Wheel force transducers measure the total force on a control wheel. These transducers send an analog signal to the FCE (Flight Control Electronics) for bank angle protection and for flight data recording.The FCE (Flight Control Electronics) send position command data to an REU (Remote Electronics Unit) at each aileron PCU (Power Control Unit). The REU (Remote Electronics Unit) supplies servo control of the related aileron PCU (Power Control Unit). The PCU (Power Control Unit)s hydraulically move the ailerons.The FCE (Flight Control Electronics) also send position command data to an REU (Remote Electronics Unit) on a flaperon manifold at each flaperon PCU (Power Control Unit). The REU (Remote Electronics Unit) supplies servo control of the related flaperon PCU (Power Control Unit). The PCU (Power Control Unit)s hydraulically move the flaperons. The flaperon manifold supplies distribution of hydraulic pressure to the flaperon PCU (Power Control Unit).LVDT (Linear Variable Differential Transformer)s in the PCU (Power Control Unit)s supply PCU (Power Control Unit) position feedback to the REU (Remote Electronics Unit)s.The flaperon fixed hinge panels at the trailing edge of the wing, above the flaperon, operate as a spoiler. They help with roll control and are mechanically connected to the flaperons.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

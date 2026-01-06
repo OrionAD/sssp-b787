@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-110a-a_011-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 Operation\nSystems Description Section\n787Video Surveillance System\nOperation\nDescription1.GeneralThe video surveillance screen is the primary screen in the VSS (Video Surveillance System) application. It lets you see and adjust the camera inputs.The largest image in the application is the primary image. A default thumbnail shows as the primary image until you select a different thumbnail. To select a thumbnail for a primary image, touch it on the screen.When you select SHOW MENU on the video surveillance screen, options are available to change the display. These buttons show when the menu shows:\u25cfFREEZE/UNFREEZE \u2013 pauses the primary image or removes the pause\u25cfBRIGHT + \u2013 increases the brightness of the primary image\u25cfBRIGHT - \u2013 decreases the brightness of the primary image\u25cfSHOW/HIDE MENU \u2013 shows or hides additional menu buttons\u25cfDEFAULT \u2013 changes the brightness and contrast to the default settings\u25cfCONTRAST + \u2013 increases the contrast of the primary image\u25cfCONTRAST - \u2013 decreases the contrast of the primary image.Select HIDE MENU to remove the menu from the display after you make display changes.Figure\u00a01\u00a0\u00a0VSS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VSS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-07a-034b-a_010-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-07A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Temperature Sensor\nComponent Description\nDescription1.PurposeThe ICS (Integrated Cooling System) temperature sensor senses the temperature of the cooling fluid in the ICS (Integrated Cooling System) fluid line and sends temperature data to the CCS (Common Core System).2.GeneralThere are three dual-element liquid temperature sensors in the ICS (Integrated Cooling System) fluid distribution system. The first sensor is at the outlet of the last SCU (Supplemental Control Unit). The second sensor is downstream of the aft galleys. The third sensor is in the mix bay area and upstream of the inlet to the ICS (Integrated Cooling System) liquid diverter valve.Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-00a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - Steering Valve Module \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - Steering Valve Module\nComponent Description\nDescription1.GeneralThe towing disconnect lever sets the dynamic load damper to let the nose wheel turn freely during towing.The tow switches give the NWS (Nose Wheel Steering)REU (Remote Electronics Unit) indications of the towing disconnect lever positionA tow lever on the NWS (Nose Wheel Steering) valve module lets the nose wheel turn freely for towing up to \u00b170 degrees. A pin holds the towing disconnect lever in the tow position. If during a tow operation it is required to go beyond the steering limits (\u00b170 deg), the torque link must be disconnected to allow full 360-degree turning of the nose gear.There is a red vertical line painted on the NLG (Nose Landing Gear) aft door to indicate where 70 degrees is.Before you release the quick-disconnect, you must disconnect the electrical cable and connect it to the stowage connectors on the torque links (the cable connects to the NLG (Nose Landing Gear)ARDC (Axle Remote Data Concentrator)s).Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - STEERING VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - STEERING VALVE MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - STEERING VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - STEERING VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

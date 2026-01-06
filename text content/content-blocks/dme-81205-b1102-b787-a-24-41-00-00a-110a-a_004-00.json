@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-41-00-00a-110a-a_004-00",
+  "ata": "24",
+  "subAta": "41",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-41-00-00A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AC External Power \u2013 Operation\nSystems Description Section\n787AC External Power\nOperation\nDescription1.GeneralDo these steps to apply external power to the airplane electrical system:\u25cfConnect the ground power plugs\u25cfMonitor the indications\u25cfOperate the control switches.2.External Power ConnectorsOne of the forward receptacles should be used first. If more power is required, the second forward receptacle should be used.If additional power is required, the aft receptacle should be used.NOTE:The two forward external power sources for airplane are normally used for airplane turnarounds.3.IndicationsIf the forward power quality is satisfactory, the CONNECTED and NOT IN USE lights above the receptacles come on. The AVAIL lights in the external power switches on the P5 electrical panel come on.The ground handling mode is active and GROUND HANDLING shows on the electrical maintenance page 1.If the aft power quality is satisfactory, the CONNECTED and NOT IN USE lights above the receptacle come on. The AVAIL light in the aft external power switch on the P5 electrical panel comes on.4.Control SwitchesWhen the ground service switch is selected on, the GROUND SERVICE ON light on the M-ASP (Master Attendant Switch Panel) comes on.The NOT IN USE light above the forward receptacle that is supplying power stays ON when the power is applied to the ground service loads. The GROUND HANDLING indication on the maintenance page goes off.When one of the forward external power switches is selected on, the applicable AVAIL light goes off and the ON light comes on.When the second forward external power switch is selected on, the applicable AVAIL light goes off and the ON light comes on.When the aft external power switch is selected on, the applicable AVAIL light goes off and the ON light comes on.The condition of the two forward external power sources and the aft external power source shows on electrical maintenance page 1 and the electrical synoptic page.NOTE:The main battery switch can be selected to off if the airplane is to have power with no personnel on board. This prevents depleting the main battery if all ground power is lost.Figure\u00a01\u00a0\u00a0AC EXTERNAL POWER - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC EXTERNAL POWER - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

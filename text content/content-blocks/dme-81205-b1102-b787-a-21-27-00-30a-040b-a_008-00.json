@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-30a-040b-a_008-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-30A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Forward Electronic Equipment Cooling System \u2013 General System Description\nSystems Description Section\n787Equipment Cooling System - Forward Electronic Equipment Cooling System\nGeneral System Description\nDescription1.GeneralThe forward EE (Electronic Equipment) cooling system removes heat from equipment in the forward equipment center and flight deck.2.System DescriptionThe forward EE (Electronic Equipment) cooling system uses a supply and exhaust system to give cooling air for EE (Electronic Equipment) in the flight deck and forward EE (Electronic Equipment) bay of the airplane.During normal operation, cooling air from one of two supply fans flows through the upper part of an override valve and supply duct system to panels, racks, and stands of the forward EE (Electronic Equipment) bay and flight deck. The supply part of the forward EE (Electronic Equipment) cooling system uses a smoke detector and two F/T (Flow/Temperature) sensors to monitor the operation.During normal operations, the exhaust fan pulls hot air from the equipment, panels, and racks through piccolo ducts and exhaust hoods. From the exhaust fan, the air can flow to one of two locations below the forward floor:\u25cfThe left cheek area near the forward OFV (Outflow Valve) and out of the airplane\u25cfThe cargo compartment and temperature control system.The exhaust part of the forward EE (Electronic Equipment) cooling system uses a smoke detector downstream of the exhaust fan to monitor the operation.There are four major non-normal modes for the forward EE (Electronic Equipment) cooling system. The major modes operate automatically for different conditions (three modes can operate by manual selection at the P5 panel):\u25cfRotorburst \u2013 the two packs stop operation and AVS (Alternate Ventilation System) goes on (automatic or manual)\u25cfOff \u2013 all electrical power is off (example: the two engines stop operation)\u25cfOverride-overboard \u2013 for different cooling system or cargo compartment environment problems that have occurred during unpressurized airplane condition (automatic or manual)\u25cfOverride \u2013 for different cooling system or cargo compartment environment problems that have occurred during pressurized airplane condition (automatic or manual).Operation in any major non-normal mode prevents the other non-normal mode(s) of lower sequence level(s) from operation.Figure\u00a01\u00a0\u00a0SYNOPTIC - FORWARD EQUIPMENT COOLING SYSTEM (21-27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FORWARD EQUIPMENT COOLING SYSTEM (21-27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

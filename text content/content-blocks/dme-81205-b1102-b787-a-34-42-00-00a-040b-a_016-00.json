@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-00a-040b-a_016-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-00A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Integrated Surveillance System \u2013 General System Description\nSystems Description Section\n787Integrated Surveillance System\nGeneral System Description\nDescription1.GeneralThe ISS (Integrated Surveillance System) combines these functions:\u25cfATC (Air Traffic Control)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfWXR (Weather Radar) with PWS (Predictive Windshear System)\u25cfTAWS (Terrain Awareness Warning System).The ISS (Integrated Surveillance System) has these components:\u25cfISSPU (Integrated Surveillance System Processor Unit) (2)\u25cfATCP (Alerting and Transponder Control Panel)\u25cfATC (Air Traffic Control)/TCAS (Traffic Alert and Collision Avoidance System) antenna switching relays (8)\u25cfTCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas (2)\u25cfWXR (Weather Radar)RTM (Receiver/Transmitter Module) (2)\u25cfWRAU (Weather Radar Antenna Unit).The ISS (Integrated Surveillance System) has these interfaces:\u25cfINR (Integrated Navigation Radio) receivers\u25cfTCP (Tuning Control Panel)s (system control)\u25cfMFK (Multi-Function Keypad) (system control)\u25cfEFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfDME (Distance Measuring Equipment) system (for suppression)\u25cfCDN (Common Data Network)\u25cfCCS (Common Core System).The ISSPU (Integrated Surveillance System Processor Unit)s get control inputs from the TCP (Tuning Control Panel)s, MFK (Multi-Function Keypad)s, and EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s to select modes of operation and control the operation of the surveillance functions of the ISS (Integrated Surveillance System).The INR (Integrated Navigation Radio)s send time mark and GNSS (Global Navigation Satellite System) data for the operation of the ISS (Integrated Surveillance System) functions.The ISSPU (Integrated Surveillance System Processor Unit)s send and receive ATC (Air Traffic Control) and TCAS (Traffic Alert and Collision Avoidance System) signals through the ATC (Air Traffic Control)/TCAS (Traffic Alert and Collision Avoidance System) antenna switching relays and TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas for ATC (Air Traffic Control) and TCAS (Traffic Alert and Collision Avoidance System) function operation. For ATC (Air Traffic Control) and TCAS (Traffic Alert and Collision Avoidance System) operation, the ISSPU (Integrated Surveillance System Processor Unit)s also send and receive suppression signals over a coaxial network with the DME (Distance Measuring Equipment) interrogators. The suppression signals inhibit L-band transceiver operations to protect the receivers of the L-band radios. This happens when any of the L-band transceivers transmit signals.The ISSPU (Integrated Surveillance System Processor Unit)s interface with the WRAU (Weather Radar Antenna Unit) through fiber-optic connections. This is for WXR (Weather Radar) function operation.The ISSPU (Integrated Surveillance System Processor Unit)s interface directly with the CDN (Common Data Network) through fiber-optic connections. The ISSPU (Integrated Surveillance System Processor Unit)s send and receive many signals through the CDN (Common Data Network) for each of the different ISS (Integrated Surveillance System) functions.Figure\u00a01\u00a0\u00a0SYNOPTIC - INTEGRATED SURVEILLANCE SYSTEM (ISS) (34-42)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - INTEGRATED SURVEILLANCE SYSTEM (ISS) (34-42)Figure\u00a02\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

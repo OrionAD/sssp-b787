@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-16a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-16A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - VOR - Displays \u2013 Operation\nSystems Description Section\n787INR System - VOR - Displays\nOperation\nDescription1.Navigation DisplayThe VOR (VHF Omnidirectional Range) data shows on the ND (Navigation Display) in the centered or expanded MAP mode. The VOR (VHF Omnidirectional Range) data does not show in the PLAN mode. Select the left or the right VOR (VHF Omnidirectional Range) or the two VOR (VHF Omnidirectional Range)s from the pull-down menu on the ND (Navigation Display) to show VOR (VHF Omnidirectional Range) data.These are the VOR (VHF Omnidirectional Range) indications that show on the ND (Navigation Display):\u25cfLeft VOR (VHF Omnidirectional Range) bearing pointer\u25cfRight VOR (VHF Omnidirectional Range) bearing pointer\u25cfCourse\u25cfVOR (VHF Omnidirectional Range) station\u25cfRadial and distance\u25cfVOR (VHF Omnidirectional Range) data.The left VOR (VHF Omnidirectional Range) bearing pointer is a green line arrow with a head and a tail. The head and tail are on the compass rose.The right VOR (VHF Omnidirectional Range) bearing pointer is a wide green arrow with a head and a tail. The head and tail are on the compass rose.The VOR (VHF Omnidirectional Range) course is a green dotted line. The course data shows if you enter a valid course on the navigation radio page.When you select POS (Position) on the drop-down menu, the green radial line shows with the applicable DME (Distance Measuring Equipment) distance.When you select STA (Station) on the drop-down menu, the VOR (VHF Omnidirectional Range) stations show.The VOR (VHF Omnidirectional Range)L (Left) data shows in the lower left corner of the ND (Navigation Display). The VOR (VHF Omnidirectional Range)R (Right) data shows in the lower right corner of the ND (Navigation Display).This is the VOR (VHF Omnidirectional Range) data that shows:\u25cfTuned frequency or identifier\u25cfAssociated DME (Distance Measuring Equipment) distance.2.No Computed DataThese are the indications if the VOR (VHF Omnidirectional Range) bearing data is NCD (No Computed Data):\u25cfBearing pointer does not show\u25cfSelected course does not show\u25cfDashes replace the VOR (VHF Omnidirectional Range) frequency or identifier.3.FlagsThese are the indications if a VOR (VHF Omnidirectional Range) function fails:\u25cfBearing pointer does not show\u25cfSelected course does not show\u25cfAn amber VOR (VHF Omnidirectional Range) flag replaces the VOR (VHF Omnidirectional Range) frequency or identifier.Figure\u00a01\u00a0\u00a0INR SYSTEM - VOR - NAVIGATION DISPLAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR - NAVIGATION DISPLAYFigure\u00a02\u00a0\u00a0INR SYSTEM - VOR - FLAGS - NAVIGATION DISPLAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR - FLAGS - NAVIGATION DISPLAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-04a-034b-a_012-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-04A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Remote Fill Panel \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Remote Fill Panel\nComponent Description\nDescription1.PurposeThe remote fill panel lets the ground personnel service the crew oxygen cylinder without removing the cylinder from the airplane.2.GeneralThe remote fill panel has a small hinge door that protects the fill fitting and the pressure gauge. A fill regulator in the remote fill panel prevents the system from over-servicing. A line from the outlet fitting on the remote fill panel connects to the fill fitting on the oxygen cylinder.3.ComponentsThe remote fill panel has these components:\u25cfHinge door\u25cfCrew oxygen cylinder pressure gauge\u25cfFill regulator.4.Pressure GaugeThe pressure gauge shows the pressure measured by the pressure transducer on the cylinder. The data comes from a RDC (Remote Data Concentrator). The indication range is 0 to 2,500 PSIG (Pounds per Square Inch Gauge).The pressure indication is the average pressure of the two cylinders.5.Fill RegulatorThe fill regulator contains a fill fitting and limits flow rate. The fill regulator shuts off oxygen flow at 2,000 PSI (Pounds per Square Inch) to prevent cylinder over-pressurization.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - REMOTE FILL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - REMOTE FILL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

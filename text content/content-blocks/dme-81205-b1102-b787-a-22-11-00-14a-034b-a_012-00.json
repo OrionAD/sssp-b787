@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-14a-034b-a_012-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-14A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AFDS - Takeoff/Go-Around Switch \u2013 Component Description\nSystems Description Section\n787AFDS - Takeoff/Go-Around Switch\nComponent Description\nDescription1.PurposeThe TO/GA (Takeoff/Go-Around) switches have three contacts. When you push one of the two TO/GA (Takeoff/Go-Around) switches, a ground signal goes to these ACE (Actuator Control Electronics):\u25cfLeft\u25cfC1\u25cfC2.The ACE (Actuator Control Electronics) change the analog signal to digital data and send it to the AFF (Autoflight Function) in the FCM (Flight Control Module)s. During approach, this makes the go-around mode active.During takeoff, this causes the FD (Flight Director) guidance cue to show on the PFD (Primary Flight Display) and HUD (Head-Up Display).Figure\u00a01\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

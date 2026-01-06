@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-00a-018a-a_007-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Primary Flight Control Function \u2013 Introduction\nSystems Description Section\n787Primary Flight Control Function\nIntroduction\nDescription1.PurposeThe Primary Flight Control Function (PFCF) controls the position of these flight control surfaces:\u25cfAilerons and flaperons\u25cfSpoilers/speedbrakes\u25cfRudder\u25cfElevators\u25cfHorizontal stabilizer.2.Abbreviations and Acronyms\u25cfA/P (Autopilot)\u25cfAC (Alternating Current)\u25cfACE (Actuator Control Electronics)\u25cfADM (Air Data Module)\u25cfAFDS (Autopilot Flight Director System)\u25cfAFF (Autoflight Function)\u25cfAMP (Ampere)\u25cfAOA (Angle of Attack)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfBAP (Bank Angle Protection)\u25cfBDA (Backdrive Actuator)\u25cfC (Center)\u25cfCAS (Computed Airspeed)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCG (Center of Gravity)\u25cfDC (Direct Current)\u25cfDMRS (Direct Mode Rate Sensor)\u25cfEE (Electronic Equipment)\u25cfEEC (Electronic Engine Control)\u25cfEMA (Electro-Mechanical Actuator)\u25cfEMCU (Electric Motor Control Unit)\u25cfEMI (Electro-Magnetic Interference)\u25cfERS (Earth Reference System)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFD (Flight Director)\u25cfFLA (Fin Load Alleviation)\u25cfFLCH (Flight Level Change)\u25cfFMF (Flight Management Function)\u25cfHBB (Hot Battery Bus)\u25cfHLF (High Lift Function)\u25cfHSTA (Horizontal Stabilizer Trim Actuator)\u25cfIFCS (Integrated Flight Controls System)\u25cfINR (Integrated Navigation Radio)\u25cfISFD (Integrated Standby Flight Display)\u25cfITAC (Inertial Thrust Asymmetry Compensation)\u25cfKTS (Knots)\u25cfKVA (Kilovolt Amperes)\u25cfL (Left)\u25cfLAM (Landing Attitude Modifier)\u25cfLE (Leading Edge)\u25cfLRRA (Low Range Radio Altimeter)\u25cfLRU (Line Replaceable Unit)\u25cfLVDT (Linear Variable Differential Transformer)\u25cfMCP (Mode Control Panel)\u25cfMLA (Maneuver Load Alleviation)\u25cfMSA (Modal Suppression Accelerometer)\u25cfP2P (Point-to-Point)\u25cfPCM (Power Conditioning Module)\u25cfPFC (Primary Flight Control)\u25cfPFCF (Primary Flight Control Function)\u25cfPFCS (Primary Flight Control System)\u25cfPMG (Permanent Magnet Generator)\u25cfPMG (Permanent Magnetic Generator)\u25cfPSI (Pounds per Square Inch)\u25cfR (Right)\u25cfRA (Radio Altitude)\u25cfRAT (Ram Air Turbine)\u25cfREU (Remote Electronics Unit)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfSREU (Spoiler Remote Electronics Unit)\u25cfSSPC (Solid State Power Controller)\u25cfSYS (System)\u25cfTAC (Thrust Asymmetry Compensation)\u25cfTCB (Thermal Circuit Breaker)\u25cfTE (Trailing Edge)\u25cfTEVC (Trailing Edge Variable Camber)\u25cfTEVC-DR (Trailing Edge Variable Camber Drag Reduction)\u25cfTEVC-LA (Trailing Edge Variable Camber Load Alleviation)\u25cfTO/GA (Takeoff/Go-Around)\u25cfTRA (Thrust Resolver Angle)\u25cfTRU (Transformer Rectifier Unit)\u25cfV (Volts)\u25cfVCTU (Variable Camber Trim Unit)\u25cfVFSG (Variable Frequency Starter Generator)\u25cfVGS (Vertical Gust Suppression)Figure\u00a01\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY FLIGHT CONTROL FUNCTION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-06a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Primary Flight Control Disconnect Switch \u2013 Component Description\nSystems Description Section\n787PFCF - Primary Flight Control Disconnect Switch\nComponent Description\nDescription1.PurposeThe PFC (Primary Flight Control) disconnect switch, which is labeled PRIMARY FLIGHT COMPUTERS, is a two-position guarded toggle switch on the P5 panel. The two positions are AUTO (automatic) and DISC (disconnect).The AUTO position permits operation in the PFCF (Primary Flight Control Function) normal mode and automatic selection of the PFCF (Primary Flight Control Function) secondary mode or direct mode as commanded by the FCE (Flight Control Electronics) cabinets in case of failure. Selection of the DISC position changes the PFCF (Primary Flight Control Function) to the direct mode.An amber indicator adjacent to the switch shows DISC when the PFCF (Primary Flight Control Function) is in the direct mode.Figure\u00a01\u00a0\u00a0PFCF - PRIMARY FLIGHT CONTROL DISCONNECT SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - PRIMARY FLIGHT CONTROL DISCONNECT SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

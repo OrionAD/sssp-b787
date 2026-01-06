@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-13a-040b-a_005-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-13A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons - Aft Pylon Fairing Sturcture \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons - Aft Pylon Fairing Sturcture\nGeneral System Description\nDescription1.GeneralThe aft fairing structure provides an aerodynamic enclosure for the diagonal brace and hydraulic systems aft of the pylon torque box. The lower portion of the aft fairing has Ti-6Al-4V and Ti-6Al-2Sn-4Zr-2Mo titanium super plastic formed diffusion/bonded heat shield assembly to insulate the upper structure from the hot primary exhaust plume. The heat shield is attached to a 2219 aluminum structure that consists of machined frames and longitudinal-type beams. Sandwich panels are fastened to the beams. The sandwich panels are made from BMS (Boeing Material Specification) 8-139 fiberglass with BMS (Boeing Material Specification) 8-124 Nomex core. The aft fairing is attached to the wing at 10 locations that transmit aerodynamic pressure side and vertical loads to the wing fittings. Two of these fittings also carry axial loads. The aft fairing is allowed to move in the axial and vertical directions relative to the pylon torque box, while it is restrained laterally with two lateral restraints.Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - AFT PYLON FAIRING STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - AFT PYLON FAIRING STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

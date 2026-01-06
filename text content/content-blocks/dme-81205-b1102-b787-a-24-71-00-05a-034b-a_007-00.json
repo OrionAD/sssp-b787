@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-71-00-05a-034b-a_007-00",
+  "ata": "24",
+  "subAta": "71",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-71-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RPDS - Differential Protection Current Transformer \u2013 Component Description\nSystems Description Section\n787RPDS - Differential Protection Current Transformer\nComponent Description\nDescription1.PurposeThe DPCT (Differential Protection Current Transformer) supplies differential protection for the RPDU (Remote Power Distribution Unit)s that are at a long distance from the related supply bus.2.GeneralDPCT (Differential Protection Current Transformer)s connect only to the RPDU (Remote Power Distribution Unit)s that control AC (Alternating Current) electrical loads.Figure\u00a01\u00a0\u00a0RPDS - DIFFERENTIAL PROTECTION CURRENT TRANSFORMER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RPDS - DIFFERENTIAL PROTECTION CURRENT TRANSFORMER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

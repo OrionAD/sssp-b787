@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-08a-110a-a_007-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-08A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Control Panel \u2013 Operation\nSystems Description Section\n787Engine Fuel Feed System - Fuel Control Panel\nOperation\nDescription1.GeneralThe FCP (Fuel Control Panel) is in the flight deck on the P5 overhead panel. It gives engine fuel feed control. The FCP (Fuel Control Panel) also controls the fuel balance function.2.Fuel Control PanelThe FCP (Fuel Control Panel) has alternate-action switches that control these components:\u25cfFuel pumps (6)\u25cfCrossfeed valve.These are the fuel pump switches:\u25cfLeft forward and left aft (L PUMPS \u2013 FWD and AFT)\u25cfRight forward and right aft (R PUMPS \u2013 FWD and AFT)\u25cfLeft and right center pumps (CENTER PUMPS \u2013 L and R).Each fuel pump switch has two indication lights, an ON light and a PRESS light. The ON light is on when the switch is on. The PRESS light comes on when there is low pressure at the pump outlet. The center pumps PRESS lights do not come on when the switches are off.The CROSSFEED valve switch has a flow bar light and a VALVE light. The flow bar light is on when the switch is on. The VALVE light comes on when there is a disagreement between the switch and the valve positions. The BALANCE switch is a momentary-type switch. The BALANCE switch has an ON light and a FAULT light. The ON light is on when the balance function is set. The light goes off for one of these conditions:\u25cfThe switch is deselected\u25cfThe system does not come on or has a shutdown\u25cfThe balance operation is complete.The FAULT light comes on if there is a fuel balance function fault.3.Normal OperationYou set the FCP (Fuel Control Panel) for normal operation with all six fuel pump switches set to ON. The center tank supplies fuel to the engines with fuel in the center tank. This is because the center pumps are OJ (Override/Jettison) type pumps. The OJ (Override/Jettison) pumps back-pressure the wing tanks boost pumps.When the OJ (Override/Jettison) pumps are off, the feed for each engine is from each main tank boost pump.4.CrossfeedYou supply fuel to an engine from the opposite tank through the crossfeed valve. This can be used to correct a fuel imbalance. You open the crossfeed valve and set the boost pumps off in the tank that has less fuel.5.BalanceYou set the balance function to operate with the BALANCE switch. The balance function transfers fuel between main tanks, on the ground or in flight.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATIONFigure\u00a02\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATIONFigure\u00a03\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CONTROL PANEL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

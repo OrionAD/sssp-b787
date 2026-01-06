@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-10-00-00a-040b-a_009-00",
+  "ata": "25",
+  "subAta": "10",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-10-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flight Compartment \u2013 General System Description\nSystems Description Section\n787Flight Compartment\nGeneral System Description\nDescription1.ComponentsThese are the components of the flight compartment equipment:\u25cfCaptain seat\u25cfFirst officer seat\u25cfFirst observer seat\u25cfSecond observer seat\u25cfStowage.2.System DescriptionThe captain and first officer seats are adjustable. The seats have electrical and manual adjustment modes.The first observer seat can move forward and aft. The second observer seat is attached to the flight compartment aft bulkhead and does not move.The flight deck has a stowage closet for coats and bags. There is also a book stowage.There are forward and side consoles on the left and right. An observers console is between the two observer seats.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - FLIGHT COMPARTMENT (25-10)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FLIGHT COMPARTMENT (25-10)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

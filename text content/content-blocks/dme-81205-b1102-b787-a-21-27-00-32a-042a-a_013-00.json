@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-32a-042a-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-32A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Miscellaneous Equipment Cooling System \u2013 Description of Function\nSystems Description Section\n787Equipment Cooling System - Miscellaneous Equipment Cooling System\nDescription of Function\nDescription1.GeneralThe miscellaneous equipment cooling system causes equipment cooling air to flow through the IFE (In-Flight Entertainment) equipment in the forward equipment bay. The smoke detector in parallel with the exhaust fan gives fire protection.2.PowerThe P100 power panel supplies 3-phase, 235V (Volts)AC (Alternating Current) electrical power to the exhaust fan MC (Motor Controller). A RPDU (Remote Power Distribution Unit) supplies electrical power to the exhaust fan MC (Motor Controller) and to the smoke detector.3.Airflow and ControlThe exhaust fan pulls air from the right cheek area of the forward cargo compartment for equipment cooling. It also pulls air from the passenger cabin crown area to give some ventilation of that area. The smoke detector senses smoke in the air downstream of the fan. The smoke detector sends smoke data to the CCS (Common Core System) to calculate non-normal control of the cooling system. The fan sends the warm air from its outlet into the mix bay.The smoke detector senses smoke conditions in the exhaust air. If this occurs, the detector sends data to the CCS (Common Core System). The CCS (Common Core System) causes the fan to go to the off mode. The CCS (Common Core System) causes the fan to go off when necessary for these non-normal conditions:\u25cfForward cargo fire\u25cfAft cargo fire\u25cfAVS (Alternate Ventilation System) switch ON.Figure\u00a01\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MISCELLANEOUS EQUIPMENT COOLING SYSTEM (21-27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-02a-034b-a_009-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Control Valve Module \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Control Valve Module\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) control valve module sends center system hydraulic pressure to these components for NLG (Nose Landing Gear) retraction and extension:\u25cfNLG (Nose Landing Gear) lock link actuator\u25cfNLG (Nose Landing Gear) retract actuator.2.GeneralThe NLG (Nose Landing Gear) control valve module is a three-position, solenoid valve-operated, hydraulic valve. The solenoid valves operate with 28V (Volts)DC (Direct Current) electrical power.3.DescriptionUp and down solenoids operate the NLG (Nose Landing Gear) control valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the NLG (Nose Landing Gear) control valve module to bring NLG (Nose Landing Gear) up or down.Internal springs hold the valve in neutral when there is no UP or DOWN command. This keeps pressure on the drag and side brace downlock actuators. If there is no pressure, the spool valve goes to a neutral position.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG CONTROL VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG CONTROL VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

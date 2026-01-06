@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-58a-110a-a_007-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-58A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load\nOperation\nDescription1.GeneralThese are the selections in the CABIN DATA LOAD menu:\u25cfSOFTWARE INSTALLATION\u25cfREGISTRY SET-UP\u25cfSOFTWARE MANAGEMENT.SOFTWARE INSTALLATION and REGISTRY SET-UP are functions and do not have menus. The SOFTWARE MANAGEMENT menu has these selections:\u25cfMANAGE CSS MSD (Cabin Services System mass storage device)\u25cfLIST OF FILES ON USB MEMORY\u25cfBACK UP TO CAP STORAGE DEVICE\u25cfRESTORE TO CSS MSD\u25cfMANAGE CAP STORAGE DEVICE\u25cfIP ADDRESSING\u25cfSYSTEM LOG LRU RESET.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

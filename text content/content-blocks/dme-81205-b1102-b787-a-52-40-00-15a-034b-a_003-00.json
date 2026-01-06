@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-15a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-15A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Aft Electronic Equipment Access Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Aft Electronic Equipment Access Door\nComponent Description\nDescription1.PurposeThe AEEAD (Aft Electronic Equipment Access Door) gives access to the aft EE (Electronic Equipment) bay.52-40-04 AFT ELECTRICAL EQUIPMENT ACCESS DOORS - Illustration (Photographs), MTP B787-A-52-40-04-01A-911E-T2.GeneralThe AEEAD (Aft Electronic Equipment Access Door) is a plug-type door that opens into the aft EE (Electronic Equipment) bay. The door is near the center of the airplane in section 46, on the fuselage, behind a WTBF (Wing-to-Body Fairing) access door. It is necessary to open both the WTBF (Wing-to-Body Fairing) access door and the AEEAD (Aft Electronic Equipment Access Door) to get access to the aft EE (Electronic Equipment) bay.The AEEAD (Aft Electronic Equipment Access Door) is in the fuselage. The WTBF (Wing-to-Body Fairing) access door is in the WTBF (Wing-to-Body Fairing). A flag door in the WTBF (Wing-to-Body Fairing) access door opens to give a visual indication that the AEEAD (Aft Electronic Equipment Access Door) is not properly closed, latched, and locked.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AFT ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - AFT ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

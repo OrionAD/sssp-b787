@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-35-00-11a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "35",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-35-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft Cargo Door Assembly - Aft Cargo Door Lift Mechanism \u2013 Component Description\nSystems Description Section\n787Aft Cargo Door Assembly - Aft Cargo Door Lift Mechanism\nComponent Description\nDescription1.PurposeThe aft cargo door lift mechanism is a hydraulically operated system to open and close the aft cargo door. The mechanism is on the top forward edge of the door. It has two separate mechanisms, one on the forward side and one on the aft side of the door. These mechanisms turn the door approximately 140 degrees from closed to fully open around the piano hinge. The mechanisms on each side are controlled by a linear hydraulic actuator on the door structure. The mechanisms are mechanically independent and the actuators are hydraulically connected so that equal pressure goes to both actuators. This makes sure that the load is even between the mechanisms. Each mechanism has these primary components:\u25cfLift actuator\u25cfLift arm\u25cfLift link\u25cfBellcrank.2.GeneralEach lift actuator includes internal mechanical uplocks to hold the door in the fully open position. The uplocks engage before the actuator rod gets to the fully extended position. Hydraulic pressure must be applied to the actuator to release the uplocks and let the door close.Figure\u00a01\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR LIFT MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT CARGO DOOR ASSEMBLY - AFT CARGO DOOR LIFT MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-12a-110a-a_010-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-12A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar - Display \u2013 Operation\nSystems Description Section\n787ISS - Weather Radar - Display\nOperation\nDescription1.Normal WXR DisplaysThe WXR (Weather Radar) displays on the ND (Navigation Display) and PFD (Primary Flight Display) mini-map show weather in front of the airplane or the terrain below. The WXR (Weather Radar) display shows in four colors. The colors show the strength of the WXR (Weather Radar) signal returns. These are the four WXR (Weather Radar) display colors:\u25cfGreen shows light weather density\u25cfYellow shows medium weather density\u25cfRed shows heavy weather density\u25cfMagenta shows turbulence.The ND (Navigation Display) and PFD (Primary Flight Display) mini-maps show these WXR (Weather Radar) messages in cyan:\u25cfLine 1 \u2013WXR (Weather Radar) mode (WX, WX+T, MAP, or TEST)\u25cfLine 2 \u2013 antenna tilt value (+15 DEG (Degree) to \u201315 DEG (Degree))\u25cfLine 3 \u2013 manual gain value. If you do not make a manual gain selection, the WXR (Weather Radar) system uses the preset calibrated gain and no gain message shows.2.General \u2013 Fail Messages And DisplaysIf the WXR (Weather Radar) has a fault, the system will automatically change to the other ISSPU (Integrated Surveillance System Processor Unit) for control of the WXR (Weather Radar) function. If both WXR (Weather Radar) systems fail, fail flags show on the ND (Navigation Display) when the WXR (Weather Radar) display is turned on.3.WXR System Test You can use the TCP (Tuning Control Panel)s or the ground test menu of the CMCF (Central Maintenance Computing Function) to start a WXR (Weather Radar) system test.You select page 2 of the WXR (Weather Radar) menu page to perform a WXR (Weather Radar) test from the TCP (Tuning Control Panel). Select the WXR TEST mode to ON to do a test of the WXR (Weather Radar) system from the TCP (Tuning Control Panel)s. When WXR (Weather Radar) is in the TEST mode, a test pattern shows on the ND (Navigation Display) and the PFD (Primary Flight Display) mini-map. TEST PASS or TEST FAIL also shows on the ND (Navigation Display) and PFD (Primary Flight Display) mini-map during the test as well. The system also sends aural outputs to the comm/warning speakers in the flight deck during the test, as the system tests the PWS (Predictive Wind-Shear) function.The same WXR (Weather Radar) system test can be done from the CMCF (Central Maintenance Computing Function) ground test menu. You select chapter 34 for the ISS (Integrated Surveillance System) and the OPERATIONAL TEST exclusive selector to get access to the WXR (Weather Radar) tests through CMCF (Central Maintenance Computing Function).The WXR (Weather Radar) system does not transmit RF (Radio Frequency) signals when the WXR TEST mode is the active mode.NOTE:During takeoff and landing, the PWS (Predictive Wind-Shear) function is active. The PWS (Predictive Wind-Shear) function will operate and transmit RF (Radio Frequency) signals for WXR (Weather Radar) even if the WXR TEST mode is the active WXR (Weather Radar) mode selection.Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - NORMAL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - NORMALFigure\u00a02\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - FAIL MESSAGES\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - FAIL MESSAGESFigure\u00a03\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - WEATHER RADAR TEST\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - DISPLAY - OPERATION - WEATHER RADAR TESTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

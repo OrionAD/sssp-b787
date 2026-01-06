@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-04a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-04A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Wheel Well Fire Detection System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThere is a CMCF (Central Maintenance Computing Function) system test for the WWFDS (Wheel Well Fire Detection System).Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

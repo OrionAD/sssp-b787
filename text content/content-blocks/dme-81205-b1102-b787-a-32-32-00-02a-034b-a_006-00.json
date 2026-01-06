@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-02a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Retract Actuator \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Retract Actuator\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) retract actuator is a hydraulically operated actuator to retract the MLG (Main Landing Gear).The retract actuator does not extend the MLG (Main Landing Gear).2.DescriptionAs the MLG (Main Landing Gear) extends, gravity and air load forces move the MLG (Main Landing Gear) to the down position. The actuator operates for retraction only. An internal snubber gives the actuators time to release the drag brace and side brace downlocks before the retract actuator retracts the MLG (Main Landing Gear). As the MLG (Main Landing Gear) retracts, hydraulic fluid returns to the center hydraulic system.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG RETRACT ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG RETRACT ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

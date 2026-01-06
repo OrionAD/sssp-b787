@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-08a-034b-a_012-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-08A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Crew Wireless LAN Unit Antenna \u2013 Component Description\nSystems Description Section\n787Core Network System - Crew Wireless LAN Unit Antenna\nComponent Description\nDescription1.General \u2013 External AntennaThere is one external CWLU (Crew Wireless LAN Unit) antenna. It sends and receives RF (Radio Frequency) signals.The CWLU (Crew Wireless LAN Unit) antenna is part of a wireless network that connects the airplane to the UMD (Universal Maintenance Device). The CWLU (Crew Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the UMD (Universal Maintenance Device). It sends the RF (Radio Frequency) signals to the CWLU (Crew Wireless LAN Unit) module. The CWLU (Crew Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the CWLU (Crew Wireless LAN Unit) module.The external CWLU (Crew Wireless LAN Unit) antenna is a blade antenna.The CWLU (Crew Wireless LAN Unit) external antenna and the TWLU (Terminal Wireless LAN Unit) antenna are interchangeable.2.Physical Description \u2013 External AntennaThese are the dimensions of the external CWLU (Crew Wireless LAN Unit) antenna:\u25cf5.17\u00a0in. (13.13\u00a0cm) long\u25cf1.75\u00a0in. (4.44\u00a0cm) wide\u25cf1.30\u00a0in. (3.30\u00a0cm) high.The external CWLU (Crew Wireless LAN Unit) antenna weighs 4.0\u00a0oz (0.11\u00a0kg).3.General \u2013 Internal AntennaThere are four internal CWLU (Crew Wireless LAN Unit) antennas. They send and receive RF (Radio Frequency) signals.Each CWLU (Crew Wireless LAN Unit) antenna is part of a wireless network that connects the airplane to the UMD (Universal Maintenance Device). The CWLU (Crew Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the UMD (Universal Maintenance Device). It sends the RF (Radio Frequency) signals to the CWLU (Crew Wireless LAN Unit) module. The CWLU (Crew Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the CWLU (Crew Wireless LAN Unit) module.The internal CWLU (Crew Wireless LAN Unit) antennas are stub antennas.4.Physical Description \u2013 Internal AntennaThese are the dimensions of each internal CWLU (Crew Wireless LAN Unit) antenna:\u25cf1.2\u00a0in. (3.0\u00a0cm) long\u25cf1.2\u00a0in. (3.0\u00a0cm) wide\u25cf1.30\u00a0in. (3.30\u00a0cm) high.Each internal CWLU (Crew Wireless LAN Unit) antenna weighs 2.0\u00a0oz (0.06\u00a0kg).5.Functional DescriptionEach CWLU (Crew Wireless LAN Unit) antenna operates in a frequency range of 2,200 to 2,500 MHz (Megahertz).Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT ANTENNA - EXTERNAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT ANTENNA - EXTERNAL - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT ANTENNA - INTERNAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT ANTENNA - INTERNAL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

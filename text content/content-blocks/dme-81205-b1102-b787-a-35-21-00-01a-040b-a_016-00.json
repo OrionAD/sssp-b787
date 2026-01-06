@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-01a-040b-a_016-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-01A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System \u2013 General System Description\nSystems Description Section\n787Passenger Oxygen System\nGeneral System Description\nDescription1.GeneralThe passenger oxygen system is a pulsed-delivery system that uses gaseous oxygen from single-use pressurized cylinders. The oxygen cylinders and masks are in PSU (Passenger Service Unit)s in these areas:\u25cfPassenger compartments\u25cfLavatories\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfAttendant seat.Each cylinder has connections to the masks through a manifold and controllers in the PSU (Passenger Service Unit). When the system operates and the masks fall, oxygen does not immediately begin to flow. When the breath sensor in the PSU (Passenger Service Unit) senses a person's breath in a mask, the PSU (Passenger Service Unit) delivers a pulse of oxygen. Each time a passenger or cabin crew member breathes in, oxygen pulses continue until the cylinder is empty or is no longer required.2.Components and InterfacesThese are the components of the passenger oxygen system:\u25cfOxygen cylinders and initiator assembly\u25cfOxygen masks\u25cfPSU (Passenger Service Unit) door latch\u25cfOCU (Oxygen Control Unit) (electronics unit).There is one oxygen cylinder that connects to a low-pressure manifold for each PSU (Passenger Service Unit). The oxygen cylinder has these components:\u25cfRupture disc\u25cfRegulator\u25cfPyrotechnic initiator.There is one PSU (Passenger Service Unit) door with a latch for each PSU (Passenger Service Unit). The latch also has a test lever for use during maintenance checks.There is one OCU (Oxygen Control Unit) for each PSU (Passenger Service Unit). There are one of these components in the OCU (Oxygen Control Unit) for each mask:\u25cfBreath sensors\u25cfSolenoid flow control valves\u25cfLED (Light Emitting Diode) indicators.There is a maximum of six masks in a PSU (Passenger Service Unit).There is an interface with the CDN (Common Data Network) for control, indication, and system status.3.System DescriptionNormally, there is no electrical power applied to the passenger oxygen system. When operated, the HA (Hosted Application) sends a command over the CDN (Common Data Network) to the system SPDU (Secondary Power Distribution Unit)s and RPDU (Remote Power Distribution Unit)s to apply power to the passenger oxygen system.The system operates in the automatic mode or the manual mode. In the automatic mode, the oxygen masks fall from the PSU (Passenger Service Unit)s when the airplane cabin altitude is above 15,000\u00a0ft (4572\u00a0m). The flight crew can cause the masks to fall from the PSU (Passenger Service Unit)s by manual selection on the overhead panel (P5) in the flight compartment. Figure\u00a01\u00a0\u00a0SYNOPTIC - PASSENGER OXYGEN SYSTEM (35-21)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PASSENGER OXYGEN SYSTEM (35-21)Figure\u00a02\u00a0\u00a0PASSENGER OXYGEN SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-02a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Blade \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Blade\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) blades (two) turn the RAT (Ram Air Turbine).2.Physical DescriptionThe deployed RAT (Ram Air Turbine) gets wind power from a 50\u00a0in. (127\u00a0cm) diameter, adjustable pitch turbine. The turbine has two blades.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE BLADE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE BLADE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-04a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Extend NLG Door Release Actuator \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Extend NLG Door Release Actuator\nComponent Description\nDescription1.GeneralThe NLG (Nose Landing Gear) door uplock alternate release actuator uses alternate extend hydraulic pressure to release the lock mechanism in the NLG (Nose Landing Gear) door actuator.The NLG (Nose Landing Gear) door uplock alternate release actuator also works as a hydraulic sequence valve for the NLG (Nose Landing Gear) strut uplock alternate release actuator.The alternate release actuator is in the upper left corner of the forward NWW (Nose Wheel Well) bulkhead. The actuator is next to the NLG (Nose Landing Gear) door actuator uplock external mechanical unlock crank arm.2.DescriptionThe door actuator piston moves the NLG (Nose Landing Gear) doors to the open position. During alternate landing gear extension, the NLG (Nose Landing Gear) door alternate release actuator piston rod mechanically unlocks the NLG (Nose Landing Gear) door actuator lock assembly. As the NLG (Nose Landing Gear) extends, it moves the NLG (Nose Landing Gear) doors to the full open position.3.Functional DescriptionWhen the landing gear alternate extension is activated, alternate extend hydraulic pressure goes into the door unlock hydraulic port. A piston moves a plunger rod on the end of the piston. This contacts the actuator uplock mechanism, which releases the internal lock assembly of the actuator. The NLG (Nose Landing Gear) doors are now unlocked and can move to the open position.As the alternate release actuator moves to near full travel, the alternate hydraulic fluid can go to the gear unlock port to the nose gear alternate release actuator. This makes sure that the doors unlock before the gear does.When the alternate extend power pack is shut off, the alternate extend hydraulic pressure at the door unlock port decreases. Return spring pressure now retracts the alternate release actuator piston back into the cylinder body.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND NLG DOOR RELEASE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND NLG DOOR RELEASE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

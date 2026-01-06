@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-15a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-15A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - VOR - Tuning \u2013 Operation\nSystems Description Section\n787INR System - VOR - Tuning\nOperation\nDescription1.GeneralThe FMF (Flight Management Function) does the automatic tune function for VOR (VHF Omnidirectional Range) function.Use the navigation radio page on the CDU (Control Display Unit) to manually tune the VOR (VHF Omnidirectional Range) function.2.AutotuneThese are the indication that show after the frequency or identifier when the FMF (Flight Management Function) autotunes the VOR (VHF Omnidirectional Range):\u25cfAutotune (A)\u25cfRoute tune (R)\u25cfProcedure (P).The autotune (A) indication shows when the FMF (Flight Management Function) tunes the VOR (VHF Omnidirectional Range) to the best signal strength and geometry.The route tune (R) indication shows when the VOR (VHF Omnidirectional Range) tunes to stations that define a route.The procedure (P) indication shows when the VOR (VHF Omnidirectional Range) tunes to stations that are part of a departure or arrival procedure.3.Manual TuneSelect the NAV RAD button on the CDU (Control Display Unit) to see the navigation radio page. To manually tune the left VOR (VHF Omnidirectional Range), enter a valid VOR (VHF Omnidirectional Range) frequency or identifier on line 1L LSK (Line Select Key). To manually tune the right VOR (VHF Omnidirectional Range), enter a valid VOR (VHF Omnidirectional Range) frequency or identifier on line 1R LSK (Line Select Key). Dashes show if a VOR (VHF Omnidirectional Range) is not tuned.When you manually tune a VOR (VHF Omnidirectional Range), the letter M shows after the frequency or identifier.If the tune mode is manual (M), the CRS (Course) data entry field shows. Valid course entry is any 3-digit number between 000 and 360.When a VOR (VHF Omnidirectional Range) is tuned, radial data shows in the center field.Use the 6L LSK (Line Select Key) and 6R LSK (Line Select Key) to preselect VOR (VHF Omnidirectional Range) frequencies or identifiers.Use the delete key to delete a VOR (VHF Omnidirectional Range) frequency or identifier or to delete a VOR (VHF Omnidirectional Range) course.You use LSK (Line Select Key) 2L and 2R to enter VOR (VHF Omnidirectional Range) course data. The CRS (Course) data entry field does not show during these conditions:\u25cfVOR (VHF Omnidirectional Range) tune mode autotune\u25cfVOR (VHF Omnidirectional Range) is not tuned.Figure\u00a01\u00a0\u00a0INR SYSTEM - VOR TUNING - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR TUNING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

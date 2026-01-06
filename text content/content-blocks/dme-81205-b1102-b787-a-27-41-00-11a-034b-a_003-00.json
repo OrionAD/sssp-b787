@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-11a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Cutout Switches \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Cutout Switches\nComponent Description\nDescription1.PurposeThe horizontal stabilizer cutout switches remove power to the electric motors from the EMCU (Electric Motor Control Unit).2.GeneralThe horizontal stabilizer cutout switches (STAB switches) are two-position guarded switches. A switch guard keeps each switch in the NORM position to prevent accidental operation of the switch.When the switch guard is up, you can move the switch to the CUTOUT position. In the CUTOUT position, the switch commands the related EMCU (Electric Motor Control Unit) to stop its horizontal stabilizer electric motor and apply the brake.Each cutout switch connects directly to a horizontal stabilizer EMCU (Electric Motor Control Unit). This stops stabilizer movement if there is a runaway or uncommanded movement condition.The L2 cutout switch connects to the L2 EMCU (Electric Motor Control Unit). The R2 cutout switch connects to the R2 EMCU (Electric Motor Control Unit).The EMCU (Electric Motor Control Unit)s send horizontal stabilizer cutout switch data to the FCE (Flight Control Electronics) cabinets. The two cutout switches operate independently.3.LocationThe two horizontal stabilizer cutout switches are on the control stand at the right of the alternate pitch trim (ALTN PITCH TRIM) switches and aft of the speedbrake lever.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER CUTOUT SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER CUTOUT SWITCHES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

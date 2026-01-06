@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-32a-042a-a_006-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-32A-042A-A_006-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Overheat Detection System \u2013 Description of Function\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Overheat Detection System\nDescription of Function\nDescription1.GeneralThe ODS (Overheat Detection System) uses two pairs of eutectic sensor loops in each pack bay to monitor the temperatures in different areas of the pack bay. The ODS (Overheat Detection System) also uses two channels. There is a sensor loop in the NGS (Nitrogen Generation System) bay. The sensor loops connect to the ODS (Overheat Detection System) controller. The ODS (Overheat Detection System) controller also sends over-temperature condition data to the CCS (Common Core System) to cause the related pack to go off, if necessary. The system operates with no manual controls. An over-temperature condition can cause the CCS (Common Core System) to send data to the PCU (Pack Control Unit) to make the related pack go off.2.PowerThe 28V (Volts)DC (Direct Current) electrical power to the ODS (Overheat Detection System) controller comes from two RPDU (Remote Power Distribution Unit)s.3.Over-Temperature MonitorAn over-temperature condition is when the temperature is more than 210\u00b0F (99\u00b0C). When an over-temperature condition occurs in the area of an ODS (Overheat Detection System) sensor, the resistance between the sensor internal conductors changes. This causes over-temperature data to go to the two channels of the ODS (Overheat Detection System) controller. The ODS (Overheat Detection System) controller sends the over-temperature data to the CCS (Common Core System) as pack control data. The CCS (Common Core System) sends pack control data to the PCU (Pack Control Unit). The PCU (Pack Control Unit) controls the pack to the OFF condition. An advisory message will appear when the pack goes off. The shutdown is a latched condition. The manual selection of the AIR COND RESET switch on the P5 panel is necessary to release the latch condition and let the PCU (Pack Control Unit) do a restart of the pack. The maintenance pages show overheat detection operational and functional data.4.ODS BITAn ODS (Overheat Detection System)BIT (Built-In-Test) occurs at 15-minute intervals. The test is by channel and loop in the ODS (Overheat Detection System) controller. It is necessary for an ODS (Overheat Detection System) data result to the BIT (Built-In-Test) data within 2 minutes or the ODS (Overheat Detection System) channel or loop tested will go to fault mode and not be active. A BIT (Built-In-Test) can occur at any time if the ODS (Overheat Detection System) channels do not agree. The channel or loop that fails the test goes to fault mode, and the ODS (Overheat Detection System) will then operate with only one channel.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-41a-110a-a_007-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-41A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Charts Page \u2013 Operation\nSystems Description Section\n787EFB - Charts Page\nOperation\nDescription1.GeneralUse the TERMINAL CHARTS page selection on the EFB (Electronic Flight Bag) MAIN MENU page to access the airport charts pages.The charts pages can show these:\u25cfTerminal procedure charts\u25cfAirport origin charts\u25cfAirport destination charts\u25cfArrival charts\u25cfDeparture charts.Figure\u00a01\u00a0\u00a0EFB - CHARTS PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - CHARTS PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

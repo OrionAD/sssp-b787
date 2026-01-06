@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-19a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-19A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Primary Flight Display Wide Format \u2013 Operation\nSystems Description Section\n787Primary Display System - Primary Flight Display Wide Format\nOperation\nDescription1.GeneralThe PFD (Primary Flight Display) normally shows in the wide format on the two outboard HDD (Head-Down Display)s. The wide format has these areas:\u25cfPFD (Primary Flight Display)\u25cfMini-map\u25cfAUX (Auxiliary) display.The PFD (Primary Flight Display) area shows critical flight data that includes airplane attitude, altitude, and airspeed.2.PFD AreaThe PFD (Primary Flight Display) shows this data:\u25cfAttitude\u25cfAltitude\u25cfAirspeed\u25cfVertical speed\u25cfApproach information and minimums\u25cfFMA (Flight Mode Annunciator)s\u25cfTime-critical warnings.3.Mini-Map AreaThe mini-map area always shows below the PFD (Primary Flight Display) area. The mini-map is a smaller version of the ND (Navigation Display) MAP mode.4.Auxiliary Data AreaThe AUX (Auxiliary) display is on the outboard side of each PFD (Primary Flight Display). The AUX (Auxiliary) display has these areas:\u25cfClock/flight information area\u25cfATC (Air Traffic Control) data link block area.The clock/flight information area shows this data:\u25cfFlight number\u25cfSelected MIC (Microphone)\u25cfTransponder code\u25cfSELCAL (Selective Call System) code\u25cfAirplane tail number\u25cfUTC (Universal Time Coordinated) time\u25cfDate\u25cfElapsed flight time\u25cfChronograph dial and readout.Each clock display gets independent UTC (Universal Time Coordinated) time and date from GPS (Global Positioning System) data. This may cause minor variations of the seconds display of the clock.The ATC (Air Traffic Control) data link block area shows these messages:\u25cfATC (Air Traffic Control) uplinked messages\u25cfCOMM (Communication) system messages\u25cfFlight information messages.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY WIDE FORMAT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PRIMARY FLIGHT DISPLAY WIDE FORMAT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-00-00-08a-110a-a_008-00",
+  "ata": "24",
+  "subAta": "00",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-00-00-08A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Electrical Power - Electrical System Indication and Control \u2013 Operation\nSystems Description Section\n787Electrical Power - Electrical System Indication and Control\nOperation\nDescription1.IndicationThe ESIC (Electrical System Indication and Control) system uses colored symbols and icons to show the condition of these:\u25cfContactors\u25cfBuses\u25cfPower sources.These are the colors on the ESIC (Electrical System Indication and Control) displays:\u25cfGreen \u25cfWhite\u25cfAmber\u25cfCyan.2.Operation \u2013 Control FunctionTo control contactors with the ESIC (Electrical System Indication and Control) system, show the ESIC (Electrical System Indication and Control) page on a MFD (Multi Function Display) or UMD (Universal Maintenance Device) and put the ground test (GND TEST) switch in the ENABLE position.A magenta box shows on the box for the applicable panel. Make a selection on the applicable panel.The ESIC (Electrical System Indication and Control) control page of the applicable panel shows.Use the CTRL button to change the condition of the contactor.Use the LOCK button to lock a contactor open.Use the AUTO button to set the contactor in the automatic mode.3.Operation \u2013 Lock FunctionUse the LOCK button to lock a contactor or breaker open.When the LOCK button is selected, a confirmation window shows for that contactor or breaker.The confirmation dialog box shows this data about the contactor or breaker:\u25cfCondition\u25cfName\u25cfIdentifier.When a contactor or breaker is locked, a DO NOT CLOSE tag is available. The indication changes to LOCK 3 seconds after OK is selected, and the lock symbol shows on the ESIC (Electrical System Indication and Control) page.4.Operation \u2013 Unlock FunctionUse the CTRL button to UNLOCK a contactor or breaker.When the CTRL button is selected, the display box shows AUTO and CANCEL.Select AUTO to open the confirmation dialog box.The confirmation dialog box shows this data about the contactor or breaker:\u25cfThe tag must be removed\u25cfName\u25cfIdentifier.Select the CONTINUE button to change the indication for the contactor or breaker to AUTO CLOSED or AUTO OPEN after approximately 3 seconds. The symbols on the ESIC (Electrical System Indication and Control) pages will show the condition of the contactor or breaker.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - INDICATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - INDICATIONFigure\u00a02\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - CONTROL FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - CONTROL FUNCTIONFigure\u00a03\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - LOCK FUNCTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - LOCK FUNCTIONFigure\u00a04\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - UNLOCK FUNCTION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ESIC - OPERATION - UNLOCK FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

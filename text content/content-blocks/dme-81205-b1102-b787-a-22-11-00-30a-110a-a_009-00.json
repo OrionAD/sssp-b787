@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-30a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-30A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Altitude Hold \u2013 Operation\nSystems Description Section\n787AFDS - Altitude Hold\nOperation\nDescription1.GeneralThe altitude hold mode is active for these conditions:\u25cfPushing the altitude hold mode select switch (HOLD switch) on the MCP (Mode Control Panel)\u25cfSelecting a vertical speed of 0000 FPM (Feet Per Minute) in the V/S (Vertical Speed) mode\u25cfCapture and hold the altitude set on the MCP (Mode Control Panel).2.Altitude Hold Mode Select SwitchThese occur when you push the altitude hold mode select switch on the MCP (Mode Control Panel):\u25cfAFDS (Autopilot Flight Director System) holds the present barometric altitude\u25cfAltitude hold light comes on\u25cfPitch FMA (Flight Mode Annunciator) shows ALT (Altitude).3.Set Vertical Speed to 0000 FPMThese occur when you set a V/S (Vertical Speed) of 0000 FPM (Feet Per Minute):\u25cfThe airplane levels and holds the barometric altitude present when the vertical speed is 0000\u25cfPitch FMA (Flight Mode Annunciator) shows V/S (Vertical Speed).4.Capture AltitudeAltitude capture starts when the airplane gets near the altitude selected on the MCP (Mode Control Panel):\u25cfPitch FMA (Flight Mode Annunciator) shows ALT (Altitude)\u25cfAFF (Autoflight Function) holds the altitude set on the MCP (Mode Control Panel).5.Vertical Position Control LawThe vertical position control law does a change from one flight path to a different flight path. Then it holds the new flight path. The AFF (Autoflight Function) uses the control law for these modes:\u25cfAltitude capture\u25cfAltitude hold.For these modes, the airplane goes to a reference flight path that the airplane captures and tracks.For altitude hold, the reference altitude is set equal to the current altitude when the mode engages. For altitude capture, the MCP (Mode Control Panel) altitude is the reference altitude.The AFF (Autoflight Function)s use these to calculate the altitude hold/altitude select position command:\u25cfAltitude selected on the MCP (Mode Control Panel)\u25cfBarometric altitude\u25cfAltitude rate.The reference for altitude hold is the existing filtered, barometric signal when you push the altitude hold mode select switch. The AFF (Autoflight Function) calculates a position error by subtracting the reference from the filtered barometric altitude. At mode engagement, the command processor position is synchronized to this error and the rate command is synchronized to the initial filtered barometric altitude rate.6.Mode DeactivationThe VS/FPA (Vertical Speed/Flight Path Angle) mode deactivates during these conditions:\u25cfA different vertical control mode is activated\u25cfThe A/P (Autopilot) disconnects and the two FD (Flight Director) switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - ALTITUDE HOLD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - ALTITUDE HOLD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

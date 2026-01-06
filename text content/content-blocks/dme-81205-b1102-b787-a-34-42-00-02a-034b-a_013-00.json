@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-02a-034b-a_013-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-02A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ISS - Integrated Surveillance System Processor Unit \u2013 Component Description\nSystems Description Section\n787ISS - Integrated Surveillance System Processor Unit\nComponent Description\nDescription1.GeneralThe ISSPU (Integrated Surveillance System Processor Unit) processes data for these functions:\u25cfATC (Air Traffic Control)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfWXR (Weather Radar), including PWS (Predictive Windshear System)\u25cfTAWS (Terrain Awareness Warning System), including reactive windshear.The ISSPU (Integrated Surveillance System Processor Unit) has LED (Light Emitting Diode)s on the front panel assembly for fault annunciations. You do not use these indications. Use the CMCF (Central Maintenance Computing Function) to do a test or troubleshoot the ISS (Integrated Surveillance System).The ISS (Integrated Surveillance System) has two ISS (Integrated Surveillance System) processor units ISSPU (Integrated Surveillance System Processor Unit). Each ISSPU (Integrated Surveillance System Processor Unit) has these components:\u25cfTCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) assembly\u25cfTAWS (Terrain Awareness Warning System) assembly\u25cfWXR (Weather Radar) assembly\u25cfI/O (Input/Output) assembly\u25cfThere are two power supplies. One power supply gives power to the ATC (Air Traffic Control)/TCAS (Traffic Alert and Collision Avoidance System) assembly. The other power supply gives power to the WXR (Weather Radar) and TAWS (Terrain Awareness Warning System) assemblies. The I/O (Input/Output) assembly gets power from both power supplies.Each ISSPU (Integrated Surveillance System Processor Unit) interfaces with the CDN (Common Data Network) through two fiber-optic data buses.Each ISSPU (Integrated Surveillance System Processor Unit) gets GNSS (Global Navigation Satellite System) time mark data from the onside INR (Integrated Navigation Radio) receiver by an RS-422 data bus.Each ISSPU (Integrated Surveillance System Processor Unit) has a power input from a RPDU (Remote Power Distribution Unit).\u25cfThe left ISSPU (Integrated Surveillance System Processor Unit) gets power from the left 115V (Volts)AC (Alternating Current) bus through RPDU (Remote Power Distribution Unit) 71.\u25cfThe right ISSPU (Integrated Surveillance System Processor Unit) gets power from the right 115V (Volts)AC (Alternating Current) bus through RPDU (Remote Power Distribution Unit) 72.Only one ISSPU (Integrated Surveillance System Processor Unit) is active at a time for a specific function.Figure\u00a01\u00a0\u00a0ISS - INTEGRATED SURVEILLANCE SYSTEM PROCESSOR UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - INTEGRATED SURVEILLANCE SYSTEM PROCESSOR UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

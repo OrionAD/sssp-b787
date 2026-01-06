@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-14a-034b-a_009-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-14A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Truck Positioner Actuator \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Truck Positioner Actuator\nComponent Description\nDescription1.GeneralThe MLG (Main Landing Gear) truck positioner actuator moves the MLG (Main Landing Gear) truck to the stow position for landing gear retract. The actuator moves the truck to the tilt position with the MLG (Main Landing Gear) extended.2.DescriptionThe MLG (Main Landing Gear) truck positioner has these components:\u25cfMain cylinder assembly\u25cfHead end assembly\u25cfRod end assembly\u25cfHydraulic supply pressure port\u25cfHydraulic return pressure port\u25cfValve manifold\u25cfHydraulic transfer tube\u25cfHydraulic return transfer tube\u25cfMain piston\u25cfFloating piston. The valve manifold has these components:\u25cfSolenoid-operated pilot valve\u25cfMain control valve\u25cfPressure relief valve.The hydraulic transfer and return transfer tubes connect the piston rod end with the valve manifold.3.Functional DescriptionWhen the MLG (Main Landing Gear) is extended, the solenoid pilot valve energizes open. Hydraulic pressure opens the main control valve. Hydraulic pressure goes to the rod end of the piston rod end chamber. Hydraulic fluid on the piston head end chamber goes to return. This makes the truck positioner actuator move to the retracted or tilt position.When the landing gear retracts, the solenoid pilot valve de-energizes closed. Hydraulic pressure through the main control valve goes to both the head end and rod end chambers. The truck positioner actuator floating piston makes the actuator move to the extended or stow position.NOTE:Both MLG (Main Landing Gear) trucks must be in the stow position for the MLG (Main Landing Gear) to retract.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG TRUCK POSITIONER ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG TRUCK POSITIONER ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

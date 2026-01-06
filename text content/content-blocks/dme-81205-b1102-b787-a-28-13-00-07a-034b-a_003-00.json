@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-07a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Wing Dry Bay Flame Arrestor \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Wing Dry Bay Flame Arrestor\nComponent Description\nDescription1.PurposeThe wing dry bay flame arrestor prevents a flame in the dry bay area. The flame arrestor removes heat from a flame if a fire occurs.2.GeneralThe flame arrestor is stainless steel. It is in the bottom of the wing dry bay. Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - WING DRY BAY FLAME ARRESTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - WING DRY BAY FLAME ARRESTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

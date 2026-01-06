@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-05a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Environmental Control Systems Access Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Environmental Control Systems Access Door\nComponent Description\nDescription1.PurposeThe two ECS (Environmental Control System) access doors give access to the ECS (Environmental Control System) equipment.2.GeneralThese doors are in the left and right lower wing-to-body fairings, forward of the main landing gear wheel wells. They are opened manually from outside the airplane. Each ECS (Environmental Control System) door has these parts:\u25cfLatches (9)\u25cfSnubber assemblies (2)\u25cfDoor panel\u25cfHinges (3).The left ECS (Environmental Control System) access door has a small ground-connect door on the forward end. The small door gives access to connect low-pressure air from an external source. This small door has these parts:\u25cfLatches (4)\u25cfHinges (2)\u25cfBonding wire.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - ENVIRONMENTAL CONTROL SYSTEMS ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - ENVIRONMENTAL CONTROL SYSTEMS ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-22a-034b-a_004-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-22A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Liquid Separator Filter \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Liquid Separator Filter\nComponent Description\nDescription1.GeneralThe liquid separator has these three parts:\u25cfThe filter housing with the cover assembly\u25cfThe mesh filter\u25cfThe lower separator.Air in the waste tank flows into the separator, through the filter, and out through the outlet port.The cover assembly secures the filter down in the filter housing.The filter traps solids suspended in the outgoing vacuum air. The filter can be cleaned and reused. It is a LRU (Line Replaceable Unit).Drain holes are in the lower separator. They let the separated liquid drain into the waste tank.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - LIQUID SEPARATOR FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - LIQUID SEPARATOR FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

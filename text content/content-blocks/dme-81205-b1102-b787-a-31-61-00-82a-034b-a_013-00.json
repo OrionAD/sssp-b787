@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-82a-034b-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-82A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Head-Up Display Combiner \u2013 Component Description\nSystems Description Section\n787Primary Display System - Head-Up Display Combiner\nComponent Description\nDescription1.PurposeThe HUD (Head-Up Display) combiner shows data equivalent to the data on the PFD (Primary Flight Display).You can see through the combiner. This lets you see flight data without looking down at the HDD (Head-Down Display).2.GeneralThe two HUD (Head-Up Display) combiners are interchangeable.The HUD (Head-Up Display) combiner has these three positions:\u25cfStowed\u25cfDeployed\u25cfBreakaway.The combiner has a breakaway position for frontal impact conditions. This breakaway position is not a normal operation position. During a sudden deceleration of the airplane, the combiner glass will start to rotate forward to the windshield and away from the pilot's head. The deceleration is approximately 5 G (Acceleration Of Gravity). If the sustained deceleration condition is less than 50 milliseconds and 16 G (Acceleration Of Gravity), the combiner will go into a full and locked breakaway position. This prevents it from springing back toward the pilot's head.Move the locking lever and pull the combiner aft to release from the breakaway position or to move to the stow position.Each combiner gets +/-15V (Volts)DC (Direct Current) power from the onside HUD (Head-Up Display) projector.3.IndicationsWhen the combiner is not in the correct deployed position, an ALIGN HUD message shows on the combiner.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY COMBINER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY COMBINER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

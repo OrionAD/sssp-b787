@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-11-00-08a-034b-a_004-00",
+  "ata": "24",
+  "subAta": "11",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-11-00-08A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Generator Drive System - Soft Start Relay \u2013 Component Description\nSystems Description Section\n787Generator Drive System - Soft Start Relay\nComponent Description\nDescription1.PurposeThe soft start relay sets a limit on the power that is initially supplied to an ATRU (Auto Transformer Rectifier Unit) during airplane power-up.2.GeneralThe related GCU (Generator Control Unit) controls an ATRUC (Autotransformer Rectifier Unit Contactor) that connects and removes the soft start relay from the start circuit.Figure\u00a01\u00a0\u00a0GENERATOR DRIVE SYSTEM - SOFT START RELAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GENERATOR DRIVE SYSTEM - SOFT START RELAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-13-00-02a-034b-a_010-00",
+  "ata": "44",
+  "subAta": "13",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-13-00-02A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PSS - Passenger Service Module \u2013 Component Description\nSystems Description Section\n787PSS - Passenger Service Module\nComponent Description\nDescription1.PurposeThe PSM (Passenger Service Module) gets the passenger service data from the CZU (Cabin Zone Unit) or the preceding PSM (Passenger Service Module).The PSM (Passenger Service Module) controls these components:\u25cfReading lights\u25cfAttendant call lights\u25cfPassenger information signs\u25cfSmart signs (large programmable information signs).The PSM (Passenger Service Module) also sends the passenger service data to another PSM (Passenger Service Module). Several PSM (Passenger Service Module)s are normally connected in a column.2.PowerThe PSM (Passenger Service Module) gets 115V (Volts)AC (Alternating Current) power from the RPDU (Remote Power Distribution Unit)s. The PSM (Passenger Service Module) changes the 115V (Volts)AC (Alternating Current) power into different voltages for internal use.3.Physical DescriptionThe PSM (Passenger Service Module)s are in the cabin ceiling.Each PSM (Passenger Service Module) has these connections:\u25cfReading lights control \u25cfAttendant call lights \u25cfPassenger information signs\u25cfCZU (Cabin Zone Unit)\u25cfPSM (Passenger Service Module).The PSM (Passenger Service Module) has a NVM (Non Volatile Memory) to hold BIT (Built-In-Test) data when power is not available. The PSM (Passenger Service Module) gives the BIT (Built-In-Test) information to the CSSC (Cabin Services System Controller) when it is requested.4.InterfacesThe PSM (Passenger Service Module) has these interfaces:\u25cfEthernet-TX\u25cfDiscrete outputs\u25cfRS-232.The PSM (Passenger Service Module) has three 100Base-TX Ethernet ports.The Ethernet ports are for communication with these:\u25cfCZU (Cabin Zone Unit) or preceding PSM (Passenger Service Module)\u25cfNext PSM (Passenger Service Module)\u25cfLarge information (smart) sign.The PSM (Passenger Service Module) has 22 discrete outputs.These are the discrete outputs:\u25cfReading lights (12)\u25cfAttendant call lights (6)\u25cfSmall information signs (4).The CZU (Cabin Zone Unit) has one RS-232 port for maintenance. This port can be used to monitor internal circuit operation and to download software.5.SoftwareThe PSM (Passenger Service Module) has this software:\u25cfBoot loader\u25cfOperational\u25cfConfiguration database.The boot loader has the bootstrap and software load function. The boot loader software is loaded from the RS-232 maintenance port.The OPS (Operational Program Software) sets the basic function of the PSM (Passenger Service Module). The OPS (Operational Program Software) is updated by a download from the CSSC (Cabin Services System Controller) with the Ethernet interface.The configuration database is customized to support the system and interior options on the airplane. The configuration database is updated by a download from the CSSC (Cabin Services System Controller) with the Ethernet interface.6.IndicationsThe CZU (Cabin Zone Unit) has these two indicators:\u25cfOrange LED (Light Emitting Diode)\u25cfGreen LED (Light Emitting Diode).The orange LED (Light Emitting Diode) shows activity on the Ethernet bus LAN (Local Area Network).The green LED (Light Emitting Diode) shows power status.The indicators only show status. Use the CAP BIT menus and FIM (Fault Isolation Manual) procedures to find and correct faults in the CSS (Cabin Services System).Figure\u00a01\u00a0\u00a0PSS - PASSENGER SERVICE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PSS - PASSENGER SERVICE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

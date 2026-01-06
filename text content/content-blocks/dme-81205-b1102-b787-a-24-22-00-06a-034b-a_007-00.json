@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-06a-034b-a_007-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control - Generator Control Breaker \u2013 Component Description\nSystems Description Section\n787AC Generation and Bus Control - Generator Control Breaker\nComponent Description\nDescription1.PurposeThe GCB (Generator Control Breaker) connects a VFSG (Variable Frequency Starter Generator) to the airplane 235V (Volts)AC (Alternating Current) electrical buses. 2.GeneralThe GCB (Generator Control Breaker) electrically latches and has a trip and close coil. The GCU (Generator Control Unit) controls the GCB (Generator Control Breaker).The GCU (Generator Control Unit) closes the GCB (Generator Control Breaker) for these conditions:\u25cfEngine is in operation\u25cfVFSG (Variable Frequency Starter Generator) output voltage and frequency are in limits\u25cfThere are no protective fault conditions.The GCB (Generator Control Breaker) trip coil energizes for these conditions:\u25cfGenerator control switch moves to OFF\u25cfOperation of the VFSG (Variable Frequency Starter Generator) disconnect switch\u25cfThere is a protective fault\u25cfGenerator control relay opens\u25cfPower transfer.Figure\u00a01\u00a0\u00a0AC GENERATION AND BUS CONTROL - GENERATOR CONTROL BREAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - GENERATOR CONTROL BREAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-24a-110a-a_008-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-24A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Heading/Track Hold \u2013 Operation\nSystems Description Section\n787AFDS - Heading/Track Hold\nOperation\nDescription1.GeneralThe heading/track hold mode is the default lateral control mode during these conditions:\u25cfWhen you push an A/P (Autopilot) engage switch\u25cfYou move a FD (Flight Director) engage switch to ON with no A/P (Autopilot) engaged.When heading/track hold mode is engaged, roll attitude is reduced to wings-level.The heading/track hold engages during these conditions:\u25cfAn A/P (Autopilot) is initially engaged when no FD (Flight Director) is engaged and roll attitude hold option is not selected\u25cfAn FD (Flight Director) engage switch is moved to ON in the air when no A/P (Autopilot) is engaged and roll attitude hold option is not selected\u25cfThe Heading Reference switch on the overhead panel is pushed while in HDG SEL (Heading Select) or TRK SEL (Track Select)\u25cfThe roll attitude hold option is selected, and an A/P (Autopilot) is initially engaged, or an FD (Flight Director) engage switch is moved to ON when no A/P (Autopilot) is engaged\u25cfMode changes are allowed and you push the heading/track hold mode select switch (HOLD switch).When the HOLD switch is pushed while in a bank, this occurs:\u25cfHeading/track hold light on the MCP (Mode Control Panel) comes on\u25cfAirplane rolls to wings-level\u25cfHDG HOLD (Heading Hold) or TRK HOLD (Track Hold) shows in the active roll mode location.These are the indications when the heading/track hold mode is active:\u25cfHDG HOLD (Heading Hold) or TRK HOLD (Track Hold) shows in the active roll mode location\u25cfThe light bar in the HOLD switch comes on.2.HDG TRK Toggle SwitchWhen the heading shows and you push the heading/track reference switch (the HDG TRK toggle switch), an equivalent track shows in the heading/track window. If a track shows and you push the HDG TRK switch, an equivalent heading shows.3.Mode DeactivationThe heading/track hold deactivates during these conditions:\u25cfWhen you engage any other lateral control mode\u25cfWhen the A/P (Autopilot) disconnects and the two FD (Flight Director) engage switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - HEADING/TRACK HOLD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - HEADING/TRACK HOLD - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

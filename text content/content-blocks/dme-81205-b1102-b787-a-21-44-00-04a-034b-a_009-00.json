@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-04a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Aft Cargo Compartment Heat Duct \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Aft Cargo Compartment Heat Duct\nComponent Description\nDescription1.PurposeThe aft cargo compartment heat duct supplies warm air below the floor of the aft cargo compartment.2.GeneralThe aft cargo compartment heat duct is a piccolo-type duct. Warm air from the aft cargo heat valve goes through the duct. Holes in the duct let the warm air go to the area below the aft cargo compartment. A hole at the end of the duct also lets some warm air go below the bulk cargo compartment.Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - AFT CARGO COMPARTMENT HEAT DUCT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - AFT CARGO COMPARTMENT HEAT DUCT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

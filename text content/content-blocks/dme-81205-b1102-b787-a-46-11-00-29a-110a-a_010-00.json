@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-29a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-29A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Electronic Flight Bag \u2013 Operation\nSystems Description Section\n787Electronic Flight Bag\nOperation\nDescription1.GeneralThese are the application selection keys on the EFB (Electronic Flight Bag) MAIN MENU page:\u25cfPERFORMANCE\u25cfVIDEO\u25cfLOGBOOK\u25cfDOCUMENTS\u25cfTERMINAL CHARTS\u25cfIDENT PAGE\u25cfSYSTEM PAGE\u25cfINITIALIZE FLIGHT.2.PerformancePush the LSK (Line Select Key) adjacent to PERFORMANCE to start the performance application.3.VideoPush the LSK (Line Select Key) adjacent to VIDEO to show the video surveillance screen in the VSS (Video Surveillance System) application.4.LogbookPush the LSK (Line Select Key) adjacent to LOGBOOK to show the ELB (Electronic Logbook). The ELB (Electronic Logbook) is an electronic version of the airline paper logbook.5.DocumentsPush the LSK (Line Select Key) adjacent to DOCUMENTS to start the e-documents application.6.Terminal ChartsPush the LSK (Line Select Key) adjacent to TERMINAL CHARTS to start the terminal charts application.7.IDENT PagePush the LSK (Line Select Key) adjacent to IDENT PAGE to show the IDENT page. This data shows on the IDENT page:\u25cfAirplane major and minor model\u25cfAirplane tail number\u25cfCurrent date and time\u25cfEFB (Electronic Flight Bag) effectivity configuration.8.SYSTEM PagePush the LSK (Line Select Key) adjacent to SYSTEM PAGE to show the SYSTEM page.9.Initialize FlightPush the LSK (Line Select Key) adjacent to INITIALIZE FLIGHT to initialize the flight. You see a flight initialization confirmation page. You can confirm that you want to initialize the flight or cancel the operation. This button does not show if a flight has been initialized and not yet closed.FLIGHT CLOSE shows after a flight is initialized and closes out the flight. You see a flight closeout confirmation page. You can confirm closeout or cancel the operation. This button does not show if a flight has not been initialized.Figure\u00a01\u00a0\u00a0ELECTRONIC FLIGHT BAG - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

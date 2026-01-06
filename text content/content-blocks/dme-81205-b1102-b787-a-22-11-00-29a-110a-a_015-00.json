@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-29a-110a-a_015-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-29A-110A-A_015-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Flight Level Change \u2013 Operation\nSystems Description Section\n787AFDS - Flight Level Change\nOperation\nDescription1.GeneralA target altitude needs to be set on the MCP (Mode Control Panel) before you set the FLCH (Flight Level Change). When the FLCH (Flight Level Change) mode is active, FLCH (Flight Level Change)SPD (Speed) is the pitch mode and THR (Thrust) is the auto throttle mode.The FLCH (Flight Level Change) mode uses the speed through elevator control law to control the airplane's airspeed to the selected speed or Mach.If you push the FLCH (Flight Level Change) mode select switch when VNAV (Vertical Navigation) is the active mode, the MCP (Mode Control Panel)IAS (Indicated Airspeed)/Mach window shows the FMF (Flight Management Function) target speed. The AFDS (Autopilot Flight Director System) controls to this speed until you set a new speed in the window.When you push the FLCH (Flight Level Change) mode select switch when TO/GA (Takeoff/Go-Around) is the active pitch mode, the IAS (Indicated Airspeed)/Mach window shows the higher of these two speeds:\u25cfPresent airspeed\u25cfSpeed set in the MCP (Mode Control Panel).If you push the FLCH (Flight Level Change) mode switch when the IAS (Indicated Airspeed)/Mach window shows a speed or Mach number and the active pitch mode is not TO/GA (Takeoff/Go-Around), the MCP (Mode Control Panel)IAS (Indicated Airspeed)/Mach window does not change.For all conditions, the AFDS (Autopilot Flight Director System) controls to the speed on the MCP (Mode Control Panel)IAS (Indicated Airspeed)/Mach window.The airplane speed stays within these limits:\u25cfFlap placard speeds\u25cfVMO (Maximum Operating Speed)/MMO (Maximum Operating Mach)\u25cfMinimum speed.2.Mode DeactivationThe VS/FPA (Vertical Speed/Flight Path Angle) mode deactivates during these conditions:\u25cfA different vertical control mode is activated\u25cfWhen the A/P (Autopilot) disconnects and the two FD (Flight Director) switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - FLIGHT LEVEL CHANGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - FLIGHT LEVEL CHANGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

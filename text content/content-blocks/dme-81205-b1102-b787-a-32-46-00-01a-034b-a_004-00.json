@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-46-00-01a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "46",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-46-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Brake Temperature Monitoring System - Brake Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Brake Temperature Monitoring System - Brake Temperature Sensor\nComponent Description\nDescription1.PurposeThe brake temperature sensor monitors the brake temperature in each MLG (Main Landing Gear) brake.2.GeneralThe brake temperature sensor is a thermocouple type of sensor. A wire bundle connects the brake temperature sensor to the related MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator). The MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator) supplies excitation to the sensor and sends the brake temperature data to the related BSCU (Brake System Control Unit). The individual temperature data is relayed from each BSCU (Brake System Control Unit) channel to the displays function (in units of 0.0 to 9.9) for presentation on the synoptic and maintenance pages.Figure\u00a01\u00a0\u00a0BRAKE TEMPERATURE MONITORING SYSTEM - BRAKE TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE TEMPERATURE MONITORING SYSTEM - BRAKE TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-12a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Air Conditioning Pack Insulation \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Air Conditioning Pack Insulation\nComponent Description\nDescription1.PurposeThe pack insulation isolates high temperature areas of the air conditioning packs.2.GeneralThere are devices and ducts in the air conditioning packs that have thermal insulation. The thermal insulation improves pack operation. Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CONDITIONING PACK INSULATION - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - AIR CONDITIONING PACK INSULATION - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

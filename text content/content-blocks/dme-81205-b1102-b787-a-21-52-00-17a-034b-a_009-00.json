@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-17a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-17A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Inlet Header \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Inlet Header\nComponent Description\nDescription1.PurposeThe RAI (Ram Air Inlet) header gives a 90-degree turn to the ram air flow from the inlet door and duct system to the HX (Heat Exchanger)s inlets.2.GeneralThe RAI (Ram Air Inlet) header inlet is the RAI (Ram Air Inlet) duct from the RAI (Ram Air Inlet) door. Air from the RAI (Ram Air Inlet) header connects to the parallel inlets of these:\u25cfPECS (Power Electronics Cooling System)HX (Heat Exchanger) and through it to the FCAC (Forward Cargo Air Conditioning)HX (Heat Exchanger)\u25cfThe secondary HX (Heat Exchanger).Two header covers at the bottom of the RAI (Ram Air Inlet) header allows for inspection and cleaning of the HX (Heat Exchanger)s.A duct at the bottom of the header goes to the RAF (Ram Air Fan) for cooling of the fan motor.The header also has the water spray nozzle installation. The spray nozzle lets water from the water extractor go on the inlet face of the secondary HX (Heat Exchanger) to help its cooling function.The header attaches to the HX (Heat Exchanger) housing with a flange on the upper edge and fasteners around the other three edges.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET HEADER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET HEADER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

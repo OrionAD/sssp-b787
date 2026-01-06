@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-56a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-56A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Case Drain Filter Module Filter Element \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Case Drain Filter Module Filter Element\nComponent Description\nDescription1.PurposeThe CD (Case Drain) filter module filter elements remove contamination from the hydraulic fluid from the pumps.2.GeneralThere is a micronic filter element for the primary and demand pump in each CD (Case Drain) filter module. Discard and replace the filter element with a new filter element.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CASE DRAIN FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

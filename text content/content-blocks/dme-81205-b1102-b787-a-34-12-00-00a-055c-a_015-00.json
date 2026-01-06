@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-00a-055c-a_015-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-00A-055C-A_015-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Air Data System \u2013 Component Location\nSystems Description Section\n787Air Data System\nComponent Location\nDescription1.Forward EE BayThe ADRF (Air Data Reference Function) is in the FCM (Flight Control Module)s. The FCM (Flight Control Module)s are in the FCE (Flight Control Electronics) cabinets.These FCE (Flight Control Electronics) cabinets are in the forward EE (Electronic Equipment) bay:\u25cfLeft\u25cfCenter 1 (C1)\u25cfCenter (C2) \u2013 C2 does not have an ADRF (Air Data Reference Function).The three pitot ADM (Air Data Module)s are in the forward EE (Electronic Equipment) bay. Access to the pitot ADM (Air Data Module)s is from the tunnel area on the two sides of the nose landing gear area.These are the ADM (Air Data Module) locations:\u25cfCTR (Center)STA (Station) 211, WL (Water Line) 184, RBL (Right Buttock Line) 76\u25cfR (Right)STA (Station) 190, WL (Water Line) 186, RBL (Right Buttock Line) 70\u25cfL (Left)STA (Station) 199, WL (Water Line) 180, LBL (Left Buttock Line) 74.2.AOA and TATThe left AOA (Angle of Attack) sensor is on the left external side of the forward nose section of the fuselage.The right AOA (Angle of Attack) sensor is on the right external side of the forward nose section of the fuselage.The TAT (Total Air Temperature) probe is on the left external side of the forward nose section of the fuselage.3.Static ADMsThe three static ADM (Air Data Module)s are in the forward cargo compartment ceiling.Remove the ceiling panels in the forward cargo compartment to get access to the static ADM (Air Data Module)s.4.Aft EE BayThe right FCE (Flight Control Electronics) cabinet is in the aft EE (Electronic Equipment) bay.Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a02\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - AOA AND TAT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - AOA AND TATFigure\u00a03\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - STATIC ADM\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - STATIC ADMFigure\u00a04\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - COMPONENT LOCATION - AFT EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

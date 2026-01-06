@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-08a-034b-a_012-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-08A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Galley Cooling Unit Heat Exchanger Assembly \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Galley Cooling Unit Heat Exchanger Assembly\nComponent Description\nDescription1.PurposeThe GCU (Galley Cooling Unit)HX (Heat Exchanger) assembly uses ICS (Integrated Cooling System) cooling fluid to decrease the temperature of the air that comes from the GCU (Galley Cooling Unit) fan module. This air then goes to the food chillers to keep food and beverages cool.2.GeneralThere is an HX (Heat Exchanger) assembly for each large GCU (Galley Cooling Unit) installation. The HX (Heat Exchanger) module is one of two modules in a large GCU (Galley Cooling Unit).The ICS (Integrated Cooling System) coolant flows through coolant lines in the HX (Heat Exchanger) core. The air from the GCU (Galley Cooling Unit) fan module flows around these coolant lines. This makes the air cold. A liquid diverter valve in the HX (Heat Exchanger) assembly controls the quantity of ICS (Integrated Cooling System) cooling fluid that flows through the HX (Heat Exchanger).The CCS (Common Core System) uses data from the GCU (Galley Cooling Unit) temperature sensors in the supply airflow and return airflow to control the position of the HX (Heat Exchanger) diverter valve. Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - GALLEY COOLING UNIT HEAT EXCHANGER ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - GALLEY COOLING UNIT HEAT EXCHANGER ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-51-00-00a-018a-a_012-00",
+  "ata": "25",
+  "subAta": "51",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-51-00-00A-018A-A_012-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Overhead Flight Crew Rest \u2013 Introduction\nSystems Description Section\n787Overhead Flight Crew Rest\nIntroduction\nDescription1.PurposeThe Overhead Flight Crew Rest (OFCR) gives off-duty members of the flight crew a place to stay at any time from taxi through landing.2.Abbreviations and Acronyms\u25cfOFCR (Overhead Flight Crew Rest)Figure\u00a01\u00a0\u00a0OVERHEAD FLIGHT CREW REST - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OVERHEAD FLIGHT CREW REST - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-07a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Forward Cargo Compartment \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Forward Cargo Compartment\nComponent Description\nDescription1.Baggage/Cargo LoadingThese types of ULD (Unit Loading Devices) (containers) can be loaded:\u25cfLD-1\u25cfLD-2\u25cfLD-3\u25cfLD-4\u25cfLD-5\u25cfLD-6\u25cfLD-7\u25cfLD-8\u25cfLD-9\u25cfLD-10\u25cfLD-11.These types of pallets can be loaded:\u25cfA-size\u25cfK-size\u25cfL-size\u25cfM-size\u25cfN-size.Examples of the capacity of the forward cargo compartment:\u25cf96 x 125 inch (244 x 318 cm) pallets (5)\u25cf88 x 125 inch (224 x 318 cm) pallets (5)\u25cfLoading device (LD) LD-3 containers (16).Cargo door dimensions: 106 x 67 inches (269 x 170 cm).Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - FORWARD CARGO COMPARTMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - FORWARD CARGO COMPARTMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

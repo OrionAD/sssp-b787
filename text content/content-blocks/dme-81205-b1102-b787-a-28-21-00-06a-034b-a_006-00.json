@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-06a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel Door Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel Door Proximity Sensor\nComponent Description\nDescription1.PurposeThe refuel door proximity sensor lets power go to the fueling station when the door is open.2.GeneralThe proximity sensor is an inductive-type sensor. It is at the fueling station attached to structure. The proximity sensor target operates the sensor. The target is attached to the door.The proximity sensor interfaces with the proximity-sensing function in the CCS (Common Core System) through a RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL DOOR PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL DOOR PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

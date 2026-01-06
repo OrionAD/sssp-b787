@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-33a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-33A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "PFCF - FCM - Control Laws \u2013 Description of Function\nSystems Description Section\n787PFCF - FCM - Control Laws\nDescription of Function\nDescription1.GeneralThe FCM (Flight Control Module) software includes the PFCF (Primary Flight Control Function) flight control laws. They calculate the control surface commands to set the necessary airplane stability and control. The calculation uses data inputs from the pilots, the autopilot, and other data from the air and inertial sensing systems.The FCM (Flight Control Module)s calculate control commands for these components:\u25cfAilerons, flaperons, and spoilers, for roll control\u25cfAilerons, spoilers, and flaperons, for droop control during flap extension\u25cfSpoilers, during speedbrake control in flight and on the ground\u25cfElevators, for pitch control\u25cfStabilizer, for elevator offload (long-term pitch trim)\u25cfRudder, for yaw control\u25cfRudder trim actuator.The control laws also include protection and ride quality functions.2.Protection FunctionsThe control laws contain many different limits to supply flight envelope protection in the three axes of control. The FCM (Flight Control Module)s calculate protection functions for these:\u25cfBank angle\u25cfStall\u25cfOverspeed\u25cfTailstrike\u25cfTAC (Thrust Asymmetry Compensation)\u25cfOveryaw.The bank angle protection supplies a roll command opposite to the bank. The overspeed protection supplies a pitch up command when the speed is more than the maximum. The stall protection supplies a pitch down command.The TAC (Thrust Asymmetry Compensation) automatically controls the rudder movement to make allowance for asymmetrical thrust from the engines. The overyaw protection limits the slideslip command so that full rudder pedal command does not exceed the structural limitations of the airplane.The bank angle and the stall protections supply a more resistive force to the controls. The pilots can do an override of the protection functions when they move the controls more than the limit.There is no increased force on the controls for most of the other protection functions.3.Ride Quality FunctionsThe ride quality improvement functions operate automatically and are available only in normal mode. They reduce the response of the airplane to turbulence (especially Dutch roll) and lateral gusts, particularly for passengers in the aft of the airplane. The function is active throughout all flight phases.The control laws calculate yaw damping and turn coordination commands. The gust suppression function makes the ride quality better and decreases the pilot workload.Elevator control provides pitch stability augmentation and desirable maneuvering characteristics, and the stabilizer provides long-term pitch trim. Modal suppression, maneuver load alleviation for the horizontal tail, and envelope protection functions are also provided by the pitch control laws.Figure\u00a01\u00a0\u00a0PFCF - FCM - CONTROL LAWS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - FCM - CONTROL LAWS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

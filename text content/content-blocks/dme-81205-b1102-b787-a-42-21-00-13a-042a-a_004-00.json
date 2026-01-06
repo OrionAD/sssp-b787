@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-13a-042a-a_004-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-13A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Common Core System - GPM - Hosted Applications \u2013 Description of Function\nSystems Description Section\n787Common Core System - GPM - Hosted Applications\nDescription of Function\nDescription1.GeneralThe GPM (General Processing Module)s have the hosted software applications for many airplane systems.These are examples of the HA (Hosted Application)s:\u25cfCACTCS (Cabin Air Conditioning and Temperature Control System)\u25cfECS (Equipment Cooling System)\u25cfICS (Integrated Cooling System)\u25cfLPS (Low Pressure System)\u25cfPECS (Power Electronics Cooling System)\u25cfCMF (Communication Management Function)\u25cfSwitches \u2013FDCP (Flight Deck Control Panel)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfElectrical power distribution\u25cfPFPS (Propulsion Fire Protection System)\u25cfCFPS (Cargo Fire Protection System)\u25cfFQMS (Fuel Quantity Management System)\u25cfHYDIF (Hydraulic Interface Function)\u25cfWWFDS (Wheel Well Fire Detection System)\u25cfEAI (Engine Anti-Ice) system\u25cfCIPS (CAC Inlet Ice Protection System)\u25cfWindow heat system\u25cfECL (Electronic Check List) function\u25cfCrew alerting function\u25cfDCAF (Display and Crew Alerting Function) and BITE (Built-In-Test Equipment)\u25cfEICAS (Engine Indication and Crew Alerting System) display function\u25cfSystem display function\u25cfAOB (Auxiliary Outboard) display function\u25cfMCDF (Maintenance Control Display Function)\u25cfNavigation and mini-map display function\u25cfPFD (Primary Flight Display) function\u25cfHUD (Head-Up Display) function\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering)\u25cfLighting system \u2013 flight deck\u25cfLighting system \u2013 exterior and cargo compartments\u25cfTMF (Thrust Management Function)\u25cfFMF (Flight Management Function)\u25cfWater and waste control function\u25cfACMF (Airplane Condition Monitoring Function)\u25cfCMCF (Central Maintenance Computing Function)\u25cfNGS (Nitrogen Generation System)\u25cfDoors \u2013 indication\u25cfDoors \u2013 control.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - GPM - HOSTED APPLICATIONS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - GPM - HOSTED APPLICATIONS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

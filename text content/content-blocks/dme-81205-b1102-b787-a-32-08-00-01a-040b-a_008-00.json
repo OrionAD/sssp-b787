@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-08-00-01a-040b-a_008-00",
+  "ata": "32",
+  "subAta": "08",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-08-00-01A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Proximity Sensing System \u2013 General System Description\nSystems Description Section\n787Proximity Sensing System\nGeneral System Description\nDescription1.Components and InterfacesPSS (Proximity Sensing System) components include multiple passive inductive type proximity sensors and six PSDC (Proximity Sensing Data Concentrator)s:\u25cfTwo in the cabin crown area (number 1 and number 6) used for PED (Passenger Entry Door)s, EE (Electronic Equipment) doors, cargo doors, and access doors \u25cfTwo in the left MLG (Main Landing Gear) keel beam (number 2 and number 3) used for MLG (Main Landing Gear) and NLG (Nose Landing Gear) control and indication\u25cfTwo in the right MLG (Main Landing Gear) keel beam (number 4 and number 5) used for MLG (Main Landing Gear) and NLG (Nose Landing Gear) control and indication.The PSS (Proximity Sensing System) has these interfaces:\u25cfCCS (Common Core System) through RDC (Remote Data Concentrator)s\u25cfAirplane door proximity sensors\u25cfLanding gear control proximity sensors\u25cfLanding gear indication proximity sensors\u25cfAir/ground proximity sensors.The PSS (Proximity Sensing System) has these interfaces in the CCS (Common Core System):\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering) indication function\u25cfPSS (Proximity Sensing System) door indication function\u25cfPSS (Proximity Sensing System) ground door control function.2.System DescriptionProximity sensors are inductive devices that sense nearby metal targets through changes in a magnetic field. The sensors transmit signals to PSDC (Proximity Sensing Data Concentrator)s.There are two types of sensors:\u25cfRectangular\u25cfRound.The landing gear sensors have these functions:\u25cfControl\u25cfIndication\u25cfAir/ground detection.Proximity sensors are used to find the landing gear, truck, and door positions so that control of each is sequenced correctly. Control proximity sensors are isolated and operate independently from indication proximity sensors. Control proximity sensors are used solely by landing gear control SYS (System)1 and SYS (System)2 for gear and door sequencing during landing gear actuation. Indication proximity sensors are used solely by the landing gear indication SYS (System)1 and SYS (System)2 to provide gear and door position status. The PSDC (Proximity Sensing Data Concentrator)s monitor proximity sensors and send the data to RDC (Remote Data Concentrator)s through the CAN (Controller Area Network) buses. The control and indication partitions for SYS (System)1 are in the left CCR (Common Computing Resource) cabinet and the control and indication software partitions for SYS (System)2 are in the right CCR (Common Computing Resource) cabinet.Figure\u00a01\u00a0\u00a0PROXIMITY SENSING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PROXIMITY SENSING SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

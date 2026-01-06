@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-055c-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication \u2013 Component Location\nSystems Description Section\n787Trailing Edge Flap Position Indication\nComponent Location\nDescription1.WingsThere are two TE (Trailing Edge) flap position sensor assemblies on each wing.The outboard TE (Trailing Edge) flap position sensors connect to the outboard end of TE (Trailing Edge) flap rotary actuators 1 and 8.The inboard TE (Trailing Edge) flap position sensors are on the two VCTU (Variable Camber Trim Unit)s. These sensors connect to drive pads that operate only from the inboard TE (Trailing Edge) flap torque tubes.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

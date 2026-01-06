@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-03a-110a-a_007-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-03A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "High Lift Function - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787High Lift Function - CMCF Ground Tests - Operational Test\nOperation\nDescription1.GeneralOperational tests are confidence-type tests.Operational tests are used for these purposes:\u25cfDetermine if any system components might fail\u25cfMake sure that system components are operational\u25cfMake sure that system components meet all safety requirements.2.Operational TestsTo do operational tests, select GROUND TESTS from the CMCF (Central Maintenance Computing Function) LINE MAINTENANCE menu. Select High Lift System from the Select ATA System menu. Select OPERATIONAL TEST from the Select Test Type menu.From the Select Operational Test menu, there are operational tests of the TE (Trailing Edge) flap primary brake control from each of the three FCM (Flight Control Module)s.There is also an operational test for the slat primary brake.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-09a-034b-a_012-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-09A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Nose Landing Gear Isolation Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Nose Landing Gear Isolation Valve\nComponent Description\nDescription1.GeneralIsolation valves are used to preserve some user functions if there is a leak. These are the three isolation valves in the center hydraulic system:\u25cfNLGIV (Nose Landing Gear Isolation Valve)\u25cfRSIV (Reserve Steering Isolation Valve)\u25cfAEIV (Alternate Extension Isolation Valve).2.Nose Gear Isolation ValveThe NLGIV (Nose Landing Gear Isolation Valve) has two functions. The primary function is to preserve the center system fluid if a leak in the center hydraulic system line, which goes from the wheel well forward to the nose gear, occurs. To do this, the valve is closed when center system low reservoir quantity is detected and the airplane is more than 60 KTS (Knots)CAS (Calibrated Air Speed).The secondary function of the valve is to decrease system internal leakage during the cruise phase of flight. To do this, the valve is commanded to close when the gear, slats, and flaps are in the full up (cruise) position.The valve is normally commanded open during power-up when the landing gear control lever is in the DOWN position. It stays open until the landing gear is up and high lift devices are retracted.The valve opens in flight when high lift or landing gear has been selected and closes again when the airplane is powered down.A pressure transducer senses if the valve is open or closed. High pressure shows that the valve is open.The NLGIV (Nose Landing Gear Isolation Valve) automatically resets on the ground to decrease incorrect low quantity indications when these are true:\u25cfReservoir quantity is more than 0.70 tank units\u25cfThe two engines are at or above idle speed\u25cfAssociated EDP (Engine Driven Pump) pressure is normal.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - NOSE LANDING GEAR ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - NOSE LANDING GEAR ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-10a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Wheel Sleeve \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Wheel Sleeve\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) wheel sleeve gives a surface between the axle and wheel that the bearing can turn from.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG WHEEL SLEEVES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG WHEEL SLEEVES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

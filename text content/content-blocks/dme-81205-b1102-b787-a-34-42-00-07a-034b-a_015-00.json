@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-07a-034b-a_015-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-07A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar Antenna Drive Unit \u2013 Component Description\nSystems Description Section\n787ISS - Weather Radar Antenna Drive Unit\nComponent Description\nDescription1.GeneralThe WRAU (Weather Radar Antenna Unit) unit generates, transmits, and receives reflections of RF (Radio Frequency) pulses for the WXR (Weather Radar) system function of the ISS (Integrated Surveillance System).The WRAU (Weather Radar Antenna Unit) contains these components:\u25cfLeft and right WXR (Weather Radar)RTM (Receiver/Transmitter Module)s\u25cfWaveguide switch and waveguide\u25cfAntenna drive unit\u25cfFlat plate antenna.The RTM (Receiver/Transmitter Module)s get control signals from the ISSPU (Integrated Surveillance System Processor Unit) selected on the WXR (Weather Radar) menu page of the TCP (Tuning Control Panel)s. The RTM (Receiver/Transmitter Module)s generate the appropriate RF (Radio Frequency)PRF (Pulse Repetition Frequency) for the selected mode and range, and send the pulses through waveguide switch and waveguide to the flat plate antenna.The WXR (Weather Radar) antenna drive unit provides these functions:\u25cfMount surface for the flat plate antenna\u25cfMount surface for the RTM (Receiver/Transmitter Module)\u25cfWaveguide connection between the RTM (Receiver/Transmitter Module)s and the flat plate antenna\u25cfAntenna scan and elevation movement\u25cfAntenna scan and elevation movement feedback to the RTM (Receiver/Transmitter Module)s.The normal antenna radar sweep is +/-90 DEG (Degree)s. Each sweep takes 4 seconds. When the antenna sweeps left to right, the captain WXR (Weather Radar) data updates. When the antenna sweeps right to left, the first officer WXR (Weather Radar) data updates. During PWS (Predictive Windshear System) operation, radar sweep is +/-60 DEG (Degree)s. Each sweep takes 3 seconds. Sweeps alternate between normal weather and PWS (Predictive Windshear System) data updates. Captain and first officer data updates with every sweep.Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR ANTENNA DRIVE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR ANTENNA DRIVE UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ISS - WEATHER RADAR ANTENNA DRIVE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR ANTENNA DRIVE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

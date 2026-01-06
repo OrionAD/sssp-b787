@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-02a-034b-a_012-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-02A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU DC Fuel Pump \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU DC Fuel Pump\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)DC (Direct Current) fuel pump supplies fuel to the APU (Auxiliary Power Unit) on DC (Direct Current) battery power. The DC (Direct Current) pump stops operation when there is AC (Alternating Current) boost pump pressure. 2.GeneralThe APU (Auxiliary Power Unit)DC (Direct Current) fuel pump has these components:\u25cfMotor-impeller\u25cfPump housing\u25cfPressure switch.The motor-impeller and pump housing are on the rear spar of the left center fuel tank. The pump inlet line and pick-up screen are in the left main fuel tank.The pump output goes to the APU (Auxiliary Power Unit) check valve and to the APU (Auxiliary Power Unit) fuel shutoff valve. The pressure switch is on the motor-impeller. The pressure switch gives data for indication and monitoring functions. Pump control comes from the FQMS (Fuel Quantity Management System) function, in the CCS (Common Core System), when the APU (Auxiliary Power Unit) operates.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU DC FUEL PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU DC FUEL PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

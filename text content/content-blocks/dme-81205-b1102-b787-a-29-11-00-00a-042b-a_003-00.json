@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-00a-042b-a_003-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-00A-042B-A_003-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Hydraulic System \u2013 Description of Interface\nSystems Description Section\n787Hydraulic System\nDescription of Interface\nDescription1.GeneralThe HYDIF (Hydraulic Interface Function) does the maintenance, control, and indication functions of the hydraulic system.2.DescriptionThe hydraulic system has an interface with the HYDIF (Hydraulic Interface Function) in the CCR (Common Computing Resource) cabinets. The HYDIF (Hydraulic Interface Function) collects input signals from hydraulic system sensors and from other airplane systems, and sends control function commands. The HYDIF (Hydraulic Interface Function) also sends output signals to other airplane systems for their use, including the flight compartment. The flight compartment shows hydraulic status information through the DCAF (Display and Crew Alerting Function) and shows the indications on the EICAS (Engine Indication and Crew Alerting System) display, status page, maintenance pages, synoptic page, and fault lights.The HYDIF (Hydraulic Interface Function) performs automatic or maintenance crew initiated tests to ensure that the HYDIF (Hydraulic Interface Function) applications are operating and that LRU (Line Replaceable Unit)s have been installed correctly.The left, center, and right hydraulic systems operate independently to supply hydraulic power to the airplane systems.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

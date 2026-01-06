@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-00a-040b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-00A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System \u2013 General System Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System\nGeneral System Description\nDescription1.PurposeThe pack cooling and temperature control system gives cooling air for passenger cabin and flight deck distribution.2.General DescriptionHot, high-pressure air from the CAC (Cabin Air Compressor)s goes through an air cycle cooling process in the pack. This causes the supply air from the CAC (Cabin Air Compressor)s to go through a two-stage HX (Heat Exchanger) (primary and secondary) assembly and a water removal procedure. The primary HX (Heat Exchanger) uses external ram air to decrease the temperature of the hot supply air that comes directly from the CAC (Cabin Air Compressor) system. The supply air then goes through the ACM (Air Cycle Machine) compressor to increase its pressure. Out of the ACM (Air Cycle Machine), the air goes though the secondary HX (Heat Exchanger), which uses external ram air to decrease the temperature of air. From the secondary HX (Heat Exchanger), the pack air goes through the pack condenser and water extractor. This process, with two turbines and three valves, makes cool air with low relative humidity out of the pack.Air from the pack then goes to the compact mixer. In the compact mixer, the pack air for passenger cabin distribution mixes with cool lower recirculation air and goes out to the cabin distribution system. The air for flight deck distribution goes out of the compact mixer but is not mixed with the lower recirculation air. At the outlet of the compact mixer, the air for flight deck distribution mixes with hot trim air and then goes out of the pack bay for flight deck distribution.The lower recirculation air fan pulls air from the mix bay area through a filter system and special check valve. This air then goes through an air-to-fluid HX (Heat Exchanger) to make it cool. The cool recirculation air goes to the compact mixer to mix with the pack outlet air for passenger cabin distribution. This helps make the cool air for passenger distribution and decrease the electrical load of the pack.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

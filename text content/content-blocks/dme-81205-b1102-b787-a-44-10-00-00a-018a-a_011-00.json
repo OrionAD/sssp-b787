@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-00a-018a-a_011-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-00A-018A-A_011-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems \u2013 Introduction\nSystems Description Section\n787Cabin Core Systems\nIntroduction\nDescription1.GeneralThese are the Cabin Core System (CCS)s:\u25cfCabin Services System (CSS)\u25cfPassenger Address System (PAS)\u25cfPassenger Service System (PSS)\u25cfCabin Interphone System (CIS).2.Cabin Services SystemUse the CSS to control cabin systems and to do maintenance.3.Passenger Address SystemThe flight crew and cabin attendants use the PAS to make announcements to the passengers. The Passenger Address (PA) audio goes to speakers in the passenger cabin.4.Cabin Interphone SystemThe flight crew and cabin attendants use the CIS to speak with each other. They use handsets in the cabin and flight compartment.5.Passenger Service SystemPassengers use the PSS to control reading lights and to call attendants. The PSS also controls the passenger information signs.6.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfAMM (Aircraft Maintenance Manual)\u25cfCAH (Cabin Attendant Handset)\u25cfCAP (Cabin Attendant Panel)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDB (Configuration Database)\u25cfCHS (CSS Handset)\u25cfCIS (Cabin Interphone System)\u25cfCLB (Cabin Logbook)\u25cfCLM (Cabin Lighting Module)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfECS (Environmental Control System)\u25cfEDW (Electrically Dimmable Window)\u25cfEFB (Electronic Flight Bag)\u25cfELB (Electronic Logbook)\u25cfFDH (Flight Deck Handset)\u25cfHMD (Health Management Database)\u25cfIDN (Isolated Data Network)\u25cfIFE (In-Flight Entertainment)\u25cfLAN (Local Area Network)\u25cfLCD (Liquid Crystal Display)\u25cfLDB (Lighting Database)\u25cfLED (Light Emitting Diode)\u25cfLOPA (Layout of Passenger Arrangements)\u25cfLRM (Line Replaceable Module)\u25cfLRU (Line Replaceable Unit)\u25cfLSAP (Loadable Software Airplane Part)\u25cfMAC (Media Access Control)\u25cfMCDF (Maintenance Control Display Function)\u25cfMCL (Master Call Light)\u25cfMSD (Mass Storage Device)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)\u25cfODN (Open Data Network)\u25cfOPS (Operational Program Software)\u25cfPA (Passenger Address)\u25cfPAS (Passenger Address System)\u25cfPED (Passenger Entry Door)\u25cfPSM (Passenger Service Module)\u25cfPSS (Passenger Service System)\u25cfPSU (Passenger Service Unit)\u25cfPTT (Push-To-Talk)\u25cfRDA (Recorded Digital Audio)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRSC (Request Synchronous Command)\u25cfSDM (Speaker Drive Module)\u25cfSSC (Start Scene Command)\u25cfTCP (Tuning Control Panel)\u25cfUMD (Universal Maintenance Device)\u25cfUSB (Universal Serial Bus)\u25cfWAP (Wireless Access Point).Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

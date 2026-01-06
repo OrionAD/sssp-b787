@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-71-00-02a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "71",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-71-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Tail Strike Protection System - Tail Strike Module \u2013 Component Description\nSystems Description Section\n787Tail Strike Protection System - Tail Strike Module\nComponent Description\nDescription32-71-01 TAIL STRIKE MODULE - Illustration (Photographs), MTP B787-A-32-71-01-01A-911E-T1.PurposeThe tail strike module gives an indication of an airplane tail strike on the aft bottom fuselage. The tail strike modules on the 787-8, 787-9, and 787-10 are not interchangeable because they are not the same size.Figure\u00a01\u00a0\u00a0TAIL STRIKE PROTECTION SYSTEM - TAIL STRIKE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TAIL STRIKE PROTECTION SYSTEM - TAIL STRIKE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

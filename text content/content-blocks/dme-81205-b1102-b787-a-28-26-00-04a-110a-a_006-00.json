@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-26-00-04a-110a-a_006-00",
+  "ata": "28",
+  "subAta": "26",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-26-00-04A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Defueling - Defuel/Transfer \u2013 Operation\nSystems Description Section\n787Defueling - Defuel/Transfer\nOperation\nDescription1.GeneralYou do defuel and transfer functions at these panels:\u25cfRCP (Refuel Control Panel) on the left wing\u25cfFCP (Fuel Control Panel) in the flight deck.The defuel procedures are on a placard on the refuel station door. The procedures are also in the maintenance manual.There are two types of defuel procedures. The procedures are:\u25cfPressure defuel\u25cfSuction defuel.There is one fuel transfer procedure.2.Pressure Defuel OperationYou use the DEFUEL VALVES switch on the to pressure defuel the airplane. The switch has these positions:\u25cfON \u2013 opens the defuel/isolation valves\u25cfOFF \u2013 closes the valves.The load select display shows PumpsOff DEFUEL when the DEFUEL VALVES switch are set to ON. This shows that the RCP (Refuel Control Panel) is in the defuel mode of operation.The refuel/defuel handle (2) on the refuel adapters (2) operates a poppet valve to let fuel off the airplane. The handle has these positions:\u25cfREFUEL\u25cfDEFUEL.The fuel PUMP switches on the RCP (Refuel Control Panel) operate the fuel pumps. 3.Suction Defuel OperationThe suction defuel operation is the same as the pressure defuel operation, with these exceptions:\u25cfSuction pressure is applied with a suction truck\u25cfFuel pumps are not used\u25cfThe center tank is defueled by suction through the refuel valves.4.Transfer OperationTo transfer fuel from tank to tank, you must use the engine feed, defuel, and refuel systems.The fuel PUMP switches on theFCP (Fuel Control Panel) operate the fuel pumps to get fuel out of the tanks. The PUMP switches have ON and not on positions. When the switches are on, fuel goes to the feed manifold.The MANUAL FUELING VALVES switch opens the refueling valves. This lets fuel go to the fuel tank from the R/J (Refuel/Jettison) manifold. The switch has OPEN and CLOSE positions.The DEFUEL VALVES switch connects the feed manifold to the R/J (Refuel/Jettison) manifold.The load select display changes to Transfer DEFUEL for these switch positions:\u25cfDEFUEL VALVES switch on the RCP (Refuel Control Panel) set to ON\u25cfMANUAL FUELING VALVES switch set to OPEN.The Transfer DEFUEL message shows that the RCP (Refuel Control Panel) is in the fuel transfer mode of operation.Figure\u00a01\u00a0\u00a0DEFUELING - DEFUEL/TRANSFER - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - DEFUEL/TRANSFER - OPERATIONFigure\u00a02\u00a0\u00a0DEFUELING - DEFUEL/TRANSFER - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - DEFUEL/TRANSFER - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

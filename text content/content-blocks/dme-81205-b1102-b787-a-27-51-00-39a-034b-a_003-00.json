@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-39a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-39A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Alternate Flap Control Module \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Alternate Flap Control Module\nComponent Description\nDescription1.GeneralIn the alternate mode, the alternate flap control module operates the LE (Leading Edge) slats and TE (Trailing Edge) flaps.When control for the LE (Leading Edge) slats and TE (Trailing Edge) flaps is in the alternate mode, the slats and flaps cannot be controlled in either primary or secondary modes.The alternate flap (ALTN FLAPS) control module has two switches:\u25cfThe ARM switch\u25cfThe control switch.The ALTN FLAPS switches are on the control stand, to the right of the TE (Trailing Edge) flap control lever.2.Alternate Flaps ARM SwitchThe ARM switch is a guarded, two-position, alternate-action push-type switch.When the switch is pushed in, a light comes on inside the switch and ALTN shows in the window on the switch cover. Pushing the ARM switch arms the alternate flaps control system and causes the primary and secondary flap and slat control systems to inhibit.3.Alternate Flaps Control SwitchThe alternate flaps control switch is a three-position rotary switch. It has these three positions:\u25cfRET\u25cfOFF\u25cfEXT.Each switch position has a mechanical detent, which holds the switch in the last commanded position.Use the ALTN FLAPS control switch to extend or retract the LE (Leading Edge) slats and TE (Trailing Edge) flaps.The alternate flaps ARM switch must be in the ALTN position (pushed in) to make the control switch active.4.Functional DescriptionThe ARM and control switches on the ALTN FLAPS panel control the LE (Leading Edge) slats and TE (Trailing Edge) flaps in the HLF (High Lift Function) alternate mode. The alternate mode becomes active when the alternate flaps ARM switch is in the armed position. The alternate flaps control switch then controls extension or retraction through discrete signals to the FCE (Flight Control Electronics) cabinets. The FCE (Flight Control Electronics) cabinets control TE (Trailing Edge) flap operation through the TE (Trailing Edge) flap EMCU (Electric Motor Control Unit). There is a TE (Trailing Edge) flap limit of 20 units in the HLF (High Lift Function) alternate mode.In the HLF (High Lift Function) alternate mode, the ARM switch and three-position (direction) control switch on the ALTN FLAPS panel supply inputs to the ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinets L and C2. These switches control electric operation of the TE (Trailing Edge) flaps through the ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet C2 as in the HLF (High Lift Function) secondary mode. If there is a loss of all FCM (Flight Control Module) functions, the ELCU (Electrical Load Control Unit) in P200 stays closed to supply power as necessary.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - ALTERNATE FLAP CONTROL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - ALTERNATE FLAP CONTROL MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

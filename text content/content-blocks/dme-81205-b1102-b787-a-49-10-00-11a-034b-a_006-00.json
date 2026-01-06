@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-11a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-11A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Combustor Drain Valve \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Combustor Drain Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) combustor drain valve lets fuel from the combustor drain overboard. This is fuel leakage from the fuel nozzles during APU (Auxiliary Power Unit) shutdown or an aborted APU (Auxiliary Power Unit) start. 2.Physical DescriptionThe APU (Auxiliary Power Unit) combustor drain valve assembly has these primary parts:\u25cfSpring-loaded valve\u25cfValve body\u25cfRubber seal.The spring-loaded valve is normally open. It closes when the APU (Auxiliary Power Unit) operates and the compressor discharge pressure increases. It closes to prevent an air leak from the combustor when the APU (Auxiliary Power Unit) operates. When the APU (Auxiliary Power Unit) stops, the valve opens after the compressor discharge pressure decreases. Then the fuel can drain overboard.The valve body has a T-fitting downstream of the spring-loaded valve. The drain tube from the oil cooler attaches to the body of the check valve at the T-fitting. The oil cooler drain is always open and lets fluids that collect in the oil cooler go overboard.The APU (Auxiliary Power Unit) combustor drain valve attaches with a rubber seal to one of the APS (Auxiliary Power System) doors.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU COMBUSTOR DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU COMBUSTOR DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

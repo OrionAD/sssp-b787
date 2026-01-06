@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-25-00-01a-055c-a_004-00",
+  "ata": "24",
+  "subAta": "25",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-25-00-01A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Autotransformer Unit \u2013 Component Location\nSystems Description Section\n787Autotransformer Unit\nComponent Location\nDescription1.P500 and P600 PanelsThe P500 power conversion panel and the P600 power conversion panel are in the forward EE (Electronic Equipment) bay.The left ATU (Autotransformer Unit) is in the P500 power conversion panel.The right ATU (Autotransformer Unit) is in the P600 power conversion panel.2.GATUThe GATU (Galley Autotransformer Unit) is on the left side of the aft cargo compartment.Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER UNIT - COMPONENT LOCATION - P500 AND P600 PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - COMPONENT LOCATION - P500 AND P600 PANELFigure\u00a02\u00a0\u00a0AUTOTRANSFORMER UNIT - COMPONENT LOCATION - AFT CARGO COMPARTMENT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - COMPONENT LOCATION - AFT CARGO COMPARTMENTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

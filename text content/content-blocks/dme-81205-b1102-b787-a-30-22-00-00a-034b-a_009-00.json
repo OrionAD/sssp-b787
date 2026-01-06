@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-22-00-00a-034b-a_009-00",
+  "ata": "30",
+  "subAta": "22",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-22-00-00A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Air Compressor Inlet Ice Protection - Cabin Air Compressor Inlet Duct Assembly \u2013 Component Description\nSystems Description Section\n787Cabin Air Compressor Inlet Ice Protection - Cabin Air Compressor Inlet Duct Assembly\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) inlet duct assembly lets external air go to the CAC (Cabin Air Compressor) inlet. It gives ice protection to the inlet duct assembly. The electrically heated inlet prevents ice on the leading edge and also decreases ice in the duct.2.GeneralThe CAC (Cabin Air Compressor) inlet duct assembly attaches to the wing-to-body fairing structure and connects to the CAC (Cabin Air Compressor) inlet ducts. The CAC (Cabin Air Compressor) inlets are always open.3.Physical DescriptionThe CAC (Cabin Air Compressor) inlet duct assembly is a ram air inlet and a wing-to-body fairing. Each CAC (Cabin Air Compressor) inlet duct assembly has a ram air inlet heated by an electro-thermal heater system embedded in the inlet. The CAC (Cabin Air Compressor) inlet duct assembly weighs 49\u00a0lb (22\u00a0kg).Figure\u00a01\u00a0\u00a0Cabin Air Compressor Inlet Ice Protection - Cabin Air Compressor Inlet Duct Assembly - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Cabin Air Compressor Inlet Ice Protection - Cabin Air Compressor Inlet Duct Assembly - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

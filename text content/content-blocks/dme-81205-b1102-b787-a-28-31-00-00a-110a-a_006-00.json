@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-00a-110a-a_006-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-00A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System \u2013 Operation\nSystems Description Section\n787Fuel Jettison System\nOperation\nDescription1.GeneralThe control for the fuel jettison system is from the FCP (Fuel Control Panel) on the P5 panel. The top part of the FCP (Fuel Control Panel) has the fuel jettison controls. These are the fuel jettison controls:\u25cfFuel jettison ARM switch\u25cfFTR (Fuel To Remain) selector\u25cfFuel jettison NOZZLE valve switches L (Left) and R (Right).The bottom part of the FCP (Fuel Control Panel) has the fuel pump switches. You set the fuel pump switches to ON during fuel jettison.There are two modes of fuel jettison operation:\u25cfMLW (Maximum Landing Weight)\u25cfMAN (Manual) fuel TO REMAIN quantity.2.Fuel Jettison Arm SwitchThe fuel jettison ARM switch is an alternate-action switch that sets the jettison system on or off. The switch has these positions:\u25cfARMED \u2013 switch in\u25cfOff \u2013 switch out and no ARMED indication.When the switch is in the ARMED position, this occurs:\u25cfFuel jettison system is armed for operation\u25cfFuel TO REMAIN display and the MLW (Maximum Landing Weight) fuel quantity indication shows on the primary EICAS (Engine Indication and Crew Alerting System) display. This fuel jettison system starts in the MLW (Maximum Landing Weight) mode of operation.To go to off, set the switch to the out position. The system also goes off when the fuel quantity is equal to the set fuel load (MAN (Manual) or MLW (Maximum Landing Weight)).The bottom half of the switch has a FAULT light. The FAULT light (amber) comes on for one of these conditions:\u25cfSystem fault with the system operating\u25cfSystem fault that causes the system to fail to start operation.3.Fuel To Remain SelectorThe FTR (Fuel To Remain) selector sets the fuel quantity to remain on the airplane after jettison. This is the fuel quantity when the jettison system stops operating. The FTR (Fuel To Remain) switch is a pull-and-ratchet rotary selector. These are the operating features of this selector:\u25cfPULL ON \u2013 changes the system operation from MLW (Maximum Landing Weight) operation to MAN (Manual) operation\u25cfPush \u2013 sets the MLW (Maximum Landing Weight) fuel to remain quantity\u25cfRotate \u2013 rotate the selector CW (Clockwise) to increase and CCW (Counterclockwise) to decrease the manual FTR (Fuel To Remain) quantity. You feel detents as the selector turns.\u25cfManual FTR (Fuel To Remain) quantity selection \u2013 the faster the selector is turned, the faster the FTR (Fuel To Remain) quantity changes.4.Jettison Nozzle Valve SwitchThe fuel jettison nozzle valve switches (L (Left) and R (Right)) give manual control of the jettison nozzle valves. The jettison nozzle valve switches are guarded alternate-action switches. The switches have these positions and functions:\u25cfON \u2013 fuel jettison nozzle valve is selected open. In flight, if the fuel jettison system is armed, both defuel valves and both jettison isolation valves open.\u25cfOff (ON not in view) \u2013 jettison nozzle valve is selected closed.The bottom half of the switch has a VALVE light. The VALVE light comes on (amber) when the fuel jettison nozzle valve is not in the selected position.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0FUEL JETTISON SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

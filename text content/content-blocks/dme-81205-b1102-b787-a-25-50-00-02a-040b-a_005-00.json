@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-50-00-02a-040b-a_005-00",
+  "ata": "25",
+  "subAta": "50",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-50-00-02A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Additional Compartments \u2013 General System Description\nSystems Description Section\n787Additional Compartments\nGeneral System Description\nDescription1.Primary SubsystemsThe additional compartments include these subsystems:\u25cfOFCR (Overhead Flight Crew Rest). It is near door 1.\u25cfOFAR (Overhead Flight Attendant Rest). It is near door 4.\u25cfVCS (Video Control Station). It is near door 1L. Other locations are possible.2.System Description \u2013 Overhead Flight Crew RestThese are the areas of the OFCR (Overhead Flight Crew Rest):\u25cfEntrance enclosure module\u25cfBunk module.3.System Description \u2013 Overhead Flight Attendant RestThese are the areas of the OFAR (Overhead Flight Attendant Rest):\u25cfEntrance enclosure module\u25cfForward bunk module\u25cfAft bunk module.4.System Description \u2013 Video Control StationThe VCS (Video Control Station) has video components for IFE (In-Flight Entertainment).Figure\u00a01\u00a0\u00a0SYNOPTIC - OVERHEAD CREW REST/OVERHEAD ATTENDANT REST (25-51/52)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD CREW REST/OVERHEAD ATTENDANT REST (25-51/52)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

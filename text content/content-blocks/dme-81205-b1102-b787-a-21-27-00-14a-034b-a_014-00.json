@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-14a-034b-a_014-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-14A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft EE Cooling Exhaust Fan \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft EE Cooling Exhaust Fan\nComponent Description\nDescription1.PurposeThe aft EE (Electronic Equipment) cooling exhaust fan pulls air through the equipment cooling exhaust system of the aft EE (Electronic Equipment) cooling system.2.GeneralThe exhaust fan MC (Motor Controller) uses 3-phase, 235V (Volts)AC (Alternating Current) power. It gets a 30-second BIT (Built-In-Test) when each flight completes. This makes sure that the CCS (Common Core System) can make it go off.The exhaust fan is downstream of the different exhaust airflow devices. It is upstream of the exhaust smoke detector and exhaust air control valves. The exhaust air control valves are the aft cargo heat supply valve and the exhaust valve. The L (Left) 1,235V (Volts)AC (Alternating Current) bus supplies 3-phase power for the fan from the P100 power panel. The CCS (Common Core System) controls the exhaust fan and sends control data through a RDC (Remote Data Concentrator) to the applicable MC (Motor Controller).Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING EXHAUST FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING EXHAUST FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

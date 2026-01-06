@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-01a-034b-a_005-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Window Heat System - Window Heat/Emergency Lights Power Module \u2013 Component Description\nSystems Description Section\n787Window Heat System - Window Heat/Emergency Lights Power Module\nComponent Description\nDescription1.PurposeThe window heat/emergency lights power module selects electrical power for the heating elements of the flight deck windows.2.GeneralThe window heat/emergency lights power module is on the P5 overhead panel.The panel has these controls:\u25cfBattery condition test button\u25cfBattery condition indicators\u25cfTowing power switch\u25cfFlight deck door power switch\u25cfCCR (Common Computing Resource) reset switches\u25cfEmergency lights switch\u25cfService interphone switch\u25cfWindow heat backup power switches\u25cfWindow heat primary power switches.The window heat switches send control signals to the CCR (Common Computing Resource) software. The normal switch position in flight is ON for both primary and backup power. The CCR (Common Computing Resource) software uses temperature sensors in the windows to control the power that is applied to the windows. If primary heat fails, backup is automatically applied.Figure\u00a01\u00a0\u00a0WINDOW HEAT SYSTEM - WINDOW HEAT/EMERGENCY LIGHTS POWER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDOW HEAT SYSTEM - WINDOW HEAT/EMERGENCY LIGHTS POWER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

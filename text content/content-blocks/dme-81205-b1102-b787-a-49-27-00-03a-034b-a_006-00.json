@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-03a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Generator Scavenge Oil Filter Element \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Generator Scavenge Oil Filter Element\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) generator scavenge oil filter element cleans the oil after it goes to the ASG (APU Starter Generator)s.2.GeneralThere are two scavenge oil filter elements, one for each ASG (APU Starter Generator).If a filter becomes dirty, the pressure across the filter increases. When this occurs, a bypass valve in the filter system opens to let the oil go around the filter. The bypass valve opens at 50\u00a0psid (345\u00a0kPa) if the filter gets clogged. A dual oil pressure sensor also sends a signal to the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) sends a report of the condition of the filter before the filter bypass valve opens.The APU (Auxiliary Power Unit) generator scavenge oil filters are on the lower right corner of the gearbox housing. The APU (Auxiliary Power Unit) generator scavenge oil filter elements are in the filter bowls.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU GENERATOR SCAVENGE OIL FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU GENERATOR SCAVENGE OIL FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

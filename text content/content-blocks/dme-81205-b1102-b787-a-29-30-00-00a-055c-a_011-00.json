@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-30-00-00a-055c-a_011-00",
+  "ata": "29",
+  "subAta": "30",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-30-00-00A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Hydraulic Indicating \u2013 Component Location\nSystems Description Section\n787Hydraulic Indicating\nComponent Location\nDescription1.Engine Aft Strut FairingThe left and right hydraulic systems have these hydraulic indicating components in the engine aft strut fairings:\u25cfReservoir pressure transducer\u25cfReservoir temperature transducer\u25cfPressure filter module EDP (Engine Driven Pump) pressure transducer\u25cfPressure filter module EMP (Electric Motor Pump) pressure transducer\u25cfPressure filter module system pressure transducer\u25cfCD (Case Drain) filter module EDP (Engine Driven Pump) differential pressure transducer\u25cfCD (Case Drain) filter module EMP (Electric Motor Pump) differential pressure transducer\u25cfEDP (Engine Driven Pump)CD (Case Drain) filter module temperature transducer\u25cfEMP (Electric Motor Pump) temperature transducer.2.Center Hydraulic System Equipment BayThe center hydraulic system has these hydraulic indicating components in the center hydraulic system equipment bay aft of the left wheel well:\u25cfReservoir pressure transducer\u25cfReservoir temperature transducer\u25cfPressure filter module EMP (Electric Motor Pump) pressure transducers (2)\u25cfPressure filter module system pressure transducer\u25cfCD (Case Drain) filter module EMP (Electric Motor Pump) differential pressure transducers (2)\u25cfEMP (Electric Motor Pump) temperature transducers (2).3.Left Wheel WellThese components are in the left wheel well:\u25cfNLGIV (Nose Landing Gear Isolation Valve)\u25cfRSIV (Reserve Steering Isolation Valve) (not shown)\u25cfAEIV (Alternate Extension Isolation Valve) (not shown).Figure\u00a01\u00a0\u00a0HYDRAULIC INDICATING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC INDICATING - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0HYDRAULIC INDICATING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC INDICATING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

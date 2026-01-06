@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-01a-034b-a_004-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Regulator and Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Regulator and Shutoff Valve\nComponent Description\nDescription1.GeneralThe pressure regulator is part of the crew oxygen cylinder assembly.The SOV (Shutoff Valve) is part of the pressure regulator.The regulator can be turned on or off by rotating the SOV (Shutoff Valve) on top of the regulator.The SOV (Shutoff Valve) controls outlet pressure of 60 to 85 PSIG (Pounds per Square Inch Gauge) with cylinder pressure of 200 to 1,850 PSIG (Pounds per Square Inch Gauge).The low pressure relief valve inside the regulator vents downstream line pressure when it exceeds 90 to 110 PSIG (Pounds per Square Inch Gauge).When the regulator is turned to the OFF position, the downstream regulated line pressure is vented through the low-pressure relief valve inside the regulator.2.Two-Cylinders OptionOne cylinder having the SOV (Shutoff Valve) at OFF can cause the second cylinder at ON to become empty.3.Pressure IndicatorThe pressure indicator on the regulator assembly shows the pressure in the cylinder. Pressure shows from 0 to 2,000 PSI (Pounds per Square Inch) with a red band for pressure above 1,850 PSI (Pounds per Square Inch). Pressure still shows when the SOV (Shutoff Valve) is at the OFF position.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - REGULATOR AND SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - REGULATOR AND SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

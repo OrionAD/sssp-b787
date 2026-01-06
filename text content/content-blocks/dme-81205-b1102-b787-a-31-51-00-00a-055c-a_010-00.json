@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-00a-055c-a_010-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems \u2013 Component Location\nSystems Description Section\n787Caution and Warning Systems\nComponent Location\nDescription1.Flight CompartmentThe caution and warning systems have two master warning control panels in the flight compartment. One is for the captain and the other is for the first officer.The caution and warning systems have an interface with these components that are in the flight compartment:\u25cfCommunication/warning speakers\u25cfAural cancel switch on the ATP (Alerting and Transponder Panel).2.Forward EE BayThe two stick shakers are in the forward EE (Electronic Equipment) bay.3.Nose Landing GearThe two nose gear pressure transducers are on top of the NLG (Nose Landing Gear) strut.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - NOSE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - NOSEFigure\u00a03\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a04\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - NOSE LANDING GEAR\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - COMPONENT LOCATION - NOSE LANDING GEARLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

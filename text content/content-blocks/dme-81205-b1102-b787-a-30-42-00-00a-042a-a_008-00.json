@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-42-00-00a-042a-a_008-00",
+  "ata": "30",
+  "subAta": "42",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-42-00-00A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Windshield Wiper System \u2013 Description of Function\nSystems Description Section\n787Windshield Wiper System\nDescription of Function\nDescription1.GeneralThe windshield wiper system removes rain or washer fluid from the captain and first officer windshields. The windshield washer is for ground use only. It can be used during taxi.2.PowerThe control is from the CCS (Common Core System) through a RPDU (Remote Power Distribution Unit). The 115V (Volts)AC (Alternating Current) electrical power goes to the WWECU (Windshield Wiper Electronic Controller Unit). The CCS (Common Core System) gets motor and controller operational data from the WWECU (Windshield Wiper Electronic Controller Unit).3.Water/Fluid Removal and StowThe wiper control switch (L WIPER, R WIPER) for the left or right windshield sets the operational mode for the related wiper. The mode data goes directly to the WWECU (Windshield Wiper Electronic Controller Unit). The WWECU (Windshield Wiper Electronic Controller Unit) sends the correct electrical power to the windshield wiper motor/converter. The electrical power causes the correct movement and speed of the jackshaft. The jackshaft moves the wiper arm and wiper. The wiper makes the windshield clear. The selection of OFF mode causes the motor/converter to move the wipers to the vertical stow position. The sensors in the motor/converter send data through the WWECU (Windshield Wiper Electronic Controller Unit) to the CCS (Common Core System) for display.Figure\u00a01\u00a0\u00a0WINDSHIELD WIPER SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINDSHIELD WIPER SYSTEM - DESCRIPTION OF FUNCTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDSHIELD WIPER AND WASHER SYSTEMS (30-42/44)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDSHIELD WIPER AND WASHER SYSTEMS (30-42/44)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

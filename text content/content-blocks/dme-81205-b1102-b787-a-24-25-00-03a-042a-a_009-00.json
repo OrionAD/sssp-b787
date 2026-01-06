@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-25-00-03a-042a-a_009-00",
+  "ata": "24",
+  "subAta": "25",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-25-00-03A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Autotransformer Unit - GATU \u2013 Description of Function\nSystems Description Section\n787Autotransformer Unit - GATU\nDescription of Function\nDescription1.GeneralThe GATU (Galley Autotransformer Unit) changes 235V (Volts)AC (Alternating Current) variable frequency power to 115V (Volts)AC (Alternating Current) variable frequency power. The GATU (Galley Autotransformer Unit) supplies this power for the aft galley equipment in the airplane.2.Functional DescriptionWhen the galley power control switch is in the NORMAL position, a discrete signal goes through RDC (Remote Data Concentrator) 23 to the DCAS (Display Crew Alerting System) in the CCR (Common Computing Resource) cabinets.The DCAS (Display Crew Alerting System) sends the discrete signal through the PPDN (Power Panel Data Network) to the ELCU (Electrical Load Control Unit) in the P100 power panel.The ELCU (Electrical Load Control Unit) closes the GATUC (GATU Contactor) and the GATU (Galley Autotransformer Unit) sends 115V (Volts)AC (Alternating Current) variable frequency power to the aft galley equipment.\u00a03.Failure DetectionThe ELCU (Electrical Load Control Unit) does the current monitoring for the GATU (Galley Autotransformer Unit) and there is also an internal temperature switch to monitor for an overheat condition.The ELCU (Electrical Load Control Unit) does these protective functions:\u25cfOvercurrent protection\u25cfDifferential protection\u25cfGround fault protection\u25cfUnbalanced current protection\u25cfOpen phase protection.When the ELCU (Electrical Load Control Unit) finds a fault, it sends the fault data to the BPCU (Bus Power Control Unit)s. The BPCU (Bus Power Control Unit)s open the GATUC (GATU Contactor). The BPCU (Bus Power Control Unit)s send the fault data through the CDN (Common Data Network) to the CCS (Common Core System).There is an internal temperature switch in the GATU (Galley Autotransformer Unit). It operates at 207\u00b0F (97\u00b0C).If there is an overheat condition, the temperature switch sends an analog discrete to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the data to the DCAS (Display Crew Alerting System). The DCAS (Display Crew Alerting System) sends the overheat data to the BPCU (Bus Power Control Unit)s. The BPCU (Bus Power Control Unit)s open the GATUC (GATU Contactor) and remove power from the GATU (Galley Autotransformer Unit).NOTE:There is no EICAS (Engine Indication and Crew Alerting System) message associated with a GATU (Galley Autotransformer Unit) fault.The CMCF (Central Maintenance Computing Function) records the fault as a maintenance message.Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER UNIT - GATU - DESCRIPTION OF FUNCTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - GATU - DESCRIPTION OF FUNCTION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

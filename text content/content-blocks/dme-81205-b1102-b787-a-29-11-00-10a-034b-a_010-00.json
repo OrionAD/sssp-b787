@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-10a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-10A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reserve Steering Isolation Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reserve Steering Isolation Valve\nComponent Description\nDescription1.GeneralIsolation valves are used to preserve some user functions if there is a leak. These are the three isolation valves in the center hydraulic system:\u25cfNLGIV (Nose Landing Gear Isolation Valve)\u25cfRSIV (Reserve Steering Isolation Valve)\u25cfAEIV (Alternate Extension Isolation Valve).2.Reserve Steering Isolation ValveThe RSIV (Reserve Steering Isolation Valve) preserves directional control on the ground if there is a tire burst or thrown tread that may harm the center hydraulic system tubing to the truck tilt actuators and also the electric power cables to all brakes on that truck. The valve is commanded to isolate when quantity is low and airspeed is above 60 KTS (Knots). It remains isolated until the hydraulic reservoir quantity recovers to normal. When isolated, a small amount of fluid is preserved in the center system reservoir for the C1 EMP (Electric Motor Pump). The C1 pump is isolated so that it provides power only to the nose gear and high lift devices.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVE STEERING ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVE STEERING ISOLATION VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - RESERVE STEERING ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVE STEERING ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

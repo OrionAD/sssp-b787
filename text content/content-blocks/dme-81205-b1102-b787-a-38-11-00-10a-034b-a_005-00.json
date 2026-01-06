@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-10a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-10A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Lavatory Water Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Lavatory Water Shutoff Valve\nComponent Description\nDescription1.PurposeThe lavatory SOV (Shutoff Valve) isolates the lavatory from the potable water system.2.GeneralThe lavatory water SOV (Shutoff Valve) is a manually operated valve. The normal position of the SOV (Shutoff Valve) is open. Turn the valve to the closed position to isolate the lavatory from the potable water system.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - LAVATORY WATER SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - LAVATORY WATER SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

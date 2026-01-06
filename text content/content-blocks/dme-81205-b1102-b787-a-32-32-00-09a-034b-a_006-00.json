@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-09a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-09A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Door Control Valve Module \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Door Control Valve Module\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) door control valve module receives open and close inputs to control hydraulic pressure for operation of the MLG (Main Landing Gear) body doors.2.GeneralThe MLG (Main Landing Gear) door control valve module gives pressure to these MLG (Main Landing Gear) actuators:\u25cfMLG (Main Landing Gear) door actuators\u25cfMLG (Main Landing Gear) door uplock actuators.Open and close solenoids operate the MLG (Main Landing Gear) door control valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the MLG (Main Landing Gear) door control valve module to open and close the MLG (Main Landing Gear) body door. Internal springs hold the valve module in the neutral off position when there is no open or close command.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR CONTROL VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR CONTROL VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

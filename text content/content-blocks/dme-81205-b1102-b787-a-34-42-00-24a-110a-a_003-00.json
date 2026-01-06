@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-24a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-24A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - Air Traffic Control System \u2013 Operation\nSystems Description Section\n787ISS - Air Traffic Control System\nOperation\nDescription1.GeneralThe TCAS (Traffic Alert and Collision Avoidance System)/ATC (Air Traffic Control) antennas receive interrogation signals from ATC (Air Traffic Control) ground stations. The ATC (Air Traffic Control) function decodes the interrogation signals and sends airplane barometric altitude and 4-digit identification code data back to the ground station. ATC (Air Traffic Control) uses this data to identify and track the airplane.You enter the 4-digit identification code on the XPDR (Transponder) menu page of the TCP (Tuning Control Panel).The DCAF (Display and Crew Alerting Function) shows the 4-digit identification code on the auxiliary outboard area of the PFD (Primary Flight Display).Figure\u00a01\u00a0\u00a0ISS - AIR TRAFFIC CONTROL SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - AIR TRAFFIC CONTROL SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

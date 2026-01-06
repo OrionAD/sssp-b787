@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-90a-110a-a_003-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-90A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic System - CMCF Other Functions - Special Functions \u2013 Operation\nSystems Description Section\n787Hydraulic System - CMCF Other Functions - Special Functions\nOperation\nDescription1.GeneralThe center system Maintenance Auto Enable special function lets a center system EMP (Electric Motor Pump) operate at normal speed when the selector is in AUTO. This special function lets the EMP (Electric Motor Pump) provide more flow for maintenance purposes.The EMP (Electric Motor Pump) C1 and C2 maintenance auto enable tests let the pump run at 5,500 RPM (Revolutions Per Minute) with the switch in AUTO.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

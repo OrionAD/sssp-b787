@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-24-00-04a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "24",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-24-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Closets, Partitions, and Outlets - Service Outlets \u2013 Component Description\nSystems Description Section\n787Closets, Partitions, and Outlets - Service Outlets\nComponent Description\nDescription1.PurposeService outlets give electrical power to servicing and maintenance equipment on the ground.2.GeneralThese RPDU (Remote Power Distribution Unit)s supply 115V (Volts)AC (Alternating Current), 400 Hz (Hertz) power to the service outlets:\u25cfRPDU (Remote Power Distribution Unit) 76 (right AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 1R\u25cfRPDU (Remote Power Distribution Unit) 22 (right AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 2R\u25cfRPDU (Remote Power Distribution Unit) 32 (right AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 3R\u25cfRPDU (Remote Power Distribution Unit) 42 (right AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 4R\u25cfRPDU (Remote Power Distribution Unit) 75 (left AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 1L\u25cfRPDU (Remote Power Distribution Unit) 21 (left AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 2L\u25cfRPDU (Remote Power Distribution Unit) 31 (left AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 3L\u25cfRPDU (Remote Power Distribution Unit) 41 (left AC (Alternating Current) bus) \u2013PED (Passenger Entry Door) 4L\u25cfRPDU (Remote Power Distribution Unit) 75 (right AC (Alternating Current) bus) \u2013OFCR (Overhead Flight Crew Rest)\u25cfRPDU (Remote Power Distribution Unit) 41 (left AC (Alternating Current) bus) \u2013OFAR (Overhead Flight Attendant Rest)\u25cfRPDU (Remote Power Distribution Unit) 71 (left AC (Alternating Current) bus) \u2013 forward EE (Electronic Equipment) compartment\u25cfRPDU (Remote Power Distribution Unit) 33 (left AC (Alternating Current) bus) \u2013 aft EE (Electronic Equipment) compartment.Figure\u00a01\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - SERVICE OUTLETS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - SERVICE OUTLETS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-13-00a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-13-00A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Shoulder Duct Heater \u2013 Component Description\nSystems Description Section\n787Flight Deck Shoulder Duct Heater\nComponent Description\nDescription1.PurposeThe flight deck shoulder duct heater gives heated air to the shoulder area of the captain and first officer.2.GeneralThe flight deck shoulder duct heater is an in-line electric heater. It is in the air supply duct on the left and right sides of the flight compartment below the outboard floor areas. There is a heater for the captain and a heater for the first officer. The inlets of the heaters are the conditioned air supply duct. The outlets of the heaters are the ducts that go to the two outlets at the window posts between the side windows and the forward windows.The control of the heaters is from the shoulder heater controls on the P13 and P14 panels. The CCS (Common Core System) uses control panel input to control heater power through RPDU (Remote Power Distribution Unit)s. The CCS (Common Core System) receives temperature and overheat data from the heaters through RDC (Remote Data Concentrator)s.The shoulder heaters get power from 3-phase 115V (Volts)AC (Alternating Current), and are rated at 1,000 W (Watts).These are the components in the shoulder heaters:\u25cf3-phase heater element\u25cfIn-line fuses on two of the heater feed cables, rated at 377\u00b0F (192\u00b0C)\u25cfBi-metallic thermal switch that opens at 180\u00b0F (82\u00b0C) and closes at 165\u00b0F (74\u00b0C)\u25cfVariable thermal resistor.An RDC (Remote Data Concentrator) monitors the bi-metallic thermal switch to give a shoulder duct heater overheat message on the HDD (Head-Down Display).The RDC (Remote Data Concentrator) monitors the variable thermal resistor to give heater on/off data to the maintenance pages on the HDD (Head-Down Display).The flight deck in-line shoulder heaters do not operate for these conditions:\u25cfAirplane on ground\u25cfBoth lower recirculation fans off\u25cfAVS (Alternate Ventilation System) operates\u25cfTwo or fewer CAC (Cabin Air Compressor)s and one lower recirculation fan operate.Figure\u00a01\u00a0\u00a0FLIGHT DECK SHOULDER DUCT HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SHOULDER DUCT HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

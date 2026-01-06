@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-03a-110a-a_007-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-03A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - Multifunction Keypad \u2013 Operation\nSystems Description Section\n787Flight Management Function - Multifunction Keypad\nOperation\nDescription1.GeneralYou use the MFK (Multi-Function Keypad) to do these FMF (Flight Management Function)s:\u25cfEnter or clear data in the CDU (Control Display Unit) scratchpad\u25cfHighlight and select CDU (Control Display Unit) keys and data fields\u25cfNavigate between CDU (Control Display Unit) pages in the same family\u25cfExecute flight plan data.2.Alphanumeric KeypadUse the alphanumeric keypad to enter data in the scratchpad of an onside CDU (Control Display Unit) display. These are the keys and their functions:\u25cfNumeric keys (0 through 9) \u2013 use these keys to enter numbers. Other characters are the decimal, plus sign, and minus sign. To enter a minus sign, push the +/- key one time. To enter a plus sign, push the +/- key two times.\u25cfAlphabet keys (A through Z) \u2013 use these keys to enter letters from the alphabet\u25cfSP (space) \u2013 enters an underscore character\u25cf/ (slash) \u2013 use this character when a slash entry is necessary. An example would be ILS (Instrument Landing System) frequency/course.\u25cfDEL (delete) \u2013 use this key to delete data from a CDU (Control Display Unit) data field. Highlight the data you will delete. Push DEL to enter DELETE into a blank scratchpad. Push the cursor control switch or enter key to delete the highlighted data.\u25cfCLR (clear) \u2013 use this key to clear data from the CDU (Control Display Unit) scratchpad. Push one time to clear the last character only. Push and hold the CLR key to clear all data in the scratchpad.3.Cursor Control and Enter KeyUse the cursor control to move the highlight box on the CDU (Control Display Unit). Push the cursor control switch or the ENTER key to do the action in the highlighted field.4.Previous Page/Next PageSome CDU (Control Display Unit) display groups have more than one page. If there is more than one page in the display group, the current page and the total number of pages show on the CDU (Control Display Unit) display. Use the PREV PAGE/NEXT PAGE keys to go between these pages. These keys operate in the same way as the PREV PAGE/NEXT PAGE keys on the CDU (Control Display Unit) display.5.Execute Key and Light BarUse this key to make entered flight plan data active. The key is active only when the light bar on the key is on. This key operates in the same way as the EXEC key on the CDU (Control Display Unit) display.Figure\u00a01\u00a0\u00a0FMF SYSTEM - OPERATION - MULTIFUNCTION KEYPAD\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FMF SYSTEM - OPERATION - MULTIFUNCTION KEYPADLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-11-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "11",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-11-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Engine Fire Detection System \u2013 Component Location\nSystems Description Section\n787Engine Fire Detection System\nComponent Location\nDescription1.Engine Left SideThese components of the fire detection system are on the left side of the engine:\u25cfDLODS (Duct Leak Overheat Detection System)\u25cfEngine fire and overheat detector assemblies.2.Engine Right SideThese components of the fire detection system are on the right side of the engine:\u25cfEngine fire and overheat detector assemblies.3.PylonAn engine fire and overheat detector assembly is on the lower surface of the engine pylon.Figure\u00a01\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

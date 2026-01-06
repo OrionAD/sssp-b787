@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-03a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Orifice \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Orifice\nComponent Description\nDescription1.PurposeThe flow orifices make sure that each fuel tank receives the correct quantity of NEA (Nitrogen Enriched Air). Of 100 percent NEA (Nitrogen Enriched Air) flow:\u25cf60 percent goes to the center tank\u25cf20 percent goes to each of the two main tanks.2.GeneralEach fuel tank has a flow orifice and an in-line check valve. The orifice has a housing machined out of an aluminum block that aligns with couplings to the distribution tubing of each tank. The orifices in each tank have different dimensions to adjust the NEA (Nitrogen Enriched Air) flow rate into the related tank. The orifices are 1.2\u00a0in. (3.0\u00a0cm) to 1.8\u00a0in. (4.6\u00a0cm) in diameter to manage the NEA (Nitrogen Enriched Air) flow proportions to the fuel tanks.The left and right main fuel tank orifices are between ribs 8 and 9 in each wing. The center tank orifice is between ribs 1 and 2 on the right wing side of the center tank.The flow orifice for a tank regulates the percentage of NEA (Nitrogen Enriched Air) that goes to that tank. The main tank flow orifices are smaller in dimension than the center tank flow orifice.Access to the left and right main tank orifice is through tank access panel 531DB and 631DB. Access to the center tank orifice is through tank access panel 631AB.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ORIFICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ORIFICE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ORIFICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ORIFICE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

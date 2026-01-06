@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-14a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-14A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid Supply Check Valve \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid Supply Check Valve\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid supply check valve in each system makes sure that the PECS (Power Electronics Cooling System) cooling fluid flows in only one direction from the ram air liquid-to-air HX (Heat Exchanger) (PECS (Power Electronics Cooling System)HX (Heat Exchanger)). The supply check valve is in the PECS (Power Electronics Cooling System) fluid supply line from the HX (Heat Exchanger).2.GeneralThere is a supply check valve downstream of each of the two ram air HX (Heat Exchanger)s. The inlet to the valve is the fluid that flows out of the ram air HX (Heat Exchanger). The outlet of the valve is the line to the connection with the line from the PECS (Power Electronics Cooling System) liquid temperature control and 3-way diverter valve (TCV (Temperature Control Valve)). The fluid flows out of the check valve to the connection with the bypass outlet of the TCV (Temperature Control Valve). The mixed fluid then continues through the cooling fluid supply lines.There is no external control of the valve.Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID SUPPLY CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID SUPPLY CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

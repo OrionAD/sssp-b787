@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-05a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Recirculation System - Upper Recirculation Fan \u2013 Component Description\nSystems Description Section\n787Recirculation System - Upper Recirculation Fan\nComponent Description\nDescription1.PurposeThe upper recirculation fan pulls air from the passenger compartment crown area and sends it into the main air distribution system.2.GeneralThe upper recirculation fan is in the crown area of the passenger compartment. The filtered inlet air is from the crown area. The outlet of the recirculation fan goes through the recirculation air duct to the main air distribution system. The CCS (Common Core System) controls the upper recirculation fan with P5 mode selection data. Control of the fan speed is a function of the cabin pressure. At lower cabin pressures, the fan speed is lower. The fan speed decreases to the override value of 10,500 RPM (Revolutions Per Minute) under these conditions:\u25cfDuring MES (Main Engine Start)\u25cfWhen the airplane gets ground power from one or two external power sources.The fan normally operates when the switch is on except when there is a malfunction or when the AVS (Alternate Ventilation System) operates.Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - UPPER RECIRCULATION FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - UPPER RECIRCULATION FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

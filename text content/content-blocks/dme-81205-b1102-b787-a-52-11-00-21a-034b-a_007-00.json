@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-21a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-21A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Flight Lock Mechanism \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Flight Lock Mechanism\nComponent Description\nDescription1.Purpose The PED (Passenger Entry Door) flight lock mechanism prevents operation of the PED (Passenger Entry Door) handle when the airplane is in flight.2.GeneralAt the beginning of the flight, when the EPAS (Emergency Power Assist System) module supplies electrical power to the solenoid actuator, it retracts to engage the flight lock lever with the handle cam. The flight lock actuator stays in the full retract (engaged) position until power is removed from the actuator or until the EPAS (Emergency Power Assist System) module commands the flight lock to disengage. Actuator retraction is opposed by a compression spring in the actuator and by a torsion spring on the lever pivot. These springs provide redundant fail-safe return of the flight lock actuator and lever to the disengaged position when electrical power is removed or when the EPAS (Emergency Power Assist System) module commands the flight lock to disengage. The flight lock commands depend on aircraft speed, engine running, and condition of flight lock sensors. For the flight lock engage command to be given, both of these conditions must exist:\u25cfTwo of three sources for airspeed must show 80 knots.\u25cfOne of three sources for one engine must show that the engine is running.The flight lock indication system consists of two proximity sensors on the door structure. One is for engaged and the other for disengaged. When the flight lock is commanded to engage, a validation of proper target NEAR on the engaged sensor is done. Also, when the flight lock is commanded to disengage, a validation of proper target NEAR for the disengaged sensor is done. If, after three attempts to command the flight lock to engage, the target NEAR signal for the engaged sensor is not correct, the EPAS (Emergency Power Assist System) module removes power for the remainder of that flight. If there is any disagreement of flight lock command and the sensor data, there is a status message. After activation, the power level is decreased to decrease electrical heating.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR FLIGHT LOCK MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR FLIGHT LOCK MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-02a-042a-a_003-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-02A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "ADS - Air Data Module \u2013 Description of Function\nSystems Description Section\n787ADS - Air Data Module\nDescription of Function\nDescription1.Functional DescriptionThe air pressure comes in through the pneumatic pressure line to the pressure sensor. The pressure sensor sends an analog pressure signal to the dual channel A/D (Analog to Digital) converter. The dual channel A/D (Analog to Digital) converter changes the analog signal to a digital signal. The digital pressure signal goes to the custom pressure processor. The custom pressure processor outputs an ARINC (Aeronautical Radio Incorporated) 429 pressure signal to the ARINC (Aeronautical Radio Incorporated) 429 output interface. The ARINC (Aeronautical Radio Incorporated) 429 output interface sends the ARINC (Aeronautical Radio Incorporated) 429 pressure signal to the ACE (Actuator Control Electronics)s. The ACE (Actuator Control Electronics)s are in the FCE (Flight Control Electronics)s.The ADM (Air Data Module) finds faults that cause output data to not be correct. Fault data goes to the CMCF (Central Maintenance Computing Function) through the FCE (Flight Control Electronics)s.Figure\u00a01\u00a0\u00a0Air Data System - ADM - Functional Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Air Data System - ADM - Functional DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

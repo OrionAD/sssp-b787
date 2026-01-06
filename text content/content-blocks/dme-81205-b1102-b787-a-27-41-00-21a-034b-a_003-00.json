@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-21a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-21A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Horizontal Stabilizer Load Sensors \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Horizontal Stabilizer Load Sensors\nComponent Description\nDescription1.PurposeThree horizontal stabilizer load (integrity) sensors detect attachment failures. The load (integrity) sensors detect large wear or structural failure of the primary load path.2.GeneralThe electrical load sensors are LVDT (Linear Variable Differential Transformer)s that detect gross wear or structural failure of the primary load path. One sensor is on the top of the HSTA (Horizontal Stabilizer Trim Actuator) upper gimbal. The other two sensors are at the bottom of the HSTA (Horizontal Stabilizer Trim Actuator) lower gimbal. When one of these sensors detects a failure, the applicable EICAS (Engine Indication and Crew Alerting System) message shows on the EICAS (Engine Indication and Crew Alerting System) display.3.Upper Load Sensor The upper load sensor is on the upper secondary lug of the upper gimbal. Displacement between the upper secondary lug and tie rod beyond a set threshold is a failure. The upper sensor is monitored by the interfacing FCE (Flight Control Electronics) cabinets.4.Lower Load Sensors The two lower load sensors are on the lower secondary lug, which is attached to the secondary nut of the lower gimbal. Displacement between the primary ballnut and the secondary ballnut beyond a set threshold is a failure. The lower load sensors are monitored by EMCU (Electric Motor Control Unit) L2.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER LOAD SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - HORIZONTAL STABILIZER LOAD SENSORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

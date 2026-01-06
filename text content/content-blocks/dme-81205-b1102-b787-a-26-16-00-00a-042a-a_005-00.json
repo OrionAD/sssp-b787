@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-16-00-00a-042a-a_005-00",
+  "ata": "26",
+  "subAta": "16",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-16-00-00A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Smoke Detection \u2013 Description of Function\nSystems Description Section\n787Cargo Compartment Smoke Detection\nDescription of Function\nDescription1.PurposeThe cargo compartment smoke detection system uses smoke detectors that are strategically located throughout the cargo compartments to detect smoke and temperature. If smoke or high temperature is detected in a cargo compartment, the CFPS (Cargo Fire Protection System) control function activates a fire condition.2.DescriptionThe CFPS (Cargo Fire Protection System) control function in the CCR (Common Computing Resource) cabinets controls and monitors the cargo compartment smoke detection system.The smoke detector uses two different wavelengths of light from a blue LED (Light Emitting Diode) and a red LED (Light Emitting Diode). The two wavelengths make different reflections if they are from smoke or from non-smoke particles. When smoke particles go into the labyrinth, the smoke detector makes an analysis of the reflection and determines if it is from smoke or from non-smoke particles. A different circuit monitors the ambient temperature.The MCU (Microprocessor Control Unit) inside each smoke detector sends data to the CCS (Common Core System). The MCU (Microprocessor Control Unit) has an LED (Light Emitting Diode) status light and an air temperature sensor. You see the LED (Light Emitting Diode) status light through a light pipe on the bottom of the smoke detector case. The LED (Light Emitting Diode) status light shows as green or red light.An alert signal can come from a combination of smoke and temperature sensors.An alert signal from the aft cargo compartment can come from the smoke detectors in the aft and bulk cargo compartments.If two or more smoke detectors in a compartment detect smoke or temperature that is more than 100\u00baC, the CFPS (Cargo Fire Protection System) control function activates a cargo fire condition. If one detector has failed, only one detector is needed to activate a fire condition.The cargo smoke detection system does an automatic BIT (Built-In-Test) of these:\u25cfDetection elements\u25cfInterface electronics\u25cfSystem logic.The automatic BIT (Built-In-Test) operates when electrical power is activated and after a power interruption. A manual test is done using the FIRE/OVHT TEST switch in the flight deck.The smoke detectors get 28V (Volts)DC (Direct Current) input power from these:\u25cfLeft main DC (Direct Current) bus\u25cfRight main DC (Direct Current) bus.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

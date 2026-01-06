@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-14a-034b-a_006-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-14A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Hydraulic Fuse \u2013 Component Description\nSystems Description Section\n787PFCF - Hydraulic Fuse\nComponent Description\nDescription1.PurposeThe hydraulic fuse prevents the loss of all system hydraulic fluid if there is a leak in a related hydraulic line.2.GeneralHydraulic fuses monitor flow rate and close if the rate is too high. They will reset when the flow drops. During normal operation, a fuse remains open and does not affect system performance. If there is a major leak in the pressure line downstream of the fuse, the fuse closes and preserves operation of the upstream hydraulic system.There are four fuses (one left, two center, one right) installed in the wings. Hydraulic fuses are installed in the left and right pressure lines to the left and right outboard aileron PCU (Power Control Unit)s, and center pressure lines to the left and right inboard aileron PCU (Power Control Unit)s. The fuses preserve system integrity if there is a major leak in the outboard wing.One hydraulic fuse is installed in the center system pressure line to the rudder PCU (Power Control Unit). The purpose of this fuse is to preserve the integrity of the center system if there is a major leak in the vertical stabilizer.Figure\u00a01\u00a0\u00a0PFCF - HYDRAULIC FUSE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - HYDRAULIC FUSE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

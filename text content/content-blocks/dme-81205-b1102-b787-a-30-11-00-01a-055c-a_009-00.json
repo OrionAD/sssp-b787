@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-01a-055c-a_009-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-01A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System \u2013 Component Location\nSystems Description Section\n787Wing Ice Protection System\nComponent Location\nDescription1.Leading Edge of WingThere are four TWB (Translating Wire Bundle)s attached to the leading edge of the front spar for these slats on the left wing:\u25cf2\u25cf3\u25cf4\u25cf5.There are four TWB (Translating Wire Bundle)s attached to the leading edge of the front spar for these slats on the right wing:\u25cf8\u25cf9\u25cf10\u25cf11.Each of the slats has these heater mats:\u25cfInboard\u25cfCenter\u25cfOutboard.Each of the heater mats attaches to an erosion shield.2.Aft Equipment CenterThe WIPCU (Wing Ice Protection Controller Unit) is in the aft EE (Electronic Equipment) bay. The wing ice protection controller cards are in the WIPCU (Wing Ice Protection Controller Unit).Figure\u00a01\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

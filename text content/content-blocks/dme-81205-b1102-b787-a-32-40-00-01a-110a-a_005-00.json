@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-40-00-01a-110a-a_005-00",
+  "ata": "32",
+  "subAta": "40",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-40-00-01A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Wheels and Brakes System - Indication \u2013 Operation\nSystems Description Section\n787Wheels and Brakes System - Indication\nOperation\nDescription1.Landing Gear SynopticThe landing gear synoptic shows tire pressure for each wheel and brake temperature indications for the main landing gear wheels.The tire pressure indication for a wheel changes to amber for each of these conditions:\u25cfLow tire pressure (less than 100 PSI (Pounds per Square Inch))\u25cf25 percent less tire pressure than the other tire on a MLG (Main Landing Gear) truck axle\u25cf12 percent less tire pressure than the other tire on the NLG (Nose Landing Gear)\u25cf18 percent less tire pressure than the average of all tires on the same MLG (Main Landing Gear) truck.Brake temperature shows as a decimal display (0.0 to 9.9) and a related symbol show for each main wheel. Normal brake temperatures show as an empty white box with the hottest brake on an MLG (Main Landing Gear) truck as solid white. A brake overheat indication shows as a solid amber box. The brake temperature is blank and the symbol shows normal if the related brake data is not valid.The BRAKE TEMP advisory message shows on EICAS (Engine Indication and Crew Alerting System) with a brake temperature indication of 5.0 or more. The BRAKE TEMP advisory message stays on until the brake temperature indication is 3.0 or less. A related brake message can show above the brake temperature indication.These messages can show adjacent to a main wheel symbol:\u25cfBRAKE \u2013 a BSCU (Brake System Control Unit) senses a loss of brake function, or the brake is deactivated\u25cfASKID \u2013 a BSCU (Brake System Control Unit) senses an antiskid fault, or there is a communication fault from the MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator).2.Landing Gear Brakes Maintenance PageThe landing gear brakes maintenance page shows this brake data:\u25cfBRAKE PEDAL POSITION (DEG), CAPT, and F/O\u25cfPARK BRAKE, HANDLE position \u2013 blank if related data is not valid\u25cfPARK BRAKE, BRAKES status\u25cfTIRE PRESS (pressure) in each nose wheel symbol\u25cfBRAKE TEMP (temperature), TIRE PRESS (pressure), and % BRAKE LIFE show in each main wheel symbol\u25cf% EBA (electric brake actuator) FORCE shows adjacent to each main wheel symbol.These messages can show next to a wheel symbol:\u25cfBRAKE \u2013 loss of more than one EBA (Electric Brake Actuator) on a brake or an EBA (Electric Brake Actuator) retract failure (main wheel symbol only)\u25cfASKID \u2013 antiskid control fault (main wheel symbol only)\u25cfAXLE RDC \u2013 loss of all related MLG (Main Landing Gear) axle RDC (Remote Data Concentrator) functions (nose or main wheel symbol)\u25cfBRAKE DEAC \u2013 ground test deactivation of a brake (main wheel symbol only)\u25cfDEAC \u2013 ground test deactivation of one EBA (Electric Brake Actuator) on a brake (main wheel symbol only)\u25cfEBA \u2013 loss of one EBA (Electric Brake Actuator) on a brake (main wheel symbol only).Related auto-event messages can show at the bottom of the page.Figure\u00a01\u00a0\u00a0WHEELS AND BRAKES SYSTEM - INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS AND BRAKES SYSTEM - INDICATION - OPERATIONFigure\u00a02\u00a0\u00a0WHEELS AND BRAKES SYSTEM - INDICATION - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS AND BRAKES SYSTEM - INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

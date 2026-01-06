@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-31-00-06a-018a-a_009-00",
+  "ata": "35",
+  "subAta": "31",
+  "system": "Oxygen",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-31-00-06A-018A-A_009-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Portable Oxygen System \u2013 Introduction\nSystems Description Section\n787Portable Oxygen System\nIntroduction\nDescription1.PurposeThe portable oxygen system gives cabin crews a source of oxygen to move around the airplane during these conditions:\u25cfCabin depressurization\u25cfSmoke/fume conditions\u25cfMedical needs.2.Abbreviations and Acronyms\u25cfLED (Light Emitting Diode)\u25cfLPM (Liters Per Minute)\u25cfPSIG (Pounds per Square Inch Gauge)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0PORTABLE OXYGEN SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE OXYGEN SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

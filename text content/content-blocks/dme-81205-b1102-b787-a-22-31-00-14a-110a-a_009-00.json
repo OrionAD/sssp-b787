@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-14a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-14A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Flight Level Change \u2013 Operation\nSystems Description Section\n787Thrust Management System - Flight Level Change\nOperation\nDescription1.GeneralUse the AFDS (Autopilot Flight Director System)MCP (Mode Control Panel) to make the selection of a FLCH (Flight Level Change).2.Mode SelectionThe TMS (Thrust Management System) sends A/T (Auto throttle) servo control motor commands to control the engine thrust during these conditions:\u25cfA/T (Auto throttle) ARM switches are on\u25cfAn A/P (Autopilot) or FD (Flight Director) switch is active\u25cfFLCH (Flight Level Change) mode select switch is active\u25cfThe airplane is in the air.3.OperationWhen you push the FLCH (Flight Level Change) mode select switch on the MCP (Mode Control Panel), the IAS (Indicated Airspeed)/Mach window shows the CAS (Computed Airspeed). The TMS (Thrust Management System) uses the difference between the airplane altitude and the altitude selection on the MCP (Mode Control Panel) to calculate a vertical speed to capture the MCP (Mode Control Panel) altitude. The AFDS (Autopilot Flight Director System) controls the speed through elevators to maintain the current airspeed. The A/T (Auto throttle) control laws calculate a thrust that makes a vertical speed to complete the altitude change in 120 seconds if possible. The A/T (Auto throttle) command cannot exceed the thrust limit mode.If an override occurs while in the FLCH (Flight Level Change) mode, these conditions occur:\u25cfThe power is removed from the A/T (Auto throttle) servo control motors\u25cfThe A/T (Auto throttle) mode annunciation changes to HOLDThe A/T (Auto throttle) mode HOLD shows when the throttle command moves the throttles to the aft mechanical stop.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - FLIGHT LEVEL CHANGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - FLIGHT LEVEL CHANGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-07a-110a-a_006-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-07A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - Systems Information Manager \u2013 Operation\nSystems Description Section\n787DCMF - Manager - Systems Information Manager\nOperation\nDescription1.GeneralThe Systems Information Manager shows a summary of status messages from all Manager pages. The status field shows the most recent 27 status messages.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - SYSTEMS INFORMATION MANAGER - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - SYSTEMS INFORMATION MANAGER - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

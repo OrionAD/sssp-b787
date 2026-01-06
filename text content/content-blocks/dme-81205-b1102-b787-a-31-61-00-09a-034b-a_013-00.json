@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-09a-034b-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-09A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Cursor Control Device \u2013 Component Description\nSystems Description Section\n787Primary Display System - Cursor Control Device\nComponent Description\nDescription1.PurposeUse the CCD (cursor control device) to control the cursor and make selections on these displays on the same side the panel is on:\u25cfInboard HDD (Head-Down Display)\u25cfPart of the lower HDD (Head-Down Display)\u25cfEFB (Electronic Flight Bag).The cursor cannot go on the EICAS (Engine Indication and Crew Alerting System) display or on a PFD (Primary Flight Display).There are two CCD (cursor control device)s, one for the captain and one for the first officer.2.Controls and IndicationsThe CCD (cursor control device) has these controls and indications:\u25cfCursor location switches (4) and related indicator lights\u25cfTouchpad\u25cfCursor select switches (2), one on either side of the CCD (cursor control device).To control the cursor, move your finger across the touchpad.The captain and the first officer each have a unique cursor symbol.3.Functional DescriptionThe CCD (cursor control device)s have touchpads and selector switches to make selections on the MFD (Multi Function Display) and EFB (Electronic Flight Bag). The CCD (cursor control device)s also send 5V (Volts)DC (Direct Current) power to the lightplates on other modules on the aisle stand. The captain and first officer CCD (cursor control device)s are not the same part number. The two CCD (cursor control device)s are not interchangeable.Cursor position and button data goes to two RDC (Remote Data Concentrator)s through the ARINC (Aeronautical Radio Incorporated) 429 data buses. This data also goes to the EFB (Electronic Flight Bag)EU (Electronics Unit) on the side the CCD (cursor control device) is on. This controls the EFB (Electronic Flight Bag) on the side the CCD (cursor control device) is on.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CURSOR CONTROL DEVICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CURSOR CONTROL DEVICE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

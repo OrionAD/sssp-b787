@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-21a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-21A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - MLG Door Open Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - MLG Door Open Proximity Sensor\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) door open proximity sensor gives an output for these conditions:\u25cfMLG (Main Landing Gear) body door open\u25cfMLG (Main Landing Gear) body door not open.2.GeneralTwo MLG (Main Landing Gear) body door open proximity sensors are part of the same sensor assembly at each MLG (Main Landing Gear) body door. A linkage connects a target in the assembly to a hinge on the MLG (Main Landing Gear) body door. The target moves to a sensor near position approximately 10 degrees from the full open position of the MLG (Main Landing Gear) body door.The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function uses this data to start the extend or retract sequence of the main gear.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG DOOR OPEN PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG DOOR OPEN PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

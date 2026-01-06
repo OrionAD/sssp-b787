@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-13-00-00a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "13",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-13-00-00A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integral Panel Lights \u2013 Component Description\nSystems Description Section\n787Integral Panel Lights\nComponent Description\nDescription1.PurposeThe integral panel lights give light to these panel areas:\u25cfSwitches\u25cfSelectors\u25cfIndicators.2.Physical DescriptionThe lights are part of the lightplates. The integral panel lights are LED (Light Emitting Diode)s. The front of each lightplate has etched letters and cutouts for selectors and indicators. The back has an electrical connector and a circuit board. If an integral panel light fails, you must replace the panel.The integral panel lights get power from RPDU (Remote Power Distribution Unit)s. The control panels send signals through the CDN (Common Data Network) to the CCR (Common Computing Resource). A panel lighting hosted function in the CCR (Common Computing Resource) sends brightness signals on the CDN (Common Data Network) to the integral light panels.Figure\u00a01\u00a0\u00a0INTEGRAL PANEL LIGHTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRAL PANEL LIGHTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

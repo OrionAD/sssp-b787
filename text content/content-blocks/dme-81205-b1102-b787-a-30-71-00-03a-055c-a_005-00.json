@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-03a-055c-a_005-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-03A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating \u2013 Component Location\nSystems Description Section\n787Water/Waste Heating\nComponent Location\nDescription1.Forward Cargo Compartment The water lines in the forward cargo compartment ceiling area have heaters and two temperature sensors.2.Wing BoxThe water lines in the area above the wing box have heaters and a temperature sensor.3.Aft Cargo CompartmentThe water lines in the aft cargo compartment ceiling area have heaters and two temperature sensors.4.Bulk Cargo CompartmentThe water lines in the bulk cargo compartment ceiling area have heaters. There is a temperature sensor near the water pumps.Figure\u00a01\u00a0\u00a0WASTE WATER - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WASTE WATER - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

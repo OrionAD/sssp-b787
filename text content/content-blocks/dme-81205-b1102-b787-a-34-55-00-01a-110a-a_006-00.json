@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-01a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-01A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DME System - Displays \u2013 Operation\nSystems Description Section\n787DME System - Displays\nOperation\nDescription1.GeneralThe DME (Distance Measuring Equipment) data shows on these displays:\u25cfPFD (Primary Flight Display)\u25cfHUD (Head-Up Display)\u25cfND (Navigation Display).2.Primary Flight Display and Head-Up DisplayThe DME (Distance Measuring Equipment) distance shows on the PFD (Primary Flight Display) and HUD (Head-Up Display) when the ILS (Instrument Landing System) receivers are tuned to a colocated DME (Distance Measuring Equipment) and localizer facility.The PFD (Primary Flight Display) and HUD (Head-Up Display) show paired ILS (Instrument Landing System) - GLS (GNSS Landing System)DME (Distance Measuring Equipment) data. The DME (Distance Measuring Equipment) data shows in the upper left corner of the PFD (Primary Flight Display) and the HUD (Head-Up Display).Dashes show for the DME (Distance Measuring Equipment) distance indications when the DME (Distance Measuring Equipment) distance output cannot be determined. This is a NCD (No Computed Data) condition.3.Navigation DisplayThe DME (Distance Measuring Equipment) distances show on the ND (Navigation Display) in the centered or expanded MAP mode when you select the VOR (VHF Omnidirectional Range)L (Left) or the VOR (VHF Omnidirectional Range)R (Right) from the ND (Navigation Display) drop-down menu.The DME (Distance Measuring Equipment) data does not show in the PLAN mode. The DME (Distance Measuring Equipment) data paired with the left VOR (VHF Omnidirectional Range) shows in the lower left corner. The DME (Distance Measuring Equipment) data paired with the right VOR (VHF Omnidirectional Range) shows in the lower right corner.Select left or right VOR (VHF Omnidirectional Range) from the pull-down menu on the ND (Navigation Display) to show the VOR (VHF Omnidirectional Range) and its paired DME (Distance Measuring Equipment) data.Dashes show when the DME (Distance Measuring Equipment) distance is NCD (No Computed Data).4.FMFThe FMF (Flight Management Function) CDU POS REF page 2/4 shows the identifiers of the DME (Distance Measuring Equipment) stations used for FMC (Flight Management Computer) position updates.5.Fail FlagsThese are the indications when a DME (Distance Measuring Equipment) interrogator or antenna fails:\u25cfDME (Distance Measuring Equipment) distance data does not show\u25cfAn amber DME (Distance Measuring Equipment)L (Left) or DME (Distance Measuring Equipment)R (Right) fail flag shows on the lower part of the ND (Navigation Display)\u25cfA DME (Distance Measuring Equipment) flag shows on the PFD (Primary Flight Display)\u25cfA DME (Distance Measuring Equipment) flag shows on the HUD (Head-Up Display).Figure\u00a01\u00a0\u00a0DME - OPERATIONAL DISPLAYS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DME - OPERATIONAL DISPLAYSFigure\u00a02\u00a0\u00a0DME - FAIL INDICATIONS - PFD\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DME - FAIL INDICATIONS - PFDFigure\u00a03\u00a0\u00a0DME FAIL FLAGS - NAVIGATIONAL DISPLAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0DME FAIL FLAGS - NAVIGATIONAL DISPLAYFigure\u00a04\u00a0\u00a0DME FAIL FLAG - HEAD UP DISPLAY\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0DME FAIL FLAG - HEAD UP DISPLAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

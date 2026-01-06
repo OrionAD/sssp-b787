@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-36a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-36A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Quick Test \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Quick Test\nOperation\nDescription1.GeneralThe QUICK TEST operation is a static picture of the operation of the CSS (Cabin Services System). The system does not stop operating while this test operates.The HMD (Health Management Database) function of the CSS (Cabin Services System) keeps the results of this test. It can keep a maximum of 1,000 faults from the QUICK TEST operation.The START TEST button causes the QUICK TEST function to start.These are the indications during the test:\u25cfThe timer goes to 00:00.\u25cfThe timer operates until the test stops.\u25cfThe time that the test operates shows in the Elapsed Time box.\u25cfThe status bar shows \u201cQuick Test is operating.\u201dThese buttons do not operate during the test:\u25cfSAVE\u25cfPRINT\u25cfSTART TEST.2.Test Fails to CompleteThese are the indications when the test starts and cannot complete because of a fault:\u25cfThe status bar shows \u201cTest did not complete.\u201d\u25cfThe START TEST button operates.\u25cfThe timer goes to 00:00.3.Test Complete \u2013 No Faults ReportedThese are the indications when the test completes and does not give a report of the faults:\u25cfThe status bar shows \u201cTest did not report faults.\u201d\u25cfThe START TEST button operates.\u25cfThe timer goes to 00:00.4.Test Complete \u2013 CorrectThese are the indications when the test operates correctly:\u25cfIf there are faults, the first fault is on the screen.\u25cfIf there are no faults, \u201cNo faults to display\u201d is on the screen.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - QUICK TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - QUICK TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

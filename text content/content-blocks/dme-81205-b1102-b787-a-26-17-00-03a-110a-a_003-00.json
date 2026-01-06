@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-03a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-03A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System - Indication \u2013 Operation\nSystems Description Section\n787Wheel Well Fire Detection System - Indication\nOperation\nDescription1.GeneralIf the WWFDS (Wheel Well Fire Detection System) senses a fire condition, these are the flight deck indications:\u25cfAural fire bell sounds\u25cfMaster warning lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.If the WWFDS (Wheel Well Fire Detection System) senses an overheat condition, these are the flight deck indications:\u25cfAural caution message sounds\u25cfMaster caution lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.An advisory message shows on the EICAS (Engine Indication and Crew Alerting System) display if there is a failure or loss of the left or right WWFDS (Wheel Well Fire Detection System) and the FIRE/OVHT test switch is pushed.The master warning lights and fire bell are inhibited during a segment of the takeoff. When the inhibit is removed, the master warning lights and fire bell operate if the fire condition continues.The wheel well fire detection maintenance page gives the following information:\u25cfLeft and right MLG (Main Landing Gear) wheel well fire detector information\u25cfLeft and right MLG (Main Landing Gear) brake temperatures\u25cfLeft and right MLG (Main Landing Gear) tire pressures.Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

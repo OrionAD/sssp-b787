@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-08a-034b-a_007-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Jack Interphone Module \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Jack Interphone Module\nComponent Description\nDescription1.PurposeThe jack interphone module lets the flight crew connect handsets and headphones.2.GeneralThere are jack interphone modules at these crew stations:\u25cfCaptain\u25cfFirst officer\u25cfFirst observer\u25cfSecond observer.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - JACK INTERPHONE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - JACK INTERPHONE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

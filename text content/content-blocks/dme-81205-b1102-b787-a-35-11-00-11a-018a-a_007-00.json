@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-11a-018a-a_007-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-11A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System \u2013 Introduction\nSystems Description Section\n787Crew Oxygen System\nIntroduction\nDescription1.PurposeThe crew oxygen system supplies emergency oxygen to the flight deck to the two flight crew members (the captain and first officer) and two observers. The flight crew oxygen system provides oxygen if cabin pressure is lost or if there is smoke or poisonous conditions.2.Abbreviations and Acronyms\u25cfASO (Airline Selectable Option)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEE (Electronic Equipment)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFWD (Forward)\u25cfHDD (Head-Down Display)\u25cfHA (Hosted Application)\u25cfLPM (Liters Per Minute)\u25cfPSI (Pounds per Square Inch)\u25cfPSIG (Pounds per Square Inch Gauge)\u25cfQD (Quick Disconnect)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSOV (Shutoff Valve)\u25cfV (Volts).Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

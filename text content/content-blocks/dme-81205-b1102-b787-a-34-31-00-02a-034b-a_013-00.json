@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-02a-034b-a_013-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-02A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - Integrated Navigation Radio Receiver \u2013 Component Description\nSystems Description Section\n787INR System - Integrated Navigation Radio Receiver\nComponent Description\nDescription1.PurposeThere are two INR (Integrated Navigation Radio) receivers.The INR (Integrated Navigation Radio) receivers receive and process this data:\u25cfGNSS (Global Navigation Satellite System)/GPS (Global Positioning System)\u25cfILS (Instrument Landing System)\u25cfGLS (GNSS Landing System)\u25cfVOR (VHF Omnidirectional Range)\u25cfMB (Marker Beacon).2.DescriptionThese are the dimensions and weight of the INR (Integrated Navigation Radio):\u25cfLength (maximum): 10.8\u00a0in. (27.4\u00a0cm)\u25cfWidth (maximum): 4.8\u00a0in. (12.2\u00a0cm)\u25cfHeight (maximum): 7.6\u00a0in. (19.3\u00a0cm)\u25cfWeight (maximum): 13.6\u00a0lb (6.2\u00a0kg).The INR (Integrated Navigation Radio)s get 28V (Volts)DC (Direct Current) power from the PCM (Power Conditioning Module). The PCM (Power Conditioning Module)s are in the FCE (Flight Control Electronics) cabinets.The two INR (Integrated Navigation Radio)s are the same. The program pins tell the system the INR (Integrated Navigation Radio) location. 3.Controls and IndicationsThe INR (Integrated Navigation Radio) receiver has LED (Light Emitting Diode)s on the front panel for fault annunciations. Maintenance personnel do not use these indications on the 787. Maintenance personnel use the CMCF (Central Maintenance Computing Function) for test and fault isolation of the INR (Integrated Navigation Radio) system.The INR (Integrated Navigation Radio)s have these front panel controls and indications:\u25cfTest switch\u25cfINR STATUS indication\u25cfCONTROL FAULT indication\u25cfANTENNA FAULT indication.The INR (Integrated Navigation Radio) has these types of connections on the front panel:\u25cfUSB (Universal Serial Bus)\u25cfEthernet.4.CoolingCooling for the INR (Integrated Navigation Radio) receivers is with forced air.Figure\u00a01\u00a0\u00a0INR SYSTEM - INTEGRATED NAVIGATION RADIO RECEIVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - INTEGRATED NAVIGATION RADIO RECEIVER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - INTEGRATED NAVIGATION RADIO RECEIVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - INTEGRATED NAVIGATION RADIO RECEIVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

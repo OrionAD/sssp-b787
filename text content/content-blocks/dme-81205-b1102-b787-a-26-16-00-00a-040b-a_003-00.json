@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-16-00-00a-040b-a_003-00",
+  "ata": "26",
+  "subAta": "16",
+  "system": "Fire Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-16-00-00A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Smoke Detection \u2013 General System Description\nSystems Description Section\n787Cargo Compartment Smoke Detection\nGeneral System Description\nDescription1.GeneralThe CFPS (Cargo Fire Protection System) function in the CCS (Common Core System) monitors and controls these systems:\u25cfCFDS (Cargo Fire Detection System)\u25cfCFSS (Cargo Fire Suppression System).The CFDS (Cargo Fire Detection System) detects fire conditions in the forward, aft, and bulk cargo compartments.2.DescriptionThe cargo compartment smoke detection system uses photo-electric smoke detectors to detect smoke in the cargo compartments.The cargo smoke detectors are installed in system trays that run the length of the respective forward, aft, and bulk cargo compartments.The cargo smoke detector has a smoke labyrinth, optic circuit, temperature sensor, circuit board, and connector.The smoke detector uses two different wavelengths of light from a green LED (Light Emitting Diode) and a red LED (Light Emitting Diode). The two wavelengths make different reflections if they are from smoke or from non-smoke particles. When smoke particles go into the labyrinth, the smoke detector makes an analysis of the reflection and determines if it is from smoke or from non-smoke particles. A different circuit monitors the temperature in the cargo compartment.If two or more smoke detectors in a compartment detect smoke or if temperature is more than 100\u00b0C, the CFPS (Cargo Fire Protection System) control function activates a cargo fire condition.The cargo compartment fire protection system gets power from these sources:\u25cfCaptain instrument bus\u25cfFirst officer instrument bus\u25cfLeft main DC (Direct Current) bus\u25cfRight main DC (Direct Current) bus.3.IndicationsThese are the flight deck indications for a cargo compartment fire:\u25cfFWD or AFT cargo fire switch light comes on\u25cfMaster warning lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows\u25cfAural fire bell comes on.The master warning lights and fire bell are inhibited during a segment of the takeoff. When the inhibit is removed, the master warning lights and fire bell operate if the fire condition continues.These flight deck indications show when the fire extinguishing agent is released or the pressure is too low:\u25cfDISCH light come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-10a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Rollout Stop/Lock \u2013 Component Description\nSystems Description Section\n787CHS - Rollout Stop/Lock\nComponent Description\nDescription1.PurposeThe rollout stop/lock prevents lateral movement of the ULD (Unit Loading Devices) (containers) and pallets that are loaded on the airplane last.2.GeneralThere are four rollout stop/locks in the cargo door area. Each stop/lock has a lateral restraint and a vertical restraint. The restraints are manually set up or down. The stop/locks must be set down to move ULD (Unit Loading Devices) and pallets into or out of the cargo compartment.Figure\u00a01\u00a0\u00a0CHS - ROLLOUT STOP/LOCK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - ROLLOUT STOP/LOCK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

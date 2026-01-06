@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-05a-034b-a_014-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-05A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Network Interface Module \u2013 Component Description\nSystems Description Section\n787Core Network System - Network Interface Module\nComponent Description\nDescription1.GeneralThe NIM (Network Interface Module) controls the operation of the core network cabinet and supplies power to the other modules. The NIM (Network Interface Module) gives an interface between the IDN (Isolated Data Network) and the CDN (Common Data Network).The PMM (Power Management Module) uses 115 V (Volts)AC (Alternating Current) single-phase power. It makes 12.5 V (Volts)DC (Direct Current) power for the modules in the cabinet. The PMM (Power Management Module) has an internal temperature sensor. At 185\u00b0F (85\u00b0C), the NIM (Network Interface Module) removes power from all the modules in the cabinet.The LED (Light Emitting Diode)s on the front panel show the condition of the NIM (Network Interface Module) and other modules in the cabinet.2.Physical DescriptionThe NIM (Network Interface Module) has six captive screws that hold it in the core network cabinet.It has these eight connectors on the front panel:\u25cfJ1\u25cfJ2\u25cfJ3\u25cfJ4\u25cfJ5\u25cfJ8\u25cfJ9\u25cfJ10.The NIM (Network Interface Module) has the one internal connector (J18) that connects to the core network cabinet.The NIM (Network Interface Module) has these interfaces:\u25cfARINC (Aeronautical Radio Incorporated) 717 input (1)\u25cfARINC (Aeronautical Radio Incorporated) 429 outputs (8)\u25cfARINC (Aeronautical Radio Incorporated) 429 inputs (26)\u25cfDiscrete inputs (32)\u25cfDiscrete outputs (32)\u25cfEXT (External) Ethernet test port (1)\u25cfEXT (External) Ethernet ports (16)\u25cfARINC (Aeronautical Radio Incorporated) 664 fiber channels (2).These are the dimensions of the NIM (Network Interface Module):\u25cf12.85\u00a0in. (32.64\u00a0cm) high\u25cf6.63\u00a0in. (16.84\u00a0cm) wide\u25cf16.4\u00a0in. (41.7\u00a0cm) long.The NIM (Network Interface Module) weighs 9.4\u00a0lb (4.3\u00a0kg).The NIM (Network Interface Module) has a 16-port Ethernet switch.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - NETWORK INTERFACE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - NETWORK INTERFACE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

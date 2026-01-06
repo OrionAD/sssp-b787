@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-43-00-03a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "43",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-43-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Position Light System - Tailcone Position Light \u2013 Component Description\nSystems Description Section\n787Position Light System - Tailcone Position Light\nComponent Description\nDescription1.PurposeThe tailcone position lights show the location of the aft end of the airplane.2.Physical DescriptionThe tailcone position light is a white LED (Light Emitting Diode).There are two tailcone position lights. There is one on the left side of the tailcone and one on the right side of the tailcone.The tailcone position light has these parts:\u25cfLens\u25cfTwo LED (Light Emitting Diode) modules\u25cfHousing with circuit cards.One LED (Light Emitting Diode) module gives light for anti-collision. One LED (Light Emitting Diode) module gives light for position.If an LED (Light Emitting Diode) does not operate, you must replace the module.NOTE:When the LED (Light Emitting Diode) module is at the EOL (End of Life) of 42,300 to 47,000 serviceable hours, the light will immediately go off. It is possible that if the power is cycled, it will briefly turn on and shut off. It is possible that if the power goes off and comes on, the light can come on and go off.Figure\u00a01\u00a0\u00a0POSITION LIGHT SYSTEM - TAILCONE POSITION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POSITION LIGHT SYSTEM - TAILCONE POSITION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

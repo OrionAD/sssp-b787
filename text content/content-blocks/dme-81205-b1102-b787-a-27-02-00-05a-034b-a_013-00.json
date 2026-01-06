@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-05a-034b-a_013-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-05A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Flight Control Module \u2013 Component Description\nSystems Description Section\n787PFCF - Flight Control Module\nComponent Description\nDescription1.PurposeThe FCM (Flight Control Module) calculates position commands for PFC (Primary Flight Control) surfaces and high lift control surfaces.2.GeneralThese FCE (Flight Control Electronics) cabinets have an FCM (Flight Control Module):\u25cfL (left)\u25cfR (right)\u25cfC1 (center 1)FCE (Flight Control Electronics) cabinet C2 does not have an FCM (Flight Control Module).The FCM (Flight Control Module) is the processor unit that creates commands for actuation surfaces and control of various functions.The FCM (Flight Control Module) has these main functions:\u25cfPFCF (Primary Flight Control Function)\u25cfHLF (High Lift Function)\u25cfAFF (Autoflight Function).The FCM (Flight Control Module)s are identical in design and construction and have pin programming.The FCM (Flight Control Module) calculates flight control surface commands and sends the data to the ACE (Actuator Control Electronics) module, which sends the data to these components:\u25cfREU (Remote Electronics Unit)\u25cfSREU (Spoiler Remote Electronics Unit)\u25cfEMCU (Electric Motor Control Unit).The commands are on the intermodule data bus to control these components:\u25cfPrimary flight control surfaces\u25cfHigh lift control surfaces\u25cfFlight deck controls \u2013BDA (Backdrive Actuator), elevator feel, autospeed brakes, and rudder trim.The FCM (Flight Control Module) uses the flight controls data bus network to communicate with the ACE (Actuator Control Electronics)s and other FCM (Flight Control Module)s. They communicate with other subsystems through the CDN (Common Data Network).Each FCM (Flight Control Module) gets data from all the ACE (Actuator Control Electronics)s and the other FCM (Flight Control Module)s.Each FCM (Flight Control Module) processes all inputs independently of its installed position and generates commands for all surfaces. Their commands are sent on the data buses to all the ACE (Actuator Control Electronics)s.A single FCM (Flight Control Module) can control all actuation surfaces if the other two FCM (Flight Control Module)s fail. FCM (Flight Control Module) L is not capable of this function. FCM (Flight Control Module) L cannot control the HLF (High Lift Function) primary mode because it is not able to control the 28V (Volts)DC (Direct Current) power paths. Figure\u00a01\u00a0\u00a0PFCF - FLIGHT CONTROL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - FLIGHT CONTROL MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

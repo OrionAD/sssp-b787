@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-00-00-26a-042a-a_004-00",
+  "ata": "26",
+  "subAta": "00",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-00-00-26A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Fire Protection - Engine Fire Control Panel \u2013 Description of Function\nSystems Description Section\n787Fire Protection - Engine Fire Control Panel\nDescription of Function\nDescription1.GeneralThe engine fire switch includes a solenoid, fire warning lights, and two sets of electrical contacts.One set of contacts controls engine functions. The other set of contacts controls the engine fire extinguishing system.2.Solenoid and Warning Light OperationThe solenoid energizes if an engine fire is detected. This condition releases the engine fire switch so that it can be pulled. The engine fire warning lights come on to identify the engine with the fire condition.The fire warning lights illuminate in both engine fire switches during a fire/overheat test.The solenoid also energizes when the battery switch is ON and the fuel control switch is in CUTOFF.The engine fire override switch is used to override the solenoid and release the engine fire switch.3.Out PositionPulling the fire switch will do these things:\u25cfClose the engine fuel shutoff valve (spar valve)\u25cfClose the engine fuel shutoff valve\u25cfClose the hydraulic supply shutoff valve\u25cfClose the hydraulic EDP (Engine Driven Pump) depressurization valve\u25cfDe-energize the VFSG (Variable Frequency Starter Generator) electrical output\u25cfClose the engine anti-ice PRSOV (Pressure Regulating and Shutoff Valve)\u25cfArm the fire extinguishing system.4.Discharge PositionsThe DISCH 1 position energizes the squib for bottle 1. The DISCH 2 position energizes the squib for bottle 2.5.Training Information PointThe engine fire switches connect to the HBB (Hot Battery Bus). If you pull and rotate the switch, the fire bottles will discharge. This happens with the battery switch ON or OFF, and with or without ground power on the airplane.Figure\u00a01\u00a0\u00a0FIRE PROTECTION - ENGINE FIRE CONTROL PANEL - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FIRE PROTECTION - ENGINE FIRE CONTROL PANEL - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

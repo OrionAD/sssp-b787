@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-12a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-12A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Speed Alerts \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Speed Alerts\nOperation\nDescription1.GeneralThe DCAF (Display and Crew Alerting Function) calculates these speed alerts:\u25cfAIRSPEED LOW \u2013 caution\u25cfOVERSPEED \u2013 warning.2.AIRSPEED LOW \u2013 CautionThe SWF (Stall Warning Function) is a software partition in the DCAF (Display and Crew Alerting Function). The SWF (Stall Warning Function) calculates the minimum maneuver margin speed. This speed shows as an amber band on the speed tape. The DCAF (Display and Crew Alerting Function) gets airspeed data from the ADRF (Air Data Reference Function). When the airspeed decreases to 70 percent of the minimum maneuver margin, the DCAF (Display and Crew Alerting Function) makes the AIRSPEED LOW caution alert. These are the flight deck annunciations:\u25cfMaster caution light\u25cfAural beeper\u25cfEICAS (Engine Indication and Crew Alerting System) caution message.3.OVERSPEED Warning The OVERSPEED warning alerts the flight crew if the airplane speed is more than the speed rating for the configuration. An overspeed condition can cause structural damage.The SWF (Stall Warning Function) makes the maximum operating speed calculation. The calculation includes this data:\u25cfAirframe data\u25cfFlap position\u25cfGear position\u25cfAltitude \u2013 below 30,000 feet, maximum operating speed is calculated in knots\u25cfAltitude \u2013 above 30,000 feet, the maximum operating speed is calculated in Mach. If the airspeed is more than the maximum operating speed that the SWF (Stall Warning Function) calculates, the DCAF (Display and Crew Alerting Function) makes an OVERSPEED warning. These are the flight deck annunciations:\u25cfMaster warning light \u25cfAural siren\u25cfEICAS (Engine Indication and Crew Alerting System) warning message.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - SPEED ALERTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - SPEED ALERTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

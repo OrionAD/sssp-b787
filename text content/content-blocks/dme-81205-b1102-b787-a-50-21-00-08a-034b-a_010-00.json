@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-08a-034b-a_010-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-08A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Roller Tray \u2013 Component Description\nSystems Description Section\n787CHS - Roller Tray\nComponent Description\nDescription1.PurposeThe roller trays supply easy movement of ULD (Unit Loading Devices) (containers) and pallets longitudinally in the cargo compartment. They are part of the cargo compartment floor structure.2.GeneralRoller trays are installed longitudinally in the forward and aft cargo compartments. There are many of them, and each of them has many rollers along its length. These devices are in the roller trays:\u25cfCHS (Cargo Handling System) locks (pallet locks) (some)\u25cfEnd locks (all)\u25cfSpring-lift CHS (Cargo Handling System)PDU (Power Drive Unit)s (all)\u25cfVariable lead-in guides (all, in some roller trays).The PDU (Power Drive Unit)s move the ULD (Unit Loading Devices) and pallets on the rollers.Figure\u00a01\u00a0\u00a0CHS - ROLLER TRAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - ROLLER TRAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

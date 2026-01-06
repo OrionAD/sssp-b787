@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-20-00-00a-055c-a_013-00",
+  "ata": "26",
+  "subAta": "20",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-20-00-00A-055C-A_013-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Extinguishing \u2013 Component Location\nSystems Description Section\n787Extinguishing\nComponent Location\nDescription1.Flight CompartmentThese components of the fire extinguishing system are in the flight compartment:\u25cfEngine fire control panel (P8)\u25cfAPU (Auxiliary Power Unit) and cargo fire control panel (P5)\u25cfPortable fire extinguisher.2.Nose Wheel WellThe service and APU (Auxiliary Power Unit) shutdown panel (P40) is on the NLG (Nose Landing Gear) strut.3.Section 48The APU (Auxiliary Power Unit) fire extinguishing bottle is in section 48.The APU (Auxiliary Power Unit) fire extinguishing bottle squibs are attached to the bottle.4.Forward Cargo CompartmentThese components of the fire extinguishing system are in the forward cargo compartment area:\u25cfHRD (High Rate Discharge) cargo compartment fire extinguishing bottles\u25cfLRD (Low Rate Discharge) cargo compartment fire extinguishing bottles\u25cfCargo compartment fire extinguishing bottle squibs\u25cfCargo compartment fire extinguishing filter/regulator\u25cfCargo compartment fire extinguishing flow valve\u25cfCargo compartment fire extinguishing flow valve squibs\u25cfEngine fire extinguishing bottles\u25cfEngine fire extinguishing bottle squibs\u25cfSMCU (Squib Monitor and Control Unit)\u25cfDischarge nozzles (all cargo compartments).5.Lavatory (Typical)These components of the fire extinguishing system are in each lavatory:\u25cfLavatory waste compartment fire extinguisher bottles (2)\u25cfPaper towel disposal bin discharge nozzle\u25cfLavatory sink compartment discharge nozzle.6.Cabin (Typical)There are Halon and water portable fire extinguishers throughout the cabin area.Figure\u00a01\u00a0\u00a0EXTINGUISHING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-10a-110a-a_005-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-10A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787Engine Fuel Feed System - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralThese are the LRU (Line Replaceable Unit) replacement tests for the FQMS (Fuel Quantity Management System):\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve\u25cfFuel crossfeed valve\u25cfLeft aft boost pump\u25cfLeft center tank refuel valve\u25cfLeft defuel isolation valve\u25cfLeft fuel scavenge isolation valve\u25cfLeft forward boost pump\u25cfLeft jettison isolation valve\u25cfLeft main tank inboard refuel valve\u25cfLeft main tank outboard refuel valve\u25cfLeft override jettison pump\u25cfRight aft boost pump\u25cfRight center tank refuel valve\u25cfRight defuel isolation valve\u25cfRight fuel scavenge isolation valve\u25cfRight forward boost pump\u25cfRight jettison isolation valve\u25cfRight main tank inboard refuel valve\u25cfRight main tank outboard refuel valve\u25cfRight override jettison pump.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

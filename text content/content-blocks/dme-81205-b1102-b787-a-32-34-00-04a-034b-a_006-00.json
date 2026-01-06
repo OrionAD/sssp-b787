@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-04a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Lock Actuator \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Lock Actuator\nComponent Description\nDescription1.GeneralThe NLG (Nose Landing Gear) lock actuator locks the NLG (Nose Landing Gear) lock link in the overcenter position. With hydraulic pressure, the lock actuator holds the NLG (Nose Landing Gear) lock links overcenter with the NLG (Nose Landing Gear) retracted and extended. Lock link springs hold the NLG (Nose Landing Gear) lock links overcenter with no hydraulic pressure to the actuator.2.DescriptionThe NLG (Nose Landing Gear) lock actuator is a two-position linear actuator.These are the components of the NLG (Nose Landing Gear) lock actuator:\u25cfActuator body\u25cfActuator piston\u25cfRod end assembly\u25cfExtend hydraulic port\u25cfRetract hydraulic port.3.NLG Retract \u2013 Functional DescriptionDuring NLG (Nose Landing Gear) retraction, center system hydraulic pressure goes to the rod end of the NLG (Nose Landing Gear) lock actuator piston. The retract pressure on the rod end of the piston causes the actuator piston to retract. The retract motion of the piston causes the NLG (Nose Landing Gear) lock link to move to less than an overcenter position. This unlocks the NLG (Nose Landing Gear) in the extend position.When the NLG (Nose Landing Gear) strut is in the up position, the lock link begins to move to more than the overcenter position. This mechanical movement drives the lock actuator piston to extend. The lock actuator piston extended and the lock link springs hold the lock link overcenter. This locks the NLG (Nose Landing Gear) in the up position.4.NLG Extend \u2013 Functional DescriptionDuring NLG (Nose Landing Gear) extension, center system hydraulic pressure goes to the head end of the NLG (Nose Landing Gear) lock actuator piston. This moves the lock link to less than the overcenter position, and unlocks the NLG (Nose Landing Gear) in the up position.When the NLG (Nose Landing Gear) strut is in the down position, mechanical movement, and continued pressure on the head end of the actuator piston, moves the lock link overcenter. The lock link locks the NLG (Nose Landing Gear) strut in the down position.When the NLG (Nose Landing Gear) strut is down, center system hydraulic pressure on the head end of the actuator piston, and lock link springs, keep the NLG (Nose Landing Gear) locked in the down position. When center system hydraulic pressure is off, the lock link springs keep the NLG (Nose Landing Gear) strut in the down and locked position.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG LOCK ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG LOCK ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

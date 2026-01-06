@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-11a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door Pull-In Mechanism \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door Pull-In Mechanism\nComponent Description\nDescription1.PurposeThe pull-in mechanism helps the lift mechanism during initial door opening and the final 2 to 3 inches of door closing. At this position, the force necessary to open and close the door increases because of these:\u25cfIcing\u25cfThe deflection of the pressure seal\u25cfThe centering roller interface.2.GeneralThe mechanism components are on the lower forward and aft edges of the door. These are the primary components of the pull-in mechanism:\u25cfPull-in hooks (2)\u25cfPull-in pins (2)\u25cfPull-in actuators (2)\u25cfPull-in sequence control valve.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR PULL-IN MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR PULL-IN MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

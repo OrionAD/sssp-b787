@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-37a-040b-a_014-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-37A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "EFB - Electronic Logbook \u2013 General System Description\nSystems Description Section\n787EFB - Electronic Logbook\nGeneral System Description\nDescription1.GeneralThe ELB (Electronic Logbook) is an electronic version of the airline paper logbook. These are the users of the ELB (Electronic Logbook):\u25cfFlight crew\u25cfCabin crew\u25cfMaintenance crew\u25cfAirline ground personnel.There are four types of logbooks:\u25cfTLB (Technical Logbook)\u25cfCLB (Cabin Logbook)\u25cfMLB (Maintenance Logbook)\u25cfGLB (Ground Logbook).The flight and maintenance crews use the EFB (Electronic Flight Bag)DU (Display Unit) for access to the TLB (Technical Logbook). The captain EFB (Electronic Flight Bag)EU (Electronic Unit) keeps TLB (Technical Logbook) changes made on the captain DU (Display Unit). The first officer EFB (Electronic Flight Bag)EU (Electronic Unit) keeps TLB (Technical Logbook) changes made on the first officer DU (Display Unit).The cabin crew uses the CAP (Cabin Attendant Panel)s for access to the CLB (Cabin Logbook). The CSM (Controller Server Module) in the core network cabinet stores the CLB (Cabin Logbook).The maintenance crew uses the UMD (Universal Maintenance Device) for access to the MLB (Maintenance Logbook). The CSM (Controller Server Module) in the core network cabinet stores the MLB (Maintenance Logbook).The airline ground personnel use the GLB (Ground Logbook) on airline computers. The airline computers and servers on the ground store the GLB (Ground Logbook).The GLB (Ground Logbook) is the master logbook. The GLB (Ground Logbook) gets updates from the other airplane logbooks through onboard communication systems such as ACARS (Aircraft Communications Addressing And Reporting System) or terminal wireless network. When there are changes to the GLB (Ground Logbook), those same communication systems synchronize the GLB (Ground Logbook) with the airplane logbooks.The airline uses a GBST (Ground Based Software Tool) to set up the ELB (Electronic Logbook).Figure\u00a01\u00a0\u00a0EFB - ELECTRONIC LOGBOOK - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - ELECTRONIC LOGBOOK - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

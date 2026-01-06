@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-27-00-00a-018a-a_006-00",
+  "ata": "33",
+  "subAta": "27",
+  "system": "Lights",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-27-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Galley Lights \u2013 Introduction\nSystems Description Section\n787Galley Lights\nIntroduction\nDescription1.PurposeThe galley lights supply light in the galleys.The galley area lights give overall lighting in the cross-aisle or galley area. The area lights can show bright white or dim white. The area lights can show full color scenes.2.Abbreviations and Acronyms\u25cfAUTO (Automatic)\u25cfCAP (Cabin Attendant Panel)\u25cfCB (Circuit Breaker)\u25cfCDB (Configuration Database)\u25cfCDN (Common Data Network)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfDC (Direct Current)\u25cfECS (Environmental Control System)\u25cfGATU (Galley Auto Transformer Unit)\u25cfLDB (Lighting Database)\u25cfLED (Light Emitting Diode)\u25cfRPDS (Remote Power Distribution System)\u25cfTCB (Thermal Circuit Breaker)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0GALLEY LIGHTS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY LIGHTS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-44-00-02a-034b-a_009-00",
+  "ata": "33",
+  "subAta": "44",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-44-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Anti-Collision Lights - Body Anti-Collision Light \u2013 Component Description\nSystems Description Section\n787Anti-Collision Lights - Body Anti-Collision Light\nComponent Description\nDescription1.PurposeThe body anti-collision lights help prevent collisions and make the airplane easier to see.2.Physical DescriptionThe body anti-collision light is a red LED (Light Emitting Diode) assembly.The are two body anti-collision lights. One is on the top of the fuselage, and one is on the bottom of the fuselage.The body anti-collision light has these components:\u25cfLens\u25cfHeatsink\u25cfLED (Light Emitting Diode) module\u25cfBase assembly with circuit card.If an LED (Light Emitting Diode) fails, you must change the light assembly.NOTE:When the LED (Light Emitting Diode) module is at the EOL (End of Life) of 40,000 serviceable hours, the light will flash once and go off. If the light encounters an LED (Light Emitting Diode) health monitoring issue at power-up, it will flash twice, one full flash and half flash, and shut down.Figure\u00a01\u00a0\u00a0ANTI-COLLISION LIGHTS - BODY ANTI-COLLISION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ANTI-COLLISION LIGHTS - BODY ANTI-COLLISION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

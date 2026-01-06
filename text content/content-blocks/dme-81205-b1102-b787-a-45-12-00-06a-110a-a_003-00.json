@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-06a-110a-a_003-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-06A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function - User Defined Menus \u2013 Operation\nSystems Description Section\n787Airplane Condition Monitoring Function - User Defined Menus\nOperation\nDescription1.GeneralThe AMI (Airline Modifiable Information) defines the rightmost five menus on the menu.Each top-level menu can drop down into a maximum of 10 submenus.Each submenu can have a maximum of five selections.The AMI (Airline Modifiable Information) defines this data:\u25cfTitles of the menu\u25cfTitles of the submenu\u25cfTitles of the cascaded item\u25cfFunctions of all items.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - USER DEFINED MENUS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - USER DEFINED MENUS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

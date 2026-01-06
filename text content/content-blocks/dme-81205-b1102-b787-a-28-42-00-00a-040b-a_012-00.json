@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-42-00-00a-040b-a_012-00",
+  "ata": "28",
+  "subAta": "42",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-42-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuel Pressure Indicating System \u2013 General System Description\nSystems Description Section\n787Fuel Pressure Indicating System\nGeneral System Description\nDescription1.Components and InterfacesThe components in this system are the fuel pump pressure switches. The switches monitor these fuel system pumps:\u25cfBoost pumps\u25cfOJ (Override/Jettison) pumps\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump.The fuel pressure indicating system interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFuel management function\u25cfFCP (Fuel Control Panel) in the flight deck.2.System DescriptionPressure switches monitor the output of each fuel pump. The switches supply signals to the CCS (Common Core System) for pump control. When there is a low fuel pressure, the CCS (Common Core System) stops the fuel pump. The switches also give a low pressure indication on the FCP (Fuel Control Panel) and the HDD (Head-Down Display). Figure\u00a01\u00a0\u00a0SYNOPTIC - FUEL QUANTITY INDICATING (28-41) / FUEL PRESSURE INDICATING (28-42)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FUEL QUANTITY INDICATING (28-41) / FUEL PRESSURE INDICATING (28-42)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

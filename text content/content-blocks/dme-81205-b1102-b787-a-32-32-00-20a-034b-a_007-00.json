@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-20a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-20A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Drag Brace Downlock Actuator \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Drag Brace Downlock Actuator\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) has an MLG (Main Landing Gear) drag brace downlock actuator that locks or releases the MLG (Main Landing Gear) drag brace.2.GeneralWhen the MLG (Main Landing Gear) starts to retract, the downlock actuators get pressure to release the drag brace lock links. This lets the drag braces fold as the MLG (Main Landing Gear) retracts. When the MLG (Main Landing Gear) starts to extend, the downlock actuators get pressure to push on the drag brace lock links as the drag braces unfold.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DRAG BRACE DOWNLOCK ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DRAG BRACE DOWNLOCK ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

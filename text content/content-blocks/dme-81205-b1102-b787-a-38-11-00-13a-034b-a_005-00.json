@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-13a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-13A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Fill Line Strainer \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Fill Line Strainer\nComponent Description\nDescription1.PurposeThe fill line strainer keeps particles from the ground service water out of the airplane potable water system during ground service operations.2.GeneralThe fill line strainer is in the fill line of the potable water system. During fill operations, particles can be in the water from the ground service water system. The ground service water goes through the strainer, which makes sure that the particles cannot go into the potable water tanks. During potable water system drain operations, the flow of water in the opposite direction removes the particles from the strainer.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL LINE STRAINER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL LINE STRAINER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

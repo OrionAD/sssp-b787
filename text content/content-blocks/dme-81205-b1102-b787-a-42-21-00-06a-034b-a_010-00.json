@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-06a-034b-a_010-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-06A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - Common Computing Resource Cabinet Fan and Valve Assembly \u2013 Component Description\nSystems Description Section\n787Common Core System - Common Computing Resource Cabinet Fan and Valve Assembly\nComponent Description\nDescription1.CCR CoolingThe auxiliary cooling fan and valve give the CCR (Common Computing Resource) cooling air when cooling air is not available from the airplane. The auxiliary cooling fan and valve are in the bottom of the CCR (Common Computing Resource) cabinet. The valve is a two-position door. It normally causes a blockage for the fan exhaust. The ECS (Equipment Cooling System) normally sends cooling air. Air comes into the plenum. Air flows up through the LRM (Line Replaceable Module)s in the CCR (Common Computing Resource) cabinet. Air flows out of the top of the CCR (Common Computing Resource) cabinet.The AAF (Auxiliary Airflow Function) monitors cabinet temperature. The AAF (Auxiliary Airflow Function) is software in some of the GPM (General Processor Module)s in the CCR (Common Computing Resource) cabinets. If the AAF (Auxiliary Airflow Function) finds an over-temperature condition, it causes the PCM (Power Conditioning Module) to do these steps:\u25cfMove the valve to cause a blockage of the ECS (Equipment Cooling System) inlet\u25cfCause the fan to come on. The fan pulls air down through the top vent of the CCR (Common Computing Resource) cabinet and through the LRM (Line Replaceable Module)s. The exhaust air goes through the plenum.If the AAF (Auxiliary Airflow Function) cannot correct the high-temperature condition and the airplane is on the ground, the PCM (Power Conditioning Module) removes the power from the LRM (Line Replaceable Module)s.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET FAN AND VALVE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET FAN AND VALVE ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET FAN AND VALVE ASSEMBLY - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - COMMON COMPUTING RESOURCE CABINET FAN AND VALVE ASSEMBLY - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

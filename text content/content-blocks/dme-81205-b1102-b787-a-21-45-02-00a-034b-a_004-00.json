@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-02-00a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-02-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zonal Duct Heater \u2013 Component Description\nSystems Description Section\n787Zonal Duct Heater\nComponent Description\nDescription1.PurposeThe zonal duct heater supplies more heat as necessary to the related temperature control zone of the passenger compartment.2.GeneralThe zonal duct heater is an in-line electric heater that helps the trim air system control the temperature in a temperature control zone. Zones A and B each have two temperature control zones. The forward temperature control zone (A1 or B1) uses trim air and an in-line heater. The inlet to the heater of A1 is a duct from the upper recirculation fan. The inlet to the heater of B1 is a duct that has mixed air from the zone B distribution duct and from the upper recirculation fan. The outlet of the heater of A1 is a duct that connects to the zone A distribution duct and A1 cabin air outlets. The outlet of the heater of B1 is a duct that connects to the B1 cabin air outlets. Control of the heater is from the CCS (Common Core System) through RPDU (Remote Power Distribution Unit)s. The CCS (Common Core System) receives overheat data from the heater.The heaters do not operate for any of these conditions:\u25cfPacks are off\u25cfP5 trim switch is in the OFF position\u25cfUpper recirculation fan is off (only for A1 heater).Figure\u00a01\u00a0\u00a0ZONAL DUCT HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONAL DUCT HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

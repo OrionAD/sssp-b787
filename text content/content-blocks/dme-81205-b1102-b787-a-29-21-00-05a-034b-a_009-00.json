@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-05a-034b-a_009-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Pressure Switch \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Pressure Switch\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) pressure switch sends a signal to the flight compartment to warn the flight crew that the RAT (Ram Air Turbine) is inoperable if there is pressure on the rod side of the RAT (Ram Air Turbine) deploy actuator. This pressure prevents the RAT deployment actuator from extending and deploying the RAT (Ram Air Turbine).2.Physical DescriptionIt is a normally open switch that operates by an internal diaphragm. The switch closes at 290 PSIG (Pounds per Square Inch Gauge).Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PRESSURE SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE PRESSURE SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

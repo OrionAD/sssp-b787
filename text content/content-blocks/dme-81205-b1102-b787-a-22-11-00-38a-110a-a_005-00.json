@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-38a-110a-a_005-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-38A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Disengagement \u2013 Operation\nSystems Description Section\n787AFDS - Disengagement\nOperation\nDescription1.GeneralThe A/P (Autopilot) disconnects automatically when one of these conditions occurs:\u25cfAFDS (Autopilot Flight Director System) finds a failure that can prevent continued safe operation of the A/P (Autopilot)\u25cfThe three AFF (Autoflight Function) partitions fail\u25cfThe PFCF (Primary Flight Control Function) is not in the normal mode\u25cfThe PFCF (Primary Flight Control Function) detects an override by the pilots\u25cfTouchdown occurs without the yaw axis engaged.An A/P (Autopilot) automatic disconnect causes the light bars on the A/P (Autopilot) engage switches to go off, and removes the A/P (Autopilot) engage status indication from the PFD (Primary Flight Display)s and HUD (Head-Up Display)s.These three procedures manually disengage the A/P (Autopilot):\u25cfPush the A/P (Autopilot) disengage switch on a control wheel\u25cfPut the A/P DISENGAGE bar on the MCP (Mode Control Panel) in the down position\u25cfPilot override of automatic control.An A/P (Autopilot) disconnect warning occurs when the A/P (Autopilot) disconnects.2.Flight Control Module DisengageThe AFF (Autoflight Function) and PFCF (Primary Flight Control Function) are in the FCM (Flight Control Module)s. When the FCM (Flight Control Module) finds a condition that causes an A/P (Autopilot) disconnect, the FCM (Flight Control Module) sends the A/P (Autopilot) disconnect signal to the CCR (Common Computing Resource) cabinets through the CDN (Common Data Network).3.Mode Control Panel DisengagePut the A/P DISENGAGE bar in the down position to cause the A/P (Autopilot) to disengage.4.Control Wheel DisengagePush the A/P (Autopilot) disconnect switch on a control wheel to cause the A/P (Autopilot) to disengage.5.Pilot Override DisengageAn override occurs when the position value is more than a threshold for a specified interval. There are two error thresholds, lower and higher, specified for each control.When the value of the compare operation is more than the higher threshold, the FCE (Flight Control Electronics) sees this as the flight crew override of the BDA (Backdrive Actuator)s. This causes the A/P (Autopilot) to disengage.6.Disengage IndicationWhen the CCR (Common Computing Resource) cabinets get the A/P (Autopilot) disconnect, the DCAF (Display and Crew Alerting Function) causes these indications:\u25cfTwo red master warning lights\u25cfAn aural warning\u25cfA warning message on EICAS (Engine Indication and Crew Alerting System).To reset the disconnect warning, push the A/P (Autopilot) disconnect switch on the captain or F/O (First Officer) control wheel during the warning. The aural warning continues for approximately 1 second.To cause the master warning lights to go off, push one of the two master warning lights.Figure\u00a01\u00a0\u00a0AFDS - DISENGAGEMENT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - DISENGAGEMENT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

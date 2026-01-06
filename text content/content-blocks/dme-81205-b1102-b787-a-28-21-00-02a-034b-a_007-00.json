@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-02a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel Adapter \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel Adapter\nComponent Description\nDescription1.PurposeThe refuel adapters connect the fueling nozzles to the refuel system. There are two refuel adapters at the left wing refuel station. The refuel adapters attach to the front spar of the wing. You use the refuel adapters to refuel or defuel the airplane.2.Refuel AdapterThe refuel adapter is an assembly. It has these parts: \u25cfInlet adapter\u25cfPoppet valve\u25cfFlapper valve.3.Inlet AdapterThe inlet adapter attaches to the refuel adapter and lets the ground fuel nozzle attach to the refuel adapter.The inlet adapter has a break-away jaw ring attached. This lets the inlet adapter disconnect from the refuel adapter when there is an incorrect load applied.4.Poppet ValveThe poppet valve is in the refuel adapter. It is a two-position check valve that lets fuel go to or from the refuel adapter.The poppet valve opens when the fueling nozzle is connected. The valve closes when the fueling nozzle is disconnected. This prevents fuel leaks.5.Flapper ValveThe valve operates by an external refuel/defuel handle. To refuel the airplane, the handle is in the refuel position. When the fueling nozzle is connected, the poppet valve opens. Then the forward flow of the fuel opens the flapper valve. Opposite flow of fuel during the refuel operation causes the flapper valve to move to the closed position.To defuel the airplane, the handle is in the defuel position. This holds the flapper valve out of the flow path to let fuel go out through the refuel adapter.In the defuel position, the handle makes contact with the door panel if you try to close the door. This makes sure that you move the handle to the refuel position before you close the door.Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL ADAPTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL ADAPTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

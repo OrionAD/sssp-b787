@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-51-00-10a-034b-a_005-00",
+  "ata": "52",
+  "subAta": "51",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-51-00-10A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Security Door - Flight Deck Door Strike \u2013 Component Description\nSystems Description Section\n787Flight Deck Security Door - Flight Deck Door Strike\nComponent Description\nDescription1.PurposeThe flight deck door strike is a strike and solenoid that locks and unlocks the flight deck door.2.GeneralThe door strike is in the right doorpost. The strike has an intrusion-resistant striker, a solenoid, and a manually operated device to release the door knob on the flight deck side. The electric strike uses 28V (Volts)DC (Direct Current) power from the right main power bus. A flight deck door power (FD DOOR POWER) switch is on the P5 overhead panel. This switch controls power to the solenoid of the strike mechanism.A shear pin in the door strike mechanism lets the flight deck security door open during a rapid cabin decompression.Figure\u00a01\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR STRIKE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR STRIKE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

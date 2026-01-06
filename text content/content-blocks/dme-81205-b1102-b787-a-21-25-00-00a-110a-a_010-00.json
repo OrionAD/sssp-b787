@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-00a-110a-a_010-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-00A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Recirculation System \u2013 Operation\nSystems Description Section\n787Recirculation System\nOperation\nDescription1.GeneralThe recirculation system moves air from one area of the airplane to a different area of the airplane.The CCS (Common Core System) uses P5 switch position data for control of the recirculation fans. The upper recirculation fan pulls air from the passenger cabin crown area through a HEPA (High Efficiency Particulate Air) filter to the distribution system. The lower recirculation fans pull air from the mix bay area through an air purification system. Each lower recirculation air system has a bulkhead high flow shutoff check valve. The valve closes if the airflow rate through it is more than the maximum normal rate.2.P5 Air Conditioning PanelOn the P5 Air Conditioning panel, there are two pushbutton switches for controlling the recirculation fans. One switch is for the upper recirculation fan, and the other switch is for the two lower recirculation fans. When the switches are pushed in, the CCS (Common Core System) controls the lower fans through the PCU (Pack Control Unit) and controls the upper fan directly. If you push the switches in, they move out, and manual control data goes to the CCS (Common Core System) to make the fans go off.The right lower recirculation fan can operate in these conditions:\u25cfWhen the lower recirculation fan switch is OFF\u25cfWhen the airplane is on ground\u25cfWhen the two packs are OFF.3.Head-Down DisplaysThe HDD (Head-Down Display)s show an air synoptic display for the air conditioning system operation. This occurs by manually selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel. EICAS (Engine Indication and Crew Alerting System) status messages show for defective conditions in the recirculation fans.Maintenance pages show operational and functional data for the recirculation system.Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

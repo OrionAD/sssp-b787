@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-16a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-16A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Landing Alert Inhibits \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Landing Alert Inhibits\nOperation\nDescription1.GeneralThe DCAF (Display and Crew Alerting Function) has logic that prevents some alerts during landing. This prevents the distraction of the crew. 2.Altitude Deviation Alert InhibitThe DCAF (Display and Crew Alerting Function) makes a caution alert if the airplane climbs or descends a set quantity from the selection on the MCP (Mode Control Panel) for altitude. The alert is inhibited if one of these conditions occurs:\u25cfGlideslope is captured\u25cfFlaps are in landing position (25 or 30) and all landing gear is down.The alert inhibit stops when the airplane is on the ground with the parking brake set.3.Status Cue InhibitThe status cue shows on the EICAS (Engine Indication and Crew Alerting System) if a new status message occurs and the status page does not show. When you show the status page, the status cue does not show. The status cue is inhibited on an approach from 800 feet RA (Radio Altitude) to 75 Kts (Knots) ground speed or 40 seconds after descending through 200 feet RA (Radio Altitude). The first condition to occur is the end of the inhibit.4.Communication Messages and Aural Chimes InhibitCommunication alerts and the applicable aural chimes are inhibited from 800 feet RA (Radio Altitude) to 75 Kts (Knots) ground speed or 40 seconds after descending through 200 feet RA (Radio Altitude). The first condition to occur is the end of the inhibit. The CABIN ALERT is not inhibited.5.Master Caution Lights and Beeper InhibitThe master caution lights and beeper are inhibited during an autoland. The inhibit starts at 200 feet RA (Radio Altitude). The inhibit stops when the airplane ground speed is 75 Kts (Knots) or 40 seconds after descending through 200 feet RA (Radio Altitude). The first condition to occur is the end of the inhibit. The inhibit operates the same for LAND 3 or LAND 2. These caution alerts are not inhibited:\u25cfAUTOPILOT\u25cfNO AUTOLAND\u25cfSPEEDBRAKE EXTENDED\u25cfAUTOTHROTTLE DISC\u25cfENG REV AIR/GND\u25cfENG REV COMMANDED L/R\u25cfGPWS (Ground Proximity Warning System) caution alerts.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - LANDING ALERT INHIBITS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - LANDING ALERT INHIBITS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

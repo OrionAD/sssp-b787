@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-08a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-08A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Flight Controls Surface Lock Switch \u2013 Component Description\nSystems Description Section\n787PFCF - Flight Controls Surface Lock Switch\nComponent Description\nDescription1.PurposeThe surface lock switches prevent movement of the flight controls.2.LocationThe flight control surface lock switches are on the overhead P5 panel.3.General DescriptionThere are two flight control surface lock switches on the P5 panel. The WINGS switch locks the wing flight control surfaces. The TAIL switch locks the empennage flight control surfaces. The FAIL light comes on when one or more switches are in the locked position and the surface is unlocked.The surface lock function does the following:\u25cfWINGS lock switch only \u2013 disables all modes of flap motion in primary and secondary modes \u25cfDisables all other electrically actuated surfaces and removes power from them\u25cfPuts the PFC (Primary Flight Control) surfaces in blocked or damped mode\u25cfControls hydraulic spoilers to maintain their position.Primary and secondary mode flap motion is inhibited during the wing lock function.Unless the hydraulic spoilers are collared up, alternate flap motion must be prevented with a DO NOT OPERATE tag. This is necessary to avoid spoiler/flap damage and to avoid a hazardous gap between the spoilers and flaps. If all hydraulic spoilers are deactivated up, alternate flaps can be safely used.For a locked condition, these are necessary:\u25cfWINGS or TAIL switch set to LOCK\u25cfPFC (Primary Flight Control) in normal or secondary mode and PFC (Primary Flight Control) disconnect switch (labeled PRIMARY FLIGHT COMPUTERS) in the AUTO (automatic) position\u25cfAirplane on ground\u25cfGround speed correct and less than 40 knots.\u25cfWing lock engaged with spoilers in flush position or wing lock engaged with spoilers raised and collared.For a wing lock condition with spoilers in the flush position, these are necessary:\u25cfFlaps up or 30 units\u25cfSpoilers flush with wing.For a wing lock condition with spoilers raised and collared, these are necessary:\u25cfHydraulically operated spoilers raised and collared\u25cfHydraulically operated spoilers raised at least 40 degrees.Do not use the lock switches for flight control component removal. The lock switches prevent surface movement so that personnel and equipment can safely be in the area around the surfaces.The switches do not lock the control surfaces if the PFCF (Primary Flight Control Function) is in the direct mode.If there is a power interruption or if electric power is shut off, the ACE (Actuator Control Electronics)s keep the last lock condition before power went off if the lock switches stay in the LOCK position.The lock failed indicator light between the two lock switches illuminates when there is a failed lock attempt. When that occurs, the related Lock switch light will not come on. A maintenance message also gives the reason the lock did not occur. One attempt is made to lock the surfaces per switch selection. To re-attempt a lock, the switch must be cycled.Figure\u00a01\u00a0\u00a0PFCF - FLIGHT CONTROLS SURFACE LOCK SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - FLIGHT CONTROLS SURFACE LOCK SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

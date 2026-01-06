@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-20-00-00a-018a-a_006-00",
+  "ata": "26",
+  "subAta": "20",
+  "system": "Fire Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-20-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Extinguishing \u2013 Introduction\nSystems Description Section\n787Extinguishing\nIntroduction\nDescription1.PurposeThe fire extinguishing system removes fires in these areas:\u25cfEngines\u25cfAuxiliary Power Unit (APU)\u25cfCargo compartments\u25cfLavatories.2.Abbreviations and Acronyms\u25cfAPU (Auxiliary Power Unit)\u25cfCDN (Common Data Network)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfHBB (Hot Battery Bus)\u25cfHRD (High Rate Discharge)\u25cfLRD (Low Rate Discharge)\u25cfNGS (Nitrogen Generation System)\u25cfNLG (Nose Landing Gear)\u25cfRDC (Remote Data Concentrator)\u25cfSMCU (Squib Monitor and Control Unit)Figure\u00a01\u00a0\u00a0EXTINGUISHING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

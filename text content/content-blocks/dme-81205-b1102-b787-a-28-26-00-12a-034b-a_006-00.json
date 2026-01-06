@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-26-00-12a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "26",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-26-00-12A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Defueling - Defuel/Isolation Valve Body and Driveshaft \u2013 Component Description\nSystems Description Section\n787Defueling - Defuel/Isolation Valve Body and Driveshaft\nComponent Description\nDescription1.PurposeThe defuel/isolation valve lets fuel go from the engine feed manifold to the refuel/jettison manifold. The valve opens for defuel and fuel balance functions.2. Physical DescriptionThe defuel/isolation valve is a motor-operated ball valve with these components:\u25cfValve body\u25cfDriveshaft.The valve body is aluminum alloy. The driveshaft connects the defuel/isolation valve assembly to the valve actuator and adapter. There is a universal joint at the end of the driveshaft that connects to the valve. There is also a universal joint at the other end of the driveshaft. This end of the driveshaft connects to an aluminum mounting plate in the fuel tank. The mounting plate has studs that go through the rear spar. The adapter is installed on the external face of the spar, at the mounting studs.The driveshaft is normally connected to the valve body. But, if you remove an installation pin, you can easily disconnect the driveshaft from the valve body.Figure\u00a01\u00a0\u00a0DEFUELING - DEFUEL/ISOLATION VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DEFUELING - DEFUEL/ISOLATION VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

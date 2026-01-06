@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-20a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-20A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - Marker Beacon - Audio \u2013 Operation\nSystems Description Section\n787INR System - Marker Beacon - Audio\nOperation\nDescription1.Audio Control PanelThese are the controls on the ACP (Audio Control Panel) for MB (Marker Beacon) audio:\u25cfApproach receiver selector\u25cfApproach audio volume control.These are the MB (Marker Beacon) audio outputs:\u25cfOM (Outer Marker)\u2013 400 Hz (Hertz), continuous dashes (- - - -)\u25cfMM (Middle Marker)\u2013 1300 Hz (Hertz), alternate dots and dashes (- . - .)\u25cfIM (Inner Marker)\u2013 3000 Hz (Hertz), continuous dots (. . . . )\u25cfBackcourse marker \u2013 3000 Hz (Hertz), continuous paired dots (.. .. .. ..)Use the approach audio volume control to turn on the audio and control the volume.Use the approach audio selection to select approach or MB (Marker Beacon) as the source of the audio. Push the approach audio selection to cause the approach audio indication to come on.Figure\u00a01\u00a0\u00a0INR SYSTEM - MARKER BEACON - AUDIO - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - MARKER BEACON - AUDIO - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

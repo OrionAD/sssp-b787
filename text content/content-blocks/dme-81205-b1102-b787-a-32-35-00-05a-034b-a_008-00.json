@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-05a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Extend MLG Release Actuator \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Extend MLG Release Actuator\nComponent Description\nDescription1.GeneralEach MLG (Main Landing Gear) uplock assembly (hook) has two actuators \u2013 one for normal extension and retraction and the other for alternate gear extensionThe alternate gear extension actuator uses hydraulic pressure to release the MLG (Main Landing Gear) uplock hook.There are two MLG (Main Landing Gear) uplock alternate release actuators one for each MWW (Main Wheel Well). The alternate release actuators are on the side of each MLG (Main Landing Gear) uplock hook assembly.The MLG (Main Landing Gear) alternate release actuator uses alternate extend hydraulic pressure to release the uplock hook for the MLG (Main Landing Gear) strut.2.DescriptionEach MLG (Main Landing Gear) uplock alternate release actuator has these components:\u25cfActuator cylinder body\u25cfActuator piston rod\u25cfGear unlock hydraulic port.The alternate release actuator piston moves in one direction with alternate extend hydraulic pressure. During retraction, the piston moves in the other direction with the mechanical force during retract, when the MLG (Main Landing Gear) uplock roller moves into the uplock hook.The usual position of the alternate release actuator piston is retracted for normal landing gear operation.3.Functional DescriptionDuring alternate extension, alternate extend hydraulic pressure comes from the gear unlock port of the MLG (Main Landing Gear) door alternate release actuator. The alternate extend hydraulic pressure goes to the gear unlock port of the actuator. Alternate extend hydraulic pressure pushes the actuator piston to extend from the cylinder body. The rod of the piston releases the MLG (Main Landing Gear) uplock hook. The force of gravity, with help from air loads, moves the MLG (Main Landing Gear) downward. As the MLG (Main Landing Gear) moves down, the wheels push the MWW (Main Wheel Well) door to the full open position.NOTE:The MWW (Main Wheel Well) door remains open for alternate extension.The actuator piston remains extended until the next time the MLG (Main Landing Gear) retracts to the up and locked position. When the MLG (Main Landing Gear) strut retracts, a roller connects with the uplock hook. Continued motion of the retracting strut makes the roller push the uplock hook to the locked position. This motion also pushes the piston rod back to the retract position in the cylinder body.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND MLG RELEASE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND MLG RELEASE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

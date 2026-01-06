@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-00a-055c-a_010-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Recirculation System \u2013 Component Location\nSystems Description Section\n787Recirculation System\nComponent Location\nDescription1.Mix BayThese recirculation system components are in the mix bay:\u25cfAir purification filters2.Pack BayThis recirculation system component is in the pack bay:\u25cfLower recirculation fans.3.Crown AreaThese recirculation system components are in the crown:\u25cfUpper recirculation HEPA (High Efficiency Particulate Air) filter\u25cfUpper recirculation fan\u25cfUpper recirculation HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0RECIRCULATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

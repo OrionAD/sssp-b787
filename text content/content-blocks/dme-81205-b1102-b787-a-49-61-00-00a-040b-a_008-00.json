@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-61-00-00a-040b-a_008-00",
+  "ata": "49",
+  "subAta": "61",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-61-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Control System \u2013 General System Description\nSystems Description Section\n787APU Control System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) control system has these components:\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfAPU (Auxiliary Power Unit) speed sensor\u25cfAPU (Auxiliary Power Unit) inlet sensor module (T1 and P1).The APU (Auxiliary Power Unit) control system has these interfaces:\u25cfEGT (Exhaust Gas Temperature) thermocouples (2)\u25cfOil level sensor\u25cfOil temperature sensor\u25cfDual oil pressure (P1/P2) sensor\u25cfFuel module.The APU (Auxiliary Power Unit) control system has interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFuel management function.The APU (Auxiliary Power Unit) control system interfaces with the core network to communicate with the UMD (Universal Maintenance Device).2.System DescriptionThe APU (Auxiliary Power Unit) control system does these functions:\u25cfAutomatically starts and stops the APU (Auxiliary Power Unit)\u25cfPuts the APU (Auxiliary Power Unit) inlet door in the correct position for the APU (Auxiliary Power Unit) start, operation, or shutdown\u25cfPuts the APU (Auxiliary Power Unit) fuel shutoff valve in the correct position for the APU (Auxiliary Power Unit) start, operation, or shutdown\u25cfKeeps the APU (Auxiliary Power Unit) at a constant corrected speed to supply electrical power to the airplane\u25cfMonitors the APU (Auxiliary Power Unit) system for important limits\u25cfIsolates failures\u25cfGives protection from system failures\u25cfSupplies data load functions for software changes, through the airplane communication system.The Description of Function subsection of the APU (Auxiliary Power Unit) control system section (49-61) has more information about APU (Auxiliary Power Unit) start, operation, and shutdown.Figure\u00a01\u00a0\u00a0APU CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

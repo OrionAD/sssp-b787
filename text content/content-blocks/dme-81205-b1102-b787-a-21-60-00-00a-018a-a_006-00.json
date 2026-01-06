@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-60-00-00a-018a-a_006-00",
+  "ata": "21",
+  "subAta": "60",
+  "system": "Air Conditioning",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-60-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Temperature Control \u2013 Introduction\nSystems Description Section\n787Temperature Control\nIntroduction\nDescription1.PurposeThe temperature control system makes adjustments to the temperature of the conditioned air supplied to the different areas of the airplane cabin for local control of temperatures.2.Acronyms and Abbreviations\u25cfCAC (Cabin Air Compressor)\u25cfCAP (Cabin Attendant Panel)\u25cfPCU (Pack Control Unit)Figure\u00a01\u00a0\u00a0TEMPERATURE CONTROL - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE CONTROL - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

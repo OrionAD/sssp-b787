@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-34a-110a-a_004-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-34A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PFCF - Primary Flight Control Function Indication \u2013 Operation\nSystems Description Section\n787PFCF - Primary Flight Control Function Indication\nOperation\nDescription1.GeneralThe flight control (FCTL) synoptic display gives the flight crew a graphical overview of the flight control system.Under normal conditions, the indicators are white pointers. The pointers (indicator arrows) will move up and down to reflect the actual surface movement.The flight control synoptic page is displayed by pushing the SYS (system) display switch on the display select panel, and then selecting the FCTL synoptic key from the menu page.The Flight Control Synoptic page will show the following information:\u25cfFlight control modes: Normal (green), Secondary (amber), and Direct (amber)\u25cfPrimary control surface position\u25cfRudder trim and stabilizer trim positions\u25cfFailures of ACE (Actuator Control Electronics) modules\u25cfACE (Actuator Control Electronics) operation: Boxes with L, C1, C2, and R text show only if there is at least one ACE (Actuator Control Electronics) failure. Green shows normal. Amber shows failure.\u25cfHydraulic operation: Boxes with L, C, and R text show only if there is at least one hydraulic failure. Green shows normal. Amber shows a failure.When a flight surface does not operate, an amber X shows in the position of the scale and pointer or in the position of the moving band.This failure to operate could be a malfunction in the surface panel or a hydraulic failure.Figure\u00a01\u00a0\u00a0PFCF - PRIMARY FLIGHT CONTROL FUNCTION INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - PRIMARY FLIGHT CONTROL FUNCTION INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

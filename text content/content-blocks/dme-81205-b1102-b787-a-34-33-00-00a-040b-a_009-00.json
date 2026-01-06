@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-00a-040b-a_009-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System \u2013 General System Description\nSystems Description Section\n787Low Range Radio Altimeter System\nGeneral System Description\nDescription1.GeneralThe LRRA (Low Range Radio Altimeter) system has two LRRA (Low Range Radio Altimeter) transceivers. Each transceiver connects to a transmit antenna and a receive antenna.The transceivers make the RF (Radio Frequency) signal and send it to the transmit antenna. Transmit antennas transmit the RF (Radio Frequency) signal to the ground. Reflected signals go to the receive antenna. Signals received by the receive antenna go to the transceivers. Transceivers use this signal to calculate the height above ground.2.Components and InterfacesThe LRRA (Low Range Radio Altimeter) system has these components:\u25cfLeft LRRA (Low Range Radio Altimeter) transceiver\u25cfRight LRRA (Low Range Radio Altimeter) transceiver\u25cfLeft LRRA (Low Range Radio Altimeter) transmit antenna\u25cfLeft LRRA (Low Range Radio Altimeter) receive antenna\u25cfRight LRRA (Low Range Radio Altimeter) transmit antenna\u25cfRight LRRA (Low Range Radio Altimeter) receive antenna.The LRRA (Low Range Radio Altimeter) system sends RA (Radio Altimeter) data to these:\u25cfAFF (Autoflight Function)\u25cfPDS (Primary Display System)\u25cfPFC (Primary Flight Control) system\u25cfTAWS (Terrain Awareness Warning System)\u25cfTMF (Thrust Management Function)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfWXR (Weather Radar).3.System DescriptionThe LRRA (Low Range Radio Altimeter) transceivers send data on two output data buses. The primary RA (Radio Altitude) output data bus goes to the AFF (Autoflight Function) in the FCE (Flight Control Electronics) cabinets. The AFF (Autoflight Function) uses RA (Radio Altitude) data in changes of flight profile and autoland calculations. The secondary RA (Radio Altitude) output data bus goes through RDC (Remote Data Concentrator)s to the CDN (Common Data Network) for the PDS (Primary Display System) and other airplane systems (AFF (Autoflight Function), TCAS (Traffic Alert and Collision Avoidance System), TAWS (Terrain Awareness Warning System), TMF (Thrust Management Function), WXR (Weather Radar), and PFC (Primary Flight Control) system).You use the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) to control radio minimums settings. You can also use the alternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) page on an MFD (Multi Function Display) to control radio minimums settings.The operating range is \u201320 to 2,500 feet RA (Radio Altitude).Figure\u00a01\u00a0\u00a0SYNOPTIC - LOW RANGE RADIO ALTIMETER SYSTEM (34-33)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LOW RANGE RADIO ALTIMETER SYSTEM (34-33)Figure\u00a02\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

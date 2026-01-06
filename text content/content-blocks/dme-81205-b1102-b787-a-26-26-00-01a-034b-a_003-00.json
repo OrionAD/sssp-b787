@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-26-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "26",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-26-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Portable Fire Extinguishers - Halon Fire Extinguisher \u2013 Component Description\nSystems Description Section\n787Portable Fire Extinguishers - Halon Fire Extinguisher\nComponent Description\nDescription1.PurposeThe portable Halon fire extinguishers are used to manually extinguish electrical and flammable liquid fires.2.LocationThere is a Halon fire extinguisher in the flight deck.Halon fire extinguishers can also be in these locations:\u25cfAMOD (Attendant Module)s\u25cfClosets\u25cfGalley storage compartments\u25cfLavatory modules\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)\u25cfStowage boxes.Placards identify all the portable fire extinguisher locations.3.Physical DescriptionThe portable Halon fire extinguishers contain bromochlorodiflouromethane, which is a fire extinguishing chemical agent. Each portable Halon fire extinguisher has the following components:\u25cfHandle\u25cfHandle lock pin\u25cfMounting bracket with quick-release strap (not shown)\u25cfNozzle\u25cfPressure gauge.4.OperationTo operate the portable Halon fire extinguisher, release the handle lock pin and then push the handle. This fractures the frangible seal and discharges the contents through the nozzle.Operation of the handle also fractures the restraining disc to provide a visual indication that the extinguisher has been used.NOTE:After each use, a fully charged fire extinguisher must be installed on the airplane.Figure\u00a01\u00a0\u00a0PORTABLE FIRE EXTINGUISHERS - HALON FIRE EXTINGUISHER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE FIRE EXTINGUISHERS - HALON FIRE EXTINGUISHER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

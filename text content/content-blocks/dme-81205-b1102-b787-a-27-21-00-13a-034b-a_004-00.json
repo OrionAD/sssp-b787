@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-13a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-13A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Trim Actuator \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Trim Actuator\nComponent Description\nDescription1.PurposeThe rudder trim actuator extends and retracts to change the rudder trim position.2.ActuatorThe rudder trim actuator is used to change the position of the feel and centering mechanism. This shifts the neutral position of the rudder pedals. During trim operation, the rudder trim actuator moves the hinge mechanism, which then moves the rudder feel and centering mechanism.The rudder trim actuator causes the feel and centering mechanism and the left shaft assembly to turn. This also moves the rudder pedals and the rudder pedal position transducers.An electro-mechanical brake locks the actuator motor in position when the actuator is disengaged. The brake defaults to the locked condition when power to the actuator is removed.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER TRIM ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER TRIM ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

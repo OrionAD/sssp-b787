@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-44-00-00a-040b-a_005-00",
+  "ata": "30",
+  "subAta": "44",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-44-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Windshield Washer System \u2013 General System Description\nSystems Description Section\n787Windshield Washer System\nGeneral System Description\nDescription1.GeneralThe windshield washer system puts a spray of fluid on the windshield for the captain and the windshield for the first officer.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDSHIELD WIPER AND WASHER SYSTEMS (30-42/44)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDSHIELD WIPER AND WASHER SYSTEMS (30-42/44)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

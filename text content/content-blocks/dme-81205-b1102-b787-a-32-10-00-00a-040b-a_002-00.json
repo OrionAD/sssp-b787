@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-10-00-00a-040b-a_002-00",
+  "ata": "32",
+  "subAta": "10",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-10-00-00A-040B-A_002-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Main Gear and Doors \u2013 General System Description\nSystems Description Section\n787Main Gear and Doors\nGeneral System Description\nDescriptionMain Gear and Doors - Illustration (Synoptic), SYN B787-A-32-10-00-00A-911B-T1.Components and InterfacesThese are the MLG (Main Landing Gear) and gear door components:\u25cfShock strut (L, R)\u25cfSide brace assembly (L, R)\u25cfDrag brace assembly (L, R)\u25cfTruck assembly (L, R)\u25cfBrake rod (4L, 4R)\u25cfTorsion link (2L, 2R)\u25cfShock strut seals (L, R)\u25cfAxles (2L, 2R)\u25cfTow fitting (2L, 2R)\u25cfWheel sleeve (4L, 4R)\u25cfBody door (L, R)\u25cfShock strut door (L, R)\u25cfDrag brace door (L, R)\u25cfTrunnion door (L, R).The MLG (Main Landing Gear) and gear doors have these interfaces:\u25cfLanding gear extension and retraction components\u25cfAirplane structure.2.System DescriptionEach MLG (Main Landing Gear) has these parts: \u25cfDrag and side braces that fold\u25cfOne gas/oil strut\u25cfOne 4-wheel truck.The landing gear attaches to the airframe structure at these support locations:\u25cfForward and aft trunnions\u25cfDrag brace attachments\u25cfSide brace attachment.The wing rear spar absorbs forces from the drag brace attachments. The MLG (Main Landing Gear) beam absorbs forces from the aft trunnion and the side brace attachment.The drag brace and side brace lock the MLG (Main Landing Gear) in the down position with over-center lock link mechanisms. A linear hydraulic actuator retracts the MLG (Main Landing Gear) inboard around the trunnion centerline. An uplock mechanism in the main wheel well holds each main gear in the retracted position.The shock strut has an inner cylinder that moves up and down in an outer cylinder to absorb impact forces during landing. Torsion links on the aft side of the shock strut connect the inner and outer cylinders. The torsion links let the inner cylinder move up and down but do not let the inner cylinder turn. Dry nitrogen is in the top part of the strut, and hydraulic fluid is in the bottom part of the strut. Three static seals and one dynamic seal keep the nitrogen and hydraulic fluid in the strut. There are spare seals in the gland area that allow seal replacement without having to disassemble the shock strut.A 4-wheel truck assembly with 2 axles attaches at the bottom of the inner cylinder. Brake rods absorb forces caused by brake counter-torque. There are tow fittings on the front and rear of each truck assembly.The MLG (Main Landing Gear) body doors attach to structure with hinges and close by hydraulic actuators. The MLG (Main Landing Gear) body doors open to let the MLG (Main Landing Gear) extend or retract and, in normal operation, close when the MLG (Main Landing Gear) is fully extended or retracted. An uplock mechanism in each main wheel well holds the MLG (Main Landing Gear) body doors in the closed position.These other MLG (Main Landing Gear) doors attach to and move with the MLG (Main Landing Gear) to close when the MLG (Main Landing Gear) retracts:\u25cfShock strut and lower shock strut doors\u25cfDrag brace door\u25cfTrunnion door.Figure\u00a01\u00a0\u00a0MAIN GEAR AND DOORS - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN GEAR AND DOORS - GENERAL DESCRIPTIONFigure\u00a02\u00a0\u00a0MAIN GEAR AND DOORS - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN GEAR AND DOORS - GENERAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

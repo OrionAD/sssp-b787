@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-32-00-02a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "32",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-32-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Relief - Negative Pressure Relief Valve \u2013 Component Description\nSystems Description Section\n787Cabin Pressure Relief - Negative Pressure Relief Valve\nComponent Description\nDescription1.PurposeThe NPRV (Negative Pressure Relief Valve) makes sure that the internal air pressure of the airplane is not less than the external air pressure.2.GeneralThere are four NPRV (Negative Pressure Relief Valve)s in the airplane fuselage. The doors are prevented from opening during positive pressurization by plug loading of the door on the skin and by the exertive force of a set of torsion springs. When a negative pressure of approximately 0.25 PSID (Pounds per Square Inch Differential) occurs, the doors open inward. This makes the pressure the same. The valves close after the negative pressure condition no longer exists. There are no controls or indications for the valves.Figure\u00a01\u00a0\u00a0CABIN PRESSURE RELIEF - NEGATIVE PRESSURE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE RELIEF - NEGATIVE PRESSURE RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-05a-034b-a_006-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Control Valves - Ground Cooling Valve \u2013 Component Description\nSystems Description Section\n787Control Valves - Ground Cooling Valve\nComponent Description\nDescription1.PurposeThe HX (Heat Exchanger) ejector pulls air through the ground cooling valve to provide cooling air for the HX (Heat Exchanger). This air cools the HX (Heat Exchanger) when the airplane is on the ground, where there is no ram air.2.GeneralThe ground cooling valve uses a 28V (Volts)DC (Direct Current) brushless motor to move a hinged, oval-shaped, single door valve. The rotary actuator contains an internal MC (Motor Controller) that controls the speed and torque. The NGS (Nitrogen Generation System) function in the CCS (Common Core System) gives direction and speed commands to the actuator through RDC (Remote Data Concentrator) 21.The ground cooling valve gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 22. Valve position feedback to the NGS (Nitrogen Generation System) function is from a resolver in the actuator. The resolver gives position feedback through RDC (Remote Data Concentrator) 21.The ground cooling valve is 19\u00a0in. (48\u00a0cm) by 12.75\u00a0in. (32.39\u00a0cm).The valve is commanded open when the NGS (Nitrogen Generation System) is in operation and the airplane is on the ground. When the ground cooling valve is open, ambient air goes into the ram air ducting for HX (Heat Exchanger) cooling.During takeoff operation, the valve closes when the thrust levers move to 50 percent or more.The applicable status message appears if the ground cooling valve fails in the open position. There is a manual 3/8 in. square drive on the exterior of the ground cooling valve to close the valve for dispatch if the valve fails in the open position. The valve is the same type as used for aft equipment cooling exhaust.The ground cooling valve is on wing-to-body fairing access panel 192MR. The inlet is flush with the airplane outer skin.NOTE:Observe rotational speed when opening and closing manually.NOTE:The valve is removed and replaced as an assembly.NOTE:Follow the procedures in the Aircraft Maintenance Manual (AMM), Part II, for manual operation of the valve. Failure to follow the procedures can cause damage to the electric actuator.Figure\u00a01\u00a0\u00a0CONTROL VALVES - GROUND COOLING VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - GROUND COOLING VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - GROUND COOLING VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - GROUND COOLING VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

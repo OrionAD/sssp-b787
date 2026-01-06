@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-18a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-18A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787Primary Display System - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralThe DCAF (Display and Crew Alerting Function) has CMCF LRU REPLACEMENT TESTS for the four GG (Graphics Generator) modules.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

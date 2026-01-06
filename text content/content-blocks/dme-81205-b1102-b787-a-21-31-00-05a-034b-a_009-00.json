@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-05a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System - Remote Sensor Unit \u2013 Component Description\nSystems Description Section\n787Cabin Pressure Control System - Remote Sensor Unit\nComponent Description\nDescription1.PurposeThe RSU (Remote Sensor Unit) gives cabin pressure data to the CCS (Common Core System).2.GeneralThe primary function of the RSU (Remote Sensor Unit) is to provide backup cabin pressure information. RSU (Remote Sensor Unit) data is used as the primary data if there is a difference between RSU (Remote Sensor Unit) and VCU (Valve Control Unit) cabin pressure data.Each RSU (Remote Sensor Unit) receives 28V (Volts)DC (Direct Current) power from a different RPDU (Remote Power Distribution Unit). Each RSU (Remote Sensor Unit) sends an analog signal to a different RDC (Remote Data Concentrator).The cabin pressure data sensed by the RSU (Remote Sensor Unit) goes to the DCAF (Display and Crew Alerting Function), which compares that data with the cabin pressure data from each VCU (Valve Control Unit). This makes sure that the display of cabin pressure data and the control of the OFV (Outflow Valve) are correct. VCU (Valve Control Unit)s use the RSU (Remote Sensor Unit) data for voting and control. The DCAF (Display and Crew Alerting Function) uses the data for display and indication.During manual operation, the RSU (Remote Sensor Unit) provides primary cabin pressure to the DCAF (Display and Crew Alerting Function).Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - REMOTE SENSOR UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - REMOTE SENSOR UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-27a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-27A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Overheat Detection System Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Overheat Detection System Sensor\nComponent Description\nDescription1.PurposeThe ODS (Overheat Detection System) sensor senses over-temperature conditions in the pack bay and the NGS (Nitrogen Generation System) bay.2.GeneralThere are two ODS (Overheat Detection System) sensor loops in each air conditioning pack bay. One loop is for the ECS (Environmental Control System) bay overhead area and the other loop is for the keel beam area. There is one loop for the NGS (Nitrogen Generation System). The ODS (Overheat Detection System) sensors use two conductors. Eutectic salt fills the separation between the two conductor elements. The salt melts when the overheat temperature occurs and permits electrical conduction between the two elements. If the overheat condition stops, the sensor goes back to normal and the electrical conduction stops.The normal maximum temperature in the pack bay is 160\u00b0F (71\u00b0C). The overheat temperature is 210\u00b0F (99\u00b0C). The system senses the overheat temperature in 30 seconds. For normal operation, the two elements in the loop must sense the over-temperature condition. If only one element senses the overheat condition, a BIT (Built-In-Test) occurs. If there is one element with a malfunction, the ODS (Overheat Detection System) uses the data from only the good element. The sensor data goes to the ODS (Overheat Detection System) controller, which sends the data to the CCS (Common Core System) and then to the PCU (Pack Control Unit).Dual fenwal sensor element clamps and clickbond mounting clips hold the sensor loops.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - OVERHEAT DETECTION SYSTEM SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

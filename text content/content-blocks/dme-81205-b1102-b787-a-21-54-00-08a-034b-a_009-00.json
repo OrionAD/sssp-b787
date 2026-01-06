@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-08a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-08A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Cargo Refrigeration Unit \u2013 Component Description\nSystems Description Section\n787FCAC System - Cargo Refrigeration Unit\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning)CRU (Cargo Refrigeration Unit) makes the supply air from the boost fan sufficiently cold and sends it out into the cargo area distribution system outlets above the floor.2.GeneralThe CRU (Cargo Refrigeration Unit) uses a vapor cycle refrigeration procedure. The CRU (Cargo Refrigeration Unit) uses these components:\u25cfCompressors (2)\u25cfCondenser\u25cfFlash tank\u25cfEvaporator.The CRU (Cargo Refrigeration Unit) can operate with only one compressor when a low level of cooling is necessary. The compressors can operate at different speeds. When only one compressor operates, the other is in a standby mode. The other one comes on when the first compressor cannot give sufficient cooling. The power to the CRU (Cargo Refrigeration Unit) is from the P100 and P200 power panels. When the CRU (Cargo Refrigeration Unit) operates with only one compressor, the CRU (Cargo Refrigeration Unit) electrical load decreases. The primary and secondary compressor function changes with each system power-up.The compressor outlet causes a high-temperature fluid to go to the condenser. The FCAC (Forward Cargo Air Conditioning) cooling fluid goes through the condenser to decrease its temperature. If the temperature of the liquid coolant is more than 155\u00b0F (68\u00b0C), the CRU (Cargo Refrigeration Unit) goes off. There is a thermal fuse downstream of the condenser. If it senses a temperature of 211\u00b0F (99\u00b0C), it bursts and the CRU (Cargo Refrigeration Unit) goes off and must be replaced.The inlet to the CRU (Cargo Refrigeration Unit) is the supply air from the FCAC (Forward Cargo Air Conditioning) boost fan. Because the air in the forward cargo compartment can be very moist, condensation can occur when the air becomes cool. The CRU (Cargo Refrigeration Unit) removes about 75% of the water from the air to a drain at the bottom and then out of the airplane. There is a defrost cycle to prevent ice in the evaporator and the compartment air outlet nozzles. During the defrost cycle, the temperature of the evaporator goes to about 50\u00b0F (10\u00b0C) for a short time.The outlet of the CRU (Cargo Refrigeration Unit) connects to a duct with an in-line heater.The CCS (Common Core System) uses MC (Motor Controller)s to control the CRU (Cargo Refrigeration Unit) compressors. This controls the cooling capacity of the CRU (Cargo Refrigeration Unit).Figure\u00a01\u00a0\u00a0FCAC SYSTEM - CARGO REFRIGERATION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - CARGO REFRIGERATION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

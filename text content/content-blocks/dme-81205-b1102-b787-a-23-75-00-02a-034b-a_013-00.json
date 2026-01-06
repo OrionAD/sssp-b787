@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-02a-034b-a_013-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-02A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Video Surveillance System - Flight Deck Entry Camera \u2013 Component Description\nSystems Description Section\n787Video Surveillance System - Flight Deck Entry Camera\nComponent Description\nDescription1.General The flight deck entry camera gets video images of the area adjacent to the camera. Each camera makes a black and white video signal that goes to the SCIU (Surveillance Camera Interface Unit). The cameras get 12V (Volts)DC (Direct Current) power from the SCIU (Surveillance Camera Interface Unit).All cameras have the same part number.2.Physical DescriptionThe camera weighs 2.5\u00a0lb (1.13\u00a0kg).The camera has one connector.Figure\u00a01\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - FLIGHT DECK ENTRY CAMERA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - FLIGHT DECK ENTRY CAMERA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - FLIGHT DECK ENTRY CAMERA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - FLIGHT DECK ENTRY CAMERA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

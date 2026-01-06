@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-06a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-06A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Outlet Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Outlet Temperature Sensor\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) outlet temperature sensor senses the air temperature out of the CAC (Cabin Air Compressor) and sends the data to the PCU (Pack Control Unit).2.GeneralEach CAC (Cabin Air Compressor) has dual outlet temperature sensors. The sensors are in the CAC (Cabin Air Compressor) outlet duct downstream of where that duct divides into two ducts (one to the AHV (Add Heat Valve) and the other for CAC (Cabin Air Compressor) output air). Normally, the PCU (Pack Control Unit) uses temperature data that is the average of the two sensor elements. The PCU (Pack Control Unit) uses the temperature data from each temperature sensor to calculate control data for the related CAC (Cabin Air Compressor), its AHV (Add Heat Valve), and the related pack flow control system. The maximum normal operation temperature is 380\u00b0F (193\u00b0C). If the temperature is more than 400\u00b0F (204\u00b0C), the PCU (Pack Control Unit) causes the CAC (Cabin Air Compressor) flow to decrease to make sure that it is no more than 400\u00b0F (204\u00b0C). If the temperature goes to 425\u00b0F (218\u00b0C), the PCU (Pack Control Unit) causes the related CAC (Cabin Air Compressor) to go off.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

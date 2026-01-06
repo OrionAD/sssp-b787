@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-15a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-15A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel Valve Body and Driveshaft \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel Valve Body and Driveshaft\nComponent Description\nDescription1.PurposeThe refuel valve body and driveshafts let fuel go to the fuel tanks from the refuel manifold. This occurs during fueling or fuel balancing operations. Fuel balance operations apply only to the left and right main tanks.An outboard refuel valve opens in flight to relieve head pressure on the fuel in the manifold. This lets the R/J (Refuel/Jettison) manifold drain valve drain the manifold.2.GeneralThe valve body is in the fuel tank in the refuel manifold. The outboard wing tank refuel valves are at the front spar outboard of rib 20. For the left wing, this is outboard of the refueling station. The inboard wing tank refuel valves are at rib 11, and the center tank valves are at rib 6. The driveshaft is attached to the valve body and the wing spar. There are two valve bodies and driveshafts for each tank. A refuel valve actuator moves the driveshaft through the refuel valve adapter. The refuel valve actuator attaches to the spar with the refuel valve adapter. There are orifice plates downstream of each refuel valve. The orifice plates balance the refuel flow.The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) controls the valves. The FQMS (Fuel Quantity Management System) function gets control inputs from the RCP (Refuel Control Panel) and by the FCP (Fuel Control Panel). 3.Physical DescriptionThe refuel valve is a motor-actuated ball valve with these components:\u25cfValve body\u25cfDriveshaft.The valve body is aluminum alloy.The driveshaft connects the refuel valve body to the valve actuator and adapter. There is a universal joint at the end of the driveshaft that connects to the valve. There is also a universal joint at the other end of the driveshaft. This end of the driveshaft connects to an aluminum mounting plate in the fuel tank. The mounting plate has studs that go through the spar. The adapter is on the external face of the spar, at the mounting studs.The drive shaft is usually connected to the valve body. But, if you remove an installation pin, you can easily disconnect the driveshaft from the valve body.Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

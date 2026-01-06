@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-14a-034b-a_005-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-14A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - General Illumination Light \u2013 Component Description\nSystems Description Section\n787Emergency Lights - General Illumination Light\nComponent Description\nDescription1.PurposeThe general illumination light gives light when the usual lighting is not available. The light shows from above to give light to the aisles and pathways to the exits.2.Physical DescriptionThe general illumination light has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the module.General illumination lights are also in the exit locator and exit marking signs. If the light fails, you must replace the sign assembly.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - GENERAL ILLUMINATION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - GENERAL ILLUMINATION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

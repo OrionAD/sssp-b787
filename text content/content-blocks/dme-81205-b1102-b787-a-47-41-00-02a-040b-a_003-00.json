@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-41-00-02a-040b-a_003-00",
+  "ata": "47",
+  "subAta": "41",
+  "system": "Nitrogen Generation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-41-00-02A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flow Sensing - Overheat Detection System \u2013 General System Description\nSystems Description Section\n787Flow Sensing - Overheat Detection System\nGeneral System Description\nDescription1.IntroductionThe ODS (Overheat Detection System) is part of the CACTCS (Cabin Air Conditioning and Temperature Control System).The ODS (Overheat Detection System) monitors for hot air leaks in the NGS (Nitrogen Generation System) pack and in the two air conditioning packs of the CACTCS (Cabin Air Conditioning and Temperature Control System).2.General DescriptionThe ODS (Overheat Detection System) has a dual sensing loop installation in the NGS (Nitrogen Generation System) pack.The two sensing loops are in the perimeter of the NGS (Nitrogen Generation System) pack, and are used to monitor the whole pack area. Each loop has a sensing element.The ODS (Overheat Detection System) normally operates using AND logic. Both loops must show a hot air leak for an alarm indication.If one loop fails, the other loop can still show a hot air leak for an alarm indication.3.DescriptionEach loop sensing element is the eutectic salt type.Each loop operates using inverse impedance. The higher the temperature, the greater the decrease of impedance between conducting components in the sensing element.4.OperationWhen a hot air leak raises the temperature to the set point, the ODS (Overheat Detection System) sets an alarm condition. The alarm signals are sent to the DCAS (Display Crew Alerting System) and to the NGS (Nitrogen Generation System) hosted application software.The NGS (Nitrogen Generation System) hosted application software shuts down the NGS (Nitrogen Generation System) pack operation.The DCAS (Display Crew Alerting System) shows caution and status messages on the EICAS (Engine Indication and Crew Alerting System).Figure\u00a01\u00a0\u00a0FLOW SENSING - OVERHEAT DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLOW SENSING - OVERHEAT DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-11-00-05a-040b-a_008-00",
+  "ata": "56",
+  "subAta": "11",
+  "system": "Windows",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-11-00-05A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Window System \u2013 General System Description\nSystems Description Section\n787Flight Compartment Window System\nGeneral System Description\nDescription1.GeneralThe flight compartment No. (Number) 1 windows are in front of the captain and first officer and give them a forward view out of the airplane. The flight compartment No. (Number) 2 windows are to the left of the captain and to the right of the first officer and give them an outboard view out of the airplane.2.Components and InterfacesThese are the flight compartment windows:\u25cfFlight compartment No. (Number) 1 window, left \u2013 in front of the captain position\u25cfFlight compartment No. (Number) 1 window, right \u2013 in front of the first officer position\u25cfFlight compartment No. (Number) 2 window, left \u2013 to the left of the captain position\u25cfFlight compartment No. (Number) 2 window, right \u2013 to right of the first officer position.3.System DescriptionThe flight compartment windows are transparent and are made of a laminated glass and acrylic. The external window surfaces are glass. The flight compartment windows have an anti-ice heating film and an anti-fog heating film. The film gets warm enough to prevent fog and ice. The temperature sensors in the flight compartment windows give feedback to the window heat system, which supplies electrical power to the windows and controls their temperature.The windows are installed from outside the airplane. Always remove power from the window heat system before removing a window. If window power is on, you could receive an electrical shock when you touch the window. Do not pull or lift the window by the wire bundle. Handle the window with care because it is easy to scratch. The interior and edges of the window can be repaired if they are damaged.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

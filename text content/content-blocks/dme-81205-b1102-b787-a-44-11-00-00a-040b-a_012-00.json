@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-00a-040b-a_012-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Cabin Services System \u2013 General System Description\nSystems Description Section\n787Cabin Services System\nGeneral System Description\nDescription1.GeneralThe CSS (Cabin Services System) supplies passenger services features. The CSS (Cabin Services System) connects cabin subsystems for passenger convenience and safety.2.Components and InterfacesThe CSS (Cabin Services System) has these components:\u25cfCSSC (Cabin Services System Controller)\u25cfCAP (Cabin Attendant Panel) (3)\u25cfCZU (Cabin Zone Unit) (3).The CSS (Cabin Services System) has these interfaces:\u25cfCDN (Common Data Network)\u25cfSDM (Speaker Drive Module) for the PA (Passenger Address) system\u25cfPSM (Passenger Service Module) for the PSS (Passenger Service System)\u25cfCabin and flight deck handset for the cabin interphone and PA (Passenger Address) systems\u25cfIFE (In-Flight Entertainment) system.The CSS (Cabin Services System) interfaces with the core network to communicate with the MCDF (Maintenance Control Display Function).3.System DescriptionThe CSSC (Cabin Services System Controller) has airplane configuration data for the cabin subsystems. The CSSC (Cabin Services System Controller) gets airplane system information for the cabin subsystems. The CSSC (Cabin Services System Controller) has copies of cabin system LRU (Line Replaceable Unit) software.The CSS (Cabin Services System) gives control and configuration to these systems:\u25cfPAS (Passenger Address System)\u25cfPSS (Passenger Service System)\u25cfCIS (Cabin Interphone System).The CSS (Cabin Services System) lets the crew use the CAP (Cabin Attendant Panel)s to monitor these airplane systems:\u25cfPassenger entry doors\u25cfECS (Environmental Control System)\u25cfCabin lighting system\u25cfEDW (Electrically Dimmable Window)s.The CAP (Cabin Attendant Panel) connects to a CZU (Cabin Zone Unit). The CZU (Cabin Zone Unit) sends the data to and from the CSSC (Cabin Services System Controller).The CSSC (Cabin Services System Controller) sends the cabin service data to the other CZU (Cabin Zone Unit)s. The data goes from one CZU (Cabin Zone Unit) to the next CZU (Cabin Zone Unit). The last CZU (Cabin Zone Unit) sends the cabin service data back to the CSSC (Cabin Services System Controller).The CZU (Cabin Zone Unit)s in each zone send the control data to the correct PSM (Passenger Service Module) or SDM (Speaker Drive Module). The CZU (Cabin Zone Unit) sends control signals to these:\u25cfMCL (Master Call Light) modules\u25cfCLM (Cabin Lighting Module)\u25cfSmart signs\u25cfEDW (Electrically Dimmable Window)s.Figure\u00a01\u00a0\u00a0CABIN SERVICES SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN SERVICES SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

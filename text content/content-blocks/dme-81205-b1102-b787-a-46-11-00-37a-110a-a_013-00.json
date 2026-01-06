@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-37a-110a-a_013-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-37A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Electronic Logbook \u2013 Operation\nSystems Description Section\n787EFB - Electronic Logbook\nOperation\nDescription1.GeneralThe ELB (Electronic Logbook) is an electronic version of the airline paper logbook.Use the LOGBOOK selection on the EFB (Electronic Flight Bag)DU (Display Unit) to access the ELB (Electronic Logbook). The captain EFB (Electronic Flight Bag)EU (Electronic Unit) keeps ELB (Electronic Logbook) changes that are made on the captain DU (Display Unit). The first officer EFB (Electronic Flight Bag)EU (Electronic Unit) keeps ELB (Electronic Logbook) changes that are made on the first officer DU (Display Unit).There are four types of logbooks:\u25cfTLB (Technical Logbook)\u25cfCLB (Cabin Logbook)\u25cfMLB (Maintenance Logbook)\u25cfGLB (Ground Logbook).Use the CAP (Cabin Attendant Panel) to access the CLB (Cabin Logbook). The CSM (Controller Server Module)FSM (File Server Module) keeps the CLB (Cabin Logbook).Use the UMD (Universal Maintenance Device) to access the MLB (Maintenance Logbook). The CSM (Controller Server Module)FSM (File Server Module) keeps the MLB (Maintenance Logbook).Use airline computers to access the GLB (Ground Logbook). The airline computers and servers on the ground keep the GLB (Ground Logbook).The GLB (Ground Logbook) is the master logbook. The GLB (Ground Logbook) gets updates from the other airplane logbooks through onboard communication systems such as ARINC (Aeronautical Radio Incorporated)ACARS (Aircraft Communications Addressing And Reporting System) or terminal wireless network. When there are changes to the GLB (Ground Logbook), those same communication systems synchronize the GLB (Ground Logbook) with the airplane logbooks.Use a GBST (Ground Based Software Tool) to set up the ELB (Electronic Logbook).Figure\u00a01\u00a0\u00a0EFB - ELECTRONIC LOGBOOK - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - ELECTRONIC LOGBOOK - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

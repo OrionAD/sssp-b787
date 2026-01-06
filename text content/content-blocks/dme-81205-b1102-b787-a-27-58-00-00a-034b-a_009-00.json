@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-00a-034b-a_009-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-00A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication - Trailing Edge Flap Position Sensor \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap Position Indication - Trailing Edge Flap Position Sensor\nComponent Description\nDescription1.IntroductionThe flap position sensors measure the flap drive line position and provide position feedback signals to the FCE (Flight Control Electronics) cabinets for control and monitoring of the flap system.2.GeneralThe TE (Trailing Edge) flap position sensors are RVDT (Rotary Variable Differential Transformer)s. Each RVDT (Rotary Variable Differential Transformer) has two channels, an A and a B channel.The input shaft connects to the gear assembly. The gear assembly has a reduction gear system. The TE (Trailing Edge) flap torque tube turns many times for the sensor rotor assembly to turn one revolution. 3.Functional DescriptionEach channel gets analog excitation voltage from either a spoiler EMCU (Electric Motor Control Unit) or SREU (Spoiler Remote Electronics Unit). Each RVDT (Rotary Variable Differential Transformer) channel sends an analog signal back to its EMCU (Electric Motor Control Unit) or an SREU (Spoiler Remote Electronics Unit). The spoiler EMCU (Electric Motor Control Unit)s and SREU (Spoiler Remote Electronics Unit)s convert the analog position signal to a digital signal. The digital signals go to one of the ACE (Actuator Control Electronics) modules in the FCE (Flight Control Electronics) cabinets.The ACE (Actuator Control Electronics)s send this position data to the FCM (Flight Control Module)s in FCE (Flight Control Electronics)s L, R, and C1 through the intermodule digital bus. The FCM (Flight Control Module)s use this data for TE (Trailing Edge) flap fault monitoring and protection.The FCM (Flight Control Module)s also send TE (Trailing Edge) flap position data to the DCAF (Display and Crew Alerting Function) in the two CCR (Common Computing Resource) cabinets.The DCAF (Display and Crew Alerting Function) shows flap position data and flap fault messages on the EICAS (Engine Indication and Crew Alerting System) display. Data for each of the position sensors shows on the maintenance pages.NOTE:Failure of both channels of an inboard TE (Trailing Edge) flap position sensor will inhibit the operation of the VCTU (Variable Camber Trim Unit). This will cause a failure of the TEVC (Trailing Edge Variable Camber) system.Each new sensor assembly has a protective shipping cover. This cover should be removed only before installation of the sensor into the airplane structure. Do not remove the cover and rotate the spline before installation. If this happens, the CMCF (Central Maintenance Computing Function)LRU (Line Replaceable Unit) replacement test will fail.4.Quill ShaftA quill shaft connects the TE (Trailing Edge) flap torque tubes to the outboard TE (Trailing Edge) flap position sensors. The quill shafts connect to the torque tubes through outboard end of TE (Trailing Edge) flap rotary actuators 1 and 8.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - TRAILING EDGE FLAP POSITION SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - TRAILING EDGE FLAP POSITION SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

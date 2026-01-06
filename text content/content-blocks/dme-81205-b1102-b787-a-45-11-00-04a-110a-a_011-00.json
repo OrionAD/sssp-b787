@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-04a-110a-a_011-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-04A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Control and Display Devices \u2013 Operation\nSystems Description Section\n787CMCF - Control and Display Devices\nOperation\nDescription1.GeneralThese devices supply the control and display interfaces to the CMCF (Central Maintenance Computing Function):\u25cfUMD (Universal Maintenance Device)\u25cfEFB (Electronic Flight Bag)DU (Display Unit)\u25cfMFD (Multi Function Display).2.CMCF AccessThe UMD (Universal Maintenance Device) has access to the CMCF (Central Maintenance Computing Function) during all phases of airplane operation when it is connected through an Ethernet port on the airplane. Access to the CMCF (Central Maintenance Computing Function) with the EFB (Electronic Flight Bag)DU (Display Unit)s, the MFD (Multi Function Display), and an UMD (Universal Maintenance Device) connected wirelessly is not permitted between takeoff and 10,000 feet altitude.3.Control and Display Device ConnectionsA maximum of four display devices can operate the CMCF (Central Maintenance Computing Function) at the same time. The PDS (Primary Display System) lets only one MFD (Multi Function Display) connect to the CMCF (Central Maintenance Computing Function) at one time. These are examples of how different combinations of display devices can connect to the CMCF (Central Maintenance Computing Function):\u25cfThree UMD (Universal Maintenance Device)s and one MFD (Multi Function Display)\u25cfTwo EFB (Electronic Flight Bag)DU (Display Unit)s, one UMD (Universal Maintenance Device), and one MFD (Multi Function Display)\u25cfFour UMD (Universal Maintenance Device)s.4.Universal Maintenance Device \u2013 Wired ConnectionThe UMD (Universal Maintenance Device)MCDF (Maintenance Control Display Function) makes a wired connection to the airplane through an Ethernet port on the airplane. There are three Ethernet ports on the airplane. The wired connection gives full access to all functions of the CMCF (Central Maintenance Computing Function).5.Universal Maintenance Device \u2013 Wireless ConnectionThe UMD (Universal Maintenance Device) makes a wireless connection to the airplane through the CWLU (Crew Wireless LAN Unit). There are two wireless connection types that give the UMD (Universal Maintenance Device)MCDF (Maintenance Control Display Function) access to the CMCF (Central Maintenance Computing Function):\u25cfThe wireless limited connection type gives access to the CMCF (Central Maintenance Computing Function) but inhibits ground tests and some special functions\u25cfThe wireless full connection type gives full access to the CMCF (Central Maintenance Computing Function).Figure\u00a01\u00a0\u00a0CMCF - CONTROL AND DISPLAY DEVICES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - CONTROL AND DISPLAY DEVICES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

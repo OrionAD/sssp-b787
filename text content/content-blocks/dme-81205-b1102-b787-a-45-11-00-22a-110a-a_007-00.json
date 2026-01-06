@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-22a-110a-a_007-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-22A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Tests Inhibit and Interference Dialog Boxes \u2013 Operation\nSystems Description Section\n787CMCF - Ground Tests Inhibit and Interference Dialog Boxes\nOperation\nDescription1.Test Inhibit Dialog BoxThe test title shows the title from the original selection on the ground test selection dialog box.The instructions tell why the test is inhibited and how to enable the test.After there is no inhibit condition, push the CONTINUE button to remove the dialog box and let the test continue.Push the REPORT DATA button to show the Report dialog box for the Inhibit dialog box.Push the HELP button to show the Help text from the AMI (Airline Modifiable Information) for the Inhibit dialog box.Push the GO BACK button to remove the Inhibit dialog box.2.Test Interference Dialog BoxThe Test Interference dialog box shows the cause for the interference condition. There is an interference condition during these conditions:\u25cfThe LRU (Line Replaceable Unit) that you start the test for is in the test mode\u25cfA function or ground test that causes an interference with the test you start is in operation\u25cfThe Fault History database crossload to the secondary CMCF (Central Maintenance Computing Function) is in operation\u25cfCMCF (Central Maintenance Computing Function) is in communication with the LRU (Line Replaceable Unit) for a ground test, shop fault request, or fault monitor get request\u25cfIf the LRU (Line Replaceable Unit) communicates with the CMCF (Central Maintenance Computing Function) through a RDC (Remote Data Concentrator).More than one LRU (Line Replaceable Unit) can communicate through one RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) lets a maximum of one communication exchange happen at one time. The CMCF (Central Maintenance Computing Function) does not find this type of interference until you push the START TEST button.When the TEST CONDITION message shows CAN NOT OPERATE, the control button changes to TO TEST.Push the TO TEST button to show the ground tests test interference dialog box.The ground tests test interference dialog box shows this data:\u25cfDialog box title\u25cfTest title\u25cfTest interference information\u25cfButtons.The test title shows the title from the original selection on the ground test selection dialog box.The test interference information has the header \"You cannot operate this test because these tests are operating\" and a numbered list of the causes of the interference. After there is no interference condition, push the CONTINUE button to remove the dialog box and let the test continue.Figure\u00a01\u00a0\u00a0CMCF - GROUND TESTS INHIBIT AND INTERFERENCE DIALOG BOXES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - GROUND TESTS INHIBIT AND INTERFERENCE DIALOG BOXES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

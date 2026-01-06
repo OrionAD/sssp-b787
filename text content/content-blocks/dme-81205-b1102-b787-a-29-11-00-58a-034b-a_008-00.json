@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-58a-034b-a_008-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-58A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Ground Service Supply and Return Quick Disconnect \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Ground Service Supply and Return Quick Disconnect\nComponent Description\nDescription1.PurposeThe ground service supply and return quick disconnects let you connect a ground source to pressurize the hydraulic system.2.GeneralEach pressure filter module has a ground service supply quick disconnect and a ground service return quick disconnect.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - CENTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - CENTER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - LEFT/RIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - LEFT/RIGHT - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - GROUND SERVICE SUPPLY AND RETURN QUICK DISCONNECT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

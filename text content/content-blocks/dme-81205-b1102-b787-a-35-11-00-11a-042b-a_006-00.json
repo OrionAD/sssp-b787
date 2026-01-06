@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-11a-042b-a_006-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-11A-042B-A_006-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System \u2013 Description of Interface\nSystems Description Section\n787Crew Oxygen System\nDescription of Interface\nDescription1.PowerA RPDU (Remote Power Distribution Unit) supplies 28V (Volts)DC (Direct Current) power to these:\u25cfDistribution manifold pressure sensor (switch)\u25cfCylinder pressure transducer.2.IndicationDistribution manifold pressure sensor (switch) and cylinder pressure transducer output goes to these:\u25cfRDC (Remote Data Concentrator)\u25cfCDN (Common Data Network)\u25cfDCAF (Display and Crew Alerting Function).A pressure indicator on the remote fill panel (airline option) receives system pressure data from an RDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

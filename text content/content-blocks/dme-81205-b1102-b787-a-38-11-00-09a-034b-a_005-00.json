@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-09a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-09A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Fill Line Vent Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Fill Line Vent Valve\nComponent Description\nDescription1.PurposeThe fill line vent valve drains water from the fill line after servicing.2.GeneralThe fill line vent valve is a pressure-controlled valve. Pressure from the water service hose closes the valve. The fill line vent valve opens after the fill/drain valve is closed and the service hose is disconnected. The air lets the water drain out of the fill lines to prevent ice formation at the service panel fill/drain fitting.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL LINE VENT VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL LINE VENT VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

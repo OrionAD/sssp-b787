@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-10-00-06a-034b-a_008-00",
+  "ata": "27",
+  "subAta": "10",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-10-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Roll Control - Lateral Force Limiter \u2013 Component Description\nSystems Description Section\n787Roll Control - Lateral Force Limiter\nComponent Description\nDescription1.PurposeThe lateral force limiter (pogo) is a breakout mechanism that lets one wheel assembly move if the other wheel assembly has a jam.27-11-07 LATERAL FORCE LIMITER - Illustration (Photographs), MTP B787-A-27-11-07-01A-911E-T27-10 - Roll Control - Flight Deck/Forward Compartment Components - Illustration (3D Location Diagram), 3DLD B787-A-27-10-00-07A-911C-T2.Physical DescriptionThe lateral force limiter is a spring-loaded cartridge that contains an inner and outer rod and that has two internal springs.3.Functional DescriptionThe limiter allows operation of one control wheel if a jam occurs in the other. If a control wheel or feel unit should become jammed, the control wheel on the non-jammed side can be used to control the airplane, but extra force is required. A pilot force from 35 to 50 LB (Pound), depending on the control wheel position when the jam occurs, is required to activate the limiter.NOTE:The lateral force limiter is a LRU (Line Replaceable Unit).Figure\u00a01\u00a0\u00a0ROLL CONTROL - LATERAL FORCE LIMITER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ROLL CONTROL - LATERAL FORCE LIMITER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ROLL CONTROL - LATERAL FORCE LIMITER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ROLL CONTROL - LATERAL FORCE LIMITER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

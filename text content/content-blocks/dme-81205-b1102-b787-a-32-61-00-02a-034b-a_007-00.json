@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-02a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System - MLG Indication Proximity Sensors \u2013 Component Description\nSystems Description Section\n787Landing Gear Position Indicating and Warning System - MLG Indication Proximity Sensors\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) indication proximity sensors sense positions at different parts of the MLG (Main Landing Gear) for flight deck indications.2.GeneralThe MLG (Main Landing Gear) indication proximity sensors sense these conditions on each MLG (Main Landing Gear):\u25cfSide brace down or not down\u25cfDrag brace down or not down\u25cfUplock locked or not locked.There are two MLG (Main Landing Gear) indication proximity sensors on each MLG (Main Landing Gear) side brace and drag brace. Targets on the MLG (Main Landing Gear) side brace and the MLG (Main Landing Gear) drag brace lock links move to a sensor near position when the related brace is down.There are two MLG (Main Landing Gear) indication proximity sensors on each MLG (Main Landing Gear) uplock mechanism. Targets on the MLG (Main Landing Gear) uplock mechanism move to a sensor near position when the uplock hook is in the MLG (Main Landing Gear) retracted position.3.Physical DescriptionThe MLG (Main Landing Gear) indication proximity sensors are round sensors.Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MLG INDICATION PROXIMITY SENSORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

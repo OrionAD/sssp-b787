@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-00-00-00a-040b-a_008-00",
+  "ata": "28",
+  "subAta": "00",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-00-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuel \u2013 General System Description\nSystems Description Section\n787Fuel\nGeneral System Description\nDescription1.SubsystemsThe fuel system has these subsystems:\u25cfFuel storage\u25cfFuel vent system\u25cfPressure refueling\u25cfEngine fuel feed\u25cfAPU (Auxiliary Power Unit) fuel feed\u25cfDefuel\u25cfFuel jettison\u25cfFQIS (Fuel Quantity Indication System)\u25cfFuel pressure indicating.Figure\u00a01\u00a0\u00a0SYNOPTIC - FUEL SYSTEM (28-00)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FUEL SYSTEM (28-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

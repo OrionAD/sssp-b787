@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-20a-040b-a_013-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-20A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice \u2013 General System Description\nSystems Description Section\n787Engine Anti-Ice\nGeneral System Description\nDescription1.GeneralThe EAI (Engine Anti-Ice) system uses engine compressor bleed air to heat the leading edge of the engine cowl to prevent ice from forming. The EAI (Engine Anti-Ice) system control is from the MEDC (Main Engine Data Concentrator). Control data to the MEDC (Main Engine Data Concentrator) comes from the CCS (Common Core System). The CCS (Common Core System) calculates control data for the MEDC (Main Engine Data Concentrator) with ice condition data from the PIDS (Primary Ice Detection System). The MEDC (Main Engine Data Concentrator) also gets data from the EAI (Engine Anti-Ice) pressure sensors for operation feedback and to calculate data for the PRSOV (Pressure Regulating and Shutoff Valve) valve controller.2.Components and InterfacesThese are the components of the EAI (Engine Anti-Ice) system on each engine:\u25cfPRSOV (Pressure Regulating and Shutoff Valve) (core valve)\u25cfPRV (Pressure Regulating Valve) (fan valve)\u25cfCAC (Controller Air Cooler)\u25cfEAI (Engine Anti-Ice) controller\u25cfPressure sensor (2).The ESS (Engine Section Stator) anti ice valve supplies hot air to the compressor inlet. This valve is downstream of the PRSOV (Pressure Regulating and Shutoff Valve). The valve is part of the engine section.The EAI (Engine Anti-Icing) duct goes from the engine bleed air port to the PRSOV (Pressure Regulating and Shutoff Valve) and then to the PRV (Pressure Regulating Valve). From the PRV (Pressure Regulating Valve), the bleed air duct goes to the cowl area to a swirl nozzle.The PRV (Pressure Regulating Valve) is a mechanically controlled valve that uses differential pressure to open and close.The EAI (Engine Anti-Ice) system has an interface with the CCS (Common Core System) for control and indication through the MEDC (Main Engine Data Concentrator).3.System DescriptionThe EAI (Engine Anti-Ice) system can operate independently on each engine in the automatic mode or in the manual mode. Control data is from the CCS (Common Core System) in the two modes through the MEDC (Main Engine Data Concentrator). In the automatic mode, the CCS (Common Core System) calculates the control data from the PIDS (Primary Ice Detection System) ice condition data. In the manual mode, the CCS (Common Core System) calculates the control data from the manual selection at the control panel.The EAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve) gets hot air from a bleed port on the HP (High-Pressure) section of the engine. The EAI (Engine Anti-Ice) controller controls the quantity of hot air that the PRSOV (Pressure Regulating and Shutoff Valve) sends through the PRV (Pressure Regulating Valve) to the cowl for the anti-ice function. The PRV (Pressure Regulating Valve) makes sure that the pressure from the PRSOV (Pressure Regulating and Shutoff Valve) is correct for protection of the cowl. There are dual pressure sensors that send data to the MEDC (Main Engine Data Concentrator) to calculate the control data for the EAI (Engine Anti-Ice) controller to control the EAI (Engine Anti-Ice) hot air pressure. The hot air goes to the inner area of the cowl through a swirl nozzle. The swirl nozzle distributes the hot air around the cowl before it goes out the exhaust port.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - ENGINE ANTI-ICE (RR) (30-21)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - ENGINE ANTI-ICE (RR) (30-21)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

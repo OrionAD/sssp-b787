@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-05a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Forward EE Cooling Supply Barrier Filter \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Forward EE Cooling Supply Barrier Filter\nComponent Description\nDescription1.PurposeThe forward EE (Electronic Equipment) cooling supply barrier filter cleans the air pulled through it and into the equipment cooling system from the left cheek area.2.GeneralThe barrier filter is upstream of the supply fans. The filter connects the 9\u00a0in. (23\u00a0cm) diameter duct to the supply fan inlet. The inlet to the filter is free air from the left cheek area. The outlet is the inlet duct to the two supply fans. There is no external control of the barrier filter.Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - FORWARD EE COOLING SUPPLY BARRIER FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - FORWARD EE COOLING SUPPLY BARRIER FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

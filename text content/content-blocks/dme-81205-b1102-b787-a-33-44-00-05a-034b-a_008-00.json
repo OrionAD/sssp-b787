@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-44-00-05a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "44",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-44-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Anti-Collision Lights - Tailcone Anti-Collision Light \u2013 Component Description\nSystems Description Section\n787Anti-Collision Lights - Tailcone Anti-Collision Light\nComponent Description\nDescription1.PurposeThe tailcone anti-collision lights help prevent collisions and make the airplane easier to see.2.Physical DescriptionThe taiconel anti-collision light is a white LED (Light Emitting Diode) assembly. The tailcone anti-collision light is part of the tailcone position light assembly.There are two tailcone position light assemblies. One is on the left side of the tailcone, and one is on the right side of the tailcone.The tailcone position light assembly has these components:\u25cfLens\u25cfTwo LED (Light Emitting Diode) modules\u25cfHousing with circuit cards.One LED (Light Emitting Diode) module gives light for anti-collision. One LED (Light Emitting Diode) module gives light for position.If an LED (Light Emitting Diode) does not operate, you must replace the module.NOTE:When the LED (Light Emitting Diode) module is at the EOL (End of Life) of 35,100 to 39,000 serviceable hours, the light will flash once and go off. If the light encounters an LED (Light Emitting Diode) health monitoring issue at power-up, it will flash twice, one full flash and half flash, and shut down.Figure\u00a01\u00a0\u00a0ANTI-COLLISION LIGHTS - TAILCONE ANTI-COLLISION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ANTI-COLLISION LIGHTS - TAILCONE ANTI-COLLISION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

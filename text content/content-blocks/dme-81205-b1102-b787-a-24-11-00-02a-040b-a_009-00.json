@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-11-00-02a-040b-a_009-00",
+  "ata": "24",
+  "subAta": "11",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-11-00-02A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Generator Drive System \u2013 General System Description\nSystems Description Section\n787Generator Drive System\nGeneral System Description\nDescription1.PurposeThere are two VFSG (Variable Frequency Starter Generator)s on each engine. The VFSG (Variable Frequency Starter Generator)s are the primary power sources. The VFSG (Variable Frequency Starter Generator)s start the main engines.The two ASG (APU Starter Generator)s are the secondary power sources. The ASG (APU Starter Generator)s start the APU (Auxiliary Power Unit).2.General DescriptionThe VFSG (Variable Frequency Starter Generator)s are on the engine accessory gearbox. The VFSG (Variable Frequency Starter Generator)s use this mechanical input to generate 235 V (Volts)AC (Alternating Current) power rated at 250 KVA (Kilovolt Amperes). The frequency range is 360 to 800 Hz (Hertz) based on engine speed.The ASG (APU Starter Generator)s are on the APU (Auxiliary Power Unit) gearbox. The APU (Auxiliary Power Unit) drives the ASG (APU Starter Generator)s. The ASG (APU Starter Generator)s supply 235 V (Volts)AC (Alternating Current) power rated at 225 KVA (Kilovolt Amperes). The frequency range is 360 to 440 Hz (Hertz).The VFSG (Variable Frequency Starter Generator)s and ASG (APU Starter Generator)s use oil for lubrication and cooling.The P5 electrical panel controls and gives indications for the generator drive system. There are EICAS (Engine Indication and Crew Alerting System) messages for drive system status.The generator control switches arm the GCU (Generator Control Unit)s.The VFSG (Variable Frequency Starter Generator) drive disconnect switches manually operate the internal disconnect mechanism in the VFSG (Variable Frequency Starter Generator). This disconnects the VFSG (Variable Frequency Starter Generator) input drive from the engine accessory gearbox.There is also a thermal switch in the disconnect mechanism. When the oil temperature gets too hot, this switch disconnects the VFSG (Variable Frequency Starter Generator) input drive from the engine accessory gearbox.3.Variable Frequency Starter GeneratorThe VFSG (Variable Frequency Starter Generator) is an oil-cooled AC (Alternating Current) brushless generator. The PMG (Permanent Magnet Generator)s go to the GCU (Generator Control Unit) for generator control and to the excitation generator in the VFSG (Variable Frequency Starter Generator).4.APU Starter GeneratorThe ASG (APU Starter Generator) is an oil-cooled AC (Alternating Current) brushless generator. The PMG (Permanent Magnet Generator)s output goes to the AGCU (APU Generator Control Unit). The AGCU (APU Generator Control Unit) uses it for control purposes and for excitation voltage to the ASG (APU Starter Generator). The frequency is controlled by the APUC (Auxiliary Power Unit Controller).The AGCU (APU Generator Control Unit) and APUC (Auxiliary Power Unit Controller) communicate using the CDN (Common Data Network) and the PPDN (Power Panel Data Network).5.VFSG and APU Oil SystemsFor oil cooling, each VFSG (Variable Frequency Starter Generator) has its own dedicated AOHE (Air/Oil Heat Exchanger).The ASG (APU Starter Generator)s use the APU (Auxiliary Power Unit) oil system for cooling and lubrication.Figure\u00a01\u00a0\u00a0SYNOPTIC - GENERATOR DRIVE (RR) (24-10)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - GENERATOR DRIVE (RR) (24-10)Figure\u00a02\u00a0\u00a0GENERATOR DRIVE SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0GENERATOR DRIVE SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

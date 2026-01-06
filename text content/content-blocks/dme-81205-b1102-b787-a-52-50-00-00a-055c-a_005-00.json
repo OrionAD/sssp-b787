@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-00a-055c-a_005-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Interior Doors \u2013 Component Location\nSystems Description Section\n787Interior Doors\nComponent Location\nDescription1.Flight Deck Security DoorThese are the components on the flight deck security door:\u25cfFlight deck door strike\u25cfFlight deck door lock\u25cfFlight deck door deadbolt\u25cfPressure sensor\u25cfFlight deck door armor.2.Flight Deck Door PostThe flight deck door keypad is on the passenger cabin side of the flight deck door post.3.Flight CompartmentThese are the flight deck security door components in the flight compartment:\u25cfFlight deck door power switch (P5)\u25cfFlight deck door module (P8).4.CabinThe forward EE (Electronic Equipment) bay access hatch is in the cabin floor area of door 1 above the equipment center.5.Vertical Stabilizer Access DoorThe vertical stabilizer door is in the tail compartment above the horizontal stabilizer.Figure\u00a01\u00a0\u00a0INTERIOR DOORS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

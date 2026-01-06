@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-01a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-01A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication - Fault Monitoring and Protection \u2013 Description of Function\nSystems Description Section\n787Trailing Edge Flap Position Indication - Fault Monitoring and Protection\nDescription of Function\nDescription1.IntroductionThe high lift system fault detection has these components that send data to the FCE (Flight Control Electronics) cabinets:\u25cfResolvers\u25cfRVDT (Rotary Variable Differential Transducer)s\u25cfSensors.Flap fault detection monitors the system for these conditions:\u25cfFlap skew\u25cfAsymmetry\u25cfUncommanded movement\u25cfDisagree.2.GeneralA flap asymmetry occurs when a difference is detected between two position sensors on opposite wings.A flap uncommanded movement occurs when the flaps move away from a commanded position without being commanded.A flap disagree occurs when the flaps are not at the commanded position and they do not move or move too slowly to the commanded position.SREU (Spoiler Remote Electronics Unit)s and EMCU (Electric Motor Control Unit)s operate as data concentrators for the flap position sensors inputs to the FCE (Flight Control Electronics) cabinets.The HLF (High Lift Function) inside the FCM (Flight Control Module) shuts down the faulty drive before an asymmetry or skew reaches specified limits.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-73-00-01a-055c-a_003-00",
+  "ata": "21",
+  "subAta": "73",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-73-00-01A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Ozone Control \u2013 Component Location\nSystems Description Section\n787Ozone Control\nComponent Location\nDescription1.Pack BaysAn ozone converter is in each air conditioning pack.Figure\u00a01\u00a0\u00a0OZONE CONTROL - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OZONE CONTROL - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

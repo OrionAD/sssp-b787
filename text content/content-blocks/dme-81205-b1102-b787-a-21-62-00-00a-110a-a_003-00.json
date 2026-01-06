@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-00a-110a-a_003-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-00A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Zone Trim System \u2013 Operation\nSystems Description Section\n787Zone Trim System\nOperation\nDescription1.GeneralThe zone trim system can be controlled through the P5 air condoning panel. Indications show on the HDD (Head-Down Display) on air synoptic and maintenance pages.2.P5 Air Conditioning PanelThere are two TRIM AIR control pushbutton switches that let you set the left or right trim air system to off. A defective condition can make the trim air system go off automatically. When the switch is set to off, or when the trim air system goes off automatically, the switch shows FAULT in amber. When the trim air switch is off, the related TAPRV (Trim Air Pressure Regulator Valve) is closed.3.Head-Down DisplayThe HDD (Head-Down Display) gives an air synoptic display that shows the position of the TAPRV (Trim Air Pressure Regulator Valve)s. The air synoptic page shows by selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). There are EICAS (Engine Indication and Crew Alerting System) status messages that show for defective conditions in the zone trim system. An advisory message shows when the related trim air system is off.Maintenance pages show operational and functional data for the zone trim system. This is the zone trim system data that shows:\u25cfTrim air pressure (L and R)\u25cfTrim air percentage heat (L and R).Figure\u00a01\u00a0\u00a0ZONE TRIM SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TRIM SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

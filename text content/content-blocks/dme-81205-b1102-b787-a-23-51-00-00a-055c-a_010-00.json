@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-00a-055c-a_010-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Flight Interphone System \u2013 Component Location\nSystems Description Section\n787Flight Interphone System\nComponent Location\nDescription1.Flight CompartmentThese flight interphone components are in the flight compartment:\u25cfJack panels\u25cfCommunication/warning speakers\u25cfPTT (Push-To-Talk) switches \u2013 glareshield and control wheel\u25cfACP (Audio Control Panel)s\u25cfObservers audio switch.2.Forward EE BayThese flight interphone components are in the forward EE (Electronic Equipment) bay:\u25cfLeft forward AGU (Audio Gateway Unit)\u25cfRight forward AGU (Audio Gateway Unit).The left forward AGU (Audio Gateway Unit) is on the E2 EE (Electronic Equipment) rack, shelf No. 1 (E2-1).The right forward AGU (Audio Gateway Unit) is on the E2 EE (Electronic Equipment) rack, shelf No. 5 (E2-5).3.Aft EE BayThese flight interphone components are in the aft EE (Electronic Equipment) bay:\u25cfLeft aft AGU (Audio Gateway Unit)\u25cfRight aft AGU (Audio Gateway Unit).The left aft AGU (Audio Gateway Unit) is on the E3 EE (Electronic Equipment) rack, shelf No. 2 (E3-3). The right aft AGU (Audio Gateway Unit) is on the E4 EE (Electronic Equipment) rack, shelf No. 2 (E4-3).Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FLIGHT COMPARTMENT - 2 - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FLIGHT COMPARTMENT - 2 - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FORWARD EE BAY - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - FORWARD EE BAY - COMPONENT LOCATIONFigure\u00a04\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AFT EE BAY - COMPONENT LOCATION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AFT EE BAY - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

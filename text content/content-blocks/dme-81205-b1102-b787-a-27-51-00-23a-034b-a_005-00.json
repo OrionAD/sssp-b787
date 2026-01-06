@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-23a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-23A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Droop Panel \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Droop Panel\nComponent Description\nDescription1.PurposeThe droop panel is on the upper portion of the fuselage near the wing. It helps shape and contour the wing.The droop panel is connected to the flaps so that when they extend (droop), the droop panel also extends.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - DROOP PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - DROOP PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

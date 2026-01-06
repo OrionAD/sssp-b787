@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-00a-040b-a_005-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-00A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Zone Trim System \u2013 General System Description\nSystems Description Section\n787Zone Trim System\nGeneral System Description\nDescription1.PurposeThe zone trim system controls the air pressure for the zone temperature control system.2.System DescriptionEach air conditioning pack has a zone trim system. Hot air from the CAC (Cabin Air Compressor)s flows through the TAPRV (Trim Air Pressure Regulator Valve). The TAPRV (Trim Air Pressure Regulator Valve) controls the pressure of the hot air to the trim valves to make sure that the trim air pushes into the cool distribution air from the plenum manifold. The pressure is approximately 5 PSI (Pounds per Square Inch) more than the cabin pressure. There is a pressure sensor immediately downstream of the regulator valve. The PCU (Pack Control Unit) uses this pressure data to control the TAPRV (Trim Air Pressure Regulator Valve).Figure\u00a01\u00a0\u00a0ZONE TRIM SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TRIM SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

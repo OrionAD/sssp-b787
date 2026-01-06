@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-73-00-00a-042a-a_006-00",
+  "ata": "21",
+  "subAta": "73",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-73-00-00A-042A-A_006-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Ozone Control - Ozone Converter \u2013 Description of Function\nSystems Description Section\n787Ozone Control - Ozone Converter\nDescription of Function\nDescription1.GeneralAn ozone converter is in each air conditioning pack air supply duct. The ozone converter removes ozone particles from the air that comes from the cabin air compressors. The ozone particles stay in the ozone converter until the converter is cleaned.2.PowerThere is no electrical power to the ozone converter. The ozone converter operates automatically without external control.3.Air Conditioning Pack Air Supply Ozone RemovalA catalytic conversion process removes the ozone particles from the pack supply air. The catalyst decreases during use and replacement is necessary when it stops removing ozone particles.Figure\u00a01\u00a0\u00a0SYNOPTIC - CABIN AIR COMPRESSOR (21-51)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CABIN AIR COMPRESSOR (21-51)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

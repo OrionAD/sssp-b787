@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-05a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Handle \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Handle\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) handle lets you open and close a PED (Passenger Entry Door) from the interior or exterior of the airplane.The PED (Passenger Entry Door) handle has these components:\u25cfExternal handle mechanism\u25cfInternal handle\u25cfClutch assembly\u25cfExternal handle fairing.2.GeneralThe clutch assembly connects the external handle mechanism and the internal handle of the PED (Passenger Entry Door). When you extend the external handle from the external handle fairing, this pulls on a cable that connects to the PED (Passenger Entry Door) mode select mechanism to disarm the emergency system. A clutch assembly moves the internal handle of the PED (Passenger Entry Door) to open the door from the exterior of the airplane when the external handle mechanism is moved. At the end of the PED (Passenger Entry Door) closing movement, a handle spring makes the external handle shaft go back into the fairing.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HANDLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR HANDLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

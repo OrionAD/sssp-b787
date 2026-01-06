@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-03a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-03A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Pump Package \u2013 Component Description\nSystems Description Section\n787FCAC System - Pump Package\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning) pump package moves the FCAC (Forward Cargo Air Conditioning) cooling fluid through the FCAC (Forward Cargo Air Conditioning)CRU (Cargo Refrigeration Unit) and the CRU (Cargo Refrigeration Unit) compressor MC (Motor Controller)s.2.GeneralThe FCAC (Forward Cargo Air Conditioning) pump package is in the area aft of the right pack bay. The pump is a brushless DC (Direct Current) motor. It normally operates at 6,000 RPM (Revolutions Per Minute). When the fluid temperature is more than 45\u00b0F (7\u00b0C), the pump speed goes to 11,900 RPM (Revolutions Per Minute). The system pressure is 150 PSI (Pounds per Square Inch). The flow rate is 15 GPM (Gallons Per Minute).The pump package includes these parts:\u25cfPump\u25cfPump motor\u25cfReservoir\u25cfBootstrap accumulator\u25cfFluid filter\u25cfFluid filter BPV (Bypass Valve).The pump moves a 60/40 PGW (Propylene Glycol and Water) cooling fluid through these components of the FCAC (Forward Cargo Air Conditioning) cooling system:\u25cfHX (Heat Exchanger)s in the left and right pack bay HX (Heat Exchanger) assemblies\u25cfCRU (Cargo Refrigeration Unit) compressor MC (Motor Controller)s\u25cfThe CRU (Cargo Refrigeration Unit) condenser.The pump has inlet and outlet self-sealing quick disconnects. Control of the pump package is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0FCAC SYSTEM - PUMP PACKAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - PUMP PACKAGE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

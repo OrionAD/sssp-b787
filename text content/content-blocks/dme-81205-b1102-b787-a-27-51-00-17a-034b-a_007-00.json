@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-17a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-17A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Electric Motor Control Unit \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Electric Motor Control Unit\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap EMCU (Electric Motor Control Unit) controls the flap electric motor on the flap PDU (Power Drive Unit) during high lift secondary and alternate mode operation.2.GeneralThe TE (Trailing Edge) flap and LE (Leading Edge) slat EMCU (Electric Motor Control Unit)s are the same and are interchangeable.ACE (Actuator Control Electronics) module L sends digital control data to the EMCU (Electric Motor Control Unit). The EMCU (Electric Motor Control Unit) converts the digital control data to analog format. The analog signals are used to control the electric motor in the PDU (Power Drive Unit) for these TE (Trailing Edge) flap functions:\u25cfPower-off brake release\u25cfExtend\u25cfRetract.The TE (Trailing Edge) flap EMCU (Electric Motor Control Unit) uses 28V (Volts)DC (Direct Current) power and 235V (Volts)AC (Alternating Current) power to operate. The FCE (Flight Control Electronics) cabinets command the PCM (Power Control Module)s to supply the 28V (Volts)DC (Direct Current) power. The FCM (Flight Control Module)s command the BPCU (Bus Power Control Unit)s to supply the 235V (Volts)AC (Alternating Current) power, through 235V (Volts)AC (Alternating Current) bus R1.The EMCU (Electric Motor Control Unit) uses the 28V (Volts)DC (Direct Current) power for the electronics. It converts the 235V (Volts)AC (Alternating Current) power to 270V (Volts)DC (Direct Current) to drive the TE (Trailing Edge) flap PDU (Power Drive Unit) electric motor.If there is a runaway fault in the secondary mode, the PCM (Power Control Module)s remove the 28V (Volts)DC (Direct Current) power from the EMCU (Electric Motor Control Unit), and the FCM (Flight Control Module)s command the BPCU (Bus Power Control Unit)s to remove the 235V (Volts)AC (Alternating Current) power from the EMCU (Electric Motor Control Unit).In the secondary and alternate modes, input to the EMCU (Electric Motor Control Unit) is from the ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet C2.3.Fault MonitoringThe EMCU (Electric Motor Control Unit) sends fault data to ACE (Actuator Control Electronics) L. ACE (Actuator Control Electronics) L sends the fault data to the FCM (Flight Control Module)s in FCE (Flight Control Electronics) cabinets L, R, and C1.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-20-00-00a-055c-a_008-00",
+  "ata": "32",
+  "subAta": "20",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-20-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Nose Gear and Doors \u2013 Component Location\nSystems Description Section\n787Nose Gear and Doors\nComponent Location\nDescription1.Nose Landing GearThese nose gear and doors components are part of the NLG (Nose Landing Gear) assembly:\u25cfDrag strut assembly\u25cfLock springs\u25cfTorque links\u25cfTow fitting (forward between the nose wheels)\u25cfTow fitting (aft between the nose wheels)\u25cfPressure transducer shutoff valve (top of shock strut)\u25cfShock strut inner cylinder\u25cfShock strut seals.2.Forward FuselageThe NLG (Nose Landing Gear) forward doors have these characteristics:\u25cfAre attached with hinges\u25cfMove by actuator\u25cfOpen to let the gear extend or retract.The NLG (Nose Landing Gear) aft doors have these characteristics:\u25cfAre attached to structure with hinges and connect with linkages\u25cfOpen when the NLG (Nose Landing Gear) extends and close when the NLG (Nose Landing Gear) retracts.Figure\u00a01\u00a0\u00a0NOSE GEAR AND DOORS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE GEAR AND DOORS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

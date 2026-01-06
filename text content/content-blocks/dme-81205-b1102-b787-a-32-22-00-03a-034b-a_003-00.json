@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-22-00-03a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "22",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-22-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear Door System - NLG Aft Door \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear Door System - NLG Aft Door\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) aft doors are part of an aerodynamic cover for the NWW (Nose Wheel Well) when the NLG (Nose Landing Gear) is fully retracted.2.GeneralThe NLG (Nose Landing Gear) aft doors attach with hinges to the right and left edges of the aft NWW (Nose Wheel Well). The NLG (Nose Landing Gear) aft doors open and close by linkages that connect each door to the NLG (Nose Landing Gear).Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR DOOR SYSTEM - NLG AFT DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR DOOR SYSTEM - NLG AFT DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

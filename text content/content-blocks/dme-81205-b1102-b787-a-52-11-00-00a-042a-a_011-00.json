@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-00a-042a-a_011-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-00A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Passenger Entry Door System \u2013 Description of Function\nSystems Description Section\n787Passenger Entry Door System\nDescription of Function\nDescription1.GeneralAll PED (Passenger Entry Door)s are plug-type doors. The outer skin and structural parts are CFRP (Carbon Fiber Reinforced Plastic). There are four pairs of doors. The normal configuration is two pairs of type C doors and two pairs of type A doors. These are the positions of the type C doors:\u25cf1L and 1R\u25cf3L and 3R.These are the positions of the type A doors:\u25cf2L and 2R\u25cf4L and 4R.The door configuration is a function of the seat configuration.The type C doors have a clear opening of 35\u00a0in. (89\u00a0cm) by 72\u00a0in. (183\u00a0cm). The type A doors have a clear opening of 42\u00a0in. (107\u00a0cm) by 72\u00a0in. (183\u00a0cm). The door mechanisms and proximity sensing systems are the same for all the PED (Passenger Entry Door)s.2.PowerThere are two RPDU (Remote Power Distribution Unit)s that supply 28 V (Volts)DC (Direct Current) power to each door. One RPDU (Remote Power Distribution Unit) is for standard power and another is for standby power. Each RPDU (Remote Power Distribution Unit) supplies the door EPAS (Emergency Power Assist System) module. The EPAS (Emergency Power Assist System) can operate for up to 20 minutes after power is not available from the two buses. The EPAS (Emergency Power Assist System) module supplies power to the flight lock actuator and the EPAS (Emergency Power Assist System) maintenance switch. The EPAS (Emergency Power Assist System) module also supplies power to the ARM/DISARM indication, the proximity sensors, and the closed, latched, and locked light.3.Modes of OperationThe doors can operate in the armed mode or the disarmed mode.In the armed mode, the mode select handle is in the red band of the ARMED/DISARMED indication sign. When the door is armed, the EPAS (Emergency Power Assist System) is on and the girt bar is latched into the floor fittings. The armed mode causes the door to open automatically when you lift the inner handle. The outer handle operation automatically disarms the EPAS (Emergency Power Assist System) and girt mechanism. When the inner door handle moves to 175 degrees, an electrically operated squib fires and opens an orifice between the EPAS (Emergency Power Assist System) bottle and the EPAS (Emergency Power Assist System) actuator. The nitrogen pressure from the bottle is the force that opens the door.In the disarmed mode, the mode select handle is in the green band of the ARMED/DISARMED indication sign. When the mode select handle is disarmed, the EPAS (Emergency Power Assist System) is not on and the girt bar is not latched into the floor fittings. Handle operation from the inner or outer handle opens the door without automatic aid. Manual force is necessary to open the door.Figure\u00a01\u00a0\u00a0PASSENGER ENTRY DOORS - MECHANICAL (52-10)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ENTRY DOORS - MECHANICAL (52-10)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

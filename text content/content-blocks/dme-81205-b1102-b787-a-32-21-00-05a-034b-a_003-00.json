@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-21-00-05a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "21",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-21-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear - NLG Tow Fitting \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear - NLG Tow Fitting\nComponent Description\nDescription1.PurposeA tow fitting attaches the tow bar on the front between the nose wheels. You can tow the airplane from the NLG (Nose Landing Gear).A forward tow fitting is on the NLG (Nose Landing Gear) with an airline-selectable option for an aft tow fitting.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR - NLG TOW FITTING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR - NLG TOW FITTING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-19a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-19A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Forward Cargo Door Hydraulic Swivel \u2013 Component Description\nSystems Description Section\n787Forward Cargo Door Assembly - Forward Cargo Door Hydraulic Swivel\nComponent Description\nDescription1.PurposeThe forward cargo door hydraulic swivel transfers hydraulic fluid from the body of the airplane across the hinge of the forward cargo door.2.GeneralThe swivel is on the upper beam of the door. Its center of rotation is in line with the centerline of the piano hinge. It provides two paths for hydraulic fluid between the tubing on the fuselage and the tubing on the door.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR HYDRAULIC SWIVEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - FORWARD CARGO DOOR HYDRAULIC SWIVEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

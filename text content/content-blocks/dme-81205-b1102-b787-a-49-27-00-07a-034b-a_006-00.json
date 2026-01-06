@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-07a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Dual Oil Pressure P1/P2 Sensor \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Dual Oil Pressure P1/P2 Sensor\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) dual oil pressure P1/P2 sensor senses oil pressure upstream and downstream of the supply oil filter.2.GeneralThe APUC (Auxiliary Power Unit Controller) uses the P1 and P2 inputs to find the pressure difference across the supply oil filter. This gives a signal before the filter gets clogged. If the filter gets clogged, a bypass valve in the filter system opens to let oil go around the filter.The APUC (Auxiliary Power Unit Controller) also uses the P2 input to find system oil pressure. The APUC (Auxiliary Power Unit Controller) uses this pressure input for a low oil pressure indication. If the system oil pressure is less than 35\u00a0psia (241\u00a0kPa), the sensor sends a low oil pressure signal to the APUC (Auxiliary Power Unit Controller). When the P2 input does not operate, the APUC (Auxiliary Power Unit Controller) uses the P1 input as an auxiliary input for oil system pressure.The dual oil pressure P1/P2 sensor is on the lower left side of the gearbox. It is by the supply oil filter and above the oil temperature sensor.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU DUAL OIL PRESSURE P1/P2 SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU DUAL OIL PRESSURE P1/P2 SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

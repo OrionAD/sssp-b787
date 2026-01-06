@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-81-00-00a-042a-a_016-00",
+  "ata": "30",
+  "subAta": "81",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-81-00-00A-042A-A_016-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Primary Ice Detection System \u2013 Description of Function\nSystems Description Section\n787Primary Ice Detection System\nDescription of Function\nDescription1.GeneralThe PIDS (Primary Ice Detection System) operation is automatic.The ice detectors sense moisture and send data to a RDC (Remote Data Concentrator).2.Description of FunctionExternal air flows into the ice detector. The air flows around the two sensors. They are platinum resistance thermometers. There is a wet and a dry sensor. The sensors measure the voltage difference between the two sensors and compare the voltage differences. The microcontroller uses the voltage differences and data from the FCE (Flight Control Electronics) cabinet to calculate if there are possible ice conditions.Ice condition data goes through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The ice protection systems operate during possible ice conditions.These airplane systems use the ice condition data:\u25cfWIPS (Wing Ice Protection System)\u25cfEAI (Engine Anti-Icing) system\u25cfCIPS (CAC Inlet Ice Protection System).If one ice detector fails, the other detector continues to operate.The detectors come on automatically 30 seconds after ground speed is 75 knots. After a landing, the detectors stop operation when ground speed is 72 knots.The ice detector has an internal heater to prevent ice buildup. The heater comes on during possible ice conditions and when the ground speed is more than 75 knots. The heater uses 115V (Volts)AC (Alternating Current) power.The ice detector does a self-test, and detector status goes to an RDC (Remote Data Concentrator).The power regulators change the AC (Alternating Current) power to DC (Direct Current) power. The DC (Direct Current) power is for the detector internal operation.3.EICAS DisplaysAn EICAS (Engine Indication and Crew Alerting System) advisory message shows when the two ice detectors have faults.An EICAS (Engine Indication and Crew Alerting System) status message shows when one ice detector has a fault.Figure\u00a01\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - DESCRIPTION OF FUNCTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - PRIMARY ICE DETECTION SYSTEM (30-81)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - PRIMARY ICE DETECTION SYSTEM (30-81)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

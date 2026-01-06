@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-07a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Inboard Slat Main Track \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Inboard Slat Main Track\nComponent Description\nDescription1.IntroductionThe inboard LE (Leading Edge) slats are numbered 6 (left wing) and 7 (right wing).The slats move on tracks as they extend and retract.The main tracks transfer the force from the torque drive system to the LE (Leading Edge) slats.The main tracks have up stops and down stops.2.GeneralEach slat is extended and retracted by two GRA (Geared Rotary Actuator)s.The main tracks cause the slats to deflect in a downward movement as they extend.Because of its size, the LE (Leading Edge) slat has multiple tracks.Each inboard slat has three main tracks.The inboard slats also have three auxiliary tracks.3.Main TracksThe main tracks have sector gears. Each sector gear meshes with a pinion gear. Each pinion gear is driven by a GRA (Geared Rotary Actuator). As a pinion gear turns, linear movement caused by the sector gear in the track extends or retracts the slat.Each LE (Leading Edge) slat main track has two stops: an up stop and a down stop. In normal LE (Leading Edge) slat operation, the torque drive system stops the slats in one of three positions: \u25cfUp\u25cfMiddle\u25cfFull.4.Auxiliary TracksThe inboard slats have auxiliary tracks to control the rotation of the inboard slats as the slats extend.There are three auxiliary arms and tracks for each inboard slat.There are no auxiliary tracks for the outboard slats.As the slats move, the auxiliary track roller moves in grooves in the auxiliary track slats to move outward.The auxiliary arms attach to the slats. The auxiliary tracks are in the fixed LE (Leading Edge) of the wings.The auxiliary arms have rollers that move in grooves in the tracks.As the slats move, the auxiliary arms force the slats to rotate.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - INBOARD SLAT MAIN TRACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - INBOARD SLAT MAIN TRACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-01a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Door Unsafe Lights \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Door Unsafe Lights\nComponent Description\nDescription1.GeneralThese are the three landing gear door unsafe lights:\u25cfNWW (Nose Wheel Well) door unsafe light\u25cfMWW (Main Wheel Well) door unsafe light\u25cfRight MWW (Main Wheel Well) door unsafe light.A landing gear door safety valve module in STOW, and the door still open will make that door unsafe light come on. The lights are red when on.The unsafe light comes on to show that the landing gear door can close unexpectedly if there are people in the wheel well.When a landing gear door is open, and that door safety valve module is in SAFE, a test switch can show that the unsafe light is functioning normally. In the test mode, the unsafe light, which is normally off, comes on when the test switch is in the TEST position. Releasing the test switch causes the light to go off for normal function.2.NWW Door Unsafe LightThe NWW (Nose Wheel Well) door unsafe light is on the left forward bulkhead of the NWW (Nose Wheel Well). The light is between the forward left NLG (Nose Landing Gear) door open control proximity sensor and the left NWW (Nose Wheel Well) door closed indication proximity sensor.The NWW (Nose Wheel Well) door unsafe light test switch is on the lower right corner of the P40 panel. The P40 panel is at the rear of the NLG (Nose Landing Gear) shock strut. The test switch is a two-position, pushbutton type switch. Push the switch in for light test. Release the switch and the switch returns to the normal position. The light must be off when the NWW (Nose Wheel Well) doors are open.3.MWW Door Unsafe LightsEach MWW (Main Wheel Well) has one door unsafe light. The lights are on the lower keel beam web in each of the MWW (Main Wheel Well)s. Each light is behind an MWW (Main Wheel Well) door actuator, below the door open control proximity sensors.Each door unsafe light has a test switch. The left MWW (Main Wheel Well) door unsafe light test switch is on the P57 panel. The right MWW (Main Wheel Well) door unsafe light test switch is on the P56 panel.Access to the P57 panel is through a maintenance access door behind the left MWW (Main Wheel Well). Access to the P56 panel is through a maintenance access door behind the right MWW (Main Wheel Well).The normal and test functions of the MWW (Main Wheel Well) door unsafe lights are the same as for the NWW (Nose Wheel Well) door unsafe light.NOTE:The location of both MWW (Main Wheel Well) door unsafe lights, behind the MWW (Main Wheel Well) door actuators, makes the lights difficult to see from the P56 and P57 panels. You must be at the correct angle to see the unsafe lights during testing, or when setting the door safety valve module to SAFE.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - DOOR UNSAFE LIGHTS - NLG - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - DOOR UNSAFE LIGHTS - NLG - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - DOOR UNSAFE LIGHTS - MLG - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - DOOR UNSAFE LIGHTS - MLG - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-23a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-23A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Section 43 Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Section 43 Structure\nGeneral System Description\nDescription1.GeneralSection 43 structure spans from STA (Station) 597 to STA (Station) 873. The materials and construction methods for section 43 skins, frames, and stringers are similar to the rest of the fuselage. Some unique features of section 43 include a titanium keel beam extension and titanium overwing and underwing longerons. Section 43 also includes numerous system penetrations and aluminum fittings for attachment to the WTBF (Wing-to-Body Fairing).Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 43 STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 43 STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

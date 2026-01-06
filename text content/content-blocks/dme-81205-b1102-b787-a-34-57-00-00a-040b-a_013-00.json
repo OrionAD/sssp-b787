@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-57-00-00a-040b-a_013-00",
+  "ata": "34",
+  "subAta": "57",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-57-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Automatic Direction Finder System \u2013 General System Description\nSystems Description Section\n787Automatic Direction Finder System\nGeneral System Description\nDescription1.GeneralEach ADF (Automatic Direction Finder) system has a receiver and a antenna. The antenna receives signals from NDB (Non-Directional Beacon) ground station and send them to the receiver. The receiver calculates the bearing to the ground station.The receiver also processes NDB (Non-Directional Beacon) identification and standard AM (Amplitude Modulation) radio broadcasts.2.Components and InterfacesThe ADF (Automatic Direction Finder) system has these components:\u25cfLeft ADF (Automatic Direction Finder) receiver\u25cfRight ADF (Automatic Direction Finder) receiver\u25cfLeft antenna\u25cfRight antenna.The ADF (Automatic Direction Finder) system has these interfaces:\u25cfFlight deck audio system\u25cfCDN (Common Data Network).The QEC (Quadrangle Error Correction) adjusts for the distortion of the signal because of the airplane structure. QEC (Quadrangle Error Correction) uses pin programming on the receivers.3.System DescriptionThe ADF (Automatic Direction Finder) receiver processes the bearing data and sends it to the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network).The ADF (Automatic Direction Finder) bearing pointers and station identifier/frequency data show on the PFD (Primary Flight Display) mini-map display.Analog ADF (Automatic Direction Finder) audio signals go to an AGU (Audio Gateway Unit). The AGU (Audio Gateway Unit) changes the analog audio signals to digital data and sends it to the ACP (Audio Control Panel) through the CDN (Common Data Network).The ADF (Automatic Direction Finder) receiver gets manual tune inputs from the FMF (Flight Management Function)CDU (Control Display Unit). There is not an autotune function for the ADF (Automatic Direction Finder) receivers.Figure\u00a01\u00a0\u00a0ADF - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADF - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

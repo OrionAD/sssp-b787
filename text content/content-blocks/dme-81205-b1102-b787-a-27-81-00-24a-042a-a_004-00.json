@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-24a-042a-a_004-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-24A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System \u2013 Description of Function\nSystems Description Section\n787Leading Edge Slat System\nDescription of Function\nDescription1.GeneralThe high lift system uses LE (Leading Edge) slats during takeoff and landing to increase the lift of the wing.These are the LE (Leading Edge) devices on each wing:\u25cfOne inboard LE (Leading Edge) slat and five outboard LE (Leading Edge) slats \u25cfOne Krueger flap between the inboard LE (Leading Edge) slat and engine.2.System DescriptionThe flap lever gives control of the TE (Trailing Edge) flaps and LE (Leading Edge) slats in the HLF (High Lift Function) primary and secondary modes. The flap lever position sensors send analog inputs to the FCE (Flight Control Electronics) cabinets for operation of solenoid valves in the flap/slat HCM (Hydraulic Control Module). The flap/slat HCM (Hydraulic Control Module) controls hydraulic pressure from the center hydraulic system for operation of the hydraulic motor in the flap and slat PDU (Power Drive Unit)s. If electric operation of the LE (Leading Edge) slats is necessary, the FCE (Flight Control Electronics)s use the LE (Leading Edge) slat EMCU (Electric Motor Control Unit) to operate the electric motor in the LE (Leading Edge) slat PDU (Power Drive Unit).The PDU (Power Drive Unit) turns torque tubes that operate the GRA (Geared Rotary Actuator)s along the leading edge of the wing. The torque tubes consist of shafts with couplings. Each slat GRA (Geared Rotary Actuator) turns a pinion gear that engages a sector gear on a related slat main track. The slat main track moves the LE (Leading Edge) slats. Because the torque tube penetrates the fuselage through a pressurized area, there is a slat pressure seal to create a seal between the pressurized and unpressurized areas. The Krueger flap GRA (Geared Rotary Actuator)s operate a mechanism that moves the Krueger flaps. The angle and offset gearboxes connect sections of torque tubes that are not in a straight line. The diaphragm couplings and the universal joints are also used at torque tube connections. Supports hold the torque tube connections at structural points. The switches on the alternate flaps (ALTN FLAPS) panel give TE (Trailing Edge) flap and LE (Leading Edge) slat control in the HLF (High Lift Function) alternate mode. The alternate mode is activated when the alternate flaps ARM switch is in the armed position. The alternate flaps control switch then controls extension or retraction through discrete signals sent to the FCE (Flight Control Electronics)s. The FCE (Flight Control Electronics)s control the LE (Leading Edge) slat operation through the LE (Leading Edge) slat EMCU (Electric Motor Control Unit).The HLF (High Lift Function) extends the LE (Leading Edge) slats and the TE (Trailing Edge) flaps to increase the wing camber and chord to do these functions:\u25cfIncrease lift at decreased airspeed during takeoffs and landings\u25cfMake stall characteristics better\u25cfIncrease maneuverability and efficiency during cruise.Figure\u00a01\u00a0\u00a0SYNOPTIC - LEADING EDGE SLATS - POSITION INDICATION - INDICATION (27-80)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LEADING EDGE SLATS - POSITION INDICATION - INDICATION (27-80)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

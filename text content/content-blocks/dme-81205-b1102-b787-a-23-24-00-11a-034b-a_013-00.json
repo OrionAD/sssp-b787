@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-24-00-11a-034b-a_013-00",
+  "ata": "23",
+  "subAta": "24",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-24-00-11A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ELT System - ELT Aircraft Identification Module \u2013 Component Description\nSystems Description Section\n787ELT System - ELT Aircraft Identification Module\nComponent Description\nDescription1.PurposeThe ELT (Emergency Locator Transmitter)AIM (Aircraft Identification Module) supplies this data to the ELT (Emergency Locator Transmitter):\u25cfAirplane address number\u25cfAirplane operator designator number and serial number.2.Functional DescriptionThe switch module has a cable interface with the AIM (Aircraft Identification Module). When the ELT (Emergency Locator Transmitter) transmitter goes from OFF to ARM, the transmitter tries to read the code in the AIM (Aircraft Identification Module). If the AIM (Aircraft Identification Module) has no code, the transmitter reads the code from the switch module.If you replace the AIM (Aircraft Identification Module), and the new AIM (Aircraft Identification Module) has airplane ID data loaded, you must reprogram the AIM (Aircraft Identification Module) to the null code.Figure\u00a01\u00a0\u00a0ELT SYSTEM - ELT AIRCRAFT IDENTIFICATION MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELT SYSTEM - ELT AIRCRAFT IDENTIFICATION MODULE - COMPONENT DESCRIPTIONLINE 15, 22 PRE B787-81205-SB230027-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-18a-034b-a_028-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-18A-034B-A_028-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft EE Cooling Supply Fan \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft EE Cooling Supply Fan\nComponent Description\nDescription1.PurposeThe aft EE (Electronic Equipment) cooling supply fan pulls air into the EE (Electronic Equipment) cooling system from the left cheek area, through a filter, to give equipment cooling air to the aft EE (Electronic Equipment) bay.2.GeneralThere are two EE (Electronic Equipment) cooling supply fans in the aft EE (Electronic Equipment) cooling system. Only one supply fan operates at a time. Their parallel installation uses inlets from the same source air duct and outlets to the same downstream duct.The fan motor is a 3-phase induction motor. The fan in the upper location is the primary fan and the fan in the lower location is the backup. (A 30-second BIT (Built-In-Test) after each flight completes makes sure that the backup fan can operate.) The inlet is the air supply duct from the barrier filter. The outlet is the supply duct to the override valve. The 3-phase power for the fan comes directly from the P100 power panel for fan 1 and directly from the P200 power panel for fan 2. The CCS (Common Core System) controls the supply fans and sends control data through different RDC (Remote Data Concentrator)s for the MC (Motor Controller)s of each fan.Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SUPPLY FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SUPPLY FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

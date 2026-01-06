@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-12-00-00a-040b-a_009-00",
+  "ata": "23",
+  "subAta": "12",
+  "system": "Communications",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-12-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Very High Frequency Communication System \u2013 General System Description\nSystems Description Section\n787Very High Frequency Communication System\nGeneral System Description\nDescription1.GeneralThere are three VHF (Very High Frequency) communication systems. The VHF (Very High Frequency) communication system operates in the VHF (Very High Frequency) aeronautical communication band between (118.00 MHz (Megahertz) and 136.992 MHz (Megahertz)) with 8.33 kHz (kilohertz) spacing.The VHF (Very High Frequency) communication system has these components:\u25cfVHF (Very High Frequency) communication transceiver (3)\u25cfVHF (Very High Frequency) communication antenna (3)\u25cfTCP (Tuning Control Panel) (3).The VHF (Very High Frequency) communication transceiver changes analog audio signals to RF (Radio Frequency) signals.The VHF (Very High Frequency) communication antenna transmits and receives the RF (Radio Frequency) signals.You use the TCP (Tuning Control Panel)s to tune the VHF (Very High Frequency) transceivers and set the modes of operation.You use the ACP (Audio Control Panel) to control the audio for the VHF (Very High Frequency) communication system.The DCMF (Data Communication Management Function) controls the VHF (Very High Frequency) system when you set DATA as the VHF (Very High Frequency) mode of operation. The DCMF (Data Communication Management Function) is in the CCR (Common Computing Resource) cabinets. Use the center and the right VHF (Very High Frequency) systems for the DATA mode.The CCR (Common Computing Resource) cabinets get VHF (Very High Frequency) data and send the data to the HDD (Head-Down Display) units. VHF (Very High Frequency) data shows on the auxiliary display area of the PFD (Primary Flight Display).Fault messages show on the EICAS (Engine Indication and Crew Alerting System) display.Figure\u00a01\u00a0\u00a0SYNOPTIC - VERY HIGH FREQUENCY (VHF) COMMUNICATION SYSTEM (23-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - VERY HIGH FREQUENCY (VHF) COMMUNICATION SYSTEM (23-12)Figure\u00a02\u00a0\u00a0VERY HIGH FREQUENCY COMMUNICATION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VERY HIGH FREQUENCY COMMUNICATION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

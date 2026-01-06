@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-13-00-00a-018a-a_005-00",
+  "ata": "44",
+  "subAta": "13",
+  "system": "Cabin Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-13-00-00A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Passenger Service System \u2013 Introduction\nSystems Description Section\n787Passenger Service System\nIntroduction\nDescription1.PurposeThese are the functions of the PSS (Passenger Service System):\u25cfGives the crew automatic and manual control of service functions\u25cfLets the passengers call flight attendants for cabin service\u25cfGives passengers control of reading lights\u25cfShows data on passenger signs.Figure\u00a01\u00a0\u00a0PASSENGER SERVICE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER SERVICE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

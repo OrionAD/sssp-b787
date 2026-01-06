@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-03a-034b-a_014-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-03A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EFB - EFB Display Unit \u2013 Component Description\nSystems Description Section\n787EFB - EFB Display Unit\nComponent Description\nDescription1.PurposeThe EFB (Electronic Flight Bag)DU (Display Unit) is a LCD (Liquid Crystal Display). The LCD (Liquid Crystal Display) is a color active matrix. The DU (Display Unit) shows these types of data:\u25cfDigital video\u25cfAlphanumeric\u25cfGraphic\u25cfText.2.Physical CharacteristicsThese are the dimensions of the DU (Display Unit):\u25cfWidth: 8\u00a0in. (20.32\u00a0cm)\u25cfHeight: 10.3\u00a0in. (26.16\u00a0cm)\u25cfLength: 1.79\u00a0in. (4.55\u00a0cm).The DU (Display Unit) uses natural convection and radiation for passive cooling.3.Front Panel ControlsThe DU (Display Unit) has these controls:\u25cf12 dedicated function pushbuttons\u25cf16 application pushbuttons\u25cfBrightness control\u25cfAmbient light sensor\u25cfTouch screen\u25cfPower control and indicator.4.Dedicated Function PushbuttonsThe 12 dedicated function pushbuttons are at the top and the bottom of the DU (Display Unit). These are the functions:\u25cfMENU \u2013 shows the top-level EFB (Electronic Flight Bag) menu that lets the user see all main menu applications\u25cfBack arrow (top) \u2013 moves the user back to the format or section before\u25cfPGUP \u2013 moves the menu selection back or moves pages in a specific application back\u25cfPGDN \u2013 moves the menu selection forward or moves pages in a specific application forward\u25cfXFR \u2013 shows you the image that appears on the opposite EFB (Electronic Flight Bag)DU (Display Unit)\u25cfENTER \u2013 makes the current item active\u25cfZoom In \u2013 makes the image larger around the current center of the image\u25cfZoom Out \u2013 makes the image smaller around the current center until all the page is on the screen\u25cfUp arrow \u2013 moves the focus point of the image up\u25cfDown arrow \u2013 moves the focus point of the image down\u25cfLeft arrow (bottom) \u2013 moves the focus point of the image left\u25cfRight arrow \u2013 moves the focus point of the image right.5.Application PushbuttonsThe 16 application buttons give access to software applications in the EFB (Electronic Flight Bag) system.6.Miscellaneous Controls and IndicatorsThere is a rocker switch for the display brightness control. It lets you manually adjust the brightness of the DU (Display Unit). Push the top part of the switch to increase brightness and the bottom part to decrease brightness.The display on/off (PWR) switch controls the DU (Display Unit) backlight.The bezel light sensor in the lower left automatically adjusts the brightness of the DU (Display Unit) in relation to the ambient light.You can also control the EFB (Electronic Flight Bag) with the CCD (Cursor Control Device).Figure\u00a01\u00a0\u00a0EFB - EFB DISPLAY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - EFB DISPLAY UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

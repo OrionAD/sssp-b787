@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-34a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-34A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Pop-Up \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Pop-Up\nOperation\nDescription1.BITE Not Enabled Pop-UpSome CSS (Cabin Services System) maintenance functions cannot operate unless BITE (Built-In-Test Equipment) is enabled. The BITE (Built-In-Test Equipment) is enabled during one of these conditions:\u25cfA minimum of one cabin door is open.\u25cfThe parking brake is set.\u25cfAirplane-to-Ground condition is set.2.Warning \u2013 Function in Progress Pop-UpSome CSS (Cabin Services System) maintenance functions can operate at the same time with other functions. If control selections made at a screen for a function change the operation of a function that is in operation at a different CAP (Cabin Attendant Panel), the Warning \u2013 Function in Progress pop-up window shows. These are the functions that show the Warning \u2013 Function in Progress pop-up window:\u25cfCABIN TEST - ALL TEST MENU\u25cfCABIN TEST - ENGINEERING TEST - I/O MONITOR\u25cfCABIN TEST - ENGINEERING TEST - COMMANDED OUTPUT\u25cfCABIN DATA LOAD - SOFTWARE INSTALLATION\u25cfREPORTS TO CIS-MS.3.Reject Function Pop-UpSome CSS (Cabin Services System) maintenance functions can operate at the same time as some functions, but not with others.Selecting a function at a CAP (Cabin Attendant Panel) when a function is in operation at a different CAP (Cabin Attendant Panel) that cannot operate at the same time causes the Reject Function pop-up window to show. These are the functions that show the Reject Function pop-up window:\u25cfCABIN TEST - ENGINEERING TESTS MENU - SHOP FAULTS\u25cfCABIN DATA LOAD - SOFTWARE INSTALLATION\u25cfREPORTS TO CIS-MS.4.Lock-Out Pop-UpSome CSS (Cabin Services System) maintenance functions cannot operate while other functions are in operation.Selecting these functions causes the Lock-Out pop-up window to show. These are the functions that show the Lock-Out pop-up window:\u25cfCABIN TEST - ALL TEST\u25cfCABIN DATA LOAD - SOFTWARE INSTALLATION.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - POP-UP - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - POP-UP - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

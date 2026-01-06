@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-00a-018a-a_012-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-00A-018A-A_012-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Flight Recorder System \u2013 Introduction\nSystems Description Section\n787Flight Recorder System\nIntroduction\nDescription1.PurposeThe flight recorder stores data in Crash-Protected Memory (CPM) for use by accident investigators and airline personnel.The two flight recorders keep up to 2 hours of audio data from these sources:\u25cfThree audio channels from the aircrew from the Audio Control Panel (ACP)s\u25cfOne analog channel from a flight deck area microphone.The two flight recorders keep 25 hours of this airplane data:\u25cfSystem parameters such as flight controls, propulsion, and electrical power\u25cfDatalink messages.The flight recorder puts together the functions of a voice and a data recorder in one component.2.Abbreviations and Acronyms\u25cfATM (Air Traffic Management)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfACP (Audio Control Panel)\u25cfAGU (Audio Gateway Unit)\u25cfADF (Automatic Direction Finder)\u25cfAPU (Auxiliary Power Unit)\u25cfCSSC (Cabin Services System Controller)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCVR (Cockpit Voice Recorder)\u25cfCNS (Communication/Navigation/Surveillance)\u25cfCPM (Crash-Protected Memory)\u25cfDFDAF (Digital Flight Data Acquisition Function)\u25cfDPD (Direct Parameter Display)\u25cfDME (Distance Measuring Equipment)\u25cfDR (Door)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEAFR (Enhanced Airborne Flight Recorder)\u25cfECB (Electronic Circuit Breaker)\u25cfEE (Electronic Equipment)\u25cfFDR (Flight Data Recorder)\u25cfFRS (Flight Recorder System)\u25cfHDD (Head-Down Display)\u25cfHz (Hertz)\u25cfHF (High Frequency)\u25cfINR (Integrated Navigation Radio)\u25cfIDN (Isolated Data Network)\u25cfkHz (kilohertz)\u25cfKM (Kilometer)\u25cfMM (Millimeter)\u25cfNIM (Network Interface Module)\u25cfOGP (Operational Ground Program)\u25cfLB (Pound)\u25cfPCB (Printed Circuit Board)\u25cfRIPS (Recorder Independent Power Supply)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRDC (Remote Data Concentrator)\u25cfSATCOM (Satellite Communication)\u25cfSELCAL (Selective Call System)\u25cfSDRAM (Synchronous Dynamic Random Access Memory)\u25cfULB (Underwater Locator Beacon)\u25cfUMD (Universal Maintenance Device)\u25cfVHF (Very High Frequency)\u25cfXCVR (Transceiver).Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

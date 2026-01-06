@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-11-00-10a-034b-a_003-00",
+  "ata": "25",
+  "subAta": "11",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-11-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Seats - Second Observer Seat \u2013 Component Description\nSystems Description Section\n787Flight Compartment Seats - Second Observer Seat\nComponent Description\nDescription1.Second Observer SeatThe second observer seat is attached to the aft bulkhead and has no adjustments. There are no armrests on the second observer seat. The seat bottom folds up for floor stowage of large flight kits.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT SEATS - SECOND OBSERVER SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT SEATS - SECOND OBSERVER SEAT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

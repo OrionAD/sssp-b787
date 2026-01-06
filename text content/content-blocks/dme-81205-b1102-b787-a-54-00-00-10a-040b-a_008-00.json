@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-10a-040b-a_008-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-10A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons - Engine Forward and Aft Pylon Torque Box Structure \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons - Engine Forward and Aft Pylon Torque Box Structure\nGeneral System Description\nDescription1.GeneralThe forward and aft pylon torque box transfers engine loads to the wing attachment fittings, links, and braces. The pylon is a closed end, stressed skin structural torque box. It uses skin-spar-bulkhead/frame type construction with two spars, four bulkheads, and three frames.The upper spar consists of:\u25cf15-5PH CRES (Corrosion Resistant Steel) machined die forging chords\u25cf2024-T851 plate forward upper spar web\u25cfTi-6Al-4V plate aft upper spar web.The forward and aft lower spar webs are made from Ti-6Al-4V plate and the lower spar chords are 15-5PH CRES (Corrosion Resistant Steel) machined die forgings. The side skins are made of 2024-T851 sheet/plate.The forward engine mount bulkhead is a Ti-6Al-4V machined die forging with press fit 15-5PH CRES (Corrosion Resistant Steel) bushings in the shear pin and GSE (Ground Support Equipment) pin holes. Aft of the forward engine mount bulkhead is the forward splice bulkhead. This bulkhead splices the forward upper and lower spar webs to the aft upper and lower spar webs. Between the splice bulkhead and the aft engine mount bulkhead are frames 1 and 2, each made from 7050-T7451 plate. Frames 1 and 2 provide backup structure to the fixed T/R (Thrust Reverser) hinge fittings.The aft engine mount bulkhead is made from 2219-T852 forged block. Attached to the lower spar below the aft engine mount bulkhead are two shear fittings made from Ti-5Al-5V-5Mo-3Cr forged block. Two engine mount shear pins of 15-5PH CRES (Corrosion Resistant Steel) are pressed fit into the shear fittings and secured by nuts to the bulkhead bottom flange. Attached to the side skins at the aft engine mount bulkhead are two external engine mount fittings (one inboard, one outboard) made from Ti-5Al-5V-5Mo-3Cr forged block. Four tension bolts attach the aft engine mount to the pylon through these two fittings.Between the aft engine mount bulkhead and the aft pylon bulkhead is the aft frame. The aft frame is made from 7050-T7451 plate.The aft pylon bulkhead is a 7050-T7452 aluminum hand forging.Mounted to each side of the exterior surface of the pylon are five T/R (Thrust Reverser) hinge assemblies and fittings. T/R (Thrust Reverser) hinge assemblies 1, 3, and 5 are made of Ti-6Al-4V with steel rod end bearings, and hinges 2 and 4 are Ti-6Al-4V die forgings.Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - ENGINE FORWARD AND AFT PYLON TORQUE BOX STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - ENGINE FORWARD AND AFT PYLON TORQUE BOX STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

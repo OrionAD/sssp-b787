@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-42-00-00a-055c-a_010-00",
+  "ata": "28",
+  "subAta": "42",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-42-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Fuel Pressure Indicating System \u2013 Component Location\nSystems Description Section\n787Fuel Pressure Indicating System\nComponent Location\nDescription1.WingThere are two boost pump pressure switches on the rear wing spar of each wing.2.Main Wheel WellThese fuel pressure indicating system components are in the main wheel well on the rear spar of the center wing:\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump pressure switch\u25cfOJ (Override/Jettison) pump pressure switches (2).The APU (Auxiliary Power Unit)DC (Direct Current) fuel pump pressure switch is in the pump.Figure\u00a01\u00a0\u00a0FUEL PRESSURE INDICATING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL PRESSURE INDICATING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

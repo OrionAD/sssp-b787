@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-04a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires - Electric Brake Actuator \u2013 Component Description\nSystems Description Section\n787Wheels, Brakes, and Tires - Electric Brake Actuator\nComponent Description\nDescription1.PurposeThe EBA (Electric Brake Actuator) motors supply the mechanical force to operate the MLG (Main Landing Gear) brakes through gear trains.2.GeneralThe EBA (Electric Brake Actuator) motors are the same, and the EBA (Electric Brake Actuator) gear trains are the same. Each EBAC (Electric Brake Actuation Controller) channel operates the four EBA (Electric Brake Actuator) motor/gear train units on each MLG (Main Landing Gear) brake together. Each EBA (Electric Brake Actuator) motor has these internal parts:\u25cfMotor\u25cfFriction brake\u25cfResolver\u25cfBallscrew\u25cfLoad cell.An EBA (Electric Brake Actuator) motor uses power only when it changes position. The friction brake locks the EBA (Electric Brake Actuator) when no position change is necessary. Each EBA (Electric Brake Actuator) gear train has a ballscrew. A wire bundle connects each of the four EBA (Electric Brake Actuator) motors to a junction box on the brake assembly.Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - ELECTRIC BRAKE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - ELECTRIC BRAKE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-05a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System - Fuel Jettison Isolation Valve Actuator \u2013 Component Description\nSystems Description Section\n787Fuel Jettison System - Fuel Jettison Isolation Valve Actuator\nComponent Description\nDescription1.PurposeThe fuel jettison isolation valve actuators open and close the fuel jettison isolation valves.2.Fuel Jettison Isolation Valve ActuatorThe actuators are on the rear spar, in the MLG (Main Landing Gear) wheel well.The actuator moves the valve through an adapter and a driveshaft. The actuator is a 28V (Volts)DC (Direct Current) motor. The actuator receives open and close signals from the FQMS (Fuel Quantity Management System) function in the CCS (Common Core System). Position indication switches show when the valve is open or closed.You can remove the actuator without defueling.If the actuator does not operate, you can lock out the fuel jettison isolation valve in the closed or open position. To move the valve to the necessary position, remove the actuator. Turn the actuator upside down to engage the lock-out hole with the valve drive on the adapter. Manually turn the actuator 90 degrees to move the valve to the necessary position. Install the actuator to lock the valve.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION VALVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION VALVE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

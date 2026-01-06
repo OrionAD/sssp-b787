@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-10a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-10A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Interior Doors - Vertical Stabilizer Access Door \u2013 Component Description\nSystems Description Section\n787Interior Doors - Vertical Stabilizer Access Door\nComponent Description\nDescription1.PurposeThe vertical stabilizer access door gives access to the interior structure of the vertical stabilizer.2.GeneralThe vertical stabilizer access door is in the ceiling of the aft fuselage stabilizer torsion box compartment.Open the service access door and use the vertical fin and empennage access ladder to get access to the vertical stabilizer access door.The vertical stabilizer access door is held to the structure with two latches. The latches are held closed by pins. The door is held with a cable when it is opened.Figure\u00a01\u00a0\u00a0INTERIOR DOORS - VERTICAL STABILIZER ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS - VERTICAL STABILIZER ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

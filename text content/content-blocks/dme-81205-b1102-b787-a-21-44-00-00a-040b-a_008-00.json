@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-00a-040b-a_008-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System \u2013 General System Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System\nGeneral System Description\nDescription1.GeneralThe aft and bulk cargo compartment heating systems make sure that the temperatures in the cargo compartments do not go too low.2.System DescriptionThe two cargo compartment heating systems are different. The aft cargo compartment uses hot exhaust air from the EE (Electronic Equipment) cooling systems to control the cargo compartment. The bulk cargo compartment heating systems use an in-line duct heater. The heater increases the temperature of air that goes to the bulk cargo compartment. The bulk cargo compartment heating system has manual controls on the P5 panel.The aft cargo compartment heating systems use warm exhaust air from the aft EE (Electronic Equipment) cooling system. The aft cargo compartment heat valve controls the quantity of warm air that goes to the aft cargo heating system. The exhaust fan of the aft EE (Electronic Equipment) cooling system pressurizes the system to push exhaust air through the heat valve. The air goes through the piccolo duct below the floor of the cargo compartment. The aft system senses cargo compartment temperature with the temperature-sensing elements of the cargo compartment smoke detectors. The bulk cargo compartment heating system uses a fan to pull air from the right cheek area of the aft cargo compartment. This air then goes through an in-line heater and supply SOV (Shutoff Valve). The air then goes to an outlet vent on the sidewall into the bulk cargo compartment.Figure\u00a01\u00a0\u00a0SYNOPTIC - AFT/BULK CARGO HEATING SYSTEM 787-8/9 (21-44)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AFT/BULK CARGO HEATING SYSTEM 787-8/9 (21-44)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

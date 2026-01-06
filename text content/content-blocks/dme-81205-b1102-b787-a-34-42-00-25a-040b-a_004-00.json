@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-25a-040b-a_004-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-25A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "ISS - Traffic Alert And Collision Avoidance System \u2013 General System Description\nSystems Description Section\n787ISS - Traffic Alert And Collision Avoidance System\nGeneral System Description\nDescription1.GeneralThe TCAS (Traffic Alert and Collision Avoidance System) function interrogates other airplanes to get altitude, range, and bearing data. It uses transponder reply data to determine if the other airplane is a collision threat. If a threat exists, TCAS (Traffic Alert and Collision Avoidance System) sends the threat data to the DCAF (Display and Crew Alerting Function). The DCAF (Display and Crew Alerting Function) alerts the flight crew with visual and/or aural annunciations. If the other airplane has TCAS (Traffic Alert and Collision Avoidance System), the two systems can communicate and give the flight crew vertical guidance commands to coordinate airplane movements.The TCAS (Traffic Alert and Collision Avoidance System) in the ISSPU (Integrated Surveillance System Processor Unit) is integrated with an ADS (Automatic Dependent Surveillance)-B function. The ADS (Automatic Dependent Surveillance)-B function uses identification and GPS (Global Positioning System) position and velocity data to integrate additional information into legacy TCAS (Traffic Alert and Collision Avoidance System) displays. The integrated ADS (Automatic Dependent Surveillance)-B also transmits the same type of data to other airplanes and ground based radar systems.TCAS (Traffic Alert and Collision Avoidance System) cannot detect airplanes that do not have an operating transponder.TCAS (Traffic Alert and Collision Avoidance System) control data comes from these:\u25cfEFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s (2)\u25cfTCP (Tuning Control Panels)s (3)\u25cfATCP (Alerting and Transponder Control Panel).The TCAS (Traffic Alert and Collision Avoidance System) function gets altitude data from the ADRF (Air Data Reference Function) in the FCE (Flight Control Electronics) through the CDN (Common Data Network). The FCE (Flight Control Electronics) also sends inertial vertical speed and RA (Radio Altitude) data to the TCAS (Traffic Alert and Collision Avoidance System) function through the CDN (Common Data Network).TCAS (Traffic Alert and Collision Avoidance System) gets the unique 24-bit aircraft identifier number from the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network).The INR (Integrated Navigation Radio) sends GPS (Global Positioning System) position and velocity data to the ISSPU (Integrated Surveillance System Processor Unit) through the CDN (Common Data Network) and it sends a time mark signal directly to the ISSPU (Integrated Surveillance System Processor Unit).The TCAS (Traffic Alert and Collision Avoidance System) function transmits at 1030 MHz (Megahertz) and receives at 1090 MHz (Megahertz).Figure\u00a01\u00a0\u00a0ISS - TRAFFIC ALERT AND COLLISION AVOIDANCE SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TRAFFIC ALERT AND COLLISION AVOIDANCE SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-05a-034b-a_008-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Ground Servicing System - Reservoir Fill Selector Valve \u2013 Component Description\nSystems Description Section\n787Ground Servicing System - Reservoir Fill Selector Valve\nComponent Description\nDescription1.PurposeThe reservoir fill selector valve lets you set one of the hydraulic systems for servicing or to check the reservoir quantity.2.GeneralA lever on the valve controls the selector valve position. A LP (Low-Pressure) check valve connects the selector valve to the return side of the selected hydraulic system.The four-position reservoir fill selector valve sets one of the three system reservoirs for servicing. The selector also connects the fill quantity indicator to show the reservoir fluid quantity.A switch on the reservoir fill selector valve sends a discrete signal in relation to the selected hydraulic system to a RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the data to the HYDIF (Hydraulic Interface Function) through the CDN (Common Data Network). The HYDIF (Hydraulic Interface Function) sends the data back to the RDC (Remote Data Concentrator) and sends the data to the reservoir fill remote quantity indicator to show the reservoir fluid quantity. An analog pointer on the indicator shows the reservoir quantity.NOTE:Set the selector valve to the OFF position when servicing is completed.Figure\u00a01\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR FILL SELECTOR VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR FILL SELECTOR VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

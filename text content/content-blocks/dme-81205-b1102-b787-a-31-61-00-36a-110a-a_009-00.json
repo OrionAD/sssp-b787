@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-36a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-36A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Status Page \u2013 Operation\nSystems Description Section\n787Primary Display System - Status Page\nOperation\nDescription1.GeneralThe status page shows data that helps you make decisions on the dispatch status of the airplane. The status page can show on the captain and first officer side at the same time. They operate independently.A status message relates to requirements in the MMEL (Master Minimum Equipment List). You must clear status messages or defer the fault condition before you dispatch the airplane.2.Status Page ControlOn the ground with the engines off, use the SYS (system) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel or an MFK (Multi-Function Keypad) to show the status page. If an engine is running, the flight controls synoptic shows. In the air, when you select SYS (System), the FUEL synoptic shows unless there is a problem with a system that has a synoptic. In that situation, the synoptic for the system with a problem shows. Use the cursor control selector on the MFK (Multi-Function Keypad) or the CCD (Cursor Control Device) on the same side as the display to move the cursor on the display. When the cursor is in the correct position, use any of these controls to make a selection:\u25cfMFK (Multi-Function Keypad) cursor select switch\u25cfMFK (Multi-Function Keypad) ENTER key\u25cfOne of the cursor select switches on the CCD (Cursor Control Device).3.Status Page IndicationsThese indications and controls show on the status page:\u25cfMenu bar\u25cfHydraulic system data\u25cfAPU (Auxiliary Power Unit) data\u25cfCrew oxygen data\u25cfLiquid cooling (PECS (Power Electronics Cooling System)) data\u25cfStatus message field\u25cfStatus message field controls and indications.The menu bar lets you select synoptic pages for these systems:\u25cfELEC (electrical)\u25cfHYD (hydraulic)\u25cfFUEL\u25cfAIR\u25cfDOOR\u25cfGEAR (landing gear)\u25cfFCTL (flight controls).The menu bar also has these selections:\u25cfAlternate EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfMAINT \u2013 maintenance functions\u25cfCB \u2013CBIC (Circuit Breaker Indication and Control).Only 13 status messages can show on a page. If there are more than 13 status messages, the NEXT PAGE key shows.4.Status Message Cue IndicationA STATUS cue shows on the EICAS (Engine Indication and Crew Alerting System) display below the memo messages when the status page does not show and a new status message occurs. If you show the status page on any MFD (Multi Function Display), the STATUS cue goes away.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - STATUS PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - STATUS PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

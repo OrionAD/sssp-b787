@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-07a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System - APU Fuel Hose \u2013 Component Description\nSystems Description Section\n787APU Engine Fuel System - APU Fuel Hose\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel hose is the most aft section of the APU (Auxiliary Power Unit) fuel supply system. It is the section that goes from the APU (Auxiliary Power Unit) firewall to the APU (Auxiliary Power Unit). It supplies fuel to the APU (Auxiliary Power Unit) during start and operation.2.GeneralThe APU (Auxiliary Power Unit) fuel supply system has tubes that go from the left main fuel tank through the center fuel tank. From the center fuel tank, they go through the cabin area, below the floor beams. The sections of fuel tubes continue through the aft pressure bulkhead to the APU (Auxiliary Power Unit) firewall. The section of the fuel tube that is downstream of the fuel tank is a flexible heat-resistant plastic hose. It has an aluminum tubing shroud that gives protection for the hose. There is a flexible steel joint where the shroud attaches to the APU (Auxiliary Power Unit) firewall. The joint lets the tube and shroud move during flight. A steel fuel line is attached to the APU (Auxiliary Power Unit) side of the firewall fitting. The tube goes aft and attaches to the APU (Auxiliary Power Unit) access door frame with clamps.The APU (Auxiliary Power Unit) fuel hose connects to this tube. The other end of the APU (Auxiliary Power Unit) fuel hose connects to the APU (Auxiliary Power Unit)FOHE (Fuel/Oil Heat Exchanger). More information about the APU (Auxiliary Power Unit) fuel supply tubes is in section 28-25, APU Fuel Feed System.Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL HOSE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL HOSE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

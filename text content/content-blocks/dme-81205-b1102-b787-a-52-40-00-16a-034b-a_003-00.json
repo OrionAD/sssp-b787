@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-16a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-16A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Forward Electronic Equipment Access Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Forward Electronic Equipment Access Door\nComponent Description\nDescription1.PurposeThe FEEAD (Forward Electronic Equipment Access Door) gives access to the forward EE (Electronic Equipment) bay in the right side of the section 41 lower lobe aft of the nose wheel well.2.GeneralThis FEEAD (Forward Electronic Equipment Access Door) is a plug-type door that opens into the forward EE (Electronic Equipment) bay. It turns on two hinge arms that connect to the fuselage structure at the left-hand edge of the door. When the door is opened or closed, it moves along two guide tracks. The door has two handles, one interior and one exterior. Either handle operates the latch mechanism.The latch mechanism has latch pins on the hinge side of the door. A door latched sensor is on the forward latch pin fitting. The forward latch pin is the sensor target for the latched sensor.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ELECTRONIC EQUIPMENT ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

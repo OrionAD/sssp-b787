@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-52-00-00a-040b-a_015-00",
+  "ata": "25",
+  "subAta": "52",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-52-00-00A-040B-A_015-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Overhead Flight Attendant Rest \u2013 General System Description\nSystems Description Section\n787Overhead Flight Attendant Rest\nGeneral System Description\nDescription1.Components and InterfacesThese are the components of the OFAR (Overhead Flight Attendant Rest):\u25cfEntrance enclosure module\u25cfForward bunk module\u25cfAft bunk module.The OFAR (Overhead Flight Attendant Rest) has these interfaces:\u25cfElectrical power\u25cfLights\u25cfAir conditioning\u25cfOxygen\u25cfPassenger address\u25cfCabin interphone\u25cfEmergency equipment.2.System DescriptionSeat track fittings attach the entrance enclosure module to seat tracks on the floor. Tie rods give lateral support and attach the top part of the module to the airplane. A door at the cabin floor level has a latch that opens with a code that the airline sets. Stair steps in the entrance enclosure module go up to the bunk modules. The entrance enclosure module also has external compartments for the stowage of galley carts.The OFAR (Overhead Flight Attendant Rest) entrance enclosure module opens into the aft and forward bunk modules at the top. Each bunk module has three bunks. Bunks 1, 2, and 3 are in the forward bunk module. Bunks 4, 5, and 6 are in the aft bunk module. There are emergency escape hatches below bunks 3 and 5.Tie rods give lateral support and attach the bunk modules to the airplane. There are seals between the bunk modules and the entrance enclosure module.Figure\u00a01\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT REST (21-52)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT REST (21-52)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-00a-042b-a_003-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-00A-042B-A_003-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights \u2013 Description of Interface\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights\nDescription of Interface\nDescription1.Double Power Supply \u2013 ControlThe ON/OFF signal goes through a RDC (Remote Data Concentrator) to the CDN (Common Data Network). The signal goes to the exterior lighting function in the CCR (Common Computing Resource) cabinets. The exterior lighting function sends the applicable signal to a RPDU (Remote Power Distribution Unit). An ECB (Electronic Circuit Breaker) in the RPDU (Remote Power Distribution Unit) sends power to the double power supply.2.Double Power Supply \u2013 PowerThe nose landing double power supply gives power to the nose landing lights.The nose taxi double power supply gives power to the nose taxi lights.The power supplies have two channels. Each channel gives power to one nose landing or taxi light.Each channel of the power supply gets power from a different source.The power supplies get 115V (Volts)AC (Alternating Current) power from these RPDU (Remote Power Distribution Unit)s:\u25cf21 \u2013 channel 1\u25cf22 \u2013 channel 2.RPDU (Remote Power Distribution Unit) 21 gets 115V AC (Alternating Current) power from the left bus.RPDU (Remote Power Distribution Unit) 22 gets 115V AC (Alternating Current) power from the right bus.3.Triple Power Supply \u2013 ControlThe ON/OFF signal goes through a RDC (Remote Data Concentrator) to the CDN (Common Data Network). The signal goes to the exterior lighting function in the CCR (Common Computing Resource) cabinets. The exterior lighting function sends the applicable signal to a RPDU (Remote Power Distribution Unit). An ECB (Electronic Circuit Breaker) in the RPDU (Remote Power Distribution Unit) sends power to the triple power supply.4.Triple Power Supply \u2013 PowerThe left triple power supply gives power to the landing and turnoff lights on the left wing.The right triple power supply gives power to the landing and turnoff lights on the right wing.The power supplies have three channels. Each channel gives power to a landing or turnoff light. Channel 1 is the turnoff lights. Channel 2 is the upper landing lights. Channel 3 is the lower landing lights.Each channel of the power supply gets power from a different source. A failure of the triple power supply would cause the runway turnoff light and both landing lights to fail on the applicable side.The left triple power supply gets 115V AC (Alternating Current) power from these RPDU (Remote Power Distribution Unit)s:\u25cf75 \u2013 channel 1 and 2\u25cf71 \u2013 channel 3.The right triple power supply gets 115V AC (Alternating Current) power from these RPDU (Remote Power Distribution Unit)s:\u25cf76 \u2013 channel 1\u25cf74 \u2013 channel 2\u25cf72 \u2013 channel 3.These RPDU (Remote Power Distribution Unit)s get 115V AC (Alternating Current) power from the left bus:\u25cf75\u25cf71\u25cf76.These RPDU (Remote Power Distribution Unit)s get 115V AC (Alternating Current) power from the right bus:\u25cf75\u25cf74\u25cf72.Figure\u00a01\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DESCRIPTION OF INTERFACE - DOUBLE POWER SUPPLIES\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DESCRIPTION OF INTERFACE - DOUBLE POWER SUPPLIESFigure\u00a02\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DESCRIPTION OF INTERFACE - TRIPLE POWER SUPPLIES\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - DESCRIPTION OF INTERFACE - TRIPLE POWER SUPPLIESLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

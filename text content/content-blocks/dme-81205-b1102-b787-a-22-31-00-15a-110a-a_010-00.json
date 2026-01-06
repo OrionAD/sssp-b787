@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-15a-110a-a_010-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-15A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Speed \u2013 Operation\nSystems Description Section\n787Thrust Management System - Speed\nOperation\nDescription1.GeneralThe A/T (Auto throttle)SPD (Speed) mode is active in cruise during these pitch modes:\u25cfV/S (Vertical Speed)\u25cfFPA (Flight Path Angle)\u25cfALT (Altitude)\u25cfG/S (Glideslope)\u25cfNo pitch mode\u25cfFailed pitch mode\u25cfVNAV (Vertical Navigation).The A/T (Auto throttle)SPD (Speed) mode is active during flare if the A/P (Autopilot) does not request the throttle retard.2.Mode SelectionIn cruise, the SPD (Speed) mode engages during these conditions:\u25cfA/T (Auto throttle) ARM switches on\u25cfAirplane in the air\u25cfT/O (Take Off) mode not active\u25cfG/A (Go-Around) mode not active\u25cfFLCH (Flight Level Change) mode not active\u25cfThe A/T (Auto throttle) engage switch (A/T switch) selected on the MCP (Mode Control Panel)\u25cfDefault SPD (Speed) selection (mode request from the FMF (Flight Management Function)).3.OperationThe TMS (Thrust Management System) sends commands to the A/T (Auto throttle) servo control motors to move the TL (Thrust Lever)s to control the airplane speed. SPD (Speed) shows as the A/T (Auto throttle) mode on the FMA (Flight Mode Annunciator).You can engage the A/T (Auto throttle) with or without an AFDS (Autopilot Flight Director System) pitch mode. This lets you manually fly the airplane with the A/T (Auto throttle) engaged in SPD (Speed) mode.The A/T (Auto throttle) has a speed protection function that will automatically engage the SPD (Speed) mode. This protection will engage during these conditions:\u25cfT/O (Take Off) mode not active\u25cfG/A (Go-Around) mode not active\u25cfFLCH (Flight Level Change) mode not active\u25cfA/T (Auto throttle) armed but not engaged\u25cfRA (Radio Altitude) more than 100 feet\u25cfThrust below thrust limit\u25cfCAS (Computed Airspeed) less than minimum operating speed for more than 1 second.4.Climb/Continuous Switch OperationWhen two engines are operating, this switch changes the A/T (Auto throttle) thrust reference from T/O (Take Off) thrust to CLB (Climb) thrust.When one engine is operating, it changes the thrust reference to maximum CON (Continuous).The climb/continuous (CLB/CON) switch does not engage the A/T (Auto throttle).Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - SPEED - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - SPEED - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

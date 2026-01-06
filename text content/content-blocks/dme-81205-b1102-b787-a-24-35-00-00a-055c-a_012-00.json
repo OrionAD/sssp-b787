@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-35-00-00a-055c-a_012-00",
+  "ata": "24",
+  "subAta": "35",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-35-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Autotransformer Rectifier Unit \u2013 Component Location\nSystems Description Section\n787Autotransformer Rectifier Unit\nComponent Location\nDescription1.General \u2013 P100 and P200 PanelsThe HVDC (High Voltage DC) system has these components in the P100 power distribution panel:\u25cfL1 GCU (Generator Control Unit)\u25cfL2 GCU (Generator Control Unit)\u25cfL1 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfL2 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfL1 ATRUC (Autotransformer Rectifier Unit Contactor) soft start\u25cfL2 ATRUC (Autotransformer Rectifier Unit Contactor) soft start\u25cfL1 ATRUC (Autotransformer Rectifier Unit Contactor)SSR (Soft Start Resistor) module\u25cfL2 ATRUC (Autotransformer Rectifier Unit Contactor)SSR (Soft Start Resistor) module.The HVDC (High Voltage DC) system has these components in the P200 power distribution panel:\u25cfR1 GCU (Generator Control Unit)\u25cfR2 GCU (Generator Control Unit)\u25cfR1 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfR2 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfR1 ATRUC (Autotransformer Rectifier Unit Contactor) soft start\u25cfR2 ATRUC (Autotransformer Rectifier Unit Contactor) soft start\u25cfR1 ATRUC (Autotransformer Rectifier Unit Contactor)SSR (Soft Start Resistor) module\u25cfR2 ATRUC (Autotransformer Rectifier Unit Contactor)SSR (Soft Start Resistor) module.2.General \u2013 P700 and P800 PanelsThe HVDC (High Voltage DC) system has these components in the P700 power distribution panel:\u25cfL1 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfL2 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfAEPC (Aft External Power Contactor)\u25cfSSRM (Soft Start Relay Module).The HVDC (High Voltage DC) system has these components in the P800 power distribution panel:\u25cfR1 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfR2 ATRUC (Autotransformer Rectifier Unit Contactor)\u25cfSPUB (Start Power Unit Breaker).Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT LOCATION - P100 AND P200 PANELS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT LOCATION - P100 AND P200 PANELSFigure\u00a02\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT LOCATION - P700 AND P800 PANELS\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER RECTIFIER UNIT - COMPONENT LOCATION - P700 AND P800 PANELSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

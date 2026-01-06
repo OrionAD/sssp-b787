@@ -1,0 +1,540 @@
+# DETAILED FILE INDEX
+=====================
+
+Project Root: /home/orion/Desktop/1
+Total Size: 884 MB
+
+## SUMMARY
+- Total Files: 7,145
+- Directories: 233
+- Total Size: 884 MB
+
+
+## DIRECTORY STRUCTURE
+===================
+
+### Root
+- /assets/ (864 MB)
+- /text content/ (20 MB)
+
+
+## TEXT CONTENT (20 MB)
+=====================
+
+### content-blocks/ (331,776 bytes)
+Location: ./text content/content-blocks/
+Purpose: Individual content block files
+File Count: 3,626 JSON files
+Format: dme-81205-b1102-b787-a-[system]-[subsystem]-[code].json
+
+Examples:
+- dme-81205-b1102-b787-a-27-51-00-22a-034b-a_005-00.json
+- dme-81205-b1102-b787-a-21-61-00-00a-055c-a_004-00.json
+- dme-81205-b1102-b787-a-32-35-00-07a-110a-a_003-00.json
+
+Content Structure (from content-blocks-index.json):
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-018a-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": { "rawText": "..." },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}
+
+### content-blocks-index.json (7.3 MB)
+Location: ./text content/content-blocks-index.json
+Purpose: Master index of all content blocks
+Record Count: 3,626 entries
+File Size: 7,266,445 bytes
+
+### control-index/ (12 KB)
+Location: ./text content/control-index/
+Purpose: Control index files
+File Count: 85 JSON files
+File Size: ~266 bytes each
+
+Examples:
+- dme-81205-b1102-b787-a-00-40-02-00a-00sa-d_121-00.json
+- dme-81205-b1102-b787-a-00-40-02-00a-00ua-d_003-00.json
+- dme-81205-b1102-b787-a-00-40-02-00a-018a-a_004-00.json
+
+
+## ASSETS (864 MB)
+================
+
+### photos/ - Aircraft System Photographs
+Location: ./assets/photos/
+Structure: Organized by ATA (Air Transport Association) specification codes
+Total Directories: 189+ ATA system directories
+
+### ATA SYSTEMS IN PHOTOS:
+
+#### ATA-06: Dimensions and Areas (41)
+- /assets/photos/ata-06/06-41-general/
+
+#### ATA-07: Lifting and Shoring (11)
+- /assets/photos/ata-07/07-11-general/
+
+#### ATA-12: Servicing (11)
+- /assets/photos/ata-12/12-11-general/
+
+#### ATA-20: Standard Practices - Airframe (10, 50, 60)
+- /assets/photos/ata-20/20-10-general/
+- /assets/photos/ata-20/20-50-general/
+- /assets/photos/ata-20/20-60-general/
+
+#### ATA-21: Air Conditioning (23 directories)
+- /assets/photos/ata-21/21-00-air-conditioning/
+- /assets/photos/ata-21/21-20-air-conditioning/
+- /assets/photos/ata-21/21-21-air-conditioning/
+- /assets/photos/ata-21/21-22-air-conditioning/
+- /assets/photos/ata-21/21-24-air-conditioning/
+- /assets/photos/ata-21/21-25-air-conditioning/
+- /assets/photos/ata-21/21-26-air-conditioning/
+- /assets/photos/ata-21/21-27-air-conditioning/
+- /assets/photos/ata-21/21-29-air-conditioning/
+- /assets/photos/ata-21/21-31-air-conditioning/
+- /assets/photos/ata-21/21-32-air-conditioning/
+- /assets/photos/ata-21/21-41-air-conditioning/
+- /assets/photos/ata-21/21-43-air-conditioning/
+- /assets/photos/ata-21/21-44-air-conditioning/
+- /assets/photos/ata-21/21-45-air-conditioning/
+- /assets/photos/ata-21/21-51-air-conditioning/
+- /assets/photos/ata-21/21-52-air-conditioning/
+- /assets/photos/ata-21/21-53-air-conditioning/
+- /assets/photos/ata-21/21-54-air-conditioning/
+- /assets/photos/ata-21/21-61-air-conditioning/
+- /assets/photos/ata-21/21-62-air-conditioning/
+- /assets/photos/ata-21/21-71-air-conditioning/
+- /assets/photos/ata-21/21-72-air-conditioning/
+- /assets/photos/ata-21/21-73-air-conditioning/
+- /assets/photos/ata-21/21-81-air-conditioning/
+
+#### ATA-22: Auto Flight (11, 31)
+- /assets/photos/ata-22/22-11-auto-flight/
+- /assets/photos/ata-22/22-31-auto-flight/
+
+#### ATA-23: Communications (12, 15, 24, 51, 52, 61, 75)
+- /assets/photos/ata-23/23-11-communications/
+- /assets/photos/ata-23/23-12-communications/
+- /assets/photos/ata-23/23-15-communications/
+- /assets/photos/ata-23/23-24-communications/
+- /assets/photos/ata-23/23-51-communications/
+- /assets/photos/ata-23/23-52-communications/
+- /assets/photos/ata-23/23-61-communications/
+- /assets/photos/ata-23/23-75-communications/
+
+#### ATA-24: Electrical Power (15 directories)
+- /assets/photos/ata-24/24-00-electrical-power/
+- /assets/photos/ata-24/24-09-electrical-power/
+- /assets/photos/ata-24/24-11-electrical-power/
+- /assets/photos/ata-24/24-15-electrical-power/
+- /assets/photos/ata-24/24-21-electrical-power/
+- /assets/photos/ata-24/24-22-electrical-power/
+- /assets/photos/ata-24/24-25-electrical-power/
+- /assets/photos/ata-24/24-30-electrical-power/
+- /assets/photos/ata-24/24-31-electrical-power/
+- /assets/photos/ata-24/24-32-electrical-power/
+- /assets/photos/ata-24/24-33-electrical-power/
+- /assets/photos/ata-24/24-35-electrical-power/
+- /assets/photos/ata-24/24-36-electrical-power/
+- /assets/photos/ata-24/24-61-electrical-power/
+- /assets/photos/ata-24/24-71-electrical-power/
+- /assets/photos/ata-24/24-72-electrical-power/
+
+#### ATA-25: Equipment and Furnishings (17 directories)
+- /assets/photos/ata-25/25-11-equipment-and-furnishings/
+- /assets/photos/ata-25/25-14-equipment-and-furnishings/
+- /assets/photos/ata-25/25-15-equipment-and-furnishings/
+- /assets/photos/ata-25/25-21-equipment-and-furnishings/
+- /assets/photos/ata-25/25-23-equipment-and-furnishings/
+- /assets/photos/ata-25/25-24-equipment-and-furnishings/
+- /assets/photos/ata-25/25-25-equipment-and-furnishings/
+- /assets/photos/ata-25/25-28-equipment-and-furnishings/
+- /assets/photos/ata-25/25-41-equipment-and-furnishings/
+- /assets/photos/ata-25/25-51-equipment-and-furnishings/
+- /assets/photos/ata-25/25-52-equipment-and-furnishings/
+- /assets/photos/ata-25/25-61-equipment-and-furnishings/
+- /assets/photos/ata-25/25-63-equipment-and-furnishings/
+- /assets/photos/ata-25/25-66-equipment-and-furnishings/
+- /assets/photos/ata-25/25-80-equipment-and-furnishings/
+- /assets/photos/ata-25/25-31-equipment-and-furnishings/
+
+#### ATA-26: Fire Protection (15 directories)
+- /assets/photos/ata-26/26-00-fire-protection/
+- /assets/photos/ata-26/26-10-fire-protection/
+- /assets/photos/ata-26/26-11-fire-protection/
+- /assets/photos/ata-26/26-13-fire-protection/
+- /assets/photos/ata-26/26-14-fire-protection/
+- /assets/photos/ata-26/26-15-fire-protection/
+- /assets/photos/ata-26/26-16-fire-protection/
+- /assets/photos/ata-26/26-17-fire-protection/
+- /assets/photos/ata-26/26-20-fire-protection/
+- /assets/photos/ata-26/26-21-fire-protection/
+- /assets/photos/ata-26/26-22-fire-protection/
+- /assets/photos/ata-26/26-23-fire-protection/
+- /assets/photos/ata-26/26-24-fire-protection/
+- /assets/photos/ata-26/26-26-fire-protection/
+
+#### ATA-27: Flight Controls (18 directories)
+- /assets/photos/ata-27/27-00-flight-controls/
+- /assets/photos/ata-27/27-10-flight-controls/
+- /assets/photos/ata-27/27-11-flight-controls/
+- /assets/photos/ata-27/27-20-flight-controls/
+- /assets/photos/ata-27/27-21-flight-controls/
+- /assets/photos/ata-27/27-30-flight-controls/
+- /assets/photos/ata-27/27-31-flight-controls/
+- /assets/photos/ata-27/27-32-flight-controls/
+- /assets/photos/ata-27/27-40-flight-controls/
+- /assets/photos/ata-27/27-41-flight-controls/
+- /assets/photos/ata-27/27-48-flight-controls/
+- /assets/photos/ata-27/27-51-flight-controls/
+- /assets/photos/ata-27/27-58-flight-controls/
+- /assets/photos/ata-27/27-59-flight-controls/
+- /assets/photos/ata-27/27-61-flight-controls/
+- /assets/photos/ata-27/27-81-flight-controls/
+- /assets/photos/ata-27/27-88-flight-controls/
+- /assets/photos/ata-27/27-89-flight-controls/
+
+#### ATA-28: Fuel (6 directories)
+- /assets/photos/ata-28/28-11-fuel/
+- /assets/photos/ata-28/28-13-fuel/
+- /assets/photos/ata-28/28-21-fuel/
+- /assets/photos/ata-28/28-22-fuel/
+- /assets/photos/ata-28/28-25-fuel/
+- /assets/photos/ata-28/28-41-fuel/
+
+#### ATA-29: Hydraulic Power (8 directories)
+- /assets/photos/ata-29/29-00-hydraulic-power/
+- /assets/photos/ata-29/29-11-hydraulic-power/
+- /assets/photos/ata-29/29-18-hydraulic-power/
+- /assets/photos/ata-29/29-21-hydraulic-power/
+- /assets/photos/ata-29/29-30-hydraulic-power/
+- /assets/photos/ata-29/29-31-hydraulic-power/
+- /assets/photos/ata-29/29-32-hydraulic-power/
+- /assets/photos/ata-29/29-33-hydraulic-power/
+
+#### ATA-30: Ice and Rain Protection (10 directories)
+- /assets/photos/ata-30/30-11-ice-and-rain-protection/
+- /assets/photos/ata-30/30-21-ice-and-rain-protection/
+- /assets/photos/ata-30/30-22-ice-and-rain-protection/
+- /assets/photos/ata-30/30-31-ice-and-rain-protection/
+- /assets/photos/ata-30/30-32-ice-and-rain-protection/
+- /assets/photos/ata-30/30-41-ice-and-rain-protection/
+- /assets/photos/ata-30/30-42-ice-and-rain-protection/
+- /assets/photos/ata-30/30-44-ice-and-rain-protection/
+- /assets/photos/ata-30/30-71-ice-and-rain-protection/
+- /assets/photos/ata-30/30-81-ice-and-rain-protection/
+
+#### ATA-31: Indicating and Recording (4 directories)
+- /assets/photos/ata-31/31-31-indicating-and-recording/
+- /assets/photos/ata-31/31-33-indicating-and-recording/
+- /assets/photos/ata-31/31-51-indicating-and-recording/
+- /assets/photos/ata-31/31-61-indicating-and-recording/
+
+#### ATA-32: Landing Gear (23 directories)
+- /assets/photos/ata-32/32-08-landing-gear/
+- /assets/photos/ata-32/32-09-landing-gear/
+- /assets/photos/ata-32/32-10-landing-gear/
+- /assets/photos/ata-32/32-11-landing-gear/
+- /assets/photos/ata-32/32-12-landing-gear/
+- /assets/photos/ata-32/32-20-landing-gear/
+- /assets/photos/ata-32/32-21-landing-gear/
+- /assets/photos/ata-32/32-22-landing-gear/
+- /assets/photos/ata-32/32-31-landing-gear/
+- /assets/photos/ata-32/32-32-landing-gear/
+- /assets/photos/ata-32/32-34-landing-gear/
+- /assets/photos/ata-32/32-35-landing-gear/
+- /assets/photos/ata-32/32-41-landing-gear/
+- /assets/photos/ata-32/32-42-landing-gear/
+- /assets/photos/ata-32/32-44-landing-gear/
+- /assets/photos/ata-32/32-45-landing-gear/
+- /assets/photos/ata-32/32-46-landing-gear/
+- /assets/photos/ata-32/32-49-landing-gear/
+- /assets/photos/ata-32/32-51-landing-gear/
+- /assets/photos/ata-32/32-61-landing-gear/
+- /assets/photos/ata-32/32-71-landing-gear/
+
+#### ATA-33: Lights (26 directories)
+- /assets/photos/ata-33/33-11-lights/
+- /assets/photos/ata-33/33-13-lights/
+- /assets/photos/ata-33/33-14-lights/
+- /assets/photos/ata-33/33-20-lights/
+- /assets/photos/ata-33/33-21-lights/
+- /assets/photos/ata-33/33-22-lights/
+- /assets/photos/ata-33/33-23-lights/
+- /assets/photos/ata-33/33-24-lights/
+- /assets/photos/ata-33/33-25-lights/
+- /assets/photos/ata-33/33-26-lights/
+- /assets/photos/ata-33/33-27-lights/
+- /assets/photos/ata-33/33-28-lights/
+- /assets/photos/ata-33/33-29-lights/
+- /assets/photos/ata-33/33-31-lights/
+- /assets/photos/ata-33/33-37-lights/
+- /assets/photos/ata-33/33-41-lights/
+- /assets/photos/ata-33/33-42-lights/
+- /assets/photos/ata-33/33-43-lights/
+- /assets/photos/ata-33/33-44-lights/
+- /assets/photos/ata-33/33-45-lights/
+- /assets/photos/ata-33/33-51-lights/
+
+#### ATA-34: Navigation (12 directories)
+- /assets/photos/ata-34/34-11-navigation/
+- /assets/photos/ata-34/34-12-navigation/
+- /assets/photos/ata-34/34-21-navigation/
+- /assets/photos/ata-34/34-23-navigation/
+- /assets/photos/ata-34/34-24-navigation/
+- /assets/photos/ata-34/34-31-navigation/
+- /assets/photos/ata-34/34-33-navigation/
+- /assets/photos/ata-34/34-42-navigation/
+- /assets/photos/ata-34/34-55-navigation/
+- /assets/photos/ata-34/34-57-navigation/
+
+#### ATA-35: Oxygen (3 directories)
+- /assets/photos/ata-35/35-11-oxygen/
+- /assets/photos/ata-35/35-21-oxygen/
+- /assets/photos/ata-35/35-31-oxygen/
+
+#### ATA-38: Water/Waste (10 directories)
+- /assets/photos/ata-38/38-11-water-waste/
+- /assets/photos/ata-38/38-13-water-waste/
+- /assets/photos/ata-38/38-14-water-waste/
+- /assets/photos/ata-38/38-15-water-waste/
+- /assets/photos/ata-38/38-31-water-waste/
+- /assets/photos/ata-38/38-32-water-waste/
+- /assets/photos/ata-38/38-33-water-waste/
+- /assets/photos/ata-38/38-35-water-waste/
+- /assets/photos/ata-38/38-36-water-waste/
+
+#### ATA-42: Integrated Modular Avionics (21)
+- /assets/photos/ata-42/42-21-general/
+
+#### ATA-44: Cabin Systems (8 directories)
+- /assets/photos/ata-44/44-11-cabin-systems/
+- /assets/photos/ata-44/44-12-cabin-systems/
+- /assets/photos/ata-44/44-13-cabin-systems/
+- /assets/photos/ata-44/44-14-cabin-systems/
+- /assets/photos/ata-44/44-20-cabin-systems/
+- /assets/photos/ata-44/44-25-cabin-systems/
+- /assets/photos/ata-44/44-43-cabin-systems/
+
+#### ATA-46: Information Systems (3 directories)
+- /assets/photos/ata-46/46-00-information-systems/
+- /assets/photos/ata-46/46-11-information-systems/
+- /assets/photos/ata-46/46-12-information-systems/
+
+#### ATA-47: Nitrogen Generation System (12 directories)
+- /assets/photos/ata-47/47-11-nitrogen-generation/
+- /assets/photos/ata-47/47-12-nitrogen-generation/
+- /assets/photos/ata-47/47-13-nitrogen-generation/
+- /assets/photos/ata-47/47-14-nitrogen-generation/
+- /assets/photos/ata-47/47-15-nitrogen-generation/
+- /assets/photos/ata-47/47-16-nitrogen-generation/
+- /assets/photos/ata-47/47-21-nitrogen-generation/
+- /assets/photos/ata-47/47-22-nitrogen-generation/
+- /assets/photos/ata-47/47-32-nitrogen-generation/
+- /assets/photos/ata-47/47-41-nitrogen-generation/
+- /assets/photos/ata-47/47-42-nitrogen-generation/
+- /assets/photos/ata-47/47-43-nitrogen-generation/
+- /assets/photos/ata-47/47-44-nitrogen-generation/
+
+#### ATA-49: Auxiliary Power Unit (13 directories)
+- /assets/photos/ata-49/49-11-apu/
+- /assets/photos/ata-49/49-13-apu/
+- /assets/photos/ata-49/49-14-apu/
+- /assets/photos/ata-49/49-15-apu/
+- /assets/photos/ata-49/49-16-apu/
+- /assets/photos/ata-49/49-27-apu/
+- /assets/photos/ata-49/49-31-apu/
+- /assets/photos/ata-49/49-41-apu/
+- /assets/photos/ata-49/49-61-apu/
+- /assets/photos/ata-49/49-71-apu/
+- /assets/photos/ata-49/49-81-apu/
+- /assets/photos/ata-49/49-94-apu/
+
+#### ATA-50: Cargo & Accessory (3 directories)
+- /assets/photos/ata-50/50-10-cargo-accessory/
+- /assets/photos/ata-50/50-11-cargo-accessory/
+- /assets/photos/ata-50/50-21-cargo-accessory/
+
+#### ATA-52: Doors (13 directories)
+- /assets/photos/ata-52/52-09-doors/
+- /assets/photos/ata-52/52-10-doors/
+- /assets/photos/ata-52/52-11-doors/
+- /assets/photos/ata-52/52-21-doors/
+- /assets/photos/ata-52/52-30-doors/
+- /assets/photos/ata-52/52-34-doors/
+- /assets/photos/ata-52/52-35-doors/
+- /assets/photos/ata-52/52-36-doors/
+- /assets/photos/ata-52/52-40-doors/
+- /assets/photos/ata-52/52-51-doors/
+- /assets/photos/ata-52/52-53-doors/
+- /assets/photos/ata-52/52-71-doors/
+
+#### ATA-56: Windows (4 directories)
+- /assets/photos/ata-56/56-11-windows/
+- /assets/photos/ata-56/56-21-windows/
+- /assets/photos/ata-56/56-31-windows/
+
+#### ATA-71: Power Plant (4 directories)
+- /assets/photos/ata-71/71-11-general/
+- /assets/photos/ata-71/71-12-general/
+- /assets/photos/ata-71/71-21-general/
+- /assets/photos/ata-71/71-71-general/
+
+#### ATA-72: Engine (6 directories)
+- /assets/photos/ata-72/72-00-general/
+- /assets/photos/ata-72/72-03-general/
+- /assets/photos/ata-72/72-21-general/
+- /assets/photos/ata-72/72-22-general/
+- /assets/photos/ata-72/72-31-general/
+
+#### ATA-73: Engine Fuel & Control (6 directories)
+- /assets/photos/ata-73/73-11-general/
+- /assets/photos/ata-73/73-12-general/
+- /assets/photos/ata-73/73-13-general/
+- /assets/photos/ata-73/73-21-general/
+- /assets/photos/ata-73/73-31-general/
+- /assets/photos/ata-73/73-34-general/
+
+#### ATA-74: Ignition (2 directories)
+- /assets/photos/ata-74/74-11-general/
+- /assets/photos/ata-74/74-21-general/
+
+#### ATA-75: Air (4 directories)
+- /assets/photos/ata-75/75-11-general/
+- /assets/photos/ata-75/75-21-general/
+- /assets/photos/ata-75/75-24-general/
+- /assets/photos/ata-75/75-33-general/
+
+#### ATA-76: Engine Controls (2 directories)
+- /assets/photos/ata-76/76-11-general/
+- /assets/photos/ata-76/76-21-general/
+
+#### ATA-77: Engine Indicating (1 directory)
+- /assets/photos/ata-77/77-31-general/
+
+#### ATA-78: Engine Exhaust (2 directories)
+- /assets/photos/ata-78/78-31-general/
+- /assets/photos/ata-78/78-34-general/
+
+#### ATA-79: Oil (6 directories)
+- /assets/photos/ata-79/79-11-general/
+- /assets/photos/ata-79/79-21-general/
+- /assets/photos/ata-79/79-22-general/
+- /assets/photos/ata-79/79-31-general/
+- /assets/photos/ata-79/79-32-general/
+- /assets/photos/ata-79/79-33-general/
+- /assets/photos/ata-79/79-35-general/
+
+#### general/
+- /assets/photos/general/
+
+
+### synoptic/ - System Schematics
+Location: ./assets/synoptic/
+
+#### cleaned/
+Location: ./assets/synoptic/cleaned/
+Purpose: Cleaned SVG schematic diagrams
+File Count: 322 SVG files
+Size Range: 54 KB - 4.2 MB per file
+
+Examples:
+- icn-b787-a-004056-a-81205-00001-a-15-1.svg (961,875 bytes)
+- icn-b787-a-004056-a-81205-00018-a-18-1.svg (1,267,551 bytes)
+- icn-b787-a-004056-a-81205-00020-a-09-1.svg (1,383,122 bytes)
+- icn-b787-a-004056-a-81205-00034-a-09-1.svg (4,150,425 bytes)
+
+#### raw/
+Location: ./assets/synoptic/raw/
+Purpose: Raw schematic diagrams (unprocessed)
+
+#### semantic/
+Location: ./assets/synoptic/semantic/
+Purpose: Semantically annotated schematic diagrams
+
+
+## FILE TYPE SUMMARY
+==================
+
+### By Type:
+- JSON Files: 3,711 (3,626 content-blocks + 85 control-index)
+- SVG Files: 322 (synoptic diagrams)
+- Total Assets: 3,197 files (including photos)
+
+### By Location:
+- Text Content: 3,712 files (20 MB)
+  - content-blocks/: 3,626 JSON files
+  - control-index/: 85 JSON files
+  - content-blocks-index.json: 1 JSON file (7.3 MB)
+
+- Assets: 3,197 files (864 MB)
+  - photos/: ~2,850+ image files across 189+ ATA directories
+  - synoptic/cleaned/: 322 SVG files
+
+
+## CONTENT CATEGORIES
+===================
+
+Based on content-blocks-index.json, systems include:
+- Flight Controls (ATA 27)
+- Air Conditioning (ATA 21)
+- Electrical Power (ATA 24)
+- Fuel (ATA 28)
+- Hydraulic Power (ATA 29)
+- Landing Gear (ATA 32)
+- Lights (ATA 33)
+- Navigation (ATA 34)
+- Doors (ATA 52)
+- APU (ATA 49)
+- And many more aircraft systems
+
+Content Types:
+- intro (Introduction)
+- reference (Reference material)
+- understand (Understanding mode)
+- explore (Exploration mode)
+
+
+## NAMING CONVENTIONS
+===================
+
+### Content Blocks:
+Format: dme-81205-b1102-b787-a-[ATA]-[subATA]-[section]-[taskCode]-[mode]-[sequence].json
+Example: dme-81205-b1102-b787-a-27-51-00-22a-034b-a_005-00.json
+- ATA: 27 (Flight Controls)
+- subATA: 51
+- taskCode: 22a, 034b
+- mode: a
+- sequence: 005-00
+
+### Synoptic Diagrams:
+Format: icn-b787-a-004056-a-81205-[ID]-[sheet]-[version].svg
+Example: icn-b787-a-004056-a-81205-00001-a-15-1.svg
+
+### Photo Directories:
+Format: ata-[ATA]/[ATA]-[subATA]-[system-name]/
+Example: ata-27/27-51-flight-controls/
+
+
+## DATE INFORMATION
+==================
+
+Most recent modification: January 4, 2026 (directories)
+Content files: December 31, 2025
+
+
+## END OF INDEX
+===============

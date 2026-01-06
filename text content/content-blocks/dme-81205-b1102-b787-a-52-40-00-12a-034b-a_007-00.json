@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-12a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-12A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Waste Tank Service Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Waste Tank Service Door\nComponent Description\nDescription1.PurposeThe waste tank service door gives access to the waste tank service panel.2.GeneralThe waste tank service door is at the bottom of the aft fuselage on the left side of the centerline and forward of the horizontal stabilizer. The door has three quick-release latches and two spring hinges on the forward side of the door. The spring hinges hold the door over center in the open position.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - WASTE TANK SERVICE DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - WASTE TANK SERVICE DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

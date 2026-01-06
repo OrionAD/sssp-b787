@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-32-00-10a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "32",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-32-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "MLG Extension and Retraction System - MLG Door Safety Valve Module \u2013 Component Description\nSystems Description Section\n787MLG Extension and Retraction System - MLG Door Safety Valve Module\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) door safety valve module does these things:\u25cfGives hydraulic pressure to open or close the related MLG (Main Landing Gear) door actuator for normal operation\u25cfLocks open the related MLG (Main Landing Gear) door actuator for safe ground access to the MWW (Main Wheel Well)\u25cfGives hydraulic pressure to slow-close the related MLG (Main Landing Gear) door actuator during ground operation.2.GeneralEach landing gear door has a door safety valve. The door safety valves are pilot-operated, three-position valves (open, slow door close, and normal door close), controlled by a dual-coil solenoid (normal door close) and single-coil solenoid (slow door close). In the de-energized condition, the valve spool is spring-driven to the door open (safe) position.Each door safety valve can also be manually locked in the open (safe) position to prevent closing of the doors during ground maintenance operations. Internal solenoids move the MLG (Main Landing Gear) door safety valve module to the normal-close position or the slow-close position. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function operates the MLG (Main Landing Gear) door safety valve module for normal closure of the MLG (Main Landing Gear) body door.The slow-close position has a restrictor that decreases the hydraulic flow rate to the MLG (Main Landing Gear) door actuator.Internal springs hold the MLG (Main Landing Gear) door safety valve modules in the open position when there is no close command.A handle on the MLG (Main Landing Gear) door safety valve module has these positions:\u25cfSTOW \u2013 normal operation\u25cfSAFE \u2013 mechanically holds the valve module in the open position.The handle also controls internal switches that are part of these external circuits:\u25cfUnsafe light\u25cfHandle position status\u25cfInhibit reset.Figure\u00a01\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR SAFETY VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MLG EXTENSION AND RETRACTION SYSTEM - MLG DOOR SAFETY VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

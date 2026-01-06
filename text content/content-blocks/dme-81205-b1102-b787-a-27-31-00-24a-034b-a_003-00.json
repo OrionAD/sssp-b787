@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-24a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-24A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Elevator Control System - Column Position Transducer \u2013 Component Description\nSystems Description Section\n787Elevator Control System - Column Position Transducer\nComponent Description\nDescription1.PurposeThe column position transducer measures control column position.2.GeneralThere is a column position transducer on each control column assembly. One cluster of three RVDT (Rotary Variable Differential Transformer)s under each column senses the control column position commands.3.Functional DescriptionThe three RVDT (Rotary Variable Differential Transformer)s in each cluster are connected to the FCE (Flight Control Electronics) cabinets for control of the elevators. The ACE (Actuator Control Electronics) modules receive the RVDT (Rotary Variable Differential Transformer) signals and transmit them to the FCM (Flight Control Module)s. Two ACE (Actuator Control Electronics)s receive one RVDT (Rotary Variable Differential Transformer) signal and the other two ACE (Actuator Control Electronics)s receive two signals from the transducers.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN POSITION TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN POSITION TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

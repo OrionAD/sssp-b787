@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-19a-034b-a_007-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-19A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Ceiling System Tray \u2013 Component Description\nSystems Description Section\n787CHS - Ceiling System Tray\nComponent Description\nDescription1.PurposeThe ceiling system tray gives protection to these components in the ceiling of the cargo compartments:\u25cfLED (Light Emitting Diode) light assemblies\u25cfSmoke detectors\u25cfFire extinguishing discharge nozzles\u25cfCargo door controls.2.GeneralThere are two ceiling system trays in each cargo compartment (forward and aft). They are attached longitudinally and recessed into the ceiling. They are made of formed fiberglass laminate.The ceiling system trays give mount areas for components. They keep cargo from contacting these components during cargo loading and unloading.Figure\u00a01\u00a0\u00a0CHS - CEILING SYSTEM TRAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CEILING SYSTEM TRAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

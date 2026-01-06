@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-07a-034b-a_007-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - NWS Actuator \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - NWS Actuator\nComponent Description\nDescription1.PurposeThe NWS (Nose Wheel Steering) actuators supply force to move the nose wheel position for steering.2.GeneralThe NWS (Nose Wheel Steering) valve module controls center hydraulic pressure that operates the two NWS (Nose Wheel Steering) actuators. The NWS (Nose Wheel Steering) actuators turn the nose wheel through the NWS (Nose Wheel Steering) collar and torque links.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

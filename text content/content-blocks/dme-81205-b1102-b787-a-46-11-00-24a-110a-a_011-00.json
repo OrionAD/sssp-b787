@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-24a-110a-a_011-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-24A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Crossload Function \u2013 Operation\nSystems Description Section\n787EFB - Crossload Function\nOperation\nDescription1.GeneralDo this to go to the CROSSLOAD page:\u25cfSelect SYSTEM page on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM page\u25cfSelect LOAD MODE on the EFB MAINTENANCE page\u25cfSelect CROSSLOAD on the LOAD MODE page.The CROSSLOAD function permits access to the CROSSLOAD menu so that software loaded in one EU (Electronic Unit) can be cross-loaded into the other EU (Electronic Unit). When CROSSLOAD is selected, these options show:\u25cfEU-L TO EU-R shows on the left DU (Display Unit)\u25cfEU-R TO EU-L shows on the right DU (Display Unit)\u25cfACCEPT CROSSLOAD shows on the two DU (Display Unit)s.\u00a02.CROSSLOAD PageThe CROSSLOAD page shows that the EU (Electronic Unit) is communicating with the external data loader or is in the crossload operation with the other EU (Electronic Unit). The DATA LOAD page shows after you select one of these:\u25cfEXTERNAL DATALOAD\u25cfSTART CROSSLOAD\u25cfACCEPT CROSSLOAD.NOTE:After the crossload operation starts and the DATA LOAD page shows, you see all software parts as they load, one part number at a time.NOTE:The DATA LOAD page can take 30 to 45 seconds to show after you make one of the selections.When the crossload is complete, the LOAD MODE page shows. When the dataload is complete, select the REBOOT TO MAIN button to exit the load mode and return to the operational mode.3.Training Information PointsDo not select and crossload any other software part number at the same time that you install the Windows OS (Operating System) software. Windows OS (Operating System) software should be loaded by itself. To load Windows OS (Operating System) software requires approximately 1 hour.If you want to cancel the crossload operation, select the MENU bezel LSK (Line Select Key) or the BACK LSK (Line Select Key) (<=). Then the options CANCEL and CONFIRM show. To continue the cancel operation, push the CONFIRM button. To continue with the crossload, push the CANCEL button.Figure\u00a01\u00a0\u00a0EFB - CROSSLOAD FUNCTION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - CROSSLOAD FUNCTION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

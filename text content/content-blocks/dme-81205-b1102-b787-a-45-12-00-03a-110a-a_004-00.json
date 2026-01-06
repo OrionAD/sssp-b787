@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-03a-110a-a_004-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-03A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function - Modifiable Constraints \u2013 Operation\nSystems Description Section\n787Airplane Condition Monitoring Function - Modifiable Constraints\nOperation\nDescription1.GeneralThe modifiable constants function lets you change a constant on the EFB (Electronic Flight Bag) or the UMD (Universal Maintenance Device). This function is normally done on the GBST (Ground Based Software Tool).The modifiable constants show on the modifiable constants page.For each modifiable constant, the page shows this data:\u25cfName\u25cfDefault value\u25cfCurrent value.2.Modify ConstantTo change a modifiable constant, select the applicable constant and the modify value dialog box shows.Enter the new constant and select ACCEPT to modify the constant.Select CANCEL to go back to the modifiable constant screen.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - MODIFIABLE CONSTRAINTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - MODIFIABLE CONSTRAINTS - OPERATIONFigure\u00a02\u00a0\u00a0ACMF - MODIFIABLE CONSTRAINTS - OPERATION - MODIFY VALUE DIALOG BOX\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ACMF - MODIFIABLE CONSTRAINTS - OPERATION - MODIFY VALUE DIALOG BOXLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

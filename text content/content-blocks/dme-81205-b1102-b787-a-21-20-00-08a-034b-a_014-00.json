@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-20-00-08a-034b-a_014-00",
+  "ata": "21",
+  "subAta": "20",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-20-00-08A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "A/C Distribution - Plenum/Manifold \u2013 Component Description\nSystems Description Section\n787A/C Distribution - Plenum/Manifold\nComponent Description\nDescription1.PurposeThe plenum/manifold (mix manifold) mixes the air from the two air conditioning packs for distribution to the passenger cabin. When the AVS (Alternate Ventilation System) operates, the plenum/manifold gets external air from the AVS (Alternate Ventilation System) for distribution to the passenger cabin.2.GeneralThe plenum/manifold is in the mix bay aft of the forward cargo compartment. It gets air from these sources, through inlet ducts:\u25cfAVS (Alternate Ventilation System) during LOCI (Loss Of Conditioned Inflow) conditions\u25cfLeft air conditioning pack\u25cfRight air conditioning pack.The plenum/manifold sends conditioned air through ducts to these locations:\u25cfPassenger cabin zone A (zone A divides into two temperature control zones: A1 and A2)\u25cfPassenger cabin zone B (zone B divides into two temperature control zones: B1 and B2)\u25cfPassenger cabin temperature control zone C\u25cfPassenger cabin temperature control zone D.The air out of the plenum/manifold gets trim air mixed with it to control the temperature in the different zones. The plenum/manifold has no external control.Figure\u00a01\u00a0\u00a0A/C DISTRIBUTION - PLENUM/MANIFOLD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0A/C DISTRIBUTION - PLENUM/MANIFOLD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-11a-034b-a_011-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-11A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Override/Jettison Pump \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Override/Jettison Pump\nComponent Description\nDescription1.PurposeThe OJ (Override/Jettison) pumps supply center tank fuel to the engines and APU (Auxiliary Power Unit). The output from the pumps goes to the engine fuel feed manifold. From there, it goes to the fuel shutoff valve for the engines or APU (Auxiliary Power Unit). The OJ (Override/Jettison) pumps also send fuel to the refuel/jettison manifold during jettison operation.The OJ (Override/Jettison) pumps supply more than twice the pressure of the main tank boost pumps. This higher pressure closes (overrides) the outlet check valves on the main tank boost pumps. This makes sure that fuel from the center tank is used before main tank fuel.2.GeneralThe center fuel tank has two OJ (Override/Jettison) pumps. One pump is the left side and one is the right side of the center fuel tank. The pumps are on the rear spar in the main wheel well.The OJ (Override/Jettison) pump is a centrifugal motor-impeller. The pump is installed horizontally in a housing in the center fuel tank. It is not necessary to defuel the tank to remove and install the OJ (Override/Jettison) pump. A guillotine valve in the housing prevents fuel leakage when the pump is removedEach OJ (Override/Jettison) pump motor is energized by an OJMC (Override/Jettison Pump Motor Controller) energized from the airplane 270V (Volts)DC (Direct Current) buses. The OJMC (Override/Jettison Pump Motor Controller) gives overcurrent and ground fault interruption protection for the boost pumps.The OJ (Override/Jettison) pumps are controlled by:\u25cfSwitch inputs from the flight deck FCP (Fuel Control Panel)\u25cfFQMS (Fuel Quantity Management System) function in the CCS (Common Core System). The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) gives a shutoff function when pump pressure is low. This prevents dry operation for a long time when the airplane is on the ground.3.Physical DescriptionThe OJ (Override/Jettison) pump motor-impeller has these parts:\u25cfMain pump impeller\u25cfReprime pump impeller\u25cfInduction motor\u25cfThermistor\u25cfPressure switch\u25cfElectrical power connector.The OJ (Override/Jettison) pump has a main pump impeller and a reprime pump impeller. A 3-phase induction motor operates the pump elements. The main pump element is a centrifugal impeller. It is installed on one end of the shaft and rotor assembly. A paddle-type reprime impeller is installed on the other end of the shaft.The impeller assembly collects the fuel from the pump inlet and increases the fuel pressure. The fuel then flows to the pump outlet.The reprime impeller removes gas bubbles in the fuel. A mixture of fuel and fumes flows through the reprime pump to the vapor discharge port. It then goes back to the fuel tank through a fuel reservoir in the pump housing assembly. If suction in the main pump impeller decreases, fuel from the reservoir flows back into the reprime pump. This returns suction to the pump.A thermistor gives the temperature of the boost pump. A pressure switch on the motor housing monitors fuel boost pump pressure. An electrical power connector is adjacent to the pressure switch.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

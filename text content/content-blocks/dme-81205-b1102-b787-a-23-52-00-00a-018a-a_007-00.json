@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-52-00-00a-018a-a_007-00",
+  "ata": "23",
+  "subAta": "52",
+  "system": "Communications",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-52-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Service Interphone System \u2013 Introduction\nSystems Description Section\n787Service Interphone System\nIntroduction\nDescription1.PurposeThe service interphone system lets you talk between two different locations on the airplane.You can connect the service interphone system to the flight interphone system.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfAGU (Audio Gateway Unit)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfPFD (Primary Flight Display)\u25cfRDC (Remote Data Concentrator).Figure\u00a01\u00a0\u00a0SERVICE INTERPHONE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE INTERPHONE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

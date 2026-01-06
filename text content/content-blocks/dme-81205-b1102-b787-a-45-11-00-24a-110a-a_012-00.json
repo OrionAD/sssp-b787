@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-24a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-24A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - System Configuration Selection Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - System Configuration Selection Dialog Box\nOperation\nDescription1.GeneralThe system configuration menu lets you see and make reports of the airplane hardware and software configurations. The airplane systems on the CDN (Common Data Network) and the ODN (Open Data Network) send the configuration data at intervals. The ARINC (Aeronautical Radio Incorporated) 429 member systems send configuration data when the CMCF (Central Maintenance Computing Function) sends a request for the data. The System Configuration application uses the LDI (Loadable Diagnostic Information) for the input and output parameters necessary to get configuration data from the airplane systems.The system configuration selection dialog box shows the ATA (Air Transport Association) chapters and the ATA (Air Transport Association) system names. Use this to show hardware and software configuration information for different LRU (Line Replaceable Unit)s in the ATA (Air Transport Association) systems.The system configuration selection dialog box has these features:\u25cfDialog box title\u25cfList box title\u25cfNumber of items\u25cfList box\u25cfCONTINUE button\u25cfGO BACK button\u25cfHELP button.The list box shows the ATA (Air Transport Association) numbers and names in a sequence.The selected item highlights. The total number of ATA (Air Transport Association) chapter numbers and systems items shows at the top of the list box.Push the CONTINUE button to remove the system configuration selection dialog box and show the system configuration dialog box. The CONTINUE selection is not available until an ATA (Air Transport Association) system highlights.Push the GO BACK button to close the system configuration selection dialog box and go back to the previous display.Push the HELP button to show the help dialog box for the system configuration selection dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for the HELP button to show.Figure\u00a01\u00a0\u00a0CMCF - SYSTEM CONFIGURATION SELECTION DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - SYSTEM CONFIGURATION SELECTION DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

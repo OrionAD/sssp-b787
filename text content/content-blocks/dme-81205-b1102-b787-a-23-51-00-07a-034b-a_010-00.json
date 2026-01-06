@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-07a-034b-a_010-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-07A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Audio Gateway Unit \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Audio Gateway Unit\nComponent Description\nDescription1.PurposeThe AGU (Audio Gateway Unit) does these functions:\u25cfChanges the analog audio interfaces of the communication and navigation radios to and from the digital formats on the CDN (Common Data Network)\u25cfSELCAL (Selective Calling) system code detection and annunciation functions.These are the properties of the AGU (Audio Gateway Unit):\u25cfHeight: 7.6\u00a0in. (193.0\u00a0mm)\u25cfLength: 14.1\u00a0in. (358.1\u00a0mm)\u25cfWidth: 1.13\u00a0in. (28.7\u00a0mm)\u25cfWeight: 3.6\u00a0lb (1.6\u00a0kg) (maximum).There are no front panel controls or indications on the AGU (Audio Gateway Unit).Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO GATEWAY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO GATEWAY UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO GATEWAY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO GATEWAY UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

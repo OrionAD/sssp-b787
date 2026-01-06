@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-81a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-81A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Flight Deck Effects Faults - History - Pop-ups \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Flight Deck Effects Faults - History - Pop-ups\nOperation\nDescription1.GeneralThese pop-up windows show during the CABIN FAULTS REPORTS - FLIGHT DECK EFFECTS FAULTS - HISTORY function:\u25cfErase FDE (Flight Deck Effect) Fault warning pop-up window\u25cfErase All FDE (Flight Deck Effect) Faults warning pop-up window.The Erase FDE (Flight Deck Effect) Fault warning pop-up window shows when you select the ERASE FAULT button in the FLIGHT DECK EFFECTS (FDE) - HISTORY FAULTS screen.The Erase All FDE (Flight Deck Effect)s warning pop-up window shows when you select the ERASE ALL FAULTS button in the FLIGHT DECK EFFECTS (FDE) - HISTORY FAULTS screen.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - FLIGHT DECK EFFECTS FAULTS - HISTORY - POP-UPS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - FLIGHT DECK EFFECTS FAULTS - HISTORY - POP-UPS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

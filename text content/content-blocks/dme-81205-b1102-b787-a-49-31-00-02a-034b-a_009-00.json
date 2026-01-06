@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-02a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System - APU Fuel Module \u2013 Component Description\nSystems Description Section\n787APU Engine Fuel System - APU Fuel Module\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel module supplies pressurized fuel for APU (Auxiliary Power Unit) start and operation.2.GeneralThe APU (Auxiliary Power Unit) battery supplies power to the APU (Auxiliary Power Unit) fuel module during the APU (Auxiliary Power Unit) start. After 70 percent RPM (Revolutions Per Minute) engine speed, the APU (Auxiliary Power Unit)PMG (Permanent Magnet Generator) supplies power.3.Physical DescriptionThe APU (Auxiliary Power Unit) fuel module has these parts:\u25cfFuel pump assembly\u25cfPRV (Pressure Relief Valve)\u25cfDC (Direct Current) electric motor\u25cfFuel pump MC (Motor Controller)\u25cfMC (Motor Controller) circuit board heater\u25cfFuel filter\u25cfFuel filter differential pressure sensor\u25cfPrimary and secondary fuel solenoid valves\u25cfFlow divider\u25cfTemperature sensor\u25cfAbsolute pressure sensor.The fuel pump assembly is a two-stage pump. It has a centrifugal boost pump and a gear pump. A PRV (Pressure Relief Valve) prevents high fuel pressures. The APUC (Auxiliary Power Unit Controller) sends signals to an MC (Motor Controller) in the fuel module. The MC (Motor Controller) controls the speed of the DC (Direct Current) electric motor\u2013driven fuel pump. This controls the quantity of fuel from the fuel module, which controls the speed of the APU (Auxiliary Power Unit) engine. A circuit board heater protects the electronic components in the fuel module from large thermal changes. Power for the heater comes from a RPDU (Remote Power Distribution Unit). The heater comes on only when the airplane is in the air.The fuel filter cleans the fuel before it goes into the second stage of the fuel pump. There is a bypass valve that opens if the filter gets clogged. The fuel filter has a differential pressure sensor to show if the filter gets clogged. You cannot clean the filter. You must replace it if it becomes dirty.The primary and secondary fuel solenoid valves open to let fuel flow to the fuel nozzles during APU (Auxiliary Power Unit) start. They close to give positive fuel cutoff during APU (Auxiliary Power Unit) shutdown.The flow divider is a spring-loaded check valve. It divides the fuel between the start (primary) and main (secondary) fuel manifolds. When the flow divider is closed, all the fuel goes to the start fuel manifold. When fuel pressure increases, the flow divider opens. This lets fuel go to the main fuel manifold.A temperature sensor senses the temperature of the fuel and sends this data to the APUC (Auxiliary Power Unit Controller) through a CAN (Controller Area Network) bus. If the fuel temperature is less than 45\u00b0F (7\u00b0C), the fuel goes through a FOHE (Fuel/Oil Heat Exchanger). If the fuel temperature is more than 75\u00b0F (24\u00b0C), it bypasses the FOHE (Fuel/Oil Heat Exchanger). The temperature sensor also monitors for high fuel temperatures and temperatures that do not increase quickly enough. The absolute pressure sensor supplies primary fuel pressure data to the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) uses this pressure input to set the correct fuel flow for light off, acceleration, and stable operation.You cannot adjust the fuel solenoid valves. You must replace the fuel module as an assembly.Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

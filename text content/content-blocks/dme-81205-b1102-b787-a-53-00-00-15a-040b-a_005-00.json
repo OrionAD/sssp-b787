@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-15a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-15A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Structure Breakdown \u2013 General System Description\nSystems Description Section\n787Fuselage - Structure Breakdown\nGeneral System Description\nDescription1.Structure BreakdownThe fuselage has these substructures:\u25cfFuselage skin\u25cfFuselage stringers\u25cfCircumferential frames\u25cfPassenger floor structure\u25cfCargo floor structure.The fuselage has these sections:\u25cf41\u25cf43\u25cf44\u25cf46\u25cf47\u25cf48.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - STRUCTURE BREAKDOWN\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - STRUCTURE BREAKDOWNLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

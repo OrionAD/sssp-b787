@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-00-00-10a-040b-a_008-00",
+  "ata": "35",
+  "subAta": "00",
+  "system": "Oxygen",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-00-00-10A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Oxygen System \u2013 General System Description\nSystems Description Section\n787Oxygen System\nGeneral System Description\nDescription1.Primary SubsystemsThese are the subsystems of the oxygen system:\u25cfCrew oxygen\u25cfPassenger oxygen\u25cfPortable oxygen.2.System DescriptionThe crew oxygen subsystem uses a gaseous oxygen source to supply oxygen to the flight crew at the correct pressure for the altitude. The source of this oxygen is a pressurized cylinder that is different from the source of oxygen for the passengers. There are four oxygen masks in the flight compartment. These masks are the same. Oxygen flows from the cylinder to each mask through a distribution manifold. The CCS (Common Core System) controls the crew oxygen subsystem.The passenger oxygen subsystem uses single-use pressurized cylinders of gaseous oxygen. From this source, the system supplies oxygen in pulses to passengers from PSU (Passenger Service Unit)s in all areas of the passenger compartment, which includes the lavatories and optional overhead crew rests. Each cylinder has an attached regulator to supply oxygen to the masks at the correct pressure for the altitude. The CCS (Common Core System) controls the passenger oxygen subsystem.The portable oxygen subsystem uses a gaseous oxygen source to supply oxygen in pulses to the user. There are many portable oxygen cylinders in the passenger compartment.Figure\u00a01\u00a0\u00a0SYNOPTIC - OXYGEN SYSTEM (35-00)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OXYGEN SYSTEM (35-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

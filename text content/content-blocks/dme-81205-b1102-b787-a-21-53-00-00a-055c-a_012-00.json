@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-00a-055c-a_012-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System \u2013 Component Location\nSystems Description Section\n787Integrated Cooling System\nComponent Location\nDescription1.Right Main Wheel WellThese ICS (Integrated Cooling System) components are in the right main wheel well:\u25cfICS (Integrated Cooling System) liquid cooling pump package\u25cfICS (Integrated Cooling System) liquid cooling pump package motor controller\u25cfICS (Integrated Cooling System) liquid pump filter\u25cfICS (Integrated Cooling System) top off port.2.Pack BayThese ICS (Integrated Cooling System) components are in the right pack bay:\u25cfICS (Integrated Cooling System) liquid diverter valve\u25cfICS (Integrated Cooling System) liquid diverter valve actuator.\u00a03.Bulk Cargo CompartmentThese ICS (Integrated Cooling System) components are in the bulk cargo compartment:\u25cfSCU (Supplemental Cooling Unit)s\u25cfSCU (Supplemental Cooling Unit) compressor MC (Motor Controller)s (one for each SCU (Supplemental Cooling Unit)).4.Mix BayA liquid temperature sensor is in the mix bay.5.Crown AreaThese ICS (Integrated Cooling System) components are in the crown area:\u25cfGCU (Galley Cooling Unit)HX (Heat Exchanger) assembly (above galley installation)\u25cfGCU (Galley Cooling Unit) fan module (above galley installation)\u25cfLiquid temperature sensors (2).6.GalleyEach galley with a GCU (Galley Cooling Unit) has these components:\u25cfSupply air temperature sensor\u25cfReturn air temperature sensor.Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - RIGHT MAIN WHEEL WELL AND RIGHT PACK\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - RIGHT MAIN WHEEL WELL AND RIGHT PACKFigure\u00a02\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENT AND MIX BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENT AND MIX BAYFigure\u00a03\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - CROWN AND GALLEY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - COMPONENT LOCATION - CROWN AND GALLEYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-04a-055c-a_008-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-04A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Electrical Power Generation and Start System \u2013 Component Location\nSystems Description Section\n787Electrical Power Generation and Start System\nComponent Location\nDescription1.GeneralThe EPGSS (Electrical Power Generation and Start System) has these six generators:\u25cfTwo VFSG (Variable Frequency Starter Generator) on the left engine\u25cfTwo VFSG (Variable Frequency Starter Generator)s on the right engine\u25cfTwo ASG (APU Starter Generator)s.2.VFSGThe two VFSG (Variable Frequency Starter Generator)s attach to the aft face of the engine AGB (Accessory Gear Box).3.ASGThe two ASG (APU Starter Generator)s are in the APU (Auxiliary Power Unit) compartment. They attach to the forward face of the APU (Auxiliary Power Unit) gearbox.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - COMPONENT LOCATION - ASG\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - COMPONENT LOCATION - ASGFigure\u00a02\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - COMPONENT LOCATION - STARTER GENERATORS\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - COMPONENT LOCATION - STARTER GENERATORSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

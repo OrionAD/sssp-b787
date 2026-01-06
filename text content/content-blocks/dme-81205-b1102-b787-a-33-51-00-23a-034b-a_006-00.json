@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-23a-034b-a_006-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-23A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Wireless Emergency Lighting System Battery Unit \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Wireless Emergency Lighting System Battery Unit\nComponent Description\nDescription1.GeneralThe WELS (Wireless Emergency Lighting System)WBU (WELS Battery Unit) gives power to the WCU (WELS Control Unit) to power the emergency lights during a loss of main airplane power.The WBU (WELS Battery Unit) has these internal components:\u25cfTwo separate cells\u25cfCircuit board with protective circuitry\u25cf5-amp fuse.The cells connect in series.The protective circuitry isolates the battery during these conditions:\u25cfCell imbalance during overcharge\u25cfOvercurrent during discharge\u25cfUndervoltage during discharge.The cells are wrapped in a fire-blocking material and in a plastic housing.The WBU (WELS Battery Unit) sends a fail signal to the health management system during these conditions:\u25cf60 days to end of life\u25cfBattery is at 80 percent of its rated capacity.These are the physical and functional characteristics of the WBU (WELS Battery Unit):\u25cfVoltage: 7.2V (Volts)\u25cfCapacity: 3.3 Ah\u25cfBattery type: Lithium-ion polymer\u25cfHeight: 0.79\u00a0in. (2.01\u00a0cm)\u25cfWidth: 3.04\u00a0in. (7.72\u00a0cm)\u25cfLength: 4.36\u00a0in. (11.07\u00a0cm)\u25cfMaximum weight: 0.45\u00a0\u00b10.05\u00a0lb (0.20\u00a0\u00b10.02\u00a0kg).These are the characteristics of the battery life:\u25cfFour-year replacement schedule\u25cfMinimum dispatch permitted with 1-hour charging time\u25cfPower all lights and signs for a minimum of 10 minutes.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - WIRELESS EMERGENCY LIGHTING SYSTEM BATTERY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - WIRELESS EMERGENCY LIGHTING SYSTEM BATTERY UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

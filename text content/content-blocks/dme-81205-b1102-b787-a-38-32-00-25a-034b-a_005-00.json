@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-25a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-25A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Tank Rinse Nozzle \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Tank Rinse Nozzle\nComponent Description\nDescription1.PurposeThe waste tank rinse nozzle gives a spray of rinse solution into the waste tank to clean it.2.GeneralEach waste tank has three rinse nozzles. The three nozzles of each tank connect to a rinse line from the service panel. There are two nozzles that send a spray of the rinse solution directly onto the waste tank level sensors to clean them. The third nozzle sends the rinse solution to the internal surfaces of the tank to clean it. There is no control for the rinse nozzles. Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK RINSE NOZZLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK RINSE NOZZLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

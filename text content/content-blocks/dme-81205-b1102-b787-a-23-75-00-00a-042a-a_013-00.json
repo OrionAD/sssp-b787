@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-042a-a_013-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 Description of Function\nSystems Description Section\n787Video Surveillance System\nDescription of Function\nDescription1.GeneralThe VSS (Video Surveillance System) gives video output to the EFB (Electronic Flight Bag). The EFB (Electronic Flight Bag) displays show the flight deck door entry areas.The VSS (Video Surveillance System) has these components:\u25cfFlight deck entry cameras\u25cfSCIU (Surveillance Camera Interface Unit).The VSS (Video Surveillance System) has these interfaces:\u25cfEFB (Electronic Flight Bag)EU (Electronic Unit)\u25cfEFB (Electronic Flight Bag)DU (Display Unit).2.PowerThe RPDU (Remote Power Distribution Unit) system sends 115V (Volts)AC (Alternating Current) power to the SCIU (Surveillance Camera Interface Unit). The SCIU (Surveillance Camera Interface Unit) sends 12V (Volts)DC (Direct Current) power to the cameras.3.Functional DescriptionThree camera assemblies are in the ceiling panel of the forward galley and the entry door area. Each camera gives a continuous signal to the SCIU (Surveillance Camera Interface Unit), isolated from the other cameras. The cameras change images into analog video signals that go to the SCIU (Surveillance Camera Interface Unit).The SCIU (Surveillance Camera Interface Unit) changes each analog signal to digital data and compresses the data. The SCIU (Surveillance Camera Interface Unit) sends the video signals through the CDN (Common Data Network) to each EFB (Electronic Flight Bag)EU (Electronic Unit).The EFB (Electronic Flight Bag)EU (Electronic Unit) sends a signal to the onside EFB (Electronic Flight Bag)DU (Display Unit). You use the EFB (Electronic Flight Bag)DU (Display Unit) to control the view.A software application in EFB (Electronic Flight Bag) controls the camera selection and display. From the MAIN MENU on either DU (Display Unit), select VIDEO to show all three camera images. The images appear in three small, low-resolution windows. One image appears as the main view in a large, high-resolution window.4.Infrared CameraEach camera assembly has three electronic circuit cards with integrated near-IR (Infrared)LED (Light Emitting Diode)s. Near-IR (Infrared) lighting supplies illumination that is visible to the video camera but not to the human eye. This makes it possible to receive viewable video images even in complete darkness.Figure\u00a01\u00a0\u00a0SYNOPTIC - VIDEO SURVEILLANCE SYSTEM (23-75)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - VIDEO SURVEILLANCE SYSTEM (23-75)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

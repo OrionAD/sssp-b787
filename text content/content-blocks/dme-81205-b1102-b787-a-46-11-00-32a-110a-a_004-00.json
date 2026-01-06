@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-32a-110a-a_004-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-32A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Performance Page \u2013 Operation\nSystems Description Section\n787EFB - Performance Page\nOperation\nDescription1.GeneralUse the PERFORMANCE selection on the EFB (Electronic Flight Bag) MAIN MENU page to access the flight PERFORMANCE pages.You can use the PERFORMANCE pages for these functions:\u25cfTakeoff and landing performance calculations\u25cfWeight and balance calculations.These are takeoff and landing calculations:\u25cfLimit weights\u25cfV-speeds\u25cfTakeoff power settings\u25cfAssumed temperature thrust derates\u25cfIntersection takeoff calculations\u25cfCustomized MEL (Minimum Equipment List) and CDL (Configuration Deviation List) performance items\u25cfInputs from NOTAM (Notice to Airman)s that affect airport definition (such as runway length, temporary obstacles).These are weight and balance calculations:\u25cfVerification that the CG (Center of Gravity) is within limits\u25cfStabilizer trim settings.Figure\u00a01\u00a0\u00a0EFB - PERFORMANCE PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - PERFORMANCE PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

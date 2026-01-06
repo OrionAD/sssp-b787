@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-02a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - Landing Gear Control Lever Module \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - Landing Gear Control Lever Module\nComponent Description\nDescription1.PurposeThe control lever module consists of a control lever, 10 internal switches \u2013 two sets, half for up and half for down \u2013 and a lever lock mechanism. The landing gear control lever module has controls for these manual inputs:\u25cfNormal up and down operation of the NLG (Nose Landing Gear) and MLG (Main Landing Gear)\u25cfAlternate extension release\u25cfAutobrake selection\u25cfLever lock:Prevents ground retractionIs released by a solenoid when the airplane is airborneA mechanical lock override can release the lever lock when the airplane is on the ground.2.GeneralThe control lever is a two-position lever, UP and DOWN, which is detented in both the UP and DOWN positions. Before the lever may be moved from the UP or DOWN position, it must be pulled out. To prevent landing gear operation with the aircraft on the ground, a lever lock mechanism prevents moving the control lever out of the DOWN position. The lever lock mechanism is released by a solenoid that is energized when the aircraft is airborne. The landing gear lever operates one set of switch contacts in the UP position and a different set of switch contacts in the DOWN position.The switch contacts give ground discretes for these functions:\u25cfLanding gear control\u25cfBrake operation\u25cfSystem reset\u25cfNLG (Nose Landing Gear) and MLG (Main Landing Gear) control valve module operation.An internal solenoid can set a landing gear lever lock in the DOWN position. A mechanical lock override can release this lock.3.ControlsThese controls are on the landing gear control lever module:\u25cfLanding gear control lever \u2013 UP and DOWN\u25cfLOCK OVRD (Override)\u2013 releases the DOWN position lock on the ground\u25cfALTN (alternate) GEAR \u2013 NORM (normal) and DOWN\u25cfAUTOBRAKE \u2013RTO (Rejected Take-Off), OFF, DISARM, 1, 2, 3, 4, and MAX AUTO (maximum automatic).Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - LANDING GEAR CONTROL LEVER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - LANDING GEAR CONTROL LEVER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

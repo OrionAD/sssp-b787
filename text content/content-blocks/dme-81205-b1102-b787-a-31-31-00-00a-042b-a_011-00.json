@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-00a-042b-a_011-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-00A-042B-A_011-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Flight Recorder System \u2013 Description of Interface\nSystems Description Section\n787Flight Recorder System\nDescription of Interface\nDescription1.GeneralThe forward flight recorder normally gets power from the L (Left) 28V (Volts)DC (Direct Current) bus through the RIPS (Recorder Independent Power Supply). If power from the L (Left) 28V (Volts)DC (Direct Current) bus fails, the forward flight recorder and flight deck area microphone get 28V (Volts)DC (Direct Current) power from the RIPS (Recorder Independent Power Supply) battery. The battery can operate the recorder for approximately 10 minutes.The aft flight recorder gets power from the R (Right) 28V (Volts)DC (Direct Current) bus. If this bus fails, the aft flight recorder does not operate.In an emergency, a test set can provide power to the flight deck area microphone through a connector on the P40 panel.2.AudioThe ACP (Audio Control Panel) receives analog audio input from headset microphones. The ACP (Audio Control Panel) changes the analog audio to digital audio. The ACP (Audio Control Panel) transmits the digital audio on the CDN (Common Data Network).The digital audio goes to the AGU (Audio Gateway Unit) and to the FR (Flight Recorder)s. The AGU (Audio Gateway Unit) sends the audio to the applicable transmitter. The receiver audio goes from the receiver to the AGU (Audio Gateway Unit). The AGU (Audio Gateway Unit) sends the audio to the ACP (Audio Control Panel) and to the FR (Flight Recorder)s.The ACP (Audio Control Panel) receives digital audio input from crew alerting and changes it to analog output to the cockpit speaker. This is the test tone verification with the preamplifier of the flight compartment area microphone.3.Flight Recorder Independent Power SupplyThe RIPS (Recorder Independent Power Supply) has an interface with these components:\u25cfForward FR (Flight Recorder)\u25cfFlight deck area microphone.The RIPS (Recorder Independent Power Supply) sends these discretes to the forward FR (Flight Recorder):\u25cfRIPS (Recorder Independent Power Supply) no fault\u25cfRIPS (Recorder Independent Power Supply) output active\u25cfRIPS (Recorder Independent Power Supply) maintenance.4.Flight RecordersThe FR (Flight Recorder)s have fiber-optic connections to the ARS (ARINC 664 Network Remote Switch) 664. These are the CDN (Common Data Network) channel A and the CDN (Common Data Network) channel B.The forward FR (Flight Recorder) connects to these ARS (ARINC 664 Network Remote Switch)s:\u25cfL (Left)FWD (Forward)EE (Electronic Equipment) bay channel A\u25cfR (Right)FWD (Forward)EE (Electronic Equipment) bay channel B.The aft FR (Flight Recorder) connects to these ARS (ARINC 664 Network Remote Switch)s:\u25cfCrown DR (Door) 3 L (Left) channel A\u25cfCrown DR (Door) 3 R (Right) channel B.The forward FR (Flight Recorder) has an interface on the IDN (Isolated Data Network) with the NIM (Network Interface Module). 5.Flight Deck Area MicrophoneThe flight deck area microphone sends analog audio to these components:\u25cfForward FR (Flight Recorder)\u25cfAft FR (Flight Recorder)\u25cfP40 panel.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACE - POWER\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACE - POWERFigure\u00a02\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACE - AUDIO\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACE - AUDIOFigure\u00a03\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

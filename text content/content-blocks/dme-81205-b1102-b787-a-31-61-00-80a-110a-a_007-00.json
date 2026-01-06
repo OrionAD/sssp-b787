@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-80a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-80A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Multiple Display Failures \u2013 Operation\nSystems Description Section\n787Primary Display System - Multiple Display Failures\nOperation\nDescription1.Multiple Display Unit FailuresIf both inboard HDD (Head-Down Display)s fail, EICAS (Engine Indication and Crew Alerting System) does not show. You use the PFD (Primary Flight Display)/MFD (Multi Function Display) selector on the captain or first officer ISSP (Instrument Source Select Panel)s to show the EICAS (Engine Indication and Crew Alerting System) display. EICAS (Engine Indication and Crew Alerting System) shows on the side that is selected first. When you put the selector in the OUTBD (Outboard) position, EICAS (Engine Indication and Crew Alerting System) shows on the inboard side of the outboard HDD (Head-Down Display). The PFD (Primary Flight Display) shows on the other side in narrow format.When you put the other selector in the OUTBD (Outboard) position, the inboard side shows the MFD (Multi Function Display) format that showed before the HDD (Head-Down Display) failed. If the MFD (Multi Function Display) showed different displays on the left and right sides, the inboard display shows. The outboard side of the outboard HDD (Head-Down Display) shows the PFD (Primary Flight Display) in the narrow format.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIPLE DISPLAY FAILURES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MULTIPLE DISPLAY FAILURES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

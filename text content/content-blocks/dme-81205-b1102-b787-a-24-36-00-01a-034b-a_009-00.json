@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-36-00-01a-034b-a_009-00",
+  "ata": "24",
+  "subAta": "36",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-36-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electrical Brake Power Conversion System - Electric Brake Power Supply Unit \u2013 Component Description\nSystems Description Section\n787Electrical Brake Power Conversion System - Electric Brake Power Supply Unit\nComponent Description\nDescription1.GeneralThe EBPSU (Electric Brake Power Supply Unit) converts 28V (Volts)DC (Direct Current) power to \u00b1130V (Volts)DC (Direct Current) power. The EBAC (Electric Brake Actuator Controller) uses this power.2.Physical CharacteristicsThese are the properties of the EBPSU (Electric Brake Power Supply Unit):\u25cfWeight: 9.7\u00a0lb (4.4\u00a0kg) (approximate)\u25cfLength: 9.96\u00a0in. (25.3\u00a0cm) \u25cfWidth: 6.19\u00a0in. (15.7\u00a0cm) \u25cfHeight: 5.12\u00a0in. (13.0\u00a0cm).There are two terminals for the 28V (Volts)DC (Direct Current) power input. They are on the left side of the EBPSU (Electric Brake Power Supply Unit).The J1 connector is on the front of the EBPSU (Electric Brake Power Supply Unit). It has the control and monitoring inputs and outputs.The J2 connector is on the top of the EBPSU (Electric Brake Power Supply Unit). It has the \u00b1130V (Volts)DC (Direct Current) outputs.Figure\u00a01\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM - ELECTRIC BRAKE POWER SUPPLY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM - ELECTRIC BRAKE POWER SUPPLY UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

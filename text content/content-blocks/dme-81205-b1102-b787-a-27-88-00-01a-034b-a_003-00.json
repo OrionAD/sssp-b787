@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-88-00-01a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "88",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-88-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Position Indication - Leading Edge Slat Position Sensor \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat Position Indication - Leading Edge Slat Position Sensor\nComponent Description\nDescription1.IntroductionThe LE (Leading Edge) slat position sensors are RVDT (Rotary Variable Differential Transformer)s.2.GeneralEach RVDT (Rotary Variable Differential Transformer) has a dual-channel resolver.The input shaft connects to the gearhead assembly. The gearhead assembly has a reduction gear system. The LE (Leading Edge) slat torque tube turns many times for the sensor rotor assembly to turn one revolution.3.Functional DescriptionEach channel gets analog excitation voltage from either a spoiler EMCU (Electric Motor Control Unit) or a SREU (Spoiler Remote Electronics Unit). Each RVDT (Rotary Variable Differential Transformer) channel sends an analog variable sine/cosine signal back to its EMCU (Electric Motor Control Unit) or SREU (Spoiler Remote Electronics Unit). The EMCU (Electric Motor Control Unit)s and SREU (Spoiler Remote Electronics Unit)s convert the analog position signal to a digital signal.The digital signals go to one of the ACE (Actuator Control Electronics) modules in the FCE (Flight Control Electronics) cabinets.The ACE (Actuator Control Electronics) sends this position data to the FCM (Flight Control Module)s in FCE (Flight Control Electronics) cabinets L, R, and C1 through the intermodule digital bus. The FCM (Flight Control Module)s use this data for LE (Leading Edge) slat fault monitoring and protection.The FCM (Flight Control Module)s also send LE (Leading Edge) slat position data to the DCAF (Display and Crew Alerting Function) in the two CCR (Common Computing Resource) cabinets.The DCAF (Display and Crew Alerting Function) shows slat position data and slat fault messages on the EICAS (Engine Indication and Crew Alerting System) display. Data for each of the position sensors are shown on the maintenance pages.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - LEADING EDGE SLAT POSITION SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - LEADING EDGE SLAT POSITION SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-71-00-00a-110a-a_008-00",
+  "ata": "52",
+  "subAta": "71",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-71-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Door Warning System \u2013 Operation\nSystems Description Section\n787Door Warning System\nOperation\nDescription1.GeneralDoor indications show on the DOOR synoptic page of the MFD (Multi Function Display). The page has a gray image of the airplane with indications of the condition of each door.All door closed, latched, and locked synoptic indications are the same.The usual indication of an unlocked door is a black box with an amber outline. The box becomes empty when the door is closed, latched, and locked. The indication for an invalid signal is a black box with a white outline.A proximity sensor system monitors the condition of the doors.2.DoorsEach of these doors has separate closed, latched, and locked monitors:\u25cfPED (Passenger Entry Door)s\u25cfForward cargo door\u25cfAft cargo door.Each of these doors has a combined closed and latched monitor:\u25cfBulk cargo door\u25cfFAD (Forward Access Door)\u25cfFEEAD (Forward Electronic Equipment Access Door)\u25cfAEEAD (Aft Electronic Equipment Access Door)\u25cfFlight deck overhead (crew escape) door\u25cfRefuel station door.3.Additional Indications for Passenger Entry DoorsEach PED (Passenger Entry Door) also has indications on it that show a closed and locked condition. These indications are different and do not show on the MFD (Multi Function Display).These indications are on the mode select handle:\u25cfA red oval, indicating \u201cnot safe\u201d\u25cfA green oval, indicating \u201csafe.\u201dThe bottom edge of the window also has a door-locked indicator.Figure\u00a01\u00a0\u00a0DOOR WARNING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

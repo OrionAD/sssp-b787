@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-00a-055c-a_008-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System \u2013 Component Location\nSystems Description Section\n787Spoiler and Speedbrake Control System\nComponent Location\nDescription1.Flight DeckThe speedbrake and stabilizer cutout control module is on the control stand.2.WingsThese spoiler and speedbrake control system components are on the trailing edge of each wing:\u25cfInboard spoiler PCU (Power Control Unit)s (two on each wing)\u25cfOutboard spoiler PCU (Power Control Unit)s (three on each wing)\u25cfEMA (Electro-Mechanical Actuator)s (two on each wing)\u25cfSREU (Spoiler Remote Electronics Unit)s (five on each wing)\u25cfSpoiler EMCU (Electric Motor Control Unit)s (two on each wing)\u25cfSpoiler resolver, crank arm, and rods (seven on each wing)\u25cfInboard spoilers (three on each wing)\u25cfOutboard spoilers (four on each wing).Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - COMPONENT LOCATION - WING\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - COMPONENT LOCATION - WINGFigure\u00a02\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

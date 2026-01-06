@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-09-00-02a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "09",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-09-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door Seals - Passenger Entry Door Seal \u2013 Component Description\nSystems Description Section\n787Door Seals - Passenger Entry Door Seal\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) seals hold the pressure of the passenger compartment and decrease noise in flight.2.GeneralThese are the PED (Passenger Entry Door) seals:\u25cfDoor seal\u25cfVent flap seal.The door seals are on the cabin doors all around the outer skin. They fill the space between the door and the seal depressor mounted on the surrounding structure. Each seal is a hollow-cell type of seal inflated by pressurization through regularly spaced holes on the internal face.There are three different door seals that are identified by sizes according to their location on the fuselage. Each seal has a seal depressor in the door frame of the fuselage.The weight of each door seal is 3.3\u00a0lb (1.5\u00a0kg).Figure\u00a01\u00a0\u00a0DOOR SEALS - PASSENGER ENTRY DOOR SEAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS - PASSENGER ENTRY DOOR SEAL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

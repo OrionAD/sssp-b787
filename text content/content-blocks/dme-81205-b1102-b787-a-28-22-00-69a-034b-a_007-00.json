@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-69a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-69A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Crossfeed Valve Body and Driveshaft \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Crossfeed Valve Body and Driveshaft\nComponent Description\nDescription1.PurposeThe fuel crossfeed valve lets fuel go to each side of the engine fuel feed manifold. This lets a fuel tank supply the opposite engine.2.GeneralThe valve is in the center fuel tank in the crossfeed manifold. A crossfeed valve actuator moves the crossfeed valve. The actuator attaches to the spar with a crossfeed valve adapter. The actuator and adapter are on the rear spar of the center fuel tank, in the main landing gear wheel well.Operation of the fuel crossfeed valve is controlled by selections at the FCP (Fuel Control Panel). 3.Physical DescriptionThe fuel crossfeed valve is a motor-operated ball valve with these components:\u25cfValve body\u25cfDriveshaft.The valve body is aluminum alloy. The driveshaft connects the crossfeed valve assembly to the valve actuator and adapter. There is a universal joint at the end of the driveshaft that connects to the valve. There is also a universal joint at the other end of the driveshaft. This end of the driveshaft connects to an aluminum mounting plate in the fuel tank. The mounting plate has studs that go through the spar. The adapter is on the external face of the rear spar, at the mounting studs. The driveshaft is normally connected to the valve body. But, if you remove an installation pin, you can easily disconnect the driveshaft from the valve body.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CROSSFEED VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL CROSSFEED VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

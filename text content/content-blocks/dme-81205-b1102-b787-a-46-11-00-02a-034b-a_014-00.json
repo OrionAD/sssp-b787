@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-02a-034b-a_014-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-02A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EFB - EFB Electronic Unit \u2013 Component Description\nSystems Description Section\n787EFB - EFB Electronic Unit\nComponent Description\nDescription1.GeneralThe EFB (Electronic Flight Bag)EU (Electronic Unit) controls the operation of the EFB (Electronic Flight Bag). It has these functions:\u25cfCollects video data from the VSS (Video Surveillance System)\u25cfChanges the video data to video signals to show on the EFB (Electronic Flight Bag)DU (Display Unit)\u25cfSends printer data to the flight deck printer\u25cfSends user control selections to other systems\u25cfControls the operation of the EFB (Electronic Flight Bag)\u25cfLets flight and maintenance crews report and sign off airplane conditions in the ELB (Electronic Logbook)\u25cfSends and receives files from the ground through the TWLU (Terminal Wireless LAN Unit) network\u25cfMonitors the status of EFB (Electronic Flight Bag) inputs.There is one EFB (Electronic Flight Bag)EU (Electronic Unit) for the captain and one for the first officer. Each EFB (Electronic Flight Bag)EU (Electronic Unit) controls the onside EFB (Electronic Flight Bag)DU (Display Unit). Each EU (Electronic Unit) has an internal disk drive or MSD (Mass Storage Device) to keep LSAP (Loadable Software Airplane Part)s and other operational S/W (Software).You install LSAP (Loadable Software Airplane Part)s into the EU (Electronic Unit)s with the ODLF (Onboard Data Load Function). The CAPT (Captain)EU (Electronic Unit) gets the LSAP (Loadable Software Airplane Part) and then the LSAP (Loadable Software Airplane Part) is cross-loaded to the F/O (First Officer)EU (Electronic Unit).Each EU (Electronic Unit) shares data and display information on an Ethernet bus between the EU (Electronic Unit)s.Figure\u00a01\u00a0\u00a0EFB - EFB ELECTRONIC UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - EFB ELECTRONIC UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

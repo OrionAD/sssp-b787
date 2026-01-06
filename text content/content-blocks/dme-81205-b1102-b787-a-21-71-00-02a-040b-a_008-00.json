@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-71-00-02a-040b-a_008-00",
+  "ata": "21",
+  "subAta": "71",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-71-00-02A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Humidification System \u2013 General System Description\nSystems Description Section\n787Humidification System\nGeneral System Description\nDescription1.GeneralThe humidification systems uses a humidifier to increase the humidity of distribution air supply.The humidifier uses potable water to make an internal, evaporative humidification pad wet. When conditioned air flows through the pad, the air becomes moist. The moist supply air causes the relative humidity of the distribution area air to increase.2.System DescriptionWhen the airplane is at cruise altitude, the humidifier starts operation. The potable water goes to a pulse valve system that supplies pulses of water to a humidification pad that the conditioned air flows through to become moist. Water that is not absorbed from the pad goes to a cassette tray at the bottom of the humidifier, where it goes out to the cargo bilge. When the airplane is not at cruise altitude, the potable water SOV (Shutoff Valve) goes off and humidification stops. There is a HUMID switch on the P5 panel that can shut off the flight deck humidifier. There is a manual shutoff handle for the SOV (Shutoff Valve). The handle is near the humidifier. The zonal dryer controller uses the CCS (Common Core System) data to go to the HIU (Humidifier Interface Unit) for humidifier control. The controller also monitors operational data from the HIU (Humidifier Interface Unit) to send to the CCS (Common Core System) for display.Figure\u00a01\u00a0\u00a0HUMIDIFICATION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

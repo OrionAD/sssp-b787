@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-25-00-04a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "25",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-25-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Seats - Attendant Seat \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Seats - Attendant Seat\nComponent Description\nDescription1.PurposeThe attendant seats give the flight attendants a place to sit during flight.There are two types of attendant seats:\u25cfStandard seat\u25cfHigh comfort seat.The attendant seat has a retract mechanism that folds the seat pan up to the stowed position when not in operation.2.LocationThe attendant seats are floor mounted near the PED (Passenger Entry Door)s.3.Physical DescriptionThe attendant seats can have these parts:\u25cfASP (Attendant Switch Panel)\u25cfCAH (Cabin Attendant Handset)\u25cfHeadrest\u25cfSeat belt with shoulder harness\u25cfSeat pan\u25cfUnderseat stowage compartment.The high comfort attendant seats can have these parts:\u25cfASP (Attendant Switch Panel)\u25cfCAH (Cabin Attendant Handset)\u25cfFoldable armrests\u25cfFoldable legrest\u25cfHeadrest\u25cfRemovable tray table\u25cfSeat belt with shoulder harness\u25cfSeat pan\u25cfUnderseat stowage compartment.The attendant seats are attached to the seat tracks on the floor with four seat track fittings at the bottom of the attendant seat.The ASP (Attendant Switch Panel) lets the flight attendant control the work lights above the seat and the emergency lights.Flight attendants use the CAH (Cabin Attendant Handset) for passenger address and cabin interphone calls. The stowage compartments can be used for storage of detachable emergency equipment such as flashlights, PBE (Protective Breathing Equipment), and life vests.4.Description of FunctionThe attendant seat structures have a seat pan that folds down. A spring folds the seat pan up when there is no weight on it. A damper (not shown) causes the seat pan to fold up slowly.Some headrests have a stowage compartment for miscellaneous items. Slide the release latch on the top of attendant seat to open the headrest stowage compartment.The stowage compartment below the seat pan of the attendant seat has a door that folds down. Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT SEATS - ATTENDANT SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT SEATS - ATTENDANT SEAT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

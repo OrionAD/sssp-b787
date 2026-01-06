@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-11-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "11",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-11-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fire Detection System - Engine Fire Detector Assembly \u2013 Component Description\nSystems Description Section\n787Engine Fire Detection System - Engine Fire Detector Assembly\nComponent Description\nDescription1.GeneralThe engine fire detector element has a nickel alloy sheath with two electrical conductors in a thermistor core material. One of the two electrical conductors is attached to a terminal lug ring. The other conductor is attached to the shell of the sensing element. This conductor is the electrical ground conductor.The thermistor material decreases in resistance when its temperature increases. At the normal ambient temperature, the resistance of the sensing element is high. The resistance decreases quickly when the temperature increases. When the resistance decreases to a set level, the PFPS (Propulsion Fire Protection System) function gives an overheat condition signal. If the temperature increases to a set level, the PFPS (Propulsion Fire Protection System) function gives a fire condition signal. The rate of change in temperature determines whether an overheat or fire condition is detected.The sensing element has a lug on each end. The dimension of the lug on one end is a #8 lug and the other end is a #10 lug. You can make a visual identification of the terminal lug by its dimension or its shape. The #8 lug is circular and the #10 lug is beveled. The different dimensions and shapes prevent an incorrect wire connection.2.Zone 1 \u2013 Duct Leak Overheat Detection SystemThe DLODS (Duct Leak Overheat Detection System) sensor is in the fan compartment, in the upper section of the fan case. It monitors the upper area of the fan case around the EAI (Engine Anti-Icing) ducting for overheat conditions. The DLODS (Duct Leak Overheat Detection System) has an overheat threshold of 229\u00b0F (109\u00b0C). This alerts to leaks in the EAI (Engine Anti-Icing) ducting that is routed through the upper portion of the fan compartment.3.Zone 1 \u2013 Accessory Gearbox DetectorThe zone 1 fire detector assembly is on the AGB (Accessory Gear Box). It monitors the lower area of the fan case on the engine.4.Zone 2 \u2013 Intermediate Compressor Detector (Left and Right)The two zone 2 fire detector assemblies (left core and right core) are on the lower half of the intermediate compressor case. They monitor the left and right area of the intermediate case on the engine.5.Zone 3 \u2013 Aft Core DetectorThe zone 3 aft core fire detector assembly is on the aft area of the engine. It monitors the area around the turbine case for overheat or fire conditions.6.Zone 3 \u2013 Lower BifurcationThe zone 3 lower bifurcation fire detector assembly is attached to the aft section of the lower splitter tube raceway at the bottom of the fire zone near the pressure relief door. It monitors the lower area of the engine below the high pressure compressor case for overheat or fire conditions.7.Zone 3 \u2013 Pylon DetectorThe pylon (strut) fire detector assembly is in the bottom of the pylon (strut). It monitors the area between the engine and the pylon for overheat or fire conditions.Figure\u00a01\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - ENGINE FIRE DETECTOR ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FIRE DETECTION SYSTEM - ENGINE FIRE DETECTOR ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

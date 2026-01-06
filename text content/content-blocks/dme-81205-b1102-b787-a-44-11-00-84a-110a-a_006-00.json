@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-84a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-84A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Configuration Database Reports \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Configuration Database Reports\nOperation\nDescription1.GeneralThe CONFIGURATION DATABASE REPORTS screen shows a menu of LRU (Line Replaceable Unit)s. Push the button for the applicable LRU (Line Replaceable Unit) to show the data. These are the LRU (Line Replaceable Unit)s:\u25cfCSSC (Cabin Services System Controller)\u25cfCAP (Cabin Attendant Panel)\u25cfCZU (Cabin Zone Unit)\u25cfSDM (Speaker Drive Module)\u25cfPSM (Passenger Service Module)\u25cfCHS (CSS Handset)\u25cfGLS (General Lighting System)\u25cfElectrically Dimmable Window (EDW)\u25cfMCL (Master Call Light)\u25cfPassenger Information Sign (PAX).NOTE:EDW is the acronym for Electrically Dimmable Window; however, the button on the CAP (Cabin Attendant Panel) screen shows ELECTRONIC DIMMABLE WINDOW (EDW).NOTE:Use the CONFIGURATION DATABASE REPORTS menu to find the address for the I/O MONITOR and COMMANDED OUTPUT functions.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CONFIGURATION DATABASE REPORTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

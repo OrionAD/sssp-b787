@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-14-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "14",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-14-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Smoke Detection - Flight Attendant Crew Rest Smoke Detector \u2013 Component Description\nSystems Description Section\n787Crew Rest Smoke Detection - Flight Attendant Crew Rest Smoke Detector\nComponent Description\nDescription1.GeneralThe smoke detector monitors the crew rest area for smoke and high temperature.There are eight smoke detectors in the OFAR (Overhead Flight Attendant Rest) compartment:There are four smoke detectors in the OFCR (Overhead Flight Crew Rest) compartment:\u25cfTwo smoke detectors in the entrance area\u25cfOne smoke detector in each of the bunk areas.2.Physical DescriptionThe smoke detector has these parts:\u25cfLED (Light Emitting Diode) status indicator\u25cfTemperature sensor\u25cfAlarm horn\u25cfTest button\u25cfHorn cancel button.3.Operational DescriptionIf smoke is detected, a horn will sound on the smoke detector and on three other horns, two in the OFAR (Overhead Flight Attendant Rest) and one on the attendant switch panel 1.These indications show during a smoke condition:\u25cfEICAS (Engine Indication and Crew Alerting System) caution message\u25cfCAP (Cabin Attendant Panel) pop-up window\u25cfChime\u25cfEntrance enclosure smoke indications\u25cfDetector smoke indications.The detector operation is the same as the lavatory smoke detector.At power-on, the LED (Light Emitting Diode) status light is steady red and then steady green, which shows normal operation.When smoke is detected, the LED (Light Emitting Diode) status light turns red and horn sounds.Push the horn cancel button to make the horn stop.The indications stay on until the smoke is removed.Push the test button to test the smoke detector. The horn and red LED (Light Emitting Diode) status light come on during the test.Figure\u00a01\u00a0\u00a0CREW REST SMOKE DETECTION - FLIGHT ATTENDANT CREW REST SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST SMOKE DETECTION - FLIGHT ATTENDANT CREW REST SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-14-00-02a-034b-a_008-00",
+  "ata": "47",
+  "subAta": "14",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-14-00-02A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NGS Air Conditioning - Heat Exchanger \u2013 Component Description\nSystems Description Section\n787NGS Air Conditioning - Heat Exchanger\nComponent Description\nDescription1.PurposeThe HX (Heat Exchanger) is an air-to-air aluminum plate and fin unit. It uses ram or ground cooling air to decrease the temperature of the NGS (Nitrogen Generation System) pack airflow.2.GeneralThe HX (Heat Exchanger) is a triple circuit, cross counter-flow aluminum plate and fin unit with an ejector assembly.These are the three cooling circuits for the HX (Heat Exchanger):\u25cfMotor cooling\u25cfIntercooling\u25cfMain cooling.The MDC (Motor Driven Compressor) first stage compressor discharge air goes through the motor cooling circuit. Cooled air goes to cool the MDC (Motor Driven Compressor) stator and rotor on the ground. Cooled air goes to cool the MDC (Motor Driven Compressor) rotor only in flight. The motor cooling SOV (Shutoff Valve) is closed in flight, and stator cooling airflow is blocked. The stator is cooled through the open stator cooling check valve, which is opened with ram airflow pressure.The intercooling circuit decreases the temperature of the first stage MDC (Motor Driven Compressor) output air that goes to the second stage compressor of the MDC (Motor Driven Compressor).The main cooling circuit decreases the temperature and humidity of the second stage MDC (Motor Driven Compressor) output air that goes to the air filter and ASM (Air Separation Module). This gives the ASM (Air Separation Module) optimal performance.Cooling air for the HX (Heat Exchanger) is from the ECS (Environmental Control System)RAI (Ram Air Inlet) or the ground cooling valve.Cooling flow through the HX (Heat Exchanger) is provided from the ram air check valve when the airplane has sufficient forward speed. When the airplane is on the ground without sufficient forward speed, airflow through the HX (Heat Exchanger) is provided by an integral ejector assembly in the exhaust area of the HX (Heat Exchanger). This creates a low pressure at the HX (Heat Exchanger) exhaust and induces cooling flow from the open ground cooling valve through the HX (Heat Exchanger). Airflow through the ejector is controlled by the flow control valve.The HX (Heat Exchanger) is on the NGS (Nitrogen Generation System) pack assembly between the MDC (Motor Driven Compressor) and the ASM (Air Separation Module).Figure\u00a01\u00a0\u00a0NGS AIR CONDITIONING - HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - HEAT EXCHANGER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NGS AIR CONDITIONING - HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - HEAT EXCHANGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-42-00-01a-034b-a_008-00",
+  "ata": "42",
+  "subAta": "42",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-42-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Engine Data Concentrator System - Main Engine Data Concentrator \u2013 Component Description\nSystems Description Section\n787Main Engine Data Concentrator System - Main Engine Data Concentrator\nComponent Description\nDescription1.GeneralThe MEDC (Main Engine Data Concentrator) collects sensor signals and sends sensor data on the CDN (Common Data Network). The MEDC (Main Engine Data Concentrator) also operates the EAI (Engine Anti-Icing) torque motor to control engine bleed air pressure in the engine cowl.2.DescriptionThe MEDC (Main Engine Data Concentrator) is a two-channel (channel A and B) electronics unit. Each channel independently supplies electrical interfaces for sensors and discrete signals in the engine area. These are the sensor interface types:\u25cfEngine fire/overheat detectors\u25cfT/R (Thrust Reverser) proximity sensors\u25cfBackup engine rotor speed sensor (N2)\u25cfEngine oil quantity sensor\u25cfHydraulic pressure sensor\u25cfHydraulic temperature sensor\u25cfEAI (Engine Anti-Icing) torque motor control\u25cfEAI (Engine Anti-Icing) pressure sensor\u25cfRefuel door proximity sensor (left MEDC (Main Engine Data Concentrator) only).3.Functional DescriptionThese are the discrete interface types:\u25cfHydraulic EDP (Engine Driven Pump)SOV (Shutoff Valve) sensor\u25cfHydraulic isolation valve sensor\u25cfVFSG (Variable Frequency Starter Generator) low oil pressure switch\u25cfPDOS (Powered Door Opening System) access panel indication\u25cfHydraulic air status switch.4.PowerThere are two MEDC (Main Engine Data Concentrator)s: left and right. There is one MEDC (Main Engine Data Concentrator) in each engine strut. The two MEDC (Main Engine Data Concentrator)s get 28V (Volts)DC (Direct Current) input power from these sources:\u25cfLeft channel A \u2013 captain instrument bus\u25cfLeft channel B \u2013 left main DC (Direct Current) bus\u25cfRight channel A \u2013 first officer instrument bus\u25cfRight channel B \u2013 right main DC (Direct Current) bus.Figure\u00a01\u00a0\u00a0MAIN ENGINE DATA CONCENTRATOR SYSTEM - MAIN ENGINE DATA CONCENTRATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN ENGINE DATA CONCENTRATOR SYSTEM - MAIN ENGINE DATA CONCENTRATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

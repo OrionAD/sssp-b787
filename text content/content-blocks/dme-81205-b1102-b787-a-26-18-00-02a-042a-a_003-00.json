@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-18-00-02a-042a-a_003-00",
+  "ata": "26",
+  "subAta": "18",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-18-00-02A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Engine Overheat Detection - Duct Leak and Overheat Detection System \u2013 Description of Function\nSystems Description Section\n787Engine Overheat Detection - Duct Leak and Overheat Detection System\nDescription of Function\nDescription1.GeneralThe DLODS (Duct Leak Overheat Detection System) monitors the upper area of the fan case around the engine anti-ice ducting. The PFPS (Propulsion Fire Protection System) function controls and monitors the DLODS (Duct Leak Overheat Detection System) and gives indications in the flight deck.2.Functional DescriptionThe DLODS (Duct Leak Overheat Detection System) detector is in the upper area of the fan case.Each Inconel-sheathed detector element consists of concentrically mounted electrical conductors separated by a thermistor ceramic core.When the thermistor core is heated to the preset temperature threshold, the electrical resistance between the inner and outer connectors decreases drastically and an alert message shows in the flight deck. If the temperature decreases below a predetermined value, the alert message goes away.If the PFPS (Propulsion Fire Protection System) detects a faulty detector, a status message shows in the flight deck.Both the detector loop resistance (temperature) values and health status are monitored. If both loops are functional, the PFPS (Propulsion Fire Protection System) logic requires both loops to exceed the preset value before generating an alert signal. If either loop is failed, the system defaults to monitoring and generating alerts for only the functional loop after 15 seconds. If both loops of the same element fail, an advisory message shows.Figure\u00a01\u00a0\u00a0ENGINE OVERHEAT DETECTION - DUCT LEAK AND OVERHEAT DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE OVERHEAT DETECTION - DUCT LEAK AND OVERHEAT DETECTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

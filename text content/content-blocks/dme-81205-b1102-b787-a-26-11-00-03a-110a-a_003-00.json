@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-11-00-03a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "11",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-11-00-03A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Fire Detection System - Indications \u2013 Operation\nSystems Description Section\n787Engine Fire Detection System - Indications\nOperation\nDescription1.GeneralEngine fire indications in the flight deck include these:\u25cfMaster warning lights illuminate\u25cfFire bell aural alert sounds\u25cfEICAS (Engine Indication and Crew Alerting System) warning alert message shows\u25cfEngine fire and fuel control switches illuminate (affected engine).When the fire is extinguished, the indications go away.Engine overheat indications in the flight deck include these:\u25cfMaster caution lights illuminate\u25cfCaution alert message beeper sounds\u25cfEICAS (Engine Indication and Crew Alerting System) caution alert message shows.2.DescriptionThese indications and advisory messages show when the extinguishing agent is released or if the pressure is too low:\u25cfENG BTL 1 DISCH light comes on and BTL 1 DISCH ENG shows on EICAS (Engine Indication and Crew Alerting System)\u25cfENG BTL 2 DISCH light comes on and BTL 2 DISCH ENG shows on EICAS (Engine Indication and Crew Alerting System).The engine fire panel on P8 has these controls:\u25cfFire switch LEFT\u25cfFire switch RIGHTFigure\u00a01\u00a0\u00a0DETECTION - ENGINE INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DETECTION - ENGINE INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

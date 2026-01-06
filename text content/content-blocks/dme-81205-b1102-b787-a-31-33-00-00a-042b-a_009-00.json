@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-33-00-00a-042b-a_009-00",
+  "ata": "31",
+  "subAta": "33",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-33-00-00A-042B-A_009-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Printing \u2013 Description of Interface\nSystems Description Section\n787Flight Compartment Printing\nDescription of Interface\nDescription1.PowerThe left bus sends 115V (Volts)AC (Alternating Current) power to the PRINTER \u2013 FLT DK ECB (Electronic Circuit Breaker). The ECB (Electronic Circuit Breaker) is in RPDU (Remote Power Distribution Unit) 75. The ECB (Electronic Circuit Breaker) sends 115V (Volts)AC (Alternating Current) power to the flight compartment printer.Use the CBIC (Circuit Breaker Indication and Control) to show and control the ECB (Electronic Circuit Breaker).2.DataThe flight compartment printer has an Ethernet interface with the NIM (Network Interface Module).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - DESCRIPTION OF INTERFACE - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - DESCRIPTION OF INTERFACE - 1LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

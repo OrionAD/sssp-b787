@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-02a-040b-a_003-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-02A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing \u2013 General System Description\nSystems Description Section\n787APU Fire Extinguishing\nGeneral System Description\nDescription1.GeneralThe APU (Auxiliary Power Unit) fire extinguishing system has these components:\u25cfAPU (Auxiliary Power Unit) fire extinguishing bottle\u25cfAPU (Auxiliary Power Unit) fire extinguishing bottle squib\u25cfAPU (Auxiliary Power Unit) fire switch\u25cfAPU (Auxiliary Power Unit) FIRE SHUTDOWN switch\u25cfAPU (Auxiliary Power Unit) FIRE BOTTLE discharge switch.The APU (Auxiliary Power Unit) operates in the unattended mode when the airplane is on the ground and the engines are not operating. If an APU (Auxiliary Power Unit) fire condition is detected in this mode, the fire can be extinguished manually or automatically.The APU (Auxiliary Power Unit) operates in the attended mode when at least one engine is operating or if the airplane is in the air mode. If an APU (Auxiliary Power Unit) fire condition is detected in this mode, the fire can be extinguished manually or automatically.2.OperationThe APU (Auxiliary Power Unit) fire extinguishing bottle contains fire extinguishing agent pressurized with nitrogen. A discharge assembly connects the bottle to a discharge tube. The tube goes to discharge nozzles in the APU (Auxiliary Power Unit) compartment.An explosive squib inside the discharge assembly releases the extinguishing agent from the bottle. The squib connects to the fire switches and to the APU (Auxiliary Power Unit) fire detection card.A pressure switch monitors the pressure in the bottle. When the bottle discharges, the switch turns on the discharge indicator lights. If the bottle is discharged or the pressure is low, the discharge light illuminates and an EICAS (Engine Indication and Crew Alerting System) message shows.Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

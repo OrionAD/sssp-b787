@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-08a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-08A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Torque Tube Support \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Torque Tube Support\nComponent Description\nDescription1.GeneralLE (Leading Edge) slat torque tube supports hold the torque tube connections at structural points.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE SUPPORT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE SUPPORT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

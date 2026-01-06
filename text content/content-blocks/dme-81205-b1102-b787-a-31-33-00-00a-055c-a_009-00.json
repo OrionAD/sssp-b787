@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-33-00-00a-055c-a_009-00",
+  "ata": "31",
+  "subAta": "33",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-33-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Flight Compartment Printing \u2013 Component Location\nSystems Description Section\n787Flight Compartment Printing\nComponent Location\nDescription1.Flight CompartmentThe flight compartment printer is under the handset cradle in the P8 aisle stand.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - COMPONENT LOCATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - COMPONENT LOCATION - 1Figure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - COMPONENT LOCATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - COMPONENT LOCATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

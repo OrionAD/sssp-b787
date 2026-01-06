@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-09a-110a-a_008-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-09A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Cabin Logbook \u2013 Operation\nSystems Description Section\n787Cabin Core Systems - Cabin Logbook\nOperation\nDescription1.GeneralThe CLB (Cabin Logbook) lets you enter cabin faults into the ELB (Electronic Logbook) system. The CLB (Cabin Logbook) is a selection on the CAP (Cabin Attendant Panel).2.Cabin Logbook Home PageYou get access to the CLB (Cabin Logbook) screen from CABIN APPLICATIONS on the main menu. You select the Cabin Log tab at the top right of the screen to go to the Cabin Log Book home page. The Cabin Log Book home page has these menu selection areas:\u25cfRecord Cabin Defects\u25cfView Cabin Defects\u25cfOther Cabin Logbook Tasks.CAP (Cabin Attendant Panel)s can have some selections that are not available.3.Record Cabin DefectsThe Record Cabin Defects area can have these selections:\u25cfAssisted Defect Recording\u25cfManual Defect Recording.The Assisted Defect Recording selection gives different selections that help identify all the necessary fault data. The Manual Defect Recording selection lets you enter the data manually.A fault entered into the CLB (Cabin Logbook) goes to the ELB (Electronic Logbook). Access to ELB (Electronic Logbook) faults is from the EFB (Electronic Flight Bag) displays on the flight deck.4.View Cabin DefectsThe View Cabin Defects area can have these selections:\u25cfReview & Confirm Defects\u25cfView Deferred Items\u25cfView Open Items\u25cfView Recurring Defects\u25cfView History.The View Cabin Defects selections let you see the entered cabin faults. You cannot do a sign-off of these faults at the CAP (Cabin Attendant Panel). You can do a sign-off of a fault only through the ELB (Electronic Logbook) on the flight deck.5.Other Cabin Logbook TasksThe Other CLB (Cabin Logbook) Tasks area has the selection View Communications Status. The View Communications Status selection lets you see messages from the CSS (Cabin Services System).Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - CABIN LOGBOOK - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - CABIN LOGBOOK - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

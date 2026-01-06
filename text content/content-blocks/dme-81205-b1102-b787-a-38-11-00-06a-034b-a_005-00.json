@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-06a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-06A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Fill/Supply Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Fill/Supply Valve\nComponent Description\nDescription1.PurposeThe fill/supply valve opens to let water go into the potable water tanks.2.GeneralThe fill/supply valve is a MOV (Motor Operated Valve). The water/waste control function in the CCR (Common Computing Resource) cabinets controls the valve. The valve opens during ground service operations to fill, flush, or drain the water tanks. During normal system operation, the valve is closed. When the valve is closed, water flows through the flow orifice.The fill/supply valve has a manual handle.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/SUPPLY VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/SUPPLY VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/SUPPLY VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/SUPPLY VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

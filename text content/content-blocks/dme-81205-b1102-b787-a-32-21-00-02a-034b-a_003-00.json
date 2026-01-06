@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-21-00-02a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "21",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-21-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear - NLG Assembly \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear - NLG Assembly\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) assembly absorbs landing forces and holds the forward weight of the airplane when the airplane is on the ground.2.Nose Landing GearThe NLG (Nose Landing Gear) is a conventional two-wheel gear. A drag strut assembly holds the nose gear in the extended or retracted position. A lock link assembly moves to the overcenter position to lock the drag strut in either position.The NLG (Nose Landing Gear) assembly has these parts:\u25cfDrag strut assembly\u25cfLock link assembly and lock springs\u25cfTorque links\u25cfTow fitting\u25cfShock strut.3.Drag Strut AssemblyThe drag strut assembly has upper and lower struts that attach by a hinge in the center.The upper drag strut is trunnion-mounted to the sidewalls in the NWW (Nose Wheel Well).The lower drag strut attaches to a hinge on the shock strut.4.Lock Link AssemblyThe lock link assembly has forward and aft lock links and two lock springs.The forward and aft lock links attach by a hinge. The lock springs help keep the lock link in the locked position.There is a tow fitting forward of the shock strut between the NLG (Nose Landing Gear) tires.You can disconnect the torsion links to permit the NLG (Nose Landing Gear) to move more than the normal steering limits (70 degrees).Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR - NLG ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR - NLG ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

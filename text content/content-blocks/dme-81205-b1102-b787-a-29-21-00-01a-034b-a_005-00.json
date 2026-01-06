@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-01a-034b-a_005-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Deployment Actuator \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Deployment Actuator\nComponent Description\nDescription1.GeneralThe RAT (Ram Air Turbine) deploys into the airstream by a spring-loaded actuator. The RAT (Ram Air Turbine) can deploy manually with the RAT (Ram Air Turbine) switch on the HYDRAULIC control panel in the flight compartment or automatically by a command from the HYDIF (Hydraulic Interface Function) or the BPCU (Bus Power Control Unit).A RAT (Ram Air Turbine) deployment actuator uplock switch senses RAT (Ram Air Turbine) position. This switch gives a position indication to an RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the position data to the HYDIF (Hydraulic Interface Function) through the CDN (Common Data Network). If the RAT (Ram Air Turbine) is not in the stowed position, the HYDIF (Hydraulic Interface Function) causes the RAM AIR TURBINE switch UNLKD amber light to come on and causes the appropriate advisory message to show.The RAT (Ram Air Turbine) deployment actuator pressure switch sends a signal to the flight compartment to warn the flight crew that the RAT (Ram Air Turbine) is inoperable if there is pressure on the rod side of the RAT (Ram Air Turbine) deploy actuator.This pressure prevents the RAT (Ram Air Turbine) deployment actuator from extending and deploying the RAT (Ram Air Turbine).Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE DEPLOYMENT ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE DEPLOYMENT ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-48a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-48A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Flaperon Power Control Unit \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Flaperon Power Control Unit\nComponent Description\nDescription1.PurposeThe PCU (Power Control Unit)s move the flaperons.2.GeneralEach of the four ACE (Actuator Control Electronics) sends a surface command to a REU (Remote Electronics Unit) on the flaperon manifold and controls the flaperon PCU (Power Control Unit).Each flaperon PCU (Power Control Unit) has an internal LVDT (Linear Variable Differential Transformer). The LVDT (Linear Variable Differential Transformer)s send flaperon movement data to the FCE (Flight Control Electronics) cabinets.There are no valves, solenoids, or REU (Remote Electronics Unit)s on the PCU (Power Control Unit).3.Physical DescriptionThe flaperon PCU (Power Control Unit) weighs 35\u00a0lb (16\u00a0kg).Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON POWER CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON POWER CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

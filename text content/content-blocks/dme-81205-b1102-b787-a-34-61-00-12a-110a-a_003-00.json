@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-12a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-12A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - Navigation Display \u2013 Operation\nSystems Description Section\n787Flight Management Function - Navigation Display\nOperation\nDescription1.GeneralThe ND (Navigation Display) provide these mode-selectable color flight progress displays:\u25cfMap\u25cfPlan.The map mode can be changed between an expanded mode with a partial compass rose and a centered mode with a full compass rose. The map and plan modes can show in normal and full-display format.This mode is track-up. It shows airplane position relative to the route of flight against a moving map background.Display data can include this data:\u25cfSelected and current track\u25cfSelected and current heading\u25cfPosition trend vector\u25cfRange to selected altitude\u25cfMap range scale\u25cfGround speed\u25cfTrue airspeed\u25cfWind direction and speed\u25cfNext waypoint distance\u25cfWaypoint estimated time of arrival\u25cfSelected navigation data points.2.Navigation Data PointsThese data points are available on the ND (Navigation Display) in the expanded and the center map modes:\u25cfAdditional navigation facility (STA)\u25cfWaypoint (WPT)\u25cfAirport (APT)\u25cfRoute progress (DATA)\u25cfPosition (POS).The PLAN mode is true north up. You can see the active route with the STEP prompt on the CDU (Control Display Unit) LEGS pages.Figure\u00a01\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - NAVIGATION DISPLAY - MAP - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - NAVIGATION DISPLAY - MAP - OPERATIONFigure\u00a02\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - NAVIGATION DISPLAY - PLAN - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT MANAGEMENT FUNCTION - NAVIGATION DISPLAY - PLAN - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

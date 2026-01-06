@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-11a-042a-a_006-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-11A-042A-A_006-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "ERS - FCE Earth Reference Function \u2013 Description of Function\nSystems Description Section\n787ERS - FCE Earth Reference Function\nDescription of Function\nDescription1.GeneralThe two INR (Integrated Navigation Radio)s send this data to the two IRU (Inertial Reference Unit)s and the two AHRU (Attitude and Heading Reference Unit)s:\u25cfGPS (Global Positioning System)PR (Pseudo Range)\u25cfTime mark.The IRU (Inertial Reference Unit) and the AHRU (Attitude and Heading Reference Unit) use three ring laser gyros and three accelerometers to calculate and supply unaided earth reference data. The IRU (Inertial Reference Unit) and the AHRU (Attitude and Heading Reference Unit) use the GNSS (Global Navigation Satellite System)GPS (Global Positioning System) data to calculate GNSS (Global Navigation Satellite System) aided earth reference data.The IRU (Inertial Reference Unit)s and the AHRU (Attitude and Heading Reference Unit)s send this earth reference data to the FCE (Flight Control Electronics) cabinets:\u25cfUnaided\u25cfGNSS (Global Navigation Satellite System) aided.The earth reference signal management function receives BARO (Barometric Altitude) from the ADRF (Air Data Reference Function). The earth reference signal management function receives and monitors the appropriate data from the two IRU (Inertial Reference Unit)s and the two AHRU (Attitude and Heading Reference Unit)s. The earth reference signal management function does these functions:\u25cfCompensates as appropriate when it finds a fault\u25cfMakes high-integrity, high-availability earth reference data.These systems and functions use the high-integrity, high-availability earth reference data:\u25cfPFCF (Primary Flight Control Function)\u25cfHLF (High Lift Function)\u25cfAFF (Autoflight Function)\u25cfOther airplane systems.Figure\u00a01\u00a0\u00a0ERS - FCE EARTH REFERENCE FUNCTION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - FCE EARTH REFERENCE FUNCTION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

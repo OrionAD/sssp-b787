@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-01a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-01A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires - Main Landing Gear Wheel and Tire Assembly \u2013 Component Description\nSystems Description Section\n787Wheels, Brakes, and Tires - Main Landing Gear Wheel and Tire Assembly\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) wheel and tire assembly turns to let the airplane move on the ground.2.GeneralThe MLG (Main Landing Gear) wheel has an inboard half and an outboard half that attach together with bolts. Torque bars on the inboard half engage the rotor discs of the brake assembly. A heat shield decreases heat transfer from the brakes to the wheel and tire. Each wheel has an inboard and an outboard bearing.These parts are on the MLG (Main Landing Gear) wheel and tire assembly:\u25cfMagnet ring\u25cfTire inflation valve\u25cfThermal relief plug (three or more)\u25cfTire pressure sensor.The tire size is 50 x 20.0R22 with a 34 ply rating.3.Magnet RingThe magnet ring contains magnets spaced throughout the unit to provide a target for the sensors in the MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator). The magnet ring is attached to the axle flange of the wheel. The flux link is attached to the tire pressure sensor to improve the reading of the wireless signal by the MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator). The flux link is made from aluminum alloy and a strip of magnetically charged nickel alloy.On the 787-8, the magnet ring and flux link are separate components.On the 787-9/10, they are a single component.4.Tire Pressure SensorA wireless tire pressure sensor is installed into each main landing gear wheel. An ARDC (Axle Remote Data Concentrator) is installed on the end of each axle. The ARDC (Axle Remote Data Concentrator) transmits an interrogator signal to the pressure sensor. The tire pressure sensor uses the interrogator signal to transmit data back to the ARDC (Axle Remote Data Concentrator).The ARDC (Axle Remote Data Concentrator) provides the wireless power to the tire pressure sensor by inductive coupling. The ARDC (Axle Remote Data Concentrator) transmits an interrogation signal that consists of a low-power RF (Radio Frequency) signal that induces a voltage in the coil within the tire pressure sensor.A passive temperature sensor is in the tire pressure sensor. The ARDC (Axle Remote Data Concentrator) uses the temperature information to correct the tire pressure for the ambient temperature changes.NOTE:787-8 wheels, tires, and brakes are not interchangeable with 787-9 airplanes.Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - MAIN LANDING GEAR WHEEL AND TIRE ASSEMBLY - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

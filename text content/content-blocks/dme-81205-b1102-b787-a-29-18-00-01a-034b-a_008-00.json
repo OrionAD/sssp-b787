@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-01a-034b-a_008-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-01A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Ground Servicing System - Reservoir Fill Filter Module Filter Element \u2013 Component Description\nSystems Description Section\n787Ground Servicing System - Reservoir Fill Filter Module Filter Element\nComponent Description\nDescription1.PurposeThe reservoir fill filter module filter element removes contamination from the hydraulic fluid, before the fluid goes to the reservoirs.Figure\u00a01\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR FILL FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR FILL FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

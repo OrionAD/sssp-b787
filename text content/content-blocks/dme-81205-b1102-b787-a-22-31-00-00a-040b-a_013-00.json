@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-00a-040b-a_013-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Thrust Management System \u2013 General System Description\nSystems Description Section\n787Thrust Management System\nGeneral System Description\nDescription1.GeneralThe TMF (Thrust Management Function) thrust commands go to the two A/T (Auto throttle) servo control motors in the TCM (Thrust Control Module). The servo motors move the thrust levers.This data goes to the EEC (Engine Electronic Controller):\u25cfThrust derate data\u25cfThrust limit mode\u25cfEngine trim commands.The aero/engine database has this data:\u25cfAirplane and engine performance data\u25cfEngine performance model\u25cfThrust rating model.The aero/engine database is in the GPM (General Processing Module)s in the CCR (Common Computing Resource) cabinets. There are three copies of the database.The FMF (Flight Management Function) uses this data from the aero/engine database to calculate the primary engine target calculations during VNAV (Vertical Navigation) operation:\u25cfAirplane and engine performance data\u25cfEngine performance model.The TMF (Thrust Management Function) uses the thrust rating model in the thrust limit and auto throttle calculations.Annunciations go to the DCAF (Display and Crew Alerting Function) in the CCR (Common Computing Resource) cabinets.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GENERAL SYSTEM DESCRIPTION - SYNOPTIC\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GENERAL SYSTEM DESCRIPTION - SYNOPTICFigure\u00a02\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

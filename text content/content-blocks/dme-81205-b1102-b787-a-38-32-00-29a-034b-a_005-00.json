@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-29a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-29A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Blower \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Vacuum Blower\nComponent Description\nDescription1.PurposeThe vacuum blower makes a low pressure in the waste tank to pull waste material to the waste tank from the devices that hold waste.2.GeneralThere is a vacuum blower for each waste tank. The blower operates by control data from the CCS (Common Core System). The blower comes on to move the waste material during the flush sequence when the airplane is on the ground or at altitudes below approximately 16,000\u00a0ft (4877\u00a0m).Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER -COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER -COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

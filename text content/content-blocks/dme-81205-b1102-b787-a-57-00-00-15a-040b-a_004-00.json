@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-15a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-15A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Inboard and Outboard Flaps Structure \u2013 General System Description\nSystems Description Section\n787Wings - Inboard and Outboard Flaps Structure\nGeneral System Description\nDescription1.GeneralThe main box structure of the inboard and outboard flaps is made from discrete carbon fiber reinforced plastic (CFRP) parts. The skin, air load ribs, and spar details are separately cured with a resin injection process and then fastened together to form a wedge. The hinge and actuator metallic ribs are separately fabricated and bolted into the box.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - INBOARD AND OUTBOARD FLAPS STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - INBOARD AND OUTBOARD FLAPS STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

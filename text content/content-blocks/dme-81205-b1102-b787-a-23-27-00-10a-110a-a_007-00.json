@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-27-00-10a-110a-a_007-00",
+  "ata": "23",
+  "subAta": "27",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-27-00-10A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DCMF - Manager - COMM Audit \u2013 Operation\nSystems Description Section\n787DCMF - Manager - COMM Audit\nOperation\nDescription1.GeneralThe Comm Audit Manager lets you send audit data to the MSD (Mass Storage Device).There are three NESB (Non Exclusive Selector Button)s to enable and disable the specified messaging.These are the NESB (Non Exclusive Selector Button)s to enable audit data:\u25cfVHF (Very High Frequency)\u25cfSATCOM (Satellite Communications System)\u25cfHF (High Frequency).There are three NESB (Non Exclusive Selector Button) to select audits for these operations:\u25cfUplinks\u25cfDownlinks\u25cfAll calls.2.Command ButtonsThe DEBUG command button gives access to maintenance functions. This command button is password protected.Figure\u00a01\u00a0\u00a0DCMF - MANAGER - COMM AUDIT - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DCMF - MANAGER - COMM AUDIT - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

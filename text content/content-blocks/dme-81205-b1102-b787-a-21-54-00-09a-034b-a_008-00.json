@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-09a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-09A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Boost Fan \u2013 Component Description\nSystems Description Section\n787FCAC System - Boost Fan\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning) boost fan supplies air to the FCAC (Forward Cargo Air Conditioning)CRU (Cargo Refrigeration Unit). The fan operates continuously. It supplies a ventilation function when the FCAC (Forward Cargo Air Conditioning) is off.2.GeneralThe boost fan is forward of the CRU (Cargo Refrigeration Unit). The boost fan pulls air from the forward equipment cooling exhaust and barrier filter. The fan uses a 3-phase AC (Alternating Current) induction motor. The power to the fan comes from the P100 power panel. The inlet to the fan is the air from the barrier filter. The outlet of the fan sends air to the CRU (Cargo Refrigeration Unit).The CCS (Common Core System) controls the fan.Figure\u00a01\u00a0\u00a0FCAC SYSTEM - BOOST FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - BOOST FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-27-00-00a-042a-a_012-00",
+  "ata": "33",
+  "subAta": "27",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-27-00-00A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Galley Lights \u2013 Description of Function\nSystems Description Section\n787Galley Lights\nDescription of Function\nDescription1.GeneralControl of the lighting in the galley is by the CSSC (Cabin Services System Controller). You set the lights with the CAP (Cabin Attendant Panel)s and the galley light switch.You control the work lights with the galley work light switch.2.PowerThe RPDS (Remote Power Distribution System) gives 115V (Volts)AC (Alternating Current) power to the area lights.The work lights have TCB (Thermal Circuit Breaker)s on the galley. The work lights get power from the GATU (Galley Auto Transformer Unit) and the galley power system.3.Functional DescriptionTheses are the positions of the galley light switch:\u25cfOFF\u25cfDIM\u25cfBRT\u25cfAUTO.The galley light switch sends a signal to the CSSC (Cabin Services System Controller).The CSSC (Cabin Services System Controller) lighting software has interfaces with these components:\u25cfCZU (Cabin Zone Unit)s\u25cfCDN (Common Data Network).You control the area lighting with the CAP (Cabin Attendant Panel) control menus.You control the work lights with the galley work light switch. The galley work light CB (Circuit Breaker)s give power to the work lights.4.Non-Normal OperationIf the ECS (Environmental Control System) senses a cabin over-temperature, the CSSC (Cabin Services System Controller) decreases cabin lighting power. You cannot control the lights until the cabin temperature returns to normal.The cabin lighting power is also decreased to decrease electrical power use when necessary.Figure\u00a01\u00a0\u00a0GALLEY LIGHTS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY LIGHTS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

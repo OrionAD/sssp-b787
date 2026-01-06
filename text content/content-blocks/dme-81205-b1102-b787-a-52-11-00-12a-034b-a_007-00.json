@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-12a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-12A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Mode Select Assembly \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Mode Select Assembly\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) mode select assembly is above the hinge arm assembly on the forward side of the PED (Passenger Entry Door). The mode select assembly lets you select between normal (DISARMED) and emergency (ARMED) opening of a PED (Passenger Entry Door).The mode select assembly has these components:\u25cfMode select handle\u25cfMode select plate\u25cfMode select mechanism.2.InterfacesThe mode select assembly interfaces with these components:\u25cfPassenger entry door cables\u25cfGirt bar mechanism\u25cfEPAS (Emergency Power Assist System).3.GeneralWhen you pull out on the exterior handle to open the PED (Passenger Entry Door), this disarms the mode select mechanism with the movement of the pull cable.An overcenter mechanism biases the mode select handle to either the ARMED or DISARMED position. When the mode select handle turns, this moves a shaft that moves the pull cable crank, the push and pull cable crank, and the spring overcenter mechanism. When you put the handle in the ARMED position, you do two things. First, the mode select disarm sensor target moves away from the sensor to electrically arm the EPAS (Emergency Power Assist System). Second, the push and pull cable turns the girt bar to latch the escape slide/raft girt bar to the doorway threshold floor fittings. This arms the slide for deployment when the door opens. When you put the mode select handle in the DISARMED position, it turns the girt bar to release it from the doorway threshold floor fittings and attach it to the bottom of the PED (Passenger Entry Door).Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR MODE SELECT ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR MODE SELECT ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR MODE SELECT ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR MODE SELECT ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

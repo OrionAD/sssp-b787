@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-12-00-00a-055c-a_008-00",
+  "ata": "23",
+  "subAta": "12",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-12-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Very High Frequency Communication System \u2013 Component Location\nSystems Description Section\n787Very High Frequency Communication System\nComponent Location\nDescription1.Flight CompartmentThe ACP (Audio Control Panel)s are part of the flight interphone system. They have an interface with the VHF (Very High Frequency) communication system.These VHF (Very High Frequency) communication system components are in the aft aisle stand:\u25cfCaptain TCP (Tuning Control Panel)\u25cfFirst officer TCP (Tuning Control Panel)\u25cfFirst observer TCP (Tuning Control Panel).2.Forward EE BayThe AGU (Audio Gateway Unit) is part of the flight interphone system. The left forward AGU (Audio Gateway Unit) has an interface with the CDN (Common Data Network) and the left VHF (Very High Frequency) communication transceiver for the VHF (Very High Frequency) system audio.The left VHF (Very High Frequency) communication transceiver is on the E2-1 rack.3.Aft EE BayThese VHF (Very High Frequency) communication system components are on the E4 rack:\u25cfRight VHF (Very High Frequency) communication transceiver\u25cfCenter VHF (Very High Frequency) communication transceiver.4.AntennasThese VHF (Very High Frequency) communication system components are on top of the fuselage:\u25cfLeft VHF (Very High Frequency) communications antenna (STA (Station) 662)\u25cfCenter VHF (Very High Frequency) communications antenna (STA (Station) 1686).The right VHF (Very High Frequency) communication antenna is on the bottom of the fuselage (STA (Station) 1533).Figure\u00a01\u00a0\u00a0VHF COMMUNICATION SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - FLIGHT COMPARTMENT - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0VHF COMMUNICATION SYSTEM - FORWARD EE BAY - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - FORWARD EE BAY - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0VHF COMMUNICATION SYSTEM - AFT EE BAY - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - AFT EE BAY - COMPONENT LOCATIONFigure\u00a04\u00a0\u00a0VHF COMMUNICATION SYSTEM - ANTENNAS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - ANTENNAS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

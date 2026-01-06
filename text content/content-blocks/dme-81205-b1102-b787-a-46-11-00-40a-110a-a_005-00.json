@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-40a-110a-a_005-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-40A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Documents Page \u2013 Operation\nSystems Description Section\n787EFB - Documents Page\nOperation\nDescription1.GeneralThe DOCUMENTS selection on the EFB (Electronic Flight Bag) MAIN MENU page lets you access the DOCUMENTS: DOCUMENT LIBRARY page. The contents of this page are specified by airline selections.Use the PGUP (page up) and PGDN (page down) bezel buttons to page through the list of manuals if necessary. Select the applicable manual with the applicable bezel button.Figure\u00a01\u00a0\u00a0EFB - DOCUMENTS PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - DOCUMENTS PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

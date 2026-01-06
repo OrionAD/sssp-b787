@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-69a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-69A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Shop Faults Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Shop Faults Dialog Box\nOperation\nDescription1.GeneralThe shop faults function lets you see and save shop fault data for applicable LRU (Line Replaceable Unit)s. The shop fault data has data useful for repair of the LRU (Line Replaceable Unit) in the shop or other data.The shop faults function is not available on the MFD (Multi Function Display).The title of the ATA (Air Transport Association) system list box is Select an ATA (Air Transport Association) System. The ATA (Air Transport Association) system list box shows the airplane systems that have LRU (Line Replaceable Unit)s with NVM (Non Volatile Memory) in ATA (Air Transport Association) sequence. Select an ATA (Air Transport Association) system first. This highlights the ATA (Air Transport Association) selection and causes the LRU (Line Replaceable Unit) list box to show below the ATA (Air Transport Association) system list box.The title of the LRU (Line Replaceable Unit) list box is Select LRU (Line Replaceable Unit) Name. The LRU (Line Replaceable Unit) list box shows all LRU (Line Replaceable Unit)s in the ATA (Air Transport Association) that have the applicable shop faults available. The LRU (Line Replaceable Unit)s that are not available are dim or gray. Selecting an LRU (Line Replaceable Unit) in the LRU (Line Replaceable Unit) list box causes that LRU (Line Replaceable Unit) to highlight and the CONTINUE button to become active.Push the CONTINUE button to show shop fault data from the applicable LRU (Line Replaceable Unit). A Shop Faults Status dialog box shows with data that the LRU (Line Replaceable Unit) will transfer to the core network FSM (File Server Module).Push the HELP button to show the Help dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Push the GO BACK button to show the previous display.Figure\u00a01\u00a0\u00a0CMCF - SHOP FAULTS DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - SHOP FAULTS DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

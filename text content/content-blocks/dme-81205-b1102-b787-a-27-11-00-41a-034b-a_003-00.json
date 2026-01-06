@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-41a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-41A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Wheel Damper \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Wheel Damper\nComponent Description\nDescription1.PurposeThe wheel damper decreases control column vibrations and causes the control wheel to come to a stop with minimum oscillation.27-11-10 WHEEL DAMPER - Illustration (Photographs), MTP B787-A-27-11-10-01A-911E-T2.GeneralThere is a single wheel damper. The damper is sealed and has internal hydraulic fluid. A window on the damper shows fluid level:\u25cfGreen indicates serviceable.\u25cfRed indicates service required.\u25cfSee the AMM (Aircraft Maintenance Manual) for proper fluid check quantities.The unit cannot be serviced on the airplane. These dampers all have the same part number:\u25cfWheel damper\u25cfRudder pedal damper\u25cfColumn damper.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL DAMPER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL DAMPER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

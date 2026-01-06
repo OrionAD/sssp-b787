@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-37-00-00a-042a-a_013-00",
+  "ata": "33",
+  "subAta": "37",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-37-00-00A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Lights \u2013 Description of Function\nSystems Description Section\n787Cargo Compartment Lights\nDescription of Function\nDescription1.GeneralThe cargo compartments have these types of lights:\u25cfInterior cargo compartment lights\u25cfExterior cargo compartment lights\u25cfCargo loading lights.The RPDS (Remote Power Distribution System) gives power to the cargo compartment lights.2.ControlThe forward and aft cargo door control panels and light switch panels have switches for the cargo compartment lights. The switch position signal goes through the RDC (Remote Data Concentrator) and CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The CCS (Common Core System) software sends a signal to a RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends power to the light.3.Interior Lights \u2013 Description of FunctionThe bulk cargo light switch panel has a switch for the interior bulk cargo compartment lights. The CCR (Common Computing Resource)HA (Hosted Application) sets the interior cargo lights based on the positions of these:\u25cfThe switch\u25cfThe cargo door.When the aft or forward cargo door is open and an interior light switch for the aft or forward cargo compartment is in the ON position, the software sends a signal to the applicable RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends power to the light. This causes the lights to come on.When the bulk cargo door is not latched and the interior light switch for the bulk cargo compartment is in the ON position, the software sends a signal to the applicable RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends power to the light. This causes the lights to come on.The interior cargo compartment lights are LED (Light Emitting Diode) assemblies. All the lights are the same. Control of the lights is by switches in or near the compartment.The interior cargo lights get 28V (Volts)DC (Direct Current) power from the RPDU (Remote Power Distribution Unit).4.Exterior Lights \u2013 Description of FunctionThe exterior cargo compartment light has a HID (High Intensity Discharge) light and a switch.The exterior lights switch controls the exterior and cargo loading lights.The bulk cargo area has two HID (High Intensity Discharge) lights and a switch.The exterior lights switch is in the forward wall of the cargo door opening. The exterior lights switch controls the exterior lights.The exterior cargo lights get 115V (Volts)AC (Alternating Current) power from the RPDU (Remote Power Distribution Unit).5.Cargo Loading Lights \u2013 Description of FunctionThe CCR (Common Computing Resource)HA (Hosted Application) sets the cargo loading lights based on the positions of these:\u25cfThe switch\u25cfThe cargo door.When the aft or forward cargo door is open and a loading light switch for the aft or forward cargo compartment is in the ON position, the software sends a signal to the applicable RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends power to the light. This causes the lights to come on.The bulk cargo compartment does not have cargo loading lights.Each cargo loading light assembly has these components:\u25cfLights (2)\u25cfTransformer.The transformer gets 115V (Volts)AC (Alternating Current) power from the RPDU (Remote Power Distribution Unit). The transformer sends 12V (Volts)DC (Direct Current) power to the lights. You change the transformer as part of the loading light assembly.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT LIGHTS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT LIGHTS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

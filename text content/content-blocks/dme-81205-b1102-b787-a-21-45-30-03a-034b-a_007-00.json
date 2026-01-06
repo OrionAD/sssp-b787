@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-45-30-03a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "45",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-45-30-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Galley Area Duct Heater \u2013 Component Description\nSystems Description Section\n787Galley Area Duct Heater\nComponent Description\nDescription1.PurposeThe galley area duct heater controls the temperature of the galley supply air to control the temperature in the galley.2.GeneralThe galley area duct heater is an in-line electric heater. The inlet to the duct heater is the conditioned zone air supply to the galley. The outlet of the duct heater goes to the galley outlets. The control for the heater is from the power level selector switch on the galley control panel through the CCS (Common Core System) and RPDU (Remote Power Distribution Unit)s. The CCS (Common Core System) receives temperature and overheat data from the heater through a RDC (Remote Data Concentrator).The galley area duct heater is a 3-phase, 115V (Volts)AC (Alternating Current), 1,500-W (Watts) heater.A duct heater thermostat gives heater over-temperature indication if the heater is more than 205\u00b0F (96\u00b0C). It resets when the temperature goes back to less than 195\u00b0F (91\u00b0C). There are other thermostats internal to the heater that remove power if the heater temperature is 377\u00b0F (192\u00b0C).The heater does not operate for any of these conditions:\u25cfThe airplane is on the ground\u25cfBoth lower recirculation fans are off\u25cfThe AVS (Alternate Ventilation System) operates.Figure\u00a01\u00a0\u00a0GALLEY AREA DUCT HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY AREA DUCT HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

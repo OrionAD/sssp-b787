@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-12-00-02a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "12",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-12-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear Doors - MLG Trunnion Door \u2013 Component Description\nSystems Description Section\n787Main Landing Gear Doors - MLG Trunnion Door\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) trunnion door closes as an aerodynamic cover for the trunnion area of the MLG (Main Landing Gear) when the MLG (Main Landing Gear) is fully retracted.2.GeneralThe MLG (Main Landing Gear) trunnion door attaches with a hinge at the bottom of the wing. A linkage connects the MLG (Main Landing Gear) trunnion door to the top of the MLG (Main Landing Gear) shock strut.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR DOORS - MLG TRUNNION DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR DOORS - MLG TRUNNION DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

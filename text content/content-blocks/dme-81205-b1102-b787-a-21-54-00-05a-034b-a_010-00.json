@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-05a-034b-a_010-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Heat Exchanger Bypass Valve \u2013 Component Description\nSystems Description Section\n787FCAC System - Heat Exchanger Bypass Valve\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning)HX (Heat Exchanger)BPV (Bypass Valve) controls the temperature of FCAC (Forward Cargo Air Conditioning) cooling fluid. The valve controls the temperature of the fluid by controlling the quantity of the fluid that goes through or bypasses the FCAC (Forward Cargo Air Conditioning) ram air HX (Heat Exchanger)s.2.GeneralThe HX (Heat Exchanger)BPV (Bypass Valve) is in the area aft of the right pack bay. It is a three-way valve with one inlet and two outlets. One outlet of the valve has a line that goes to the HX (Heat Exchanger)s. The other outlet has a line that goes to a connection with the line that comes from the HX (Heat Exchanger)s.The HX (Heat Exchanger)BPV (Bypass Valve) controls the temperature of the cooling fluid to the inlets of the two MC (Motor Controller)s of the CRU (Cargo Refrigeration Unit) compressors. The usual target temperature is 100\u00b0F (38\u00b0C). The startup position of the valve is 90 percent open. The valve can modulate to a position between closed and open. This lets higher-temperature cooling fluid bypass the HX (Heat Exchanger)s and mix with lower-temperature cooling fluid at the outlet of the HX (Heat Exchanger)s. This controls the temperature of the fluid to make sure that the FCAC (Forward Cargo Air Conditioning) cooling system load on the electrical system is at a minimum. If the valve cannot sufficiently control the temperature of the cooling fluid, the PCU (Pack Control Unit) can change the position of the ram air doors to control the quantity of the ram air that flows through the HX (Heat Exchanger)s. The temperature of the cooling fluid of the PECS (Power Electronics Cooling System) is always most important.Control of the FCAC (Forward Cargo Air Conditioning)HX (Heat Exchanger)BPV (Bypass Valve) is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0FCAC SYSTEM - HEAT EXCHANGER BYPASS VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - HEAT EXCHANGER BYPASS VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

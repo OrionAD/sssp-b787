@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-11a-110a-a_011-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-11A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System \u2013 Operation\nSystems Description Section\n787Crew Oxygen System\nOperation\nDescription1.GeneralYou manually operate the crew oxygen system. When you remove the oxygen mask from the stowage box, the oxygen system starts. The oxygen normally mixes with air. The oxygen system regulator controls the supply of oxygen at the correct pressure for the altitude. There are manual controls on the mask to set pressure breathing or 100% oxygen, if necessary. The pressure breathing mode automatically occurs at high altitudes.2.Mask Stowage BoxThe mask stowage box has a PRESS TO TEST AND RESET slide control and flow indicator. When you push the PRESS TO TEST AND RESET slide control, a white cross shows on the indicator if the pressure is correct. When you push the PRESS TO TEST AND RESET slide control on the stowage box and the emergency button on the mask at the same time, you will hear an audible flow of oxygen. The PRESS TO TEST AND RESET slide control also lets you test the mask regulator and close the valve when the mask is stowed.3.Oxygen MaskThe oxygen mask has two controls at the chin location. There is a dilution control lever to push to set dilution mode. The 100% oxygen mode causes the free air inlet to close to make sure that you breathe only oxygen. The other control is a two-position rotary/pushbutton switch. You turn the switch to the EMERGENCY position for pressure breathing from the normal demand supply mode. The pressure breathing mode gives a small positive pressure of oxygen during smoke conditions in the flight compartment. The pressure breathing mode also prevents hypoxia at high altitudes. Use the TEST button on the mask and the test/reset slide control on the stowage box to check the oxygen flow to the mask.4.Head-Down DisplayThe HDD (Head-Down Display) shows crew oxygen pressure data (CREW PRESS) on the EICAS (Engine Indication and Crew Alerting System) status page. The crew oxygen cylinder pressure transducer sends cylinder pressure indication (to the nearest 10 PSI (Pounds per Square Inch)) to show on the EICAS (Engine Indication and Crew Alerting System) and the remote fill panel. The HA (Hosted Application) calculates the pressure indication shown on the EICAS (Engine Indication and Crew Alerting System). It uses the average of the two pressure transducers on the cylinders.A low-pressure threshold is a customer selection setting between 500 and 1,300 PSI (Pounds per Square Inch). This setting is part of the ASO (Airline Selectable Option). This indication comes from the pressure transducer on the crew oxygen cylinder.An EICAS (Engine Indication and Crew Alerting System) message tells you when the oxygen supply is less than the minimum quantity or if the oxygen cylinder shutoff valve is in the closed position. This indication comes from the pressure sensor on the distribution manifold.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0CREW OXYGEN SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

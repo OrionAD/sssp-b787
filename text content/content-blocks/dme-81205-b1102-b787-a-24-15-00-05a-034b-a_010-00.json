@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-05a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-05A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CMSC System - Start Contactor \u2013 Component Description\nSystems Description Section\n787CMSC System - Start Contactor\nComponent Description\nDescription1.PurposeThe SC (Start Contactor) connects electrical power from the CMSC (Common Motor Start Controller) to the VFSG (Variable Frequency Starter Generator) for MES (Main Engine Start) or motoring.The SC (Start Contactor) connects electrical power from the CMSC (Common Motor Start Controller) to the ASG (APU Starter Generator) for APU (Auxiliary Power Unit) start.2.GeneralThe related CMSC (Common Motor Start Controller) supplies 28V (Volts)DC (Direct Current) and the applicable GCU (Generator Control Unit) or AGCU (APU Generator Control Unit) supplies the ground to operate the SC (Start Contactor).Figure\u00a01\u00a0\u00a0CMSC SYSTEM - START CONTACTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - START CONTACTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

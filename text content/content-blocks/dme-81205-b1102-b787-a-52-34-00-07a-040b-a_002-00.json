@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-34-00-07a-040b-a_002-00",
+  "ata": "52",
+  "subAta": "34",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-34-00-07A-040B-A_002-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Door Assembly - Hydraulic Power \u2013 General System Description\nSystems Description Section\n787Forward Cargo Door Assembly - Hydraulic Power\nGeneral System Description\nDescription1.GeneralThere is a forward cargo door, an aft cargo door, and a bulk cargo door. The forward and aft cargo doors operate in the same way.2.Operation of the Forward Cargo DoorThe control to operate the forward cargo door is a handle that locks and unlocks the door. A control panel is adjacent to the door to operate the door in either the normal or the alternate mode. For normal operation, the control panel has a control switch with these three positions:\u25cfUp (OPEN)\u25cfCenter (OFF)\u25cfDown (CLOSED).The switch is a momentary-action toggle switch, spring-loaded to return to the center (OFF) position when released. You must pull out the switch lever before you can move it. The door stops moving when the control switch is released. When you move the switch to operate the door, a signal goes to the CCS (Common Core System) through a RDC (Remote Data Concentrator). The signal goes from the CCS (Common Core System) and through a RPDU (Remote Power Distribution Unit) for operation.For alternate external operation, the control panel has a two-position switch and a manual pump drive. Use an electric drill motor in the manual pump drive.Figure\u00a01\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - HYDRAULIC POWER - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO DOOR ASSEMBLY - HYDRAULIC POWER - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

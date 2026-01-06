@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-14a-034b-a_008-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-14A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Ultraviolet Water Treatment Module \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Ultraviolet Water Treatment Module\nComponent Description\nDescription1.PurposeThe UV (Ultraviolet) water treatment module treats the ground service water of bacteria when it goes into the potable water tanks.2.GeneralDuring servicing of the potable water system, the water goes through the UV (Ultraviolet) water treatment module in the fill line downstream of the fill/drain line strainer. The UV (Ultraviolet) water treatment module is an electrically energized device. It uses UV (Ultraviolet) light to clean the water. The water/waste function in the CCR (Common Computing Resource) cabinets controls the UV (Ultraviolet) treatment module. During fill, there is an 80-second delay before the fill-drain valve opens. This delay gives time for the UV (Ultraviolet) treatment module to warm up before water goes into the system.The module uses two UV (Ultraviolet) bulbs. The bulbs are LRU (Line Replaceable Unit)s. The module uses UV (Ultraviolet) photo-sensors to measure light output from the bulb. If light output from the bulbs is too low, the module sends an analog signal to make a maintenance message. There is a glass barrier between the bulbs and the water. One set of sensors measures the light output on the bulb side of the glass. The other set of sensors measures the light output on the water side of the glass. This lets the module detect if the glass is dirty. Each set of sensors has an analog output to a RDC (Remote Data Concentrator).The water/waste control function also uses current flow to detect if bulb replacement is necessary. The UV (Ultraviolet) treatment module gets power from an ECB (Electronic Circuit Breaker) in a RPDU (Remote Power Distribution Unit). The CBIC (Circuit Breaker Indication and Control) function monitors the current flow through the circuit breaker. The water/waste control function gets the CBIC (Circuit Breaker Indication and Control) current flow data. As the bulbs become weaker, current flow increases. Current flow above a preset level is an indication that replacement is necessary. The function sends data to the CMCF (Central Maintenance Computing Function) to make a maintenance message.The bulb life estimate is 12 months. Replace the two bulbs at the same time to synchronize replacement of the bulbs.Note: Bulbs contain mercury.3.PowerThe UV (Ultraviolet) water treatment module gets power from the L 115V (Volts)AC (Alternating Current) bus through RPDU (Remote Power Distribution Unit) 21.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - ULTRAVIOLET WATER TREATMENT MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

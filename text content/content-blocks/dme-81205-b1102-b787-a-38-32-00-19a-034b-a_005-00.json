@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-19a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-19A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Tank \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Tank\nComponent Description\nDescription1.PurposeThe waste tank holds waste material on the airplane.2.GeneralThere is a 215\u00a0gal (814\u00a0l) capacity waste tank for each of the two waste systems. The tanks are the same. These are the parts of the waste tank:\u25cfContinuous level sensor\u25cfPoint level sensor\u25cfRinse nozzles (3)\u25cfWaste inlet connection\u25cfAir outlet connection.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-31a-110a-a_004-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-31A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - PowerUp Test Page \u2013 Operation\nSystems Description Section\n787EFB - PowerUp Test Page\nOperation\nDescription1.Power-Up Test PageWhen the EFB (Electronic Flight Bag) is powered on, it does an EU (Electronic Unit) and DU (Display Unit) power-up test.If 2 minutes or less has elapsed since the EFB (Electronic Flight Bag) was last powered on, the EFB (Electronic Flight Bag) bypasses the power-up test.During the power-up test, the DU (Display Unit) shows the EU SELFTEST page and flashes intermittently. This is normal system operation and continues for approximately 1 minute.Use the MENU bezel key to cancel the test. When the test is complete, the DU (Display Unit) shows the main menu.Figure\u00a01\u00a0\u00a0EFB - POWER-UP TEST PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - POWER-UP TEST PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

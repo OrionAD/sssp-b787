@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-94-00-03a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "94",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-94-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Oil Indicating System - APU Oil Temperature Sensor \u2013 Component Description\nSystems Description Section\n787APU Oil Indicating System - APU Oil Temperature Sensor\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil temperature sensor supplies oil temperature indications to the flight deck.2.GeneralThe APU (Auxiliary Power Unit) oil temperature sensor is on the lower left corner of the APU (Auxiliary Power Unit) gearbox, below the dual oil pressure sensor (P1/P2). It senses the temperature of the oil after the oil goes through the APU (Auxiliary Power Unit) oil cooler. The sensor is a RTD (Resistive Temperature Device). A metal element in the RTD (Resistive Temperature Device) supplies a resistance to the APUC (Auxiliary Power Unit Controller) that changes when the fluid temperature changes.The APUC (Auxiliary Power Unit Controller) uses the sensor for the oil temperature indication. The APU (Auxiliary Power Unit) data field on the status page and the APU (Auxiliary Power Unit) maintenance page show the oil temperature in degrees Celsius. If the oil temperature is more than permitted limits, an EICAS (Engine Indication and Crew Alerting System) caution message shows. A message shows if the APU (Auxiliary Power Unit) is in the attended mode. The APU FAULT light below the APU (Auxiliary Power Unit) selector switch on the P5 panel also comes on. When the applicable APU (Auxiliary Power Unit) message shows, the flight crew procedure is to stop the APU (Auxiliary Power Unit).The APU (Auxiliary Power Unit) is in the attended mode for one of these conditions: \u25cfOne or two engines operate.\u25cfThe airplane is in the air.If the APU (Auxiliary Power Unit) is in the unattended mode, the high oil temperature also causes a protective shutdown of the APU (Auxiliary Power Unit). An EICAS (Engine Indication and Crew Alerting System) advisory message shows. The APU FAULT light below the APU (Auxiliary Power Unit) selector switch on the P5 panel also comes on.The APU (Auxiliary Power Unit) is in the unattended mode for these two conditions:\u25cfNo engines operate.\u25cfThe airplane is on the ground.The APUC (Auxiliary Power Unit Controller) does a BITE (Built-In-Test Equipment) check of the oil temperature sensor. The APUC (Auxiliary Power Unit Controller) monitors and sends a report of the condition of the sensor. If the sensor is defective, an EICAS (Engine Indication and Crew Alerting System) status message shows. The oil temperature also shows a simulated value of -25\u00b0F (-32\u00b0C).The oil temperature sensor also supplies an input to control the oil de-prime valve. The oil de-prime valve lets the oil bypass the oil pump during the APU (Auxiliary Power Unit) start if the oil is too cold. The valve opens when the oil temperature is less than 20\u00b0F (-7\u00b0C). When the valve opens, oil does not go to the oil pump element. Only gearbox sump air goes to the oil pump element. This decreases drag on the starter function of the starter generator during the APU (Auxiliary Power Unit) start. If the oil temperature sensor is defective, a simulated value of -25\u00b0F (-32\u00b0C) is used.Figure\u00a01\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

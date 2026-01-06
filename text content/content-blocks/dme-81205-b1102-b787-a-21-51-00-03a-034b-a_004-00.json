@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-03a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Inlet Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Inlet Pressure Sensor\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) inlet pressure sensor senses the pressure at the inlet of the CAC (Cabin Air Compressor) and sends the data to the PCU (Pack Control Unit).2.GeneralThere is a CAC (Cabin Air Compressor) inlet pressure sensor on the forward side of each CAC (Cabin Air Compressor). A sense line sends pressure from the CAC (Cabin Air Compressor) inlet to the sensor.The PCU (Pack Control Unit) uses the inlet pressure data in the calculation and control for the air conditioning pack flow.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR INLET PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR INLET PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

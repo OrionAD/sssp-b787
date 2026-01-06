@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-07a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Add Heat Valve \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Add Heat Valve\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor)AHV (Add Heat Valve) increases CAC (Cabin Air Compressor) outlet temperature and gives backup surge control for the CAC (Cabin Air Compressor).2.GeneralDuring operations in cold ambient temperatures, the CAC (Cabin Air Compressor)AHV (Add Heat Valve) opens to put warm air from the CAC (Cabin Air Compressor) outlet back into the inlet of the CAC (Cabin Air Compressor) to increase the temperature of the air at the CAC (Cabin Air Compressor) outlet, as necessary. The AHV (Add Heat Valve) also does secondary surge margin control when the variable diffuser cannot control the surge margin.Control of the AHV (Add Heat Valve) uses data from the CAC (Cabin Air Compressor) outlet temperature sensor and the AHV (Add Heat Valve) position feedback. A pull-up mode of operation causes the temperature reference for the AHV (Add Heat Valve) to change, which increases the cabin temperature more quickly. This mode occurs only on the ground when the average cabin zone temperature is more than 35\u00b0F (18\u00b0C) less than the average cabin zone reference temperature. The mode stops operation when the average cabin zone temperature is within 5\u00b0F (3\u00b0C) of the average cabin zone reference temperature.The AHV (Add Heat Valve) operates in the surge margin control mode to a surge margin that is 14 percent less than the reference for the variable diffuser surge margin reference. This occurs in non-normal shutdowns and load sheds. The inlet of the AHV (Add Heat Valve) connects to the CAC (Cabin Air Compressor) outlet duct. The outlet of the AHV (Add Heat Valve) connects to the inlet duct of the related CAC (Cabin Air Compressor). The control of the valve is from the PCU (Pack Control Unit).Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR ADD HEAT VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR ADD HEAT VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

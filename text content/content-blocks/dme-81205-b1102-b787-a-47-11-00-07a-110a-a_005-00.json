@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-07a-110a-a_005-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-07A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System - CMCF Ground Tests \u2013 Operation\nSystems Description Section\n787Nitrogen Generation System - CMCF Ground Tests\nOperation\nDescription1.GeneralThere are two types of ground tests for the NGS (Nitrogen Generation System):\u25cfLRU (Line Replaceable Unit) replacement tests\u25cfSystem tests.These are the LRU (Line Replaceable Unit) replacement tests for the NGS (Nitrogen Generation System):\u25cfNGS (Nitrogen Generation System) System (Air On)\u25cfNGS (Nitrogen Generation System) Electrical (Air Off)\u25cfNGS (Nitrogen Generation System)ASM (Air Separation Module) Replacement.These are the system tests for NGS (Nitrogen Generation System):\u25cfNGS (Nitrogen Generation System) System (Air On)\u25cfNGS (Nitrogen Generation System) Electrical (Air Off).The NGS (Nitrogen Generation System) System (Air On) test starts the MDC (Motor Driven Compressor) and verifies correct flow, pressure, and temperature in the NGS (Nitrogen Generation System). This test runs for 5 to 10 minutes.The NGS (Nitrogen Generation System) Electrical (Air Off) test examines all electrical connections with a check of the analog inputs. It also moves all NGS (Nitrogen Generation System) valves full open and closed. This test runs for 5 to 10 minutes.The ASM (Air Separation Module) Replacement test is almost the same as the Air On test, but is of a sufficient length to do a test of ASM (Air Separation Module) functionality. This test runs for 25 to 30 minutes.The system tests NGS (Nitrogen Generation System) System (Air On) and NGS (Nitrogen Generation System) Electrical (Air Off) are the same as the LRU (Line Replaceable Unit) replacement tests NGS (Nitrogen Generation System) System (Air On) and NGS (Nitrogen Generation System) Electrical (Air Off). The same test and the same software code are executed for these tests. The same tests are in two different CMCF (Central Maintenance Computing Function) screens to make it easier to return to service after parts are replaced.Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF GROUND TESTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - CMCF GROUND TESTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

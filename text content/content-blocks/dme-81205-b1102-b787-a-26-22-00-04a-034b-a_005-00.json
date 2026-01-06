@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-22-00-04a-034b-a_005-00",
+  "ata": "26",
+  "subAta": "22",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-22-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fire Extinguishing - APU Fire Extinguishing Bottle Squib \u2013 Component Description\nSystems Description Section\n787APU Fire Extinguishing - APU Fire Extinguishing Bottle Squib\nComponent Description\nDescription1.GeneralThe APU (Auxiliary Power Unit) fire extinguishing bottle squib gets 28V (Volts)DC (Direct Current) power from the HBB (Hot Battery Bus). It is near a bottle diaphragm (safety relief rupture disc) that can break. The diaphragm seals the pressurized bottle. You can remove and replace the squib without removing the fire extinguishing bottle.When the squib is activated, it makes a hole in the diaphragm at the bottle/discharge port interface. If there is too much pressure in the bottle, the diaphragm will break and discharge the bottle contents.The safety relief rupture disc breaks between 1750\u00a0psig (12,066\u00a0kPa) and 1950\u00a0psig (13,445\u00a0kPa) at 220\u00b0F (104\u00b0C). For either condition (squib activation or pressure rupture), the agent releases into the APU (Auxiliary Power Unit) compartment.Figure\u00a01\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE EXTINGUISHING - APU FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

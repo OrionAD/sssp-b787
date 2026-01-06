@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-06a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Power Drive Unit (Spring-Lift) \u2013 Component Description\nSystems Description Section\n787CHS - Power Drive Unit (Spring-Lift)\nComponent Description\nDescription1.PurposeThe spring-lift PDU (Power Drive Unit)s electrically move ULD (Unit Loading Devices) (containers) and pallets forward or aft (not side to side).2.GeneralThe spring-lift PDU (Power Drive Unit)s are in the roller trays. The spring-lift PDU (Power Drive Unit)s are always in the up position.The spring-lift PDU (Power Drive Unit)s move containers and pallets when their drive wheels turn against the bottom surface of the container or pallet. Optical devices that use an infrared transmitter and a receiver in each PDU (Power Drive Unit) sense when there is a container or pallet above the PDU (Power Drive Unit). There are two temperature sensors in each PDU (Power Drive Unit). One of the temperature sensors is for motor overheat conditions. The other is for electronics overheat conditions. The PDU (Power Drive Unit) sends sensor data to the CMDU (Cargo Maintenance Display Unit). The CMDU (Cargo Maintenance Display Unit) uses the data to calculate control of the motor in the PDU (Power Drive Unit). The spring-lift PDU (Power Drive Unit) has a brake that stops movement of containers and pallets immediately when the cargo personnel releases the joystick.The PDU (Power Drive Unit) operates only when both of these conditions exist:\u25cfA container or pallet is above it\u25cfIt is commanded to operate by the MCP (Main Control Panel) or CMDU (Cargo Maintenance Display Unit).Figure\u00a01\u00a0\u00a0CHS - POWER DRIVE UNIT (SPRING-LIFT) - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - POWER DRIVE UNIT (SPRING-LIFT) - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

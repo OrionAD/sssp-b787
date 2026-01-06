@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-88-00-00a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "88",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-88-00-00A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Position Indication \u2013 Description of Function\nSystems Description Section\n787Leading Edge Slat Position Indication\nDescription of Function\nDescription1.GeneralThere are two dual-channel sensors that show position of the LE (Leading Edge) slats.2.LE Slat Position Sensor Failure Faults \u2013 Functional DescriptionThe FCM (Flight Control Module)s monitor both channels of the position sensors during normal operation. If one channel fails in a sensor, the slats will continue to operate, even for these two faults:\u25cfTwo associated ACE (Actuator Control Electronics) modules fail\u25cfFailure of either an associated ACE (Actuator Control Electronics) and SREU (Spoiler Remote Electronics Unit) or a spoiler EMCU (Electric Motor Control Unit).The reason the slats will continue to operate is that the loss of slat position sensor data comes from the failure of a data processor and not from the actual dual-channel sensor.If position data from both channels of a sensor fail, the ACE (Actuator Control Electronics)s shut down LE (Leading Edge) slat operation for these faults:\u25cfDual channel failure of a slat position sensor\u25cfFailure of a slat position sensor channels and failure of the associated ACE (Actuator Control Electronics)\u25cfFailure of a slat position sensor channel and failure of the associated SREU (Spoiler Remote Electronics Unit) or spoiler EMCU (Electric Motor Control Unit).In the air, an EICAS (Engine Indication and Crew Alerting System) caution message shows for a LE (Leading Edge) slat shutdown. On the ground, a status message shows for the same condition.3.LE Slat Asymmetry \u2013 Functional DescriptionThe FCM (Flight Control Module)s identify a slat asymmetry fault for a difference in position between the two outboard LE (Leading Edge) slat position sensors. This occurs during normal HLF (High Lift Function) operation.The FCM (Flight Control Module)s will stop LE (Leading Edge) slat operation in both the primary and secondary modes for a slat asymmetry.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

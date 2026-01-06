@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-08a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-08A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Outlet Check Valve \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Outlet Check Valve\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) outlet check valve makes sure that air flows from a CAC (Cabin Air Compressor) to the air conditioning pack and not into the other CAC (Cabin Air Compressor).2.GeneralThere is a check valve for each CAC (Cabin Air Compressor) downstream from where the CAC (Cabin Air Compressor) outlet duct divides for the add heat duct.The check valve opens only to let air flow from the CAC (Cabin Air Compressor) to the air conditioning pack through the ozone converter and HX (Heat Exchanger). There is no external control for the check valve.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET CHECK VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR OUTLET CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

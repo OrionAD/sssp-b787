@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-32-00-01a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "32",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-32-00-01A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Relief - Positive Pressure Relief Valve \u2013 Component Description\nSystems Description Section\n787Cabin Pressure Relief - Positive Pressure Relief Valve\nComponent Description\nDescription1.PurposeThe PPRV (Positive Pressure Relief Valve) makes sure that differential cabin pressure is not more than the maximum limit.2.GeneralThere are two PPRV (Positive Pressure Relief Valve)s in the airplane fuselage. The PPRV (Positive Pressure Relief Valve)s open to release air from the airplane when differential pressure goes to the maximum limit. This gives protection from structural damage to the airplane. Control of each PPRV (Positive Pressure Relief Valve) is from one of two local pressure sensor controllers. The primary controller set point is 9.78 PSID (Pounds per Square Inch Differential). The secondary controller set point is 10.23 PSID (Pounds per Square Inch Differential).Internal air pressure comes into the valve through the filter.External air pressure goes to the primary controller from the PPRV (Positive Pressure Relief Valve) external static port. This is an external static port near the PPRV (Positive Pressure Relief Valve)s.NOTE:The PPRV (Positive Pressure Relief Valve) external static port is not part of the pitot-static system. This static port is used only by the PPRV (Positive Pressure Relief Valve) primary controller.External air pressure goes to the secondary controller from an integral ambient sense port on each PPRV (Positive Pressure Relief Valve).Flapper doors give indication of a positive pressure event.Figure\u00a01\u00a0\u00a0CABIN PRESSURE RELIEF - POSITIVE PRESSURE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE RELIEF - POSITIVE PRESSURE RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

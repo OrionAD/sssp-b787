@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-03a-034b-a_003-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System - Passenger Service Unit Oxygen LED Card \u2013 Component Description\nSystems Description Section\n787Passenger Oxygen System - Passenger Service Unit Oxygen LED Card\nComponent Description\nDescription1.PurposeThe LED (Light Emitting Diode) card gives indication for troubleshooting and oxygen flow to a mask during normal operation.When the oxygen PSU (Passenger Service Unit) door is closed, only one LED (Light Emitting Diode) light shows for BIT (Built-In-Test) indication.The other LED (Light Emitting Diode) lights show when the mask is deployed and oxygen is flowing to the mask. These lights are not illuminated during BIT (Built-In-Test).2.Flow/BIT DisplayThere are LED (Light Emitting Diode)s in the PSU (Passenger Service Unit) for each mask. These LED (Light Emitting Diode)s are illuminated when normal oxygen flow occurs for the user during operation.During BIT (Built-In-Test), an LED (Light Emitting Diode) shows BIT (Built-In-Test) operation results when the PSU (Passenger Service Unit) door is closed.The BIT (Built-In-Test) operation makes sure that the oxygen system can operate if necessary. The test starts when a maintenance activity is commanded from the CMCF (Central Maintenance Computing Function). The BIT (Built-In-Test) operation can be done from either a UMD (Universal Maintenance Device) or the MFD (Multi Function Display).Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN LED CARD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN LED CARD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

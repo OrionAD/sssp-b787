@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-06a-034b-a_006-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Distribution System - PPDS Cooling Fan \u2013 Component Description\nSystems Description Section\n787Power Distribution System - PPDS Cooling Fan\nComponent Description\nDescription1.PurposeThe PPDS (Primary Power Distribution System) cooling fan supplies cooling air to components in related power panels.Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS COOLING FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - PPDS COOLING FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

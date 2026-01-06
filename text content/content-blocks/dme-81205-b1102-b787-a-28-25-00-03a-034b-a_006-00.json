@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-03a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Fuel Shutoff Valve \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Fuel Shutoff Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel shutoff valve lets fuel flow from the feed manifold to the APU (Auxiliary Power Unit). The shutoff valve lets fuel flow to the APU (Auxiliary Power Unit) through the APU (Auxiliary Power Unit) fuel supply line and shroud.2.GeneralThe APU (Auxiliary Power Unit) fuel shutoff valve is in the center fuel tank. An APU (Auxiliary Power Unit) fuel shutoff valve actuator moves the valve. The actuator attaches to the spar with the APU (Auxiliary Power Unit) fuel shutoff valve adapter. The actuator and adapter are on the rear spar, external to the fuel tank. You get access to the actuator and adapter from the left side of the MLG (Main Landing Gear) wheel well. These inputs control the APU (Auxiliary Power Unit) fuel shutoff valve:\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfAPU (Auxiliary Power Unit) fire switch (P5 panel)\u25cfAPU (Auxiliary Power Unit) shutdown button (P40 panel).3.Physical DescriptionThe shutoff valve is a ball-type valve. The valve has a short driveshaft that connects through the rear spar. The vendor refers to this type of valve as a pedestal type valve.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

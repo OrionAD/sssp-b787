@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-37a-110a-a_008-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-37A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - All Test \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - All Test\nOperation\nDescription1.GeneralUse the ALL TEST function to show this data:\u25cfFaults for the CSS (Cabin Services System)LRU (Line Replaceable Unit)s\u25cfFaults for interface faults with other systems.The normal operation of the CSS (Cabin Services System) stops during the ALL TEST function. The normal CSS (Cabin Services System) operation starts when the ALL TEST function stops.When you make this screen selection, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE (Built-In-Test Equipment) Not Enabled pop-up window shows.Push the START TEST button to cause the ALL TEST operation to start.These are the indications during the test:\u25cfThe timer goes to 00:00.\u25cfThe timer operates until the test stops.\u25cfThe time that the test operates shows in the Elapsed Time box.\u25cfThe status bar shows \u201cAll Test is operating.\u201dThe STOP TEST button operates when the test operates. Push the STOP TEST button to stop the test.These buttons do not operate during the test:\u25cfSAVE\u25cfPRINT\u25cfSTART TEST.The Lock-Out pop-up window shows on the other CAP (Cabin Attendant Panel)s when the test operates. When the test completes, the Lock-Out pop-up window goes away on the other CAP (Cabin Attendant Panel)s.The Warning - Function in Progress pop-up window shows if you start the ALL TEST during the operation of these functions:\u25cfCOMMANDED OUTPUT\u25cfLAMPS TEST.2.Test Fails to CompleteThese are the indications when the test starts and cannot complete because of a fault:\u25cfThe status bar shows \u201cTest did not complete.\u201d\u25cfThe START TEST button operates.\u25cfThe timer goes to 00:00.3.Test Complete \u2013 No Faults ReportedThese are the indications when the test completes and does not give a report of the faults:\u25cfThe status bar shows \u201cTest did not report faults.\u201d\u25cfThe START TEST button operates.\u25cfThe STOP TEST button does not operate.\u25cfThe timer goes to 00:00.4.Test Complete \u2013 CorrectThese are the indications when the test operates correctly:\u25cfIf there are faults, the first fault is on the screen.\u25cfIf there are no faults, \u201cNo faults to display\u201d is on the screen.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ALL TESTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ALL TESTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

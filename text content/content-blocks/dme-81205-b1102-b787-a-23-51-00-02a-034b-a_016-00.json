@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-02a-034b-a_016-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-02A-034B-A_016-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Audio Control Panel \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Audio Control Panel\nComponent Description\nDescription1.GeneralYou use the ACP (Audio Control Panel) to control the audio for these systems:\u25cfVHF (Very High Frequency) communication system\u25cfFLT (Flight) interphone \u25cfPA (Passenger Address)\u25cfCAB (cabin) interphone.\u25cfHF (High Frequency) communication system\u25cfSATCOM (Satellite Communications System) (SAT).2.Controls and IndicationsEach of the systems has these properties on the ACP (Audio Control Panel):\u25cfMIC (Microphone) light\u25cfCALL light\u25cfReceiver light\u25cfReceiver control.The ACP (Audio Control Panel) has a three-position toggle switch (momentary-off-momentary-on) for a PTT (Push-To-Talk).These are the three positions of the PTT (Push-To-Talk) toggle switch:\u25cfMIC (Microphone)\u2013 communication radios\u25cfOff\u25cfINT (interphone).If you select the INT position, it is not necessary to select the FLT (flight interphone) MIC (Microphone) switch to talk on the flight interphone.The ACP (Audio Control Panel) has a speaker on/off/volume control switch with an annunciator light.The ACP (Audio Control Panel) has these navigation radio controls:\u25cfFour-position VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) receiver selector\u25cfThree-position filter selector\u25cfThree-position APP (Approach) receiver selector.These are the four positions for the VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) selector:\u25cfVOR (VHF Omnidirectional Range)L (Left)\u25cfVOR (VHF Omnidirectional Range)R (Right)\u25cfADF (Automatic Direction Finder)R (Right)\u25cfADF (Automatic Direction Finder)L (Left).Adjacent to the VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) selector is an audio selection and volume control switch and an audio receive light.These are the three positions of the filter selector:\u25cfVoice (V) identification\u25cfRange (R) identification tone\u25cfBoth (B) \u2013 voice and range.These are the three positions of the APP (Approach) receiver selector:\u25cfL (Left)APP (Approach)\u25cfR (Right)APP (Approach)\u25cfMKR (Marker) beacon receiver.An audio selection and volume control switch and an audio receive light are adjacent to the APP (Approach) receiver selector.3.ConnectionsThe ACP (Audio Control Panel) has one electrical connector and one fiber-optic connector.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO CONTROL PANEL - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - AUDIO CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-30-00-00a-055c-a_005-00",
+  "ata": "52",
+  "subAta": "30",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-30-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cargo Doors \u2013 Component Location\nSystems Description Section\n787Cargo Doors\nComponent Location\nDescription1.GeneralThe forward and aft cargo doors are on the right side of the airplane. The bulk cargo door is on the left side of the airplane.2.Forward and Aft Cargo DoorsThese are the components of the forward and aft cargo doors:\u25cfCargo door\u25cfCargo door edge skin panels\u25cfCargo door lift mechanism\u25cfCargo door lock mechanism\u25cfCargo door vent door\u25cfCargo door latch mechanism\u25cfCargo door main latch cams and pins\u25cfCargo door pull-in mechanism\u25cfCargo door hydraulic reservoir\u25cfCargo door hydraulic filter module\u25cfCargo door hydraulic pump\u25cfCargo door hydraulic control valve\u25cfCargo door hydraulic swivel\u25cfCargo door hydraulic power pack valve\u25cfCargo door hydraulic power pack\u25cfCargo door control switch\u25cfCargo door control proximity sensors.3.Bulk Cargo DoorThese are the components of the bulk cargo door:\u25cfBulk cargo door\u25cfBulk cargo door gas spring\u25cfBulk cargo door snubber\u25cfBulk cargo door handle mechanism.Figure\u00a01\u00a0\u00a0CARGO DOORS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO DOORS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

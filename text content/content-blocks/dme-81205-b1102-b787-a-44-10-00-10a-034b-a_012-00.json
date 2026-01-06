@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-10a-034b-a_012-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-10A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Cabin Zone Unit \u2013 Component Description\nSystems Description Section\n787Cabin Core Systems - Cabin Zone Unit\nComponent Description\nDescription1.GeneralThe CZU (Cabin Zone Unit) connects digital audio and control data to and from components in a cabin zone.The CZU (Cabin Zone Unit) normally receives the cabin service data from the CSSC (Cabin Services System Controller) or the preceding CZU (Cabin Zone Unit) and transfers the cabin service data to another CZU (Cabin Zone Unit).Normally, there are three CZU (Cabin Zone Unit)s in one system, and they are connected in a loop. The last CZU (Cabin Zone Unit) sends the data back to the CSSC (Cabin Services System Controller) to complete the loop.The CZU (Cabin Zone Unit) controls these components through TIA-485 interfaces:\u25cfMCL (Master Call Light)s\u25cfCLM (Cabin Lighting Module)\u25cfEDW (Electrically Dimmable Window)s.The CZU (Cabin Zone Unit) connects to these components through Ethernet interfaces:\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfCAP (Cabin Attendant Panel)\u25cfSDM (Speaker Drive Module)\u25cfPSM (Passenger Service Module)\u25cfCAH (Cabin Attendant Handset).The CZU (Cabin Zone Unit) has eight discrete input lines and eight discrete output lines. The CZU (Cabin Zone Unit) has one WAP (Wireless Access Point) interface.The CZU (Cabin Zone Unit) has one RS-232 port for maintenance functions. This port is used to monitor the internal circuit operation and to download the software (firmware) into the CZU (Cabin Zone Unit).The CZU (Cabin Zone Unit) software loads automatically from CSSC (Cabin Services System Controller) at startup if necessary.If CSSC (Cabin Services System Controller) functions fail, some addressing and routing is done by CZU (Cabin Zone Unit)s. Most lights and cabin signs operate normally. Some cabin interphone and PA (Passenger Address) functions operate normally.If the CZU (Cabin Zone Unit) has a failure, some functions can continue. The Ethernet will send data through to the next CZU (Cabin Zone Unit): for example, control of EDW (Electrically Dimmable Window)s, area lights, and master call lights from the CAP (Cabin Attendant Panel)s. Discrete control of work lights and small information signs in zone can continue to operate.The CZU (Cabin Zone Unit)s and the CSSC (Cabin Service System Controller) connect in a loop. The first and last CZU (Cabin Zone Unit) in the loop connect to the CSSC (Cabin Service System Controller). If a CZU (Cabin Zone Unit) fails, the non-failed CZU (Cabin Zone Unit)s continue to operate through the loop connection.The CZU (Cabin Zone Unit)s get 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit)s.These are the physical characteristics of the CZU (Cabin Zone Unit):\u25cfLength: 10\u00a0in. (254\u00a0mm)\u25cfWidth: 8.46\u00a0in. (214.88\u00a0mm)\u25cfHeight: 2.46\u00a0in. (62.48\u00a0mm)\u25cfWeight: 3.84\u00a0lb (1.74\u00a0kg) (maximum).2.IndicationsThe CZU (Cabin Zone Unit) has these indications:\u25cfOrange LED (Light Emitting Diode)\u2013LAN (Local Area Network) monitor\u25cfGreen LED (Light Emitting Diode)\u2013 power monitor.These are the connectors on the CZU (Cabin Zone Unit):\u25cfJ1: Radiall\u25cfJ2: Radiall\u25cfJ3: Radiall\u25cfJ4: Radiall\u25cfJ5: Radiall\u25cfStandard stereo audio jack.Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - CABIN ZONE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - CABIN ZONE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

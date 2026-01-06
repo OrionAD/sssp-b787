@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-00a-042a-a_004-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-00A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System \u2013 Description of Function\nSystems Description Section\n787Zone Temperature Control System\nDescription of Function\nDescription1.GeneralThe zone temperature control system uses six trim valves in the air conditioning pack air supply subsystem. In the left pack bay, three trim valves control the trim air distribution to three areas:\u25cfPassenger cabin zone B\u25cfPassenger cabin zone D\u25cfFlight deck.In the right pack bay, three trim valves control the trim air distribution to three areas:\u25cfPassenger cabin zone A\u25cfPassenger cabin zone C\u25cfFlight deck.The two trim air systems operate in the same way. Each trim valve gets hot trim air from the outlet of the related TAPRV (Trim Air Pressure Regulator Valve). The trim valves send a quantity of this air to the different areas of the airplane to control air temperatures in those areas.2.PowerThe PCU (Pack Control Unit)s of the left and right air conditioning packs supply power to the 3-phase brushless DC (Direct Current) trim valves. The PCU (Pack Control Unit)s control the three valves with control of the electric power to the valves.3.Airflow and ControlThe source of the air for the zone trim system is the outlets of the left and right pack TAPRV (Trim Air Pressure Regulator Valve)s. This high-pressure hot air enters the inlets of the trim valves.The trim air for the passenger zones in each pack bay goes from the related trim valve through a muffler and check valve on the forward spar to the mix bay area. In the mix bay, the four trim air ducts connect to the related conditioned air duct from the plenum manifold. This connection is where the trim air and pack air mix for the related zone.The trim air for the flight deck in each pack bay goes from the flight deck trim valve to a short duct. The duct connects to the flight deck outlet duct of the compact mixer. This connection is where the trim air and pack air mix for the flight deck. The fully conditioned flight deck air then goes through the flight deck muffler and a check valve on the forward spar for flight deck distribution.The PCU (Pack Control Unit)s control the trim valves to supply the necessary quantity of hot trim air to the air distribution ducts to control the temperatures in the related passenger zones and the flight deck. The PCU (Pack Control Unit)s get this data from the CCS (Cabin Core System) to calculate control of the six trim valves:\u25cfP5 Air Conditioning panel passenger cabin master temperature data\u25cfCAP (Cabin Attendant Panel) zone target temperature selection data\u25cfZone duct temperature sensor data\u25cfZone air temperature sensor data.The PCU (Pack Control Unit) controls the zone trim valve to a more closed position to control the duct temperature to a limit of 160\u00b0F (71\u00b0C). If the temperature is more than 190\u00b0F (88\u00b0C), the PCU (Pack Control Unit) causes the related trim air pressure regulator valve to go fully closed. Selecting the related trim air switch off and back on, or pressing the AIR COND RESET momentary switch, resets the trim system.Figure\u00a01\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

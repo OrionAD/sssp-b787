@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-14a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-14A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer Elevator Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer Elevator Structure\nGeneral System Description\nDescription1.GeneralThe elevator controls the pitch of the aircraft. It has: \u25cfUpper panel\u25cfLower panel\u25cfFront spar\u25cfRibs\u25cfHinge fittings\u25cfLE (Leading Edge) ribs. The spar is a C-channel made from self-adhesive CFRP (Carbon Fiber Reinforced Plastic) standard-modulus pre-preg fabric facesheets with Nomex core. The spar flange direction faces forward. The C-channel spar is laid up by hand. Composite stiffeners are fastened to the spar web. The spars are fastened to the left and right skin panels. The upper and lower skin panels are each made in one piece from self-adhesive CFRP (Carbon Fiber Reinforced Plastic) standard-modulus pre-preg fabric with Nomex core areas as required. The panel is laid up by hand. The uncured panel outer plies, Nomex core, and inner plies are assembled, bagged, and cured in an autoclave with subsequent numerical control router machine trim.Elevator ribs are C-sections with flanges that mate to the inner surface of the skins. They are made from self-adhesive CFRP (Carbon Fiber Reinforced Plastic) standard-modulus pre-preg fabric with Nomex core areas in the web as required. The rib is laid up by hand. The uncured rib inner plies, Nomex core, and outer plies are assembled, bagged, and cured in an autoclave with subsequent numerical control router machine trim.The elevator hinge and actuator fittings provide attachment to hinges and actuators on the horizontal stabilizer. The fittings are machined from 7050 aluminum. The elevator leading edge ribs support the curved surface of the upper and lower panel LE (Leading Edge)s. They are made from CFRP (Carbon Fiber Reinforced Plastic) standard-modulus pre-preg fabric. Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER ELEVATOR STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER ELEVATOR STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

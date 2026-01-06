@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-11a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-11A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Sill Roller \u2013 Component Description\nSystems Description Section\n787CHS - Sill Roller\nComponent Description\nDescription1.PurposeThe sill roller makes sure that the ULD (Unit Loading Devices) (containers) and pallets can easily move through the cargo door opening to or from the cargo loader during ground operations. The sill rollers protect the sill hardware from damage.2.GeneralThere are six sill rollers in each cargo compartment door opening. Each sill roller has anchor fittings. The height of the sill roller is same height as the balls of the ball mat. When the ULD (Unit Loading Devices) and pallets move from the loader across the cargo doorsill, the sill roller makes sure that the ULD (Unit Loading Devices) and pallets are at the correct height so that they can go onto the ball mat.Figure\u00a01\u00a0\u00a0CHS - SILL ROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - SILL ROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

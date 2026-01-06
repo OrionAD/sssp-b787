@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-03a-018a-a_003-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-03A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System \u2013 Introduction\nSystems Description Section\n787Nitrogen Generation System\nIntroduction\nDescription1.PurposeThe Nitrogen Generation System (NGS) generation/storage system has an NGS pack. The NGS pack contains components that make Nitrogen Enriched Air (NEA). It then supplies the NEA to the distribution system.2.Abbreviations and Acronyms\u25cfASM (Air Separation Module)\u25cfAC (Alternating Current)\u25cfASG (APU Starter Generator)\u25cfAPU (Auxiliary Power Unit)\u25cfBITE (Built-In-Test Equipment)\u25cfCAC (Cabin Air Compressor)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMSC (Common Motor Start Controller)\u25cfDC (Direct Current)\u25cfEMP (Electric Motor Pump)\u25cfEPS (Electrical Power System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfECS (Environmental Control System)\u25cfECS (Equipment Cooling System)\u25cfGPM (General Processor Module)\u25cfHX (Heat Exchanger)\u25cfHEPA (High Efficiency Particulate Air)\u25cfKW (Kilowatt)\u25cfLE (Leading Edge)\u25cfLRU (Line Replaceable Unit)\u25cfMC (Motor Controller)\u25cfMDC (Motor Driven Compressor)\u25cfNEA (Nitrogen Enriched Air)\u25cfNGS (Nitrogen Generation System)\u25cfNVM (Non Volatile Memory)\u25cfO2 (Oxygen)\u25cfOEA (Oxygen Enriched Air)\u25cfPSI (Pounds per Square Inch)\u25cfPSIG (Pounds per Square Inch Gauge)\u25cfRAI (Ram Air Inlet)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRPM (Revolutions Per Minute)\u25cfSOV (Shutoff Valve)\u25cfTE (Trailing Edge)\u25cfV (Volts)\u25cfVFSG (Variable Frequency Starter Generator)Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

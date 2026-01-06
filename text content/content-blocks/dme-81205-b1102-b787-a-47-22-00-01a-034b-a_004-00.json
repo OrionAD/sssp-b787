@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-22-00-01a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "22",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-22-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Backflow Prevention - In-Line Check Valve \u2013 Component Description\nSystems Description Section\n787Backflow Prevention - In-Line Check Valve\nComponent Description\nDescription1.PurposeThe in-line check valves prevent flow of fuel back into the NGS (Nitrogen Generation System) pack.2.GeneralThe valve is a double flapper type check valve. There is an in-line check valve in each tank. The left and right main tank in-line check valves are near the surge tanks between ribs 31 and 32 of the related wing. The center tank in-line check valve is between ribs 1 and 2 of the right wing.Access to the left and right main tank in-line check valves is through tank access panels 533WB and 633WB. Access to the center tank in-line check valve is through tank access panel 631AB.Figure\u00a01\u00a0\u00a0BACKFLOW PREVENTION - IN-LINE CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BACKFLOW PREVENTION - IN-LINE CHECK VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0BACKFLOW PREVENTION - IN-LINE CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BACKFLOW PREVENTION - IN-LINE CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-33-00-00a-040b-a_014-00",
+  "ata": "31",
+  "subAta": "33",
+  "system": "Indicating & Recording",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-33-00-00A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Printing \u2013 General System Description\nSystems Description Section\n787Flight Compartment Printing\nGeneral System Description\nDescription1.ComponentThe only component in the flight compartment printing system is the flight compartment printer.2.InterfacesThe flight compartment printer has interfaces with these systems:\u25cfCore network NIM (Network Interface Module)The flight compartment printer has interfaces with the core network to do these functions:\u25cfCommunicate with the UMD (Universal Maintenance Device)\u25cfProcess print commands.3.DescriptionThe flight compartment printer gets print requests. The print requests come from these components:\u25cfUMD (Universal Maintenance Device)\u25cfMFD (Multi Function Display)s\u25cfEFB (Electronic Flight Bag) system.These functions send print requests through the core network:\u25cfACMF (Airplane Condition Monitoring Function)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDCMF (Data Communication Management Function).The print requests that come from the CCS (Common Core System) go to the avionics gateway module. The avionics gateway module is in the core network cabinet. The avionics gateway module sends the requests to the printer.When the flight compartment printer gets more than one print request, the print request from the system that is the highest priority prints first. This is the priority of the systems: \u25cfDCMF (Data Communication Management Function)\u25cfCMCF (Central Maintenance Computing Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfPDS (Primary Display System)\u25cfEFB (Electronic Flight Bag).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-81-00-07a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "81",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-81-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Exhaust System - APU Exhaust Duct Insulation Blanket \u2013 Component Description\nSystems Description Section\n787APU Exhaust System - APU Exhaust Duct Insulation Blanket\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) exhaust duct insulation blankets give the exhaust duct protection from high-temperature damage.There are two blankets that cover the solid metal sleeve of the exhaust duct:\u25cfA top blanket, which goes around the top\u25cfA lower blanket, which goes around the bottom.The insulation blankets are a flexible material with a corrosion-resistant steel cover.Figure\u00a01\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST DUCT INSULATION BLANKET - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST DUCT INSULATION BLANKET - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

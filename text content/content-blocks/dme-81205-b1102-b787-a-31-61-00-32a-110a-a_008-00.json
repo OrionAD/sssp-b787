@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-32a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-32A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Control Display Unit Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Control Display Unit Overview\nOperation\nDescription1.GeneralThe CDU (Control Display Unit) shows as a display on a MFD (Multi Function Display). There is no hardware CDU (Control Display Unit). When the PDS (Primary Display System) comes on, a CDU (Control Display Unit) shows on the captain and the first officer side of the lower HDD (Head-Down Display). The CDU (Control Display Unit) shows the IDENT (Identification) page. The captain and first officer CDU (Control Display Unit)s operate independently.2.CDU ControlsUse the CDU (Control Display Unit) switch on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel or a MFK (Multi-Function Keypad) to control the location of a CDU (Control Display Unit). Use the cursor control selector on the MFK (Multi-Function Keypad) or the CCD (Cursor Control Device) to move the cursor on the display on the side the CDU (Control Display Unit) is on. When the cursor is in the correct position, use these controls to make a selection:\u25cfMFK (Multi-Function Keypad) cursor select switch\u25cfMFK (Multi-Function Keypad) ENTER key\u25cfOne of the cursor select switches on the CCD (Cursor Control Device).Use the alphanumeric keypad on the MFK (Multi-Function Keypad) to make an entry in the CDU (Control Display Unit) scratchpad on the side the MFK (Multi-Function Keypad) is on.Use the LSK (Line Select Key)s to make selections or move data from the scratchpad to a data field.3.CDU IndicationsThe CDU (Control Display Unit) shows this data:\u25cfTime and date\u25cfDisplay area with title and LSK (Line Select Key)s\u25cfScratchpad\u25cfFunction keys\u25cfHelp area.Use the PREV PAGE and NEXT PAGE keys on the CDU (Control Display Unit) or the MFK (Multi-Function Keypad) to go to other CDU (Control Display Unit) pages. Use the EXEC key to execute a flight plan.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CONTROL DISPLAY UNIT OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CONTROL DISPLAY UNIT OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

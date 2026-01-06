@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-11-00-00a-040b-a_010-00",
+  "ata": "34",
+  "subAta": "11",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-11-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pitot-Static System \u2013 General System Description\nSystems Description Section\n787Pitot-Static System\nGeneral System Description\nDescription1.GeneralThe pitot-static system gets air pressure inputs from pitot probes and flush static ports on the airplane fuselage. These are the two types of air pressure:\u25cfStatic air pressure\u25cfPitot air pressure.Static air pressure is the ambient air pressure around the airplane.Pitot air pressure is the air pressure on the pitot tube as a result of the forward motion of the airplane.2.Components and InterfacesThese are the pitot-static system components:\u25cfThree pitot probes\u25cfSix flush static ports\u25cfPneumatic lines.Short, flexible hoses connect the pitot probes and the static ports to the ADM (Air Data Module)s. There is cross-fuselage hard tubing that connects pairs of static ports with the ADM (Air Data Module)s. The static ADM (Air Data Module)s are in the center of the airplane and tubing runs. This reduces the amount of pressure lines and possible leaks from connections that occur in long tubing runs.The pitot probes and static ports send the air pressures through lines to the ADM (Air Data Module)s. The ADM (Air Data Module)s change the air pressures to electrical signals and send them to these components:\u25cfADRF (Air Data Reference Function)\u25cfISFD (Integrated Standby Flight Display).3.System DescriptionThe ADRF (Air Data Reference Function) uses static air pressure and pitot air pressure to calculate airplane altitude and airspeed. The ADRF (Air Data Reference Function) is in the FCE (Flight Control Electronics) cabinets. The ADM (Air Data Module)s interface only with their onside FCE (Flight Control Electronics).The ISFD (Integrated Standby Flight Display) gets pitot and static pressures from the center pitot and static ADM (Air Data Module)s. This is ARINC (Aeronautical Radio Incorporated) 429 data.Figure\u00a01\u00a0\u00a0SYNOPTIC - PITOT-STATIC SYSTEM (34-11)/AIR DATA REFERENCE SYSTEM (34-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PITOT-STATIC SYSTEM (34-11)/AIR DATA REFERENCE SYSTEM (34-12)Figure\u00a02\u00a0\u00a0PITOT-STATIC SYSTEM - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - GENERAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-13a-110a-a_010-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-13A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar - Predictive Windshear \u2013 Operation\nSystems Description Section\n787ISS - Weather Radar - Predictive Windshear\nOperation\nDescription1.GeneralPWS (Predictive Wind-Shear) detects windshear ahead of the airplane. It uses WXR (Weather Radar) return signals, inertial data, and air data to detect windshear. If PWS (Predictive Wind-Shear) detects a windshear condition, it alerts the flight crew with visual and aural alerts.A PWS (Predictive Wind-Shear) warning has these visual and aural alerts:\u25cfMaster warning lights\u25cfPFD (Primary Flight Display)\u2013 time-critical message WINDSHEAR shows in red\u25cfHUD (Head-Up Display)\u2013 time-critical message WINDSHEAR shows in green\u25cfND (Navigation Display) and PFD (Primary Flight Display) mini-map \u2013 windshear symbol shows. The symbol is black and red bars. Yellow attention bars go from the edges of the symbol to the compass rose, and WINDSHEAR shows in red.\u25cfIf the airplane is in takeoff, the aural alert is WINDSHEAR AHEAD, WINDSHEAR AHEAD. If the airplane is on approach, the aural alert is GO AROUND, WINDSHEAR AHEAD.A PWS (Predictive Wind-Shear) caution has these visual and aural alerts:\u25cfMaster caution lights\u25cfND (Navigation Display) and PFD (Primary Flight Display) mini-map \u2013 windshear symbol shows. The symbol is black and red bars. Yellow attention bars go from the edges of the symbol to the compass rose, and WINDSHEAR shows in amber.\u25cfAural alert \u2013 MONITOR RADAR DISPLAY.PWS (Predictive Wind-Shear) data shows on the ND (Navigation Display) and PFD (Primary Flight Display) mini-map if both of these conditions exist:\u25cfPWS (Predictive Wind-Shear) detects windshear ahead of the airplane\u25cfAirplane is less than 1,200 feet RA (Radio Altitude).PWS (Predictive Wind-Shear) data shows on the ND (Navigation Display) only in the MAP mode. PWS (Predictive Wind-Shear) data does not show on the ND (Navigation Display) in PLAN mode.2.PWS OperationDuring takeoff, PWS (Predictive Wind-Shear) comes on when an engine goes to takeoff thrust (60% N1) and goes off at 2,300 feet RA (Radio Altitude).During approach, PWS (Predictive Wind-Shear) comes on when the airplane descends below 2,300 feet RA (Radio Altitude).PWS (Predictive Windshear System) goes off when one of these conditions exists:\u25cfAirplane lands\u25cfAirplane climbs above 2,300 feet RA (Radio Altitude).The system inhibits all new PWS (Predictive Wind-Shear) warning alerts during takeoff and approach when the airspeed is more than 100 knots and altitude is less than 50 feet AGL (Above Ground Level). It does not remove a warning alert that already exists.The system inhibits all new PWS (Predictive Wind-Shear) caution alerts when the airspeed is more than 80 KTS (Knots) and the altitude is less than 400 feet AGL (Above Ground Level). It does not inhibit a caution alert that already exists.No PWS (Predictive Wind-Shear) alerts show above 1,200 feet RA (Radio Altitude).Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - OPERATIONFigure\u00a02\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - TAKEOFF INHIBITS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - TAKEOFF INHIBITS - OPERATIONFigure\u00a03\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - LANDING INHIBITS - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR - PREDICTIVE WINDSHEAR - LANDING INHIBITS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

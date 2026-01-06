@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-52a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-52A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - CCS Displays Maintenance Pages - Page 6 of 11 \u2013 Operation\nSystems Description Section\n787Primary Display System - CCS Displays Maintenance Pages - Page 6 of 11\nOperation\nDescription1.GeneralThe DISPLAYS page 6 of 11 lets you interact with the MFK (Multi-Function Keypad) and see LRU (Line Replaceable Unit) brightness data.To interact with an MFK (Multi-Function Keypad), push a button on the MFK (Multi-Function Keypad). On the display, the related button changes color.The LRU BRIGHTNESS area shows the level of manual brightness inputs to the five HDD (Head-Down Display)s and the L and R HUD (Head-Up Display) combiners. It also shows the input level from the L and R RLS (Remote Light Sensor)s.2.Page AccessTo get access to this page, do these steps:\u25cfOn the MAINTENANCE DATA PAGES, select ATA (Air Transport Association) 42 CCS\u25cfOn the CCS/CDN page 1 of 11, select CCS DCA (display and crew alerting). Page 4 of 11 shows.\u25cfSelect NEXT PAGE to show DISPLAYS page 5 of 11\u25cfSelect NEXT PAGE again to show page 6 of 11.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - PAGE 6 OF 11 - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CCS DISPLAYS MAINTENANCE PAGES - PAGE 6 OF 11 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-06a-018a-a_001-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-06A-018A-A_001-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires \u2013 Introduction\nSystems Description Section\n787Wheels, Brakes, and Tires\nIntroduction\nDescription1.Main Landing GearEach MLG (Main Landing Gear) has a four-wheel truck. A brake assembly is in each of the eight main landing gear wheel and tire assemblies.2.Nose Landing GearThe NLG (Nose Landing Gear) has two wheel and tire assemblies.Nose wheel spin brakes stop nose wheel movement during retraction when the nose wheels come in the wheel well.3.Abbreviations and Acronyms\u25cfARDC (Axle Remote Data Concentrator)\u25cfEBA (Electric Brake Actuator)\u25cfEBAC (Electric Brake Actuation Controller)\u25cfMLG (Main Landing Gear)\u25cfNLG (Nose Landing Gear)\u25cfRF (Radio Frequency).Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

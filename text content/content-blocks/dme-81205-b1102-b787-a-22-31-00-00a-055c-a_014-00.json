@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-00a-055c-a_014-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-00A-055C-A_014-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Thrust Management System \u2013 Component Location\nSystems Description Section\n787Thrust Management System\nComponent Location\nDescription1.Flight CompartmentThe A/T (Auto throttle) disconnect switches are in the flight compartment.The TMF (Thrust Management Function) has interfaces with these components in the flight compartment:\u25cfEICAS (Engine Indication and Crew Alerting System) display \u2013HDD (Head-Down Display)\u25cfMaster warning lights\u25cfCommunication/warning speakers\u25cfAFDS (Autopilot Flight Director System)MCP (Mode Control Panel)\u25cfTO/GA (Takeoff/Go-Around) switches.2.Forward Electronic Equipment BayThe TMF (Thrust Management Function) software is in the left and right CCR (Common Computing Resource) cabinets in the forward EE (Electronic Equipment) bay.The right CCR (Common Computing Resource) cabinet is above the housing for the landing gear for the nose wheel.The left CCR (Common Computing Resource) cabinet is at the bottom of the E1 rack.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0THRUST MANAGEMENT SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - COMPONENT LOCATION - FORWARD EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

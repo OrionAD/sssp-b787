@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-15a-034b-a_004-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-15A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EPGSS - APU Starter Generator Terminal Block \u2013 Component Description\nSystems Description Section\n787EPGSS - APU Starter Generator Terminal Block\nComponent Description\nDescription1.PurposeThe ASG (APU Starter Generator) terminal block has the primary electrical power connections for the ASG (APU Starter Generator). The terminal block is on the top of the ASG (APU Starter Generator).Figure\u00a01\u00a0\u00a0EPGSS - APU STARTER GENERATOR TERMINAL BLOCK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EPGSS - APU STARTER GENERATOR TERMINAL BLOCK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

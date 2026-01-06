@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-40a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-40A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Wheel Force Transducer \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Wheel Force Transducer\nComponent Description\nDescription1.PurposeThe wheel force transducer measures force on the control wheel.27-11-08 WHEEL FORCE TRANSDUCER - Illustration (Photographs), MTP B787-A-27-11-08-01A-911E-T2.GeneralThere is one wheel force transducer on each control wheel assembly. The force transducer sends pilot-applied force data to the FCE (Flight Control Electronics) and FDR (Flight Data Recorder).Each wheel force transducer has two LVDT (Linear Variable Differential Transformer)s, a large spring, and a small spring. Each LVDT (Linear Variable Differential Transformer) sends a signal to the FCE (Flight Control Electronics) cabinets. One signal is converted to digital and goes to the flight recorder.The LVDT (Linear Variable Differential Transformer)s are internal to the unit and are not separate LRU (Line Replaceable Unit)sFigure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL FORCE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL FORCE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL FORCE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL FORCE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

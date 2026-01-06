@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-43a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-43A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - EU/DU Test \u2013 Operation\nSystems Description Section\n787EFB - EU/DU Test\nOperation\nDescription1.GeneralDo this to go to the EU/DU SELF TEST page (EU (Electronic Unit)/DU (Display Unit) self-test page):\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect EU/DU SELF TEST on the EFB MAINTENANCE page.The menu on the EU/DU SELF TEST page lets you do these tests:\u25cfKeyboard/bezel test\u25cfPixel test\u25cfVideo switch test\u25cfFault icon\u25cfMemo icon\u25cfMsg icon\u25cfEU (Electronic Unit) test\u25cfDU (Display Unit) test.NOTE:Most of these self-test functions are not line maintenance tests. They need to be performed only when required by maintenance action.2.Electronic Flight Bag Power-Up TestWhen the EFB (Electronic Flight Bag) is first powered up, it does an EU (Electronic Unit) and DU (Display Unit) self-test or PBIT (Power-up Built-In Test).During the test, the DU (Display Unit) shows the EU (Electronic Unit) self-test page and flashes intermittently. This is a normal SYS (System) operation and continues for approximately 1 minute. Push the MENU bezel key to stop this test. When the test is complete, the DU (Display Unit) shows the main menu.3.Keyboard/Bezel TestPushing the KEYBOARD/BEZEL TEST button opens a separate page that lets you test these components:\u25cfBezel LSK (Line Select Key)\u25cfPS/2 keyboard\u25cfPrinter input interface.Each bezel lamp comes on when you push the LSK (Line Select Key). You cannot do a test on some bezel LSK (Line Select Key)s because they have a special function (MENU, for example).You can make sure that the keyboard connects and operates correctly. When you push any alphanumeric character on the keyboard, the character shows in the box below PS/2 KEYBOARD.Push the (<=) button or the MENU LSK (Line Select Key) to exit the test page.4.Pixel TestPushing the PIXEL TEST button starts the pixel test function, which is a test of the LCD (Liquid Crystal Display) pixels.A pixel has these three layered dots of color:\u25cfRed\u25cfGreen\u25cfBlue.When a color dot is energized, it becomes clear. When all three layers are energized, the pixel shows as white, which is unfiltered light from the backlight. When all three layers are off, the pixel is black, blocking the backlight. A pixel that shows red has the blue and green layers energized, while the red layer is off.To test for bad pixels, the DU (Display Unit) shows a sequence of solid-color screens. A bad pixel shows as a small dot of color other than the color on the rest of the screen.NOTE:A DU (Display Unit) with one or some bad pixels may be serviceable. Follow both the maintenance manuals for your airline procedure when you are doing this test.5.Fault Icon, Memo Icon, and Message Icon TestsPushing the FAULT ICON, MEMO ICON, or MSG ICON button does a test of the annunciations at the top of the DU (Display Unit). Each button makes the annunciation come on or go off.6.Video Switch TestPushing the VIDEO SWITCH button starts the video switch test, which lets you see video input received from the Windows partition.7.Electronic Unit TestPushing the EU TEST button starts the EFB (Electronic Flight Bag)EU (Electronic Unit)-initiated BIT (Built-In-Test). The test result (PASS or FAIL) shows above the EU TEST button.8.Display Unit TestPushing the DU TEST button starts a BIT (Built-In-Test), which does a series of tests of the DU (Display Unit).The DU (Display Unit) shows the results (PASS or FAIL) above the DU TEST button.Figure\u00a01\u00a0\u00a0EFB - EU/DU TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - EU/DU TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

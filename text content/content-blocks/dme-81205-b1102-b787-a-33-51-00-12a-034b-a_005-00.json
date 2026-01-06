@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-12a-034b-a_005-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-12A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Exit Marking Sign \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Exit Marking Sign\nComponent Description\nDescription1.PurposeThe exit marking signs are above the exits. The marking sign helps the passengers find the exit door. The sign also gives light on the exit door, handle, and instructions.2.Physical DescriptionThe exit marking sign has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the module. Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - EXIT MARKING SIGN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - EXIT MARKING SIGN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

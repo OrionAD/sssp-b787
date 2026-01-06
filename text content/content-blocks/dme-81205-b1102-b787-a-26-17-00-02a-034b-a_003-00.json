@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-02a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System - Wheel Well Fire Detector \u2013 Component Description\nSystems Description Section\n787Wheel Well Fire Detection System - Wheel Well Fire Detector\nComponent Description\nDescription1.GeneralThe wheel well fire detectors sense the temperature inside the left and right MLG (Main Landing Gear) wheel wells.2.DescriptionThe WWFDS (Wheel Well Fire Detection System) consists of 12 RTD (Resistive Temperature Device) dual element temperature sensors. There are six temperature sensors (detectors) in each MLG (Main Landing Gear) wheel well. A minimum of two elements above the same axle must sense the fire/overheat condition. The two elements can be on the same sensor or on different sensors on the same wheel well.If the temperature gets above a predetermined value, the sensors will send a signal through RDC (Remote Data Concentrator)s to the WWFDS (Wheel Well Fire Detection System) control function in the CCS (Common Core System). Each element of a sensor interfaces with a different RDC (Remote Data Concentrator).An automatic BIT (Built-In-Test) monitors the detector elements for faults when electrical power is on.If the wheel well fire detection system senses a fire condition, these are the flight deck indications:\u25cfAural fire bell sounds\u25cfMaster warning lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.If the wheel well fire detection system senses an overheat condition, these are the flight deck indications:\u25cfAural caution message sounds\u25cfMaster caution lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.An advisory message shows on the EICAS (Engine Indication and Crew Alerting System) display if there is a failure or loss of the left or right WWFDS (Wheel Well Fire Detection System) and the FIRE/OVHT test switch is pushed.If the temperature is more than 375\u00b0F (191\u00b0C), the sensors send a fire alarm. The sensors also send a fire alarm for a rapid increase in temperature. This occurs if the temperature is more than 275\u00b0F (135\u00b0C), with a rate of change of temperature more than 10\u00b0F in 5 seconds. The flight crew procedure is to lower the landing gear to remove the heat from the wheel well due to a hot wheel, tire, or brake.Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - WHEEL WELL FIRE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - WHEEL WELL FIRE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

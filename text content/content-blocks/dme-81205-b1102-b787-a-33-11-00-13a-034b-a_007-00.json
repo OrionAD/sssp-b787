@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-13a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-13A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination - Dome Light and Flood Light Power Control Unit \u2013 Component Description\nSystems Description Section\n787Flight Compartment Illumination - Dome Light and Flood Light Power Control Unit\nComponent Description\nDescription1.PurposeThe dome light and floodlight PCU (Power Control Unit)s give power to the dome lights and floodlights in the flight deck.2.GeneralThere are two CAN (Controller Area Network)PCU (Power Control Unit)s:\u25cfCAN (Controller Area Network) 1 right PCU (Power Control Unit). This is the floodlight PCU (Power Control Unit).\u25cfCAN (Controller Area Network) 2 overhead PCU (Power Control Unit). This is the dome light PCU (Power Control Unit).The two CAN (Controller Area Network)PCU (Power Control Unit)s operate the same, but they do not have the same part number, and they have a different housing.Each CAN (Controller Area Network)PCU (Power Control Unit) has these components:\u25cfHousing - lower cover, upper cover\u25cfGround stud\u25cfReceptacle.Each CAN (Controller Area Network)PCU (Power Control Unit) uses data from the CAN (Controller Area Network) to send the applicable signal to the applicable light.3.Floodlight PCUThe floodlight PCU (Power Control Unit) is forward of the aisle stand on the right side. The floodlight PCU (Power Control Unit) sends and receives signals on a CAN (Controller Area Network) bus.The floodlight PCU (Power Control Unit) supplies power to these lights:\u25cfCAPT (Captain) oxygen box\u25cfCAPT (Captain)FWD (Forward) instrument panel\u25cfCAPT (Captain) glareshield\u25cfF/O (First Officer) oxygen box\u25cfF/O (First Officer)FWD (Forward) instrument panel\u25cfF/O (First Officer) glareshield\u25cfCenter FWD (Forward) instrument panel.The area lighting system reads lighting controls for each light on the CAN (Controller Area Network) bus and sends a digital signal to the CAN (Controller Area Network) bus PCU (Power Control Unit)s. The CAN (Controller Area Network) bus PCU (Power Control Unit)s use the control to set the lights. If there is no digital control, the controlled lights change to a set level.4.Dome Light PCUThe dome light PCU (Power Control Unit) is on the P5 panel. The dome light PCU (Power Control Unit) sends and receives signals on a CAN (Controller Area Network) bus.The dome light PCU (Power Control Unit) supplies power to these lights:\u25cfCAPT (Captain)FWD (Forward) dome\u25cfCAPT (Captain) aft dome\u25cfF/O (First Officer)FWD (Forward) dome\u25cfF/O (First Officer) aft dome\u25cfLeft ceiling wash\u25cfRight ceiling wash\u25cfAisle stand flood.The area lighting system reads lighting controls for each light on the CAN (Controller Area Network) bus and sends a digital signal to the CAN (Controller Area Network) bus PCU (Power Control Unit)s. The CAN (Controller Area Network) bus PCU (Power Control Unit)s use the control to set the lights. If there is no digital control, the controlled lights will change to a set level.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - DOME LIGHT AND FLOOD LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - DOME LIGHT AND FLOOD LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - DOME LIGHT AND FLOOD LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - DOME LIGHT AND FLOOD LIGHT POWER CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

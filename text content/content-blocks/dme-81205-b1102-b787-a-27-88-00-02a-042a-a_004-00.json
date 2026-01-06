@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-88-00-02a-042a-a_004-00",
+  "ata": "27",
+  "subAta": "88",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-88-00-02A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Position Indication - Fault Monitoring and Protection \u2013 Description of Function\nSystems Description Section\n787Leading Edge Slat Position Indication - Fault Monitoring and Protection\nDescription of Function\nDescription1.GeneralThe high lift system fault detection consists of resolvers, RVDT (Rotary Variable Differential Transformer)s, and sensors that provide information to the FCE (Flight Control Electronics).Slat fault detection monitors the system for these conditions:\u25cfSkew\u25cfAsymmetry\u25cfUncommanded movement\u25cfDisagree.A slat skew occurs when a slat does not move in parallel and becomes crooked.A slat asymmetry is when a difference is detected by these components:\u25cfInboard slat RVDT (Rotary Variable Differential Transformer)s\u25cfOutboard slats proximity sensors inside the DMA (Detection Mechanism Assembly)s\u25cfOutboard leading edge slat breakaway connector.A slat uncommanded movement is when the slats move away from a commanded position without being commanded.A slat disagree is when the slats are not at the commanded position and they do not move or move too slowly to the commanded position.SREU (Spoiler Remote Electronics Unit)s and EMCU (Electric Motor Control Unit)s function as data concentrators for the slat position resolvers' inputs to the FCE (Flight Control Electronics) cabinets and monitor those through in-line monitors. If the monitors detect a failure, the fault is latched and the data is reported as invalid.The HLF (High Lift Function) is designed to shut down the faulty drive before an asymmetry or skew reaches specified limits.In the air, an EICAS (Engine Indication and Crew Alerting System) caution message shows for a LE (Leading Edge) slat shutdown. On the ground, an EICAS (Engine Indication and Crew Alerting System) status message shows for the same condition.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTION - 1Figure\u00a02\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT POSITION INDICATION - FAULT MONITORING AND PROTECTION - DESCRIPTION OF FUNCTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

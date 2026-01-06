@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-14-00-02a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "14",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-14-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Smoke Detection - Flight Crew Rest Smoke Detector \u2013 Component Description\nSystems Description Section\n787Crew Rest Smoke Detection - Flight Crew Rest Smoke Detector\nComponent Description\nDescription1.GeneralThe smoke detectors monitor the crew rest area for smoke and high temperature.There are four smoke detectors in the OFCR (Overhead Flight Crew Rest):\u25cfTwo smoke detectors in the entrance area\u25cfOne smoke detector in each of the two bunk areas.2.Physical DescriptionThe smoke detector has these parts:\u25cfLED (Light Emitting Diode) status indicator\u25cfTemperature sensor\u25cfAlarm horn\u25cfTest button\u25cfHorn cancel button.3.OperationAt power-on, the LED (Light Emitting Diode) status light is steady red and then steady green to show normal operation.The red LED (Light Emitting Diode) status light and horn come on when smoke is detected. Push the horn cancel button to make the horn stop. The red LED (Light Emitting Diode) status light stays on until the smoke is removed.Use the test button to do a test of the smoke detector. The horn and red LED (Light Emitting Diode) must come on.Figure\u00a01\u00a0\u00a0CREW REST SMOKE DETECTION - FLIGHT CREW REST SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST SMOKE DETECTION - FLIGHT CREW REST SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

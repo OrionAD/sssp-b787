@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-05a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System - Overhead Flight Crew Rest Duct Heater \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Heating System - Overhead Flight Crew Rest Duct Heater\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) duct heater increases the temperature of the conditioned air to the OFCR (Overhead Flight Crew Rest).2.GeneralThe duct heater is an electric, in-line heater in the air supply duct of the air distribution system to the OFCR (Overhead Flight Crew Rest). The inlet to the heater is the zone D air supply duct. The outlet of the heater goes to the OFCR (Overhead Flight Crew Rest) air supply SOV (Shutoff Valve) through the humidifier. Control of the heater is with the control panel in the OFCR (Overhead Flight Crew Rest) through the CCS (Common Core System) and RPDU (Remote Power Distribution Unit). The CCS (Common Core System) receives overheat data from the heater.The heat selection range is 60\u00b0F (16\u00b0C) to 80\u00b0F (27\u00b0C). The CCS (Common Core System) controls the heater in 10 percent increments by a PWM (Pulse-Width Modulation) procedure through the RPDU (Remote Power Distribution Unit). There is a vent mode when the heater is off.A duct heater thermostat gives heater over-temperature indication if the heater is more than 180\u00b0F (82\u00b0C). It resets when the temperature goes back to less than 165\u00b0F (74\u00b0C). There are other thermostats internal to the heater that remove power if the heater temperature is 377\u00b0F (192\u00b0C).The OFCR (Overhead Flight Crew Rest) heater is off:\u25cfCrew rest smoke is detected\u25cfThe AVS (Alternate Ventilation System) is active\u25cfDuct temperature sensor has failed\u25cfBoth lower recirculation fans are off\u25cfBoth packs are off\u25cfTwo or fewer CAC (Cabin Air Compressor)s are operating and one lower recirculation fan is operating.Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OVERHEAD FLIGHT CREW REST DUCT HEATER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OVERHEAD FLIGHT CREW REST DUCT HEATER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-22-00-02a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "22",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-22-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Backflow Prevention - Spar Mounted Check Valve \u2013 Component Description\nSystems Description Section\n787Backflow Prevention - Spar Mounted Check Valve\nComponent Description\nDescription1.PurposeThe spar mounted check valve prevents flow of fuel back into the NGS (Nitrogen Generation System) pack assembly. It also stops flames from the NGS (Nitrogen Generation System) pack from going into the fuel tank.2.GeneralThe spar mounted check valve is a single flapper-type check valve with a honeycombed cross-section flame arrestor that dissipates heat. The flame arrestor-check valve is mounted in the right wing front spar, immediately inboard of the right engine pylon/strut.The spar mounted check valve connects the NGS (Nitrogen Generation System) supply tube to the distribution system into the CWT (Center Wing Tank) between wing ribs 8 and 9 of the right wing front spar.External access to the spar mounted check valve is through the right wing lower access panel 611HB.Access to the spar mounted check valve in the fuel tank is through fuel tank access door 631EB. The arrestor-check valve is one assembly that can be removed and replaced as a single unit.Figure\u00a01\u00a0\u00a0NGS DISTRIBUTION - SPAR MOUNTED CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS DISTRIBUTION - SPAR MOUNTED CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

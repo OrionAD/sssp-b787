@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-11-00-05a-018a-a_004-00",
+  "ata": "56",
+  "subAta": "11",
+  "system": "Windows",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-11-00-05A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Flight Compartment Window System \u2013 Introduction\nSystems Description Section\n787Flight Compartment Window System\nIntroduction\nDescription1.PurposeThe four flight deck windows give the flight crew a view out of the airplane.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT WINDOW SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

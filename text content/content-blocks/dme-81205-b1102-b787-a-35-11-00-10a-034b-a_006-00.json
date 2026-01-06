@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-10a-034b-a_006-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Crew Oxygen Flow Fuse \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Crew Oxygen Flow Fuse\nComponent Description\nDescription1.PurposeThe crew oxygen flow fuse shuts off the oxygen supply if an oxygen line to the flight compartment is broken.2.GeneralThere are three flow fuses:\u25cfIn the line to the captain oxygen mask\u25cfIn the line to the first officer oxygen mask\u25cfIn the line to the first and second observers oxygen masks.Each flow fuse closes at a rate of 450 LPM (Liters Per Minute) at 60 PSIG (Pounds per Square Inch Gauge). This flow rate lets both observers use full oxygen without closing the fuse. The flow fuse resets when upstream and downstream pressures are equal. When the flow fuse is closed, a small quantity of oxygen flows though the fuse. This oxygen flow lets the flow fuse reset when pressure on both sides of the fuse is equal.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN FLOW FUSE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN FLOW FUSE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

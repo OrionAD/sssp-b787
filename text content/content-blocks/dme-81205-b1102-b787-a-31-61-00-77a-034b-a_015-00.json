@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-77a-034b-a_015-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-77A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Head-Up Display Projector \u2013 Component Description\nSystems Description Section\n787Primary Display System - Head-Up Display Projector\nComponent Description\nDescription1.Head-Up Display Projectors and CombinersThe HUD (Head-Up Display) projectors project data that is equivalent to the PFD (Primary Flight Display) on a combiner. The combiner is transparent. You can see PFD (Primary Flight Display) data and see outside the airplane at the same time. There is a left and a right projector and a left and a right combiner, one for each pilot.The left HUD (Head-Up Display) projector gets power from the 28V (Volts)DC (Direct Current) left main bus. The right projector gets power from the 28V (Volts)DC (Direct Current) right main bus. The combiners get +/-15V (Volts)DC (Direct Current) power from the projector that is on the same side. An internal fan cools the projector.Each projector gets display data through two fiber-optic pixel buses. The right projector gets display data from the GG (Graphics Generator) modules in the right CCR (Common Computing Resource) cabinet. The left projector gets display data from the GG (Graphics Generator)s in the left CCR (Common Computing Resource) cabinet. One bus operates at a time. The pixel bus also includes source selection data.The projector gets these three discrete inputs from the combiner on the same side:\u25cfAlign\u25cfStow\u25cfAnalog light sensor data.The combiner sends the Align discrete when the combiner is not properly aligned with the projected image. It causes the projector to show the indication ALIGN HUD on the combiner. Move the combiner forward or aft to cause the message to not show. The projector comes on when the combiner is down.The combiner sends the Stow discrete when the combiner is in the stow position. When the combiner is in the stow position, the projector does not operate.Each projector sends fault data and the cooling fan on/off condition to the CCS (Common Core System) through RDC (Remote Data Concentrator)s.Each HUD (Head-Up Display) projector has a desiccant to prevent moisture on the lens. The desiccant shows through a window on the HUD (Head-Up Display) projector. The desiccant is normally blue but changes to pink if there is too much moisture.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY PROJECTOR - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY PROJECTOR - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY PROJECTOR - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY PROJECTOR - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

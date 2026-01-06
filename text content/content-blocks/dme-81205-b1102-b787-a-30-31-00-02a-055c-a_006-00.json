@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-31-00-02a-055c-a_006-00",
+  "ata": "30",
+  "subAta": "31",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-31-00-02A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Pitot-Static Anti-Ice System \u2013 Component Location\nSystems Description Section\n787Pitot-Static Anti-Ice System\nComponent Location\nDescription1.Forward FuselageThese pitot and static components are on the forward fuselage:\u25cfPitot probes (3) (left is on the left side of nose section, and center and right are on the right side of nose section)\u25cfAOA (Angle of Attack) sensors (2) (left and right of the airplane nose section)\u25cfTAT (Total Air Temperature) probe (left side of the airplane nose section).2.Engine InletThere is a P20T20 probe in the inlet of each engine.Figure\u00a01\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

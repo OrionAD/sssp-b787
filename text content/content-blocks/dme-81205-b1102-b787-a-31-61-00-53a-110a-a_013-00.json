@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-53a-110a-a_013-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-53A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Latched Message Erase Page \u2013 Operation\nSystems Description Section\n787Primary Display System - Latched Message Erase Page\nOperation\nDescription1.GeneralYou use the LATCHED MESSAGE ERASE page to do these processes:\u25cfErase latched status messages\u25cfView and erase SMT (Scheduled Maintenance Task) messages.2.Page AccessTo get access to this page, do these steps:\u25cfPush the SYS (system) button on an EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) control panel or on a MFK (Multi-Function Keypad)\u25cfFrom the system menu, select MAINT\u25cfFrom the maintenance menu, select LATCHED MSG ERASE.3.Latched Status MessagesThe top part of the display shows any status messages that latch in the PDS (Primary Display System). After you repair the system, use the ERASE key to remove the message from memory. After you erase the latched message, it does not show on this page or on the status page. Select ERASE ALL to erase all latched status messages. If a fault is still active, you cannot erase the latched message.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - LATCHED MESSAGE ERASE PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - LATCHED MESSAGE ERASE PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-14-00-03a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "14",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-14-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Miscellaneous Lights - Floor Light \u2013 Component Description\nSystems Description Section\n787Flight Compartment Miscellaneous Lights - Floor Light\nComponent Description\nDescription1.PurposeThe floor lights give light to the floor area around the aisle stand.There are five floor lights in the flight deck:\u25cfLights on the bottom of the center control stand (3)\u25cfLight on the CAPT (Captain) aft console\u25cfLight on the F/O (First Officer) aft console.2.Physical DescriptionThe floor lights are LED (Light Emitting Diode) assemblies. The floor light assemblies are held in place with spring clips.The floor lights get analog signals from the Miscellaneous Light PCU (Power Control Unit).If the light fails, you must change the floor light assembly.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - FLOOR LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT MISCELLANEOUS LIGHTS - FLOOR LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

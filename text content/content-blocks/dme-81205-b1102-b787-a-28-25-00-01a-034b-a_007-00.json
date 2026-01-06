@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-01a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-01A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Fuel Thermal Relief Valve \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Fuel Thermal Relief Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel thermal relief valve releases when there is too much fuel pressure in the APU (Auxiliary Power Unit) fuel feed manifold. This protects the manifold from increased pressure due to high temperature.2.GeneralThe thermal relief valve is downstream of the APU (Auxiliary Power Unit) fuel shutoff valve in the center fuel tank between the SOB (Side of Body) ribs.The thermal relief valve is made of aluminum alloy and stainless steel. It is attached to the APU (Auxiliary Power Unit) fuel feed manifold and the APU (Auxiliary Power Unit) fuel shutoff valve with couplings.When the valve operates, it directs fuel to the center fuel tank.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL THERMAL RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL THERMAL RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

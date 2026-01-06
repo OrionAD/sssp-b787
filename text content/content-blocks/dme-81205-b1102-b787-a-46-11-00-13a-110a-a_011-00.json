@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-13a-110a-a_011-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-13A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - System Configuration Page \u2013 Operation\nSystems Description Section\n787EFB - System Configuration Page\nOperation\nDescription1.GeneralDo this to go to the system configuration (SYSTEM CONFIG) page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page.\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE.\u25cfSelect SYSTEM CONFIG on the EFB MAINTENANCE page.The EFB (Electronic Flight Bag) reports a maximum of 120 LSAP (Loadable Software Airplane Part) to CMCF (Central Maintenance Computing Function) for the CMCF (Central Maintenance Computing Function) configuration. If more than 120 LSAP (Loadable Software Airplane Part) are loaded, the EFB (Electronic Flight Bag) report to CMCF (Central Maintenance Computing Function) will stop. The complete EFB (Electronic Flight Bag) configuration is available by using the EFB (Electronic Flight Bag) display using the SYSTEM CONFIGURATION menu item.2.System Configuration PageThe system configuration (SYSTEM CONFIG) page shows a list of software in the system. All software titles are in the left column with related part numbers in the right column. The software is listed by the part number in alphanumerical order.The color of the software shows its status:\u25cfCyan \u2013 a CRC (Cyclic Redundancy Check) is not completed on the software.\u25cfWhite \u2013 the CRC (Cyclic Redundancy Check) is complete with a pass.\u25cfAmber \u2013 the CRC (Cyclic Redundancy Check) is complete with a fail.3.Print AllThe PRINT ALL button lets you print a hard copy of the system configuration page on the flight compartment printer. When you print the contents of the system configuration page, a + or - symbol can show before the software part number. The + symbol shows all parts that passed the CRC (Cyclic Redundancy Check). The - symbol shows all parts that failed the CRC (Cyclic Redundancy Check). If there is no character before the part number, the CRC (Cyclic Redundancy Check) is not complete.Figure\u00a01\u00a0\u00a0EFB - SYSTEM CONFIGURATION PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - SYSTEM CONFIGURATION PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

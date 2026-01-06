@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-42a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-42A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Internal Config Page \u2013 Operation\nSystems Description Section\n787EFB - Internal Config Page\nOperation\nDescription1.GeneralDo this to go to the INTERNAL CONFIG (configuration) page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect INTERNAL CONFIG on the EFB MAINTENANCE page.2.INTERNAL CONFIG PageThe INTERNAL CONFIG page shows a list of the hardware and non-loadable S/W (Software)P/N (Part Number)s installed in the system. All titles are in the left column with related P/N (Part Number)s in the right column.3.PRINT ALL ButtonThe PRINT ALL button lets you print a hard copy of the INTERNAL CONFIG page on the flight compartment printer.Figure\u00a01\u00a0\u00a0EFB - INTERNAL CONFIG PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - INTERNAL CONFIG PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

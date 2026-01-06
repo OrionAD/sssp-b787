@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-13-00-00a-042a-a_005-00",
+  "ata": "44",
+  "subAta": "13",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-13-00-00A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Passenger Service System \u2013 Description of Function\nSystems Description Section\n787Passenger Service System\nDescription of Function\nDescription1.GeneralThe PSM (Passenger Service Module)s are the only component in the PSS (Passenger Service System).The CSSC (Cabin Services System Controller) contains the software for the PSS (Passenger Service System).The CSSC (Cabin Services System Controller) connects to these:\u25cfCZU (Cabin Zone Unit)\u25cfIFE (In-Flight Entertainment) system\u25cfCAP (Cabin Attendant Panel)\u25cfSDM (Speaker Drive Module)\u25cfCCR (Common Computing Resource) cabinets.2.Functional DescriptionThe CSSC (Cabin Services System Controller) software uses the CDN (Common Data Network) to collect data from sensors and other systems. The CSSC (Cabin Services System Controller) sends control signals through the CDN (Common Data Network).The IFE (In-Flight Entertainment) system gives these CSS (Cabin Services System) inputs:\u25cfPassenger call request\u25cfPassenger reading light request.You control the PSS (Passenger Service System) with the CAP (Cabin Attendant Panel). The CAP (Cabin Attendant Panel) sends a signal through the CZU (Cabin Zone Unit) to the CSSC (Cabin Services System Controller).The CAP (Cabin Attendant Panel) lets you control and monitor these PSS (Passenger Service System) functions:\u25cfPassenger calls\u25cfPassenger information\u25cfNo smoking areas\u25cfPassenger reading lights\u25cfEDW (Electrically Dimmable Window).The CSSC (Cabin Services System Controller) sends the signals to the CZU (Cabin Zone Unit).The CZU (Cabin Zone Unit) controls these:\u25cfMaster call lights\u25cfEDW (Electrically Dimmable Window).The CZU (Cabin Zone Unit)s in each zone route the control data to the correct PSM (Passenger Service Module).The PSM (Passenger Service Module) controls these:\u25cfCall lights\u25cfSmart signs\u25cfInformation signs\u25cfReading lights.The CZU (Cabin Zone Unit) sends the call chime signal to the SDM (Speaker Drive Module).Figure\u00a01\u00a0\u00a0PSS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PSS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

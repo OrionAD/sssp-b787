@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-09-00-04a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "09",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-09-00-04A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door Seals - Aft Cargo Door Seal \u2013 Component Description\nSystems Description Section\n787Door Seals - Aft Cargo Door Seal\nComponent Description\nDescription1.PurposeThe aft cargo door seals hold the pressure of the aft cargo compartment in flight.2.GeneralThese are the aft cargo door seals:\u25cfDoor seal\u25cfVent door seal.The door seal is on the cargo door all around the outer skin. It fills the space between the door and the seal depressor mounted on the surrounding structure. It is a hollow-cell type of seal inflated by pressurization through regularly spaced holes on the internal face.Figure\u00a01\u00a0\u00a0DOOR SEALS - AFT CARGO DOOR SEAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR SEALS - AFT CARGO DOOR SEAL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

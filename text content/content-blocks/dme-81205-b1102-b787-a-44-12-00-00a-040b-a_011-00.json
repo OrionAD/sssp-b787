@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-12-00-00a-040b-a_011-00",
+  "ata": "44",
+  "subAta": "12",
+  "system": "Cabin Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-12-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Passenger Address System \u2013 General System Description\nSystems Description Section\n787Passenger Address System\nGeneral System Description\nDescription1.GeneralThe PAS (Passenger Address System) sends these types of audio to the cabin:\u25cfFlight crew announcements\u25cfFlight attendant announcements\u25cfRecorded announcements\u25cfVideo system audio\u25cfBoarding music\u25cfChime sounds.The cabin has a maximum of eight PA (Passenger Address) areas or zones.2.Components and InterfacesThe PAS (Passenger Address System) uses these components:\u25cfCSSC (Cabin Service System Controller)\u25cfFDH (Flight Deck Handset)\u25cfCAH (Cabin Attendant Handset)\u25cfCZU (Cabin Zone Unit)\u25cfSDM (Speaker Drive Module)\u25cfPA (Passenger Address) speakers.The PAS (Passenger Address System) has speakers in these areas:\u25cfCabin\u25cfLavatory\u25cfLowered ceiling or galley\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOver door entry.The PAS (Passenger Address System) has these interfaces:\u25cfCSS (Cabin Services System)\u25cfCIS (Cabin Interphone System)\u25cfIFE (In-Flight Entertainment).3.System DescriptionThe PAS (Passenger Address System) audio inputs go to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) puts a priority on the audio signals. The priorities are in this order:\u25cfFlight crew announcements\u25cfFlight attendant announcements\u25cfPre-recorded priority announcements from IFE (In-Flight Entertainment)\u25cfAudio from the IFE (In-Flight Entertainment).The CSSC (Cabin Services System Controller) sends the highest priority audio to the CZU (Cabin Zone Unit) and the IFE (In-Flight Entertainment). The CZU (Cabin Zone Unit) sends the audio to SDM (Speaker Drive Module). Each SDM (Speaker Drive Module) sends audio to a maximum of four speakers. The highest priority of the voice announce data received in the SDM (Speaker Drive Module) goes to the speakers. The priority is set in the CDB (Configuration Database) in the SDM (Speaker Drive Module).The CSSC (Cabin Services System Controller) has an automatic audio level control to balance different input levels. Use the CAP (Cabin Attendant Panel) to control the volume.Figure\u00a01\u00a0\u00a0PASSENGER ADDRESS SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ADDRESS SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

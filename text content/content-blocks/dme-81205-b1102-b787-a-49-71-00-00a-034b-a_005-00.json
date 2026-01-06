@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-71-00-00a-034b-a_005-00",
+  "ata": "49",
+  "subAta": "71",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-71-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Exhaust Gas Temperature Indicating System - APU Exhaust Gas Temperature Thermocouple \u2013 Component Description\nSystems Description Section\n787APU Exhaust Gas Temperature Indicating System - APU Exhaust Gas Temperature Thermocouple\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) thermocouples supply APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) inputs to the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) uses the inputs for control of the APU (Auxiliary Power Unit). They also supply the EGT (Exhaust Gas Temperature) indication.2.GeneralThe APUC (Auxiliary Power Unit Controller) monitors the EGT (Exhaust Gas Temperature) inputs during the start, operation, and shutdown modes. It uses the inputs to monitor and control fuel flow and engine speed. The APUC (Auxiliary Power Unit Controller) sends this data to the CCS (Common Core System) to appear in the APU (Auxiliary Power Unit) data field on the status page. It also shows on the APU (Auxiliary Power Unit) maintenance page. The EGT (Exhaust Gas Temperature) shows in degrees Celsius.3.Physical DescriptionThe two APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) thermocouples are K-type (chromel/alumel) temperature sensors. They supply signals to the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) uses the two signals to get an average of the EGT (Exhaust Gas Temperature). When the difference between the two signals is more than a set value, the APUC (Auxiliary Power Unit Controller) uses the higher value. The APUC (Auxiliary Power Unit Controller) monitors and sends a report of the condition of the thermocouples. The applicable status message shows on the EICAS (Engine Indication and Crew Alerting System) display when one thermocouple does not operate. In the unattended mode, if the two thermocouples do not operate, the APU (Auxiliary Power Unit) does an automatic shutdown.The APU (Auxiliary Power Unit) is in the unattended mode when both of these conditions occur:\u25cfNo engines operate.\u25cfThe airplane is on the ground.The APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) thermocouple assemblies are attached to the APU (Auxiliary Power Unit) exhaust flange at the 4:00 and 8:00 positions. They extend into the path of the exhaust gas.Figure\u00a01\u00a0\u00a0APU EGT INDICATING SYSTEM - APU EGT THERMOCOUPLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EGT INDICATING SYSTEM - APU EGT THERMOCOUPLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

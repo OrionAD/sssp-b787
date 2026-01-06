@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-45a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-45A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Commanded Output \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Commanded Output\nOperation\nDescription1.GeneralThe COMMANDED OUTPUT menu is in the ENGINEERING TESTS section of the CABIN TEST menu. These are the COMMANDED OUTPUT menu selections:\u25cfCSS CONTROLLER (CSSC)\u25cfCABIN ATTENDANT PANEL (CAP)\u25cfCABIN ZONE UNIT (CZU)\u25cfSPEAKER DRIVE MODULE (SDM)\u25cfPASSENGER SERVICE MODULE (PSM)\u25cfCSS HANDSET (CHS)\u25cfGENERAL LIGHTING SYSTEM (GLS)\u25cfELECTRONIC DIMMABLE WINDOW (EDW)\u25cfMASTER CALL LIGHT (MCL).When you start a COMMANDED OUTPUT function, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - COMMANDED OUTPUT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - COMMANDED OUTPUT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

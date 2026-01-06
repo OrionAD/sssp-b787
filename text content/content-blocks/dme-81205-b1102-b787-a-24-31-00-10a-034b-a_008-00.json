@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-10a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-10A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Electric Burst Disk Indicator \u2013 Component Description\nSystems Description Section\n787Batteries - Electric Burst Disk Indicator\nComponent Description\nDescription1.PurposeThe E-BDI (Electric Burst Disk Indicator) shows a change in the pressure in the battery enclosure. When an event occurs, it extends a red pop-up indicator and puts a ground on the battery fail signal to the BPCU (Bus Power Control Unit). The ground causes the applicable EICAS (Engine Indication and Crew Alerting System) message to show.2.GeneralThe E-BDI (Electric Burst Disk Indicator) has two input ports. One port connects to the inside of the battery enclosure. One port is open to the EE (Electronic Equipment) bay. The E-BDI (Electric Burst Disk Indicator) senses the difference in pressure between the inside of the battery enclosure and the ambient pressure in the EE (Electronic Equipment) bay. When the pressure inside the battery enclosure is more than 2.5 PSID (Pounds per Square Inch Differential), the red pop-up indicator shows that a battery event has occurred.3.Physical DescriptionThe E-BDI (Electric Burst Disk Indicator) is a metal assembly with two input ports and a pop-up indicator button. It is 2\u00a0in. (5\u00a0cm) high and wide. It is 1\u00a0in. (3\u00a0cm) deep. It has one electrical connector.Figure\u00a01\u00a0\u00a0BATTERIES - ELECTRIC BURST DISK INDICATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - ELECTRIC BURST DISK INDICATOR - COMPONENT DESCRIPTIONLINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

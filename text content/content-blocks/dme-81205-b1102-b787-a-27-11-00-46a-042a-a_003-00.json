@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-46a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-46A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Flaperon Manifold \u2013 Description of Function\nSystems Description Section\n787Aileron and Flaperon Control System - Flaperon Manifold\nDescription of Function\nDescription1.GeneralThe flaperon manifold operates in three different modes: Active, Bypass, and Blocked/Bypass.The Active mode is the normally operating condition of the flaperon manifold. The Bypass and Blocked/Bypass modes are fail-safe modes.2.Active ModeThe flaperon manifold is in Active mode when there is no failure in the manifold. The mode select valve is then in the Active position. In the Active mode, the manifold is fully operable to extend and retract the actuator with hydraulic pressure commanded electrically by the FCE (Flight Control Electronics) cabinets and carried out by the REU (Remote Electronics Unit).Both manifolds operating in Active mode move the flaperon together.In Active mode, the bypass solenoid is energized, and the blocking solenoid may or may not be energized.3.Bypass ModeIf there is a single hydraulic or electrical failure in the flaperon manifold, the REU (Remote Electronics Unit) de-energizes the onside manifold\u2019s bypass solenoid and the blocking solenoid of the adjacent manifold. The onside manifold then transitions into the Bypass mode and the adjacent manifold remains in Active mode.In the Bypass mode, the bypass solenoid is de-energized and the blocking solenoid is energized on the onside manifold. The bypass solenoid valve shifts to its bias position and removes pilot pressure from the mode select valve.The mode select valve then moves by its bias spring to the Bypass position. In this condition, the EHSV (Electro-Hydraulic Servo Valve) can no longer control hydraulic pressure to the actuator and both extend and retract ports of the actuator are connected to the hydraulic system return line.The adjacent PCU (Power Control Unit), still in the normal mode, moves the flaperon and backdrives the failed PCU (Power Control Unit). Because the blocking solenoid is still energized, back pressure in the actuator keeps the hold-down check valve with manual release open.4.Blocked/Bypass ModeIn the Blocked/Bypass mode, the REU (Remote Electronics Unit) de-energizes the bypass solenoid and the adjacent REU (Remote Electronics Unit) de-energizes the blocking solenoid. The bypass solenoid valve removes pilot pressure from the mode select valve and keeps it in the bypass position. It also removes pilot pressure from the hold-down check valve with manual release. The blocking solenoid valve shifts to its bias position by its bias spring and also removes pilot pressure from the hold-down check valve with manual release. The actuator can extend under loads but can no longer retract. This blocks the flaperon from floating trailing edge up but lets it blow down to neutral.5.Summary\u00a0Table\u00a01ActuatorModesCommentFlaperonACTIVENo failureBYPASSFlaperon manifold failed by adjacent manifold is activeBLOCKED/BYPASSBoth manifolds on flaperon failed.Blocks trailing edge up, if applicable, floats trailing edge down to neutral at controlled rate.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON MANIFOLD - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON MANIFOLD - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

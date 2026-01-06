@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-13a-018a-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-13A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Elevator Control System \u2013 Introduction\nSystems Description Section\n787Elevator Control System\nIntroduction\nDescription1.PurposeThe elevator control system gives primary short-term control around the lateral (pitch) axis.2.Abbreviations and Acronyms\u25cfACE (Actuator Control Electronics)\u25cfAFF (Autoflight Function)\u25cfAMM (Aircraft Maintenance Manual)\u25cfBDA (Backdrive Actuator)\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfEE (Electronic Equipment)\u25cfEHSV (Electro-Hydraulic Servo Valve)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFDR (Flight Data Recorder)\u25cfLRU (Line Replaceable Unit)\u25cfLVDT (Linear Variable Differential Transformer)\u25cfPCU (Power Control Unit)\u25cfPFCF (Primary Flight Control Function)\u25cfPSI (Pounds per Square Inch)\u25cfREU (Remote Electronics Unit)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfTE (Trailing Edge)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

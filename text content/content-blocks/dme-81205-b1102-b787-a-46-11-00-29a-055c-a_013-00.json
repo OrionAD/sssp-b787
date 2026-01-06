@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-29a-055c-a_013-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-29A-055C-A_013-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Electronic Flight Bag \u2013 Component Location\nSystems Description Section\n787Electronic Flight Bag\nComponent Location\nDescription1.Flight CompartmentThe captain EFB (Electronic Flight Bag)DU (Display Unit) is on the left side of the flight compartment.The first officer EFB (Electronic Flight Bag)DU (Display Unit) is on the right side of the flight compartment.2.Forward EE BayThe E2 rack is in the forward EE (Electronic Equipment) bay.The captain EFB (Electronic Flight Bag)EU (Electronic Unit) is on the E2-2 shelf.The first officer EFB (Electronic Flight Bag)EU (Electronic Unit) is on the E2-5 shelf.3.Passenger CabinThe TWLU (Terminal Wireless LAN Unit) module is at STA (Station) 336 above the ceiling panel.4.Fuselage The TWLU (Terminal Wireless LAN Unit) antenna is on the top of the fuselage at STA (Station) 336.Figure\u00a01\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a03\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - PASSENGER COMPARTMENT\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - PASSENGER COMPARTMENTFigure\u00a04\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FUSELAGE\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - COMPONENT LOCATION - FUSELAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

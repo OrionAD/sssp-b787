@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-64a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-64A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Pressure Filter Module Filter Element \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Pressure Filter Module Filter Element\nComponent Description\nDescription1.PurposeThe pressure filter module filter element removes contamination in the hydraulic fluid that comes from the pump.2.GeneralEach pressure filter module has two filters with paper elements. Discard and replace each element with a new one.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - PRESSURE FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - PRESSURE FILTER MODULE FILTER ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

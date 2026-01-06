@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-81-00-00a-042b-a_007-00",
+  "ata": "30",
+  "subAta": "81",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-81-00-00A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Primary Ice Detection System \u2013 Description of Interface\nSystems Description Section\n787Primary Ice Detection System\nDescription of Interface\nDescription1.PowerThe left ice detector gets 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 71.The right ice detector gets 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 72.2.InterfacesThe left ice detector connects to RDC (Remote Data Concentrator) 3. The right ice detector connects to RDC (Remote Data Concentrator) 4. The ice detectors send detection data to the CDN (Common Data Network).The FCE (Flight Control Electronics) cabinets give the detectors this ADRF (Air Data Reference Function) data:\u25cfPressure\u25cfSpeed\u25cfTAT (Total Air Temperature).The detectors get temperature data from the four CIPS (CAC Inlet Ice Protection System) temperature sensors. Then the detectors use this temperature data for the OAT (Outside Air Temperature). The lowest temperature is the OAT (Outside Air Temperature). This operation occurs when temperatures are from 14\u00b0F (-10\u00b0C) to 50\u00b0F (10\u00b0C). This function is for the automatic EAI (Engine Anti-Icing) function.Figure\u00a01\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - INTERFACES\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - INTERFACESLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-21a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-21A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - CMCF Ground Tests \u2013 Operation\nSystems Description Section\n787INR System - CMCF Ground Tests\nOperation\nDescription1.GeneralThese are the CMCF (Central Maintenance Computing Function) ground tests for the L (Left) and R (Right)INR (Integrated Navigation Radio) systems:\u25cfLRU (Line Replaceable Unit) Replacement Test\u25cfSystem test.Figure\u00a01\u00a0\u00a0INR SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONFigure\u00a02\u00a0\u00a0INR SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

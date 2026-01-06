@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-04a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-04A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "DME System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787DME System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThe CMCF (Central Maintenance Computing Function) ground tests has a system test for the DME (Distance Measuring Equipment) system.There are three LED (Light Emitting Diode) indicators on the front panel of the interrogator.You use the CMCF (Central Maintenance Computing Function) function for running tests and troubleshooting.Figure\u00a01\u00a0\u00a0DME SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DME SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

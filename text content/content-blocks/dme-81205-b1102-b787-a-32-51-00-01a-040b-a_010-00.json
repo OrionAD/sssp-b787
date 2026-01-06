@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-01a-040b-a_010-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-01A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System \u2013 General System Description\nSystems Description Section\n787Nose Wheel Steering System\nGeneral System Description\nDescription1.Components and InterfacesThe NWS (Nose Wheel Steering) system has these components:\u25cfTiller module (captain and first officer)\u25cfREU (Remote Electronics Unit) module\u25cfPosition transducer modules (2)\u25cfValve module\u25cfActuators (2)\u25cfCommutator valves (swivel valves) (2)\u25cfIndication links\u25cfCollar.The NWS (Nose Wheel Steering) system has these interfaces:\u25cfCenter hydraulic system\u25cfFCE (Flight Control Electronics)\u25cfCCS (Common Core System) through RDC (Remote Data Concentrator)s.The NWS (Nose Wheel Steering) system has an interface with the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function in the CCS (Common Core System).2.System DescriptionSteering inputs go to the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function from the tillers and from the FCE (Flight Control Electronics) for rudder pedal position. Rudder pedal disconnect switches on the tillers disconnect the FCE (Flight Control Electronics) input to the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function calculates steering commands and puts the commands on the CDN (Common Data Network). The NWS (Nose Wheel Steering)REU (Remote Electronics Unit) uses the commands to control the NWS (Nose Wheel Steering) valve module.The NWS (Nose Wheel Steering) valve module uses center hydraulic pressure to operate two NWS (Nose Wheel Steering) actuators. The actuators move the NWS (Nose Wheel Steering) collar that turns the nose wheels. A towing disconnect lever disables NWS (Nose Wheel Steering) valve module operation for towing. Commutator valves control which actuator port gets pressure in relation to nose wheel position.NWS (Nose Wheel Steering) indication links connect each NWS (Nose Wheel Steering) position transducer module shaft to the NWS (Nose Wheel Steering) collar. The transducer module shafts turn in relation to the nose wheel position and supply feedback signals to the NWS (Nose Wheel Steering)REU (Remote Electronics Unit) for servo control.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - NOSE WHEEL STEERING SYSTEM (32-50)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - NOSE WHEEL STEERING SYSTEM (32-50)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

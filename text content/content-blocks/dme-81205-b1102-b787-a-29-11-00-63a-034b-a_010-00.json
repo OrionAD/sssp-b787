@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-63a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-63A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reservoir Relief Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reservoir Relief Valve\nComponent Description\nDescription1.PurposeThe reservoir relief valve gives protection to the LP (Low-Pressure) chamber of the reservoir for an over-pressure condition.2.GeneralThe reservoir (low pressure) relief valve controls hydraulic fluid flow to release pressure from the reservoir. The LP (Low-Pressure) relief valve closes when the LP (Low-Pressure) chamber of the reservoir is less than 115 PSI (Pounds per Square Inch). Fluid released by the relief valve vents overboard through a drain tube.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

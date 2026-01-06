@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-61-00-02a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "61",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-61-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Control System - APU Speed Sensor \u2013 Component Description\nSystems Description Section\n787APU Control System - APU Speed Sensor\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) speed sensor gives engine rotor speed to the APUC (Auxiliary Power Unit Controller).2.GeneralThe APU (Auxiliary Power Unit) speed sensor counts target teeth on the rotor shaft to sense the speed.The sensor is a variable reluctance device with two sensor coils around two magnetic cores. The sensor coils are isolated from each other to supply two independent speed inputs. While the rotor shaft turns, the target gets near the magnetic cores. This causes a change in the magnetic flux, which causes a voltage in the coils.The APUC (Auxiliary Power Unit Controller) uses the input from the speed sensor to control and monitor the APU (Auxiliary Power Unit) during operation. The APUC (Auxiliary Power Unit Controller) also uses the input for the APU (Auxiliary Power Unit) speed indication. APU (Auxiliary Power Unit) speed shows in RPM (Revolutions Per Minute) in the APU (Auxiliary Power Unit) data field on the EICAS (Engine Indication and Crew Alerting System) status page.The speed sensor attaches to the gearbox, above the two ASG (APU Starter Generator)s. The assembly is sealed for protection from oil or other contamination.Figure\u00a01\u00a0\u00a0APU CONTROL SYSTEM - APU SPEED SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU CONTROL SYSTEM - APU SPEED SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

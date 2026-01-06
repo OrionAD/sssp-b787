@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-01a-055c-a_006-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-01A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System \u2013 Component Location\nSystems Description Section\n787Nose Wheel Steering System\nComponent Location\nDescription1.Flight DeckThese NWS (Nose Wheel Steering) system components are in the flight deck:\u25cfCaptain NWS (Nose Wheel Steering) tiller module and rudder pedals\u25cfFirst officer NWS (Nose Wheel Steering) tiller module and rudder pedals.2.Nose Landing GearThese NWS (Nose Wheel Steering) system components are on the NLG (Nose Landing Gear):\u25cfNWS (Nose Wheel Steering) remote electronics unit (in the P40 panel)\u25cfNWS (Nose Wheel Steering) position transducer modules (2)\u25cfNWS (Nose Wheel Steering) valve module\u25cfNWS (Nose Wheel Steering) actuators (2)\u25cfNWS (Nose Wheel Steering) commutator valves (2)\u25cfNWS (Nose Wheel Steering) collar\u25cfNWS (Nose Wheel Steering) indication links (2).Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

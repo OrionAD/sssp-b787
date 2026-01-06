@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-04a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - NWS Position Transducer Module \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - NWS Position Transducer Module\nComponent Description\nDescription1.PurposeThe NWS (Nose Wheel Steering) position transducer module supplies a feedback signal of the nose wheel position to the NWS (Nose Wheel Steering)REU (Remote Electronics Unit).2.GeneralEach NWS (Nose Wheel Steering) position transducer module contains two RVDT (Rotary Variable Differential Transformer)s. Each RVDT (Rotary Variable Differential Transformer) supplies analog position data to a different NWS (Nose Wheel Steering)REU (Remote Electronics Unit) channel. The NWS (Nose Wheel Steering)REU (Remote Electronics Unit) channel supplies RVDT (Rotary Variable Differential Transformer) excitation. Each module is on a different mounting plate. NWS (Nose Wheel Steering) indication links connect the shaft of the transducer modules to the steering collar that turns the nose wheel.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS POSITION TRANSDUCER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS POSITION TRANSDUCER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

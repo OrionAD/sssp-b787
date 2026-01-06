@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-17a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-17A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Wireless Emergency Lighting System Antenna Unit \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Wireless Emergency Lighting System Antenna Unit\nComponent Description\nDescription1.GeneralThe WELS (Wireless Emergency Lighting System)WAU (WELS Antenna Unit) is a remote antenna. It connects to the WCU (WELS Control Unit) in areas where the WCU (WELS Control Unit) internal antenna may not have sufficient signal strength to communicate with the other WCU (WELS Control Unit) securenet units.All prime WCU (WELS Control Unit)s and WCU (WELS Control Unit)s in the overhead bins have a WAU (WELS Antenna Unit). The WAU (WELS Antenna Unit) has a dual resonator patch antenna and two laminate printed circuit boards. The bottom laminate is a 1-ounce copper 50-ohm microstrip line-fed inset-driven patch, FR4 gloss epoxy core dielectric and a 1-ounce copper ground plane. The top laminate is a 1-ounce parasitic patch of FR4 glass epoxy core plus prepreg dielectrics. The two laminates are pressed together to form a three layer printed circuit board with the parasitic patch on the outside.The WAU (WELS Antenna Unit) functions over the frequency range of 2400 MHz (Megahertz) to 2480 MHz (Megahertz). There are no active circuits on the antenna board.The WCU (WELS Control Unit) controls the selection of the use of internal or external antennas. Pin strapping of the WCU (WELS Control Unit)I/O (Input/Output) connector identification pins defines the location of the WCU (WELS Control Unit) in the airplane.When the location of the WCU (WELS Control Unit) is defined, the internal and external configuration is selected automatically.These are the physical characteristics of the WAU (WELS Antenna Unit) (two different part numbers):\u25cfHeight: 0.31\u00a0in. (0.79\u00a0cm)\u25cfWidth: 1.7\u00a0in. (4.3\u00a0cm)\u25cfLength: 14.56\u00a0in. (36.98\u00a0cm) (P/N 100-2600-012)\u25cfLength: 122.56\u00a0in. (311.30\u00a0cm) (P/N 100-2600-120)\u25cfWeight: 1.23\u00a0oz (34.87\u00a0g) (P/N 100-2600-012)\u25cfWeight: 3.45\u00a0oz (97.81\u00a0g) (P/N 100-2600-120).Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - WIRELESS EMERGENCY LIGHTING SYSTEM ANTENNA UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - WIRELESS EMERGENCY LIGHTING SYSTEM ANTENNA UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

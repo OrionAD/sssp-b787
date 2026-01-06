@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-33-00-03a-034b-a_019-00",
+  "ata": "31",
+  "subAta": "33",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-33-00-03A-034B-A_019-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Printing - Flight Compartment Printer \u2013 Component Description\nSystems Description Section\n787Flight Compartment Printing - Flight Compartment Printer\nComponent Description\nDescription1.PurposeThe flight compartment printer is a high-speed printer that lets you print text and graphic reports.2.General DescriptionThe printer is a direct thermal-type printer. The print resolution is 300 x 300 dots per inch. The maximum print speed is 10 pages per minute.The printer uses passive cooling.The printer power supply has an automatic thermal shutoff. If the temperature of the printhead is more than 140\u00b0F (60\u00b0C), printing stops until the temperature decreases. The printing starts again automatically when the temperature decreases to less than 140\u00b0F (60\u00b0C). The FAIL and PAPER lights show when the printer has an automatic thermal shutoff.3.Front Panel Controls and IndicationsThe front panel of the printer has these controls and indications:\u25cfPower switch and light\u25cfFail light\u25cfPaper light\u25cfSlew switch\u25cfCancel/reset switch and light\u25cfTest switch and light.You use the POWER switch to start up and shut down the printer. During the startup, a white light bar shows on the POWER and TEST switches. When the lights go off, the printer can operate.The amber FAIL light comes on when there is a printer fault.The amber PAPER light comes on during these conditions:\u25cfThe printer is out of paper\u25cfThe printer door is open\u25cfThere is a paper jam condition.An automatic printhead thermal shutoff causes the PAPER and FAIL lights to come on. When the printhead cools, the lights go off.If the printer door is open, printer operation stops. The print jobs continue to load to the print queue. When the door is closed, all jobs in the queue print.You use the SLEW switch to move the paper out of the printer.The CANCEL/RESET switch has two functions:\u25cfCANCEL, which happens if you push the switch for less than 3 seconds. The printer finishes printing the current page, and the rest of the current print job is canceled\u25cfRESET, which happens if you push the switch for more than 3 seconds. The printer is reset, and all print jobs are canceled.You use the TEST switch to do a test of the printer. During the test, a test pattern prints. The light comes on during the test. The light also comes on during these conditions:\u25cfThe printer is in the reset process\u25cfThe printer is in the power-up or boot-up process\u25cfPrint data is loading.A placard on the inside of the printer door describes printer controls and indications.4.Self-TestThe printer does a BIT (Built-In-Test) when power cycles off and on. It also does a BIT (Built-In-Test) when you push the CANCEL/RESET switch for more than 3 seconds.5.Functional DescriptionThe print manager software controls the printer function. The software is on the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module).The UMD (Universal Maintenance Device) or a MFD (Multi Function Display) sends print requests to the core network. The core network then sends the requests to the printer.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - FLIGHT COMPARTMENT PRINTER - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - FLIGHT COMPARTMENT PRINTER - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - FLIGHT COMPARTMENT PRINTER - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT PRINTING - FLIGHT COMPARTMENT PRINTER - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

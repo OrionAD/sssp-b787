@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-03a-034b-a_010-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-03A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System - Wing Ice Protection Controller Card \u2013 Component Description\nSystems Description Section\n787Wing Ice Protection System - Wing Ice Protection Controller Card\nComponent Description\nDescription1.PurposeThere are three types of wing ice protection controller cards in the WIPCU (Wing Ice Protection Controller Unit): \u00a0Table\u00a01Type of cardNumber of cardsSequence controller card1Zone controller card24Power supply card1The controller cards are LRM (Line Replaceable Module)s in the WIPCU (Wing Ice Protection Controller Unit).The sequence controller card has three processors (channels). The sequence controller card does these functions:\u25cfMonitors the temperature sensors \u2013 one per heated slat\u25cfControls the operational sequence of the 24 zone controller cards\u25cfMonitors the system for faults.The zone controller cards have two channels. Channel 1 sends electrical power to a heater mat zone on the left wing. Channel 2 sends electrical power to the symmetrically related heater mat zone on the right wing. The zone controller cards do these functions: \u25cfSend power to heater mat zone pairs (one on each wing)\u25cfSense the electrical current that goes to each zone pair\u25cfSense the electrical voltage that goes to each zone pair.The power supply card gives control power to the 24 zone controller cards and the sequencing card. It does not give heat power to the heater mats.2.GeneralThe CCS (Common Core System) sends the anti-ice and de-ice data to the sequence controller card. The sequence controller card controls which zone controller card operates in the anti-ice or de-ice cycles.Figure\u00a01\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION CONTROLLER CARD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION CONTROLLER CARD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

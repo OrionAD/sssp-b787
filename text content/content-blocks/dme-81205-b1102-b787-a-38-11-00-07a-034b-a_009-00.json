@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-07a-034b-a_009-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Vent/Overflow Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Vent/Overflow Valve\nComponent Description\nDescription1.PurposeThe vent/overflow valve does the vent and overflow functions. The vent part opens to prevent a vacuum condition in the tanks. The overflow part opens to give a path for unwanted water to go out of the water tanks.2.GeneralThe vent/overflow valve is a two-part MOV (Motor Operated Valve). There is a vent part and an overflow part. The two parts operate together. The valve connects to the water tanks. The vent is open when water circulates in the system (FLIGHT mode). The vent lets cabin air go into the water tanks. This prevents a tank vacuum condition while the water level goes down.In the FILL mode, the vent part closes and the overflow part opens. The overflow opens for water to go out of the tanks when the tank is full and water continues to go into the tanks. The overflow water goes out through the line to the aft drain port. In the DRAIN mode, the vent is open to let cabin air go into the water tanks while the water drains out.The valve gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 41. The water/waste system control function in the CCR (Common Computing Resource) cabinets sends data through the CDN (Common Data Network) to control the valve position. The valve sends position feedback data to the CDN (Common Data Network).The valve has a handle for manual operation.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - VENT/OVERFLOW VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - VENT/OVERFLOW VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0STORAGE AND DISTRIBUTION - VENT/OVERFLOW VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - VENT/OVERFLOW VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

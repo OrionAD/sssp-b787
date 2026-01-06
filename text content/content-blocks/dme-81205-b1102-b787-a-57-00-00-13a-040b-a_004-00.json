@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-13a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-13A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Trailing Edge Structure \u2013 General System Description\nSystems Description Section\n787Wings - Trailing Edge Structure\nGeneral System Description\nDescription1.GeneralThe moveable trailing edge (MTE) configuration consists of high lift devices and flight control devices. The high lift devices consist of an inboard single-slotted flap, a flaperon with a hinged panel and a moveable cove lip door on the underside of the wing, and an outboard single-slotted flap. The flight controls consist of 3 inboard and 4 outboard spoilers with droop functionality, aileron, and flaperon. The package also includes a side to body flap fairing, flap support fairings, and associated MTE linkages.The inboard flap is a one-slot, one-segment type mounted on 2 pivots. The inboard flap is supported at 4 locations:\u25cfHinge supported by a fixed trailing edge (FTE) rib\u25cfTwo auxiliary tracks\u25cfHanger link at the side-of-body.The side-of-body attachment of the inboard flap has fail safe and damage tolerant features. The flap is actuated at 2 locations with pushrods attached to rotary actuators. The outboard flap is one-slot, one-segment type mounted on 2 pivots. The outboard flap is supported at 4 locations:\u25cfHinge supported by a FTE rib\u25cfTwo auxiliary tracks\u25cfDeflection control mid support.The flap is actuated at 2 locations with pushrods attached to rotary actuators.The flaperon is between the inboard and outboard flaps and is attached at 2 hinge/actuator support locations to the FTE ribs. The flaperon is used for high speed roll control and is a high lift device for takeoff and landing performance. It is driven by 2 linear actuators, one at each of the outboard and inboard ends. On the lower fixed trailing edge surface, a cove lip door is mechanically slaved to the flaperon and runs the full flaperon span. The flaperon drives a hinged panel on the upper wing surface with mechanical linkages and is attached to the FTE ribs with 3 hinges. The aileron is used for low speed roll control and wing load alleviation. It is supported at 5 locations with hinges and is actuated by 2 linear actuators.The aileron does not have mass balance towers. Flutter protection is provided by actuator loop stiffness and hydraulic actuator damping.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - TRAILING EDGE STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - TRAILING EDGE STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

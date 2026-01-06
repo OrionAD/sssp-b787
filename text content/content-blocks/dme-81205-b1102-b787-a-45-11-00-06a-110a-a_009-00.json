@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-06a-110a-a_009-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-06A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Flight Leg Logic \u2013 Operation\nSystems Description Section\n787CMCF - Flight Leg Logic\nOperation\nDescription1.GeneralThe CMCF (Central Maintenance Computing Function) is always in a flight leg. At the end of one flight leg, the CMCF (Central Maintenance Computing Function) transitions to the next flight leg. The flight leg transition causes the MM (Maintenance Message)s in the present leg, flight leg -00, to go to fault history flight leg -01. The MM (Maintenance Message)s in flight leg -01 become flight leg -02. This procedure continues for all MM (Maintenance Message)s until flight leg -99. Flight leg -99 goes out of fault history.2.Flight Leg Transition LogicThe CMCF (Central Maintenance Computing Function) transitions the flight leg during these conditions:\u25cfThe airplane is on the ground\u25cfEither one of the engines is running after both have been shut down or one or both engines are running and the last door transitions from open to closed\u25cfThe flight leg transition is enabled.The flight leg transition causes the maintenance messages in the present leg to go into fault history.3.Flight Leg Enable LogicThe flight leg enable logic prevents nuisance flight legs because of engine starts and shutdowns or doors open and closed.A flight leg enable occurs when either of these is true:\u25cfYou manually enable the flight leg on the UMD (Universal Maintenance Device)\u25cfThe parking brake is off, one engine is at takeoff thrust, and ground speed is more than 80 KTS (Knots).After the enable occurs, the CMCF (Central Maintenance Computing Function) stores it until the next flight leg transition logic becomes true. When the CMCF (Central Maintenance Computing Function) uses the enable, a new flight leg enable must occur before the next flight leg can transition.You can manually disable the flight leg enable on the UMD (Universal Maintenance Device).4.Flight Leg CalculationsThe current flight leg shows as flight leg -00.The previous flight leg shows as flight leg -01.Other flight legs show as -02, -03, -04, and so on, to -99. The CMCF (Central Maintenance Computing Function) stores the most recent 100 flight legs.Figure\u00a01\u00a0\u00a0CMCF - FLIGHT LEG LOGIC - OPERATION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - FLIGHT LEG LOGIC - OPERATION Figure\u00a02\u00a0\u00a0CMCF - FLIGHT LEG LOGIC - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - FLIGHT LEG LOGIC - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

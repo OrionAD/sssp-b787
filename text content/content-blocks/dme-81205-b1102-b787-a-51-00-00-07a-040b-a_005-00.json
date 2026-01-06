@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-51-00-00-07a-040b-a_005-00",
+  "ata": "51",
+  "subAta": "00",
+  "system": "Standard Practices",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-51-00-00-07A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Standard Practices and Structures - General - Composite Material Sandwich Construction Method \u2013 General System Description\nSystems Description Section\n787Standard Practices and Structures - General - Composite Material Sandwich Construction Method\nGeneral System Description\nDescription1.Composite Material Sandwich Construction MethodMost composite parts are constructed as either sandwich structure or solid laminate. Sandwich structure has two thin facesheets around a honeycomb core. The facesheets have multiple composite plies. Before the 787, sandwich construction was the most common composite form used on Boeing aircraft.Figure\u00a01\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - GENERAL DESCRIPTION - COMPOSITE MATERIAL SANDWICH CONSTRUCTION METHOD\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - GENERAL DESCRIPTION - COMPOSITE MATERIAL SANDWICH CONSTRUCTION METHODLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

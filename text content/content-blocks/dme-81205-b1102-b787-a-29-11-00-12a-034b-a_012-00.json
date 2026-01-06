@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-12a-034b-a_012-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-12A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - High Lift Priority Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - High Lift Priority Valve\nComponent Description\nDescription1.PurposePriority valves make sure that primary flight control flow demands are met for all conditions by preserving the center hydraulic system pressure during high system demand.2.DescriptionThe priority valves are mechanical, pressure-sensitive valves that close when the system pressure at the valve drops below a certain value.3.LocationThe high lift priority valve is on the keel beam in the right wheel well.4.Functional DescriptionThe priority valve closes when system pressure drops below a certain value. This prevents flow to downstream users and preserves flow capability for higher priority systems. The valve reopens when pressure returns to a value higher than its set point.When a priority valve closes during a high demand condition, the total flow demand on the system is reduced. The high lift priority valve stops flow to the high lift system when pressure drops below 3,500 PSI (Pounds per Square Inch).Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - HIGH LIFT PRIORITY VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - HIGH LIFT PRIORITY VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - HIGH LIFT PRIORITY VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - HIGH LIFT PRIORITY VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

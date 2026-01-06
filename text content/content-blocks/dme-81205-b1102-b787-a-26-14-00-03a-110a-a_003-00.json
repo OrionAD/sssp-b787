@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-14-00-03a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "14",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-14-00-03A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Crew Rest Smoke Detection - Crew Rest Smoke Detector - Test \u2013 Operation\nSystems Description Section\n787Crew Rest Smoke Detection - Crew Rest Smoke Detector - Test\nOperation\nDescription1.GeneralThe crew rest smoke detectors do an automatic test when electrical power is on. To do a manual test, push the self-test switch on the smoke detector.2.Crew Rest Smoke DetectorPush and hold the test switch for 3 seconds for the manual test to complete. If there are no faults with the detector, these are the indications:\u25cfSmoke detector horn comes on\u25cfSteady red LED light on the smoke detector\u25cfThe crew rest call light above the crew rest door flashes\u25cfCabin attendant master call lights flash\u25cfCabin chime in the passenger cabin comes on\u25cfA pop-up window shows on the CAP (Cabin Attendant Panel).\u25cfEICAS (Engine Indication and Crew Alerting System) messages show.When you release the test switch, the indications are removed.When the smoke is detected, the indications are the same as during manual test.Figure\u00a01\u00a0\u00a0DETECTION - OPERATION - SMOKE DETECTOR TEST\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DETECTION - OPERATION - SMOKE DETECTOR TESTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

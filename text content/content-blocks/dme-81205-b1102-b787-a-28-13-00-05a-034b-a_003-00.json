@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-05a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Surge Tank Pressure Relief Valve \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Surge Tank Pressure Relief Valve\nComponent Description\nDescription1.PurposeThe fuel vent system vents outside the airplane through a flame arrestor and vent scoop. The surge tank pressure relief valve operates if the flame arrestor is blocked. Relief valve operation equalizes pressure in the surge tank.2.GeneralThe pressure relief valve is in an access panel at the bottom of the surge tank. The surge tank pressure relief valve is normally closed. When the valve is closed, it aligns with the bottom of the wing. A pressure difference opens the valve. When it opens, it moves down below the bottom surface of the wing. A spring holds the valve open until you close it. Push the valve up to move the valve back to the closed position.When you do an inspection, you must look at the surge tank pressure relief valves. An open pressure relief valve shows that there is a blocked vent scoop or flame arrestor. When you refuel the airplane, the pressure relief valve can open to release air or fuel pressure. This can occur if there is too much pressure when you refuel the airplane.Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK PRESSURE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK PRESSURE RELIEF VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK PRESSURE RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - SURGE TANK PRESSURE RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

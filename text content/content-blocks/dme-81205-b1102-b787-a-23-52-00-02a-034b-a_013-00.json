@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-52-00-02a-034b-a_013-00",
+  "ata": "23",
+  "subAta": "52",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-52-00-02A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service Interphone System - Service Interphone Switch \u2013 Component Description\nSystems Description Section\n787Service Interphone System - Service Interphone Switch\nComponent Description\nDescription1.GeneralThe service interphone switch connects the service interphone system with the flight interphone system.The service interphone switch (SERV (Service)INTPH (Interphone)) is on the P5 overhead panel in the flight deck.Move the service interphone switch to ON to send a digital signal from the P5 panel through an RDC (Remote Data Concentrator) to the CDN (Common Data Network). The CDN (Common Data Network) sends the digital signal to all AGU (Audio Gateway Unit)s and ACP (Audio Control Panel)s. The AGU (Audio Gateway Unit)s and ACP (Audio Control Panel)s connect service interphone and flight interphone audio.Figure\u00a01\u00a0\u00a0SERVICE INTERPHONE SYSTEM - SERVICE INTERPHONE SWITCH\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE INTERPHONE SYSTEM - SERVICE INTERPHONE SWITCHLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

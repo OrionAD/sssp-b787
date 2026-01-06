@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-67a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-67A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - Manage CAP Storage Device \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - Manage CAP Storage Device\nOperation\nDescription1.GeneralUse the MANAGE CAP STORAGE DEVICE function to manage the software on the CAP (Cabin Attendant Panel).If the BITE (Built-In-Test Equipment) Enable is active, the screen shows this data:\u25cfList of the LSAP (Loadable Software Airplane Part)s in the CAP (Cabin Attendant Panel)\u25cfSoftware description\u25cfSoftware part number\u25cfSoftware IVN (Interface Version Number)\u25cfFile size in bytes\u25cfNo checkmark in the box in the Select Software to Install column for each LSAP (Loadable Software Airplane Part)\u25cfAvailable disk space on the CAP (Cabin Attendant Panel)\u25cfBlank status bar\u25cfDELETE button.These buttons operate:\u25cfSAVE\u25cfPRINT\u25cfDELETE.This screen is not available on the UMD (Universal Maintenance Device).2.Delete FunctionThe DELETE button operates when the delete function is not in operation.Selecting the DELETE button causes the Are You Sure You Want to Delete pop-up window to show. Selecting the CONTINUE SELECTION button causes the applicable LSAP (Loadable Software Airplane Part) to erase from the CAP (Cabin Attendant Panel). These indications show during the delete operation:\u25cfThe SAVE button does not operate.\u25cfThe PRINT button does not operate.\u25cfThe DELETE button does not operate.\u25cf\u201cDeleting\u201d shows in the status bar.Selecting the CANCEL SELECTION button causes the MANAGE CAP STORAGE DEVICE screen to show.These are the indications when the delete function completes:\u25cfThe applicable LSAP (Loadable Software Airplane Part) do not show.\u25cfThe SAVE button operates.\u25cfThe PRINT button operates.\u25cfThe DELETE button operates.\u25cf\u201cDelete Complete\u201d shows in the status bar.The LSAP (Loadable Software Airplane Part)s do not show in the BACK UP TO CAP STORAGE DEVICE screen.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - MANAGE CAP STORAGE DEVICE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - MANAGE CAP STORAGE DEVICE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

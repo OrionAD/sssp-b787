@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-24a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-24A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Section 44 Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Section 44 Structure\nGeneral System Description\nDescription1.GeneralSection 44 structure spans from STA (Station) 873 to STA (Station) 1209. The materials and construction methods for section 44 stringers, skins, and frames are similar to the rest of the fuselage. Unique structure in section 44 includes J section titanium stringers fastened to the skin over the MLG (Main Landing Gear) wheel well. The upper wing surface is attached to section 44 skin with a flexible titanium tee.The frames over the wheel well are machined titanium forgings fastened to the skin. The side frames are titanium and fastened to BMS (Boeing Material Specification) 8-276 shear ties.Section 44 also includes titanium pickle fork fittings that attach the wing front spar to the fuselage skin.The MLG (Main Landing Gear) beam is attached to section 44 with a hanger link. The hanger link is 7050 aluminum.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 44 STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 44 STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

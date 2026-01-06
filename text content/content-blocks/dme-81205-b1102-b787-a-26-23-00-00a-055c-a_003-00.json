@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing \u2013 Component Location\nSystems Description Section\n787Cargo Compartment Fire Extinguishing\nComponent Location\nDescription1.Forward Cargo CompartmentThese cargo fire extinguishing system components are in the forward cargo compartment area:\u25cfHRD (High Rate Discharge) bottles\u25cfLRD (Low Rate Discharge) bottles\u25cfCargo compartment fire extinguishing bottle squibs\u25cfCargo compartment fire extinguishing filter/regulator\u25cfCargo compartment fire extinguishing flow valve\u25cfCargo compartment fire extinguishing flow valve squibs\u25cfEngine fire extinguishing bottles\u25cfEngine fire extinguishing bottle squibs\u25cfSMCU (Squib Monitor and Control Unit)\u25cfDischarge nozzles.There are seven cargo compartment fire extinguishing bottles. Two of the cargo compartment fire extinguishing bottles are HRD (High Rate Discharge) bottles. The other five bottles are LRD (Low Rate Discharge) bottles.Figure\u00a01\u00a0\u00a0EXTINGUISHING - CARGO COMPARTMENTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EXTINGUISHING - CARGO COMPARTMENTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

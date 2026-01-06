@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-11a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Aft Cargo Compartment \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Aft Cargo Compartment\nComponent Description\nDescription1.GeneralThe aft cargo compartment holds these items:\u25cfCargo containers\u25cfPallets\u25cfOversized items.The features of the aft cargo compartment are the same as those of the forward cargo compartment.2.Baggage/Cargo LoadingThese types of ULD (Unit Loading Devices) (containers) can be loaded:\u25cfLD-1\u25cfLD-2\u25cfLD-3\u25cfLD-4\u25cfLD-5\u25cfLD-6\u25cfLD-7\u25cfLD-8\u25cfLD-9\u25cfLD-10\u25cfLD-11.These types of pallets can be loaded:\u25cfA-size\u25cfK-size\u25cfL-size\u25cfM-size\u25cfN-size.Aft cargo compartment capacity:\u25cf96\u00a0in. (244\u00a0cm) x 125\u00a0in. (318\u00a0cm) pallets (3) plus LD-3 (2)\u25cf88\u00a0in. (224\u00a0cm) x 125\u00a0in. (318\u00a0cm) pallets (4)\u25cfLoading device (LD) LD-3 containers (12).Cargo door dimensions: 106\u00a0in. (269\u00a0cm) x 67\u00a0in. (170\u00a0cm).Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - AFT CARGO COMPARTMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - AFT CARGO COMPARTMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

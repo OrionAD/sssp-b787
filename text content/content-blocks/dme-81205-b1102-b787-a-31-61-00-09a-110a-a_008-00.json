@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-09a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-09A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Cursor Control Device \u2013 Operation\nSystems Description Section\n787Primary Display System - Cursor Control Device\nOperation\nDescription1.GeneralThere are two CCD (cursor control device)s, one for the captain and one for the first officer. The CCD (cursor control device)s are equivalent but do not have the same part number. Use the CCD (cursor control device) to control functions of these displays on the side that the CCD (cursor control device) is on:\u25cfLower HDD (Head-Down Display)\u25cfInboard HDD (Head-Down Display)s\u25cfEFB (Electronic Flight Bag) displays.The captain and the first officer each have a unique cursor symbol.The cursor goes on an onside MFD (Multi Function Display) or EFB (Electronic Flight Bag) display. The cursor cannot go on the EICAS (Engine Indication and Crew Alerting System) display or on a PFD (Primary Flight Display).2.CCD Controls and IndicationsEach CCD (cursor control device) has these controls and indications:\u25cfCursor location switches and indicators\u25cfTouchpad\u25cfCursor select switches.There are four cursor location switches. Use the switches to cause the cursor to go to a display area. These are the areas:\u25cfLeft side of the inboard HDD (Head-Down Display)\u25cfRight side of the inboard HDD (Head-Down Display)\u25cfEFB (Electronic Flight Bag) display\u25cfLower HDD (Head-Down Display).When you select a display, the indicator for that display comes on. The L and the R indicators come on when a full ND (Navigation Display) shows and the cursor is on that display.Use the touchpad to control the cursor. When you move your finger across the touchpad, the cursor moves on the display. The touchpad has hot spots in the corners. When you touch a corner, the cursor moves to that corner of the display. The hot spot function operates on these displays:\u25cfND (Navigation Display)\u25cfCDU (Control Display Unit)\u25cfCOMM (Communication)\u25cfCHKL.The hot spot function does not operate on these displays:\u25cfSYS\u25cfINFO.There are two select switches, one on each side of the CCD (cursor control device). Use one of the two switches to make a selection.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CURSOR CONTROL DEVICE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - CURSOR CONTROL DEVICE - OPERATIONFigure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MFD CONTROLS - CURSOR CONTROL DEVICE - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MFD CONTROLS - CURSOR CONTROL DEVICE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

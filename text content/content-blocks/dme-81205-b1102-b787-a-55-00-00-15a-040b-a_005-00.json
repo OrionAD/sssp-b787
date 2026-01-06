@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-15a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-15A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Vertical Stabilizer Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Vertical Stabilizer Structure\nGeneral System Description\nDescription1.GeneralThe vertical stabilizer provides yaw control and stabilization. The vertical stabilizer is a cantilever, semi-monocoque, two-cell structure that is tapered in planform and depth. The main torque box has:\u25cfCFRP (Carbon Fiber Reinforced Plastic) I-stiffened skin panels\u25cfCFRP (Carbon Fiber Reinforced Plastic) channel front and rear spars\u25cfAluminum rib\u25cfThirteen CFRP (Carbon Fiber Reinforced Plastic) honeycomb ribs\u25cfAluminum tip rib.Eight root attachment fittings join the vertical stabilizer to the aft fuselage. There are four titanium root fittings on each side.The front and rear spar are attached to the fin deck with titanium shear ties. The forward torque box is made of fiberglass honeycomb skin panels, aluminum ribs, and an aluminum auxiliary spar. The rudder has:\u25cfCFRP (Carbon Fiber Reinforced Plastic) honeycomb skin panels\u25cfCFRP (Carbon Fiber Reinforced Plastic) channel front spar\u25cfCFRP (Carbon Fiber Reinforced Plastic) honeycomb ribs\u25cfAluminum hinge and actuator fittings.The rudder is attached to the vertical stabilizer at nine hinge locations. It uses three hydraulic actuators.The vertical stabilizer main torque box transfers the primary torsion, shear, and bending loads to the fuselage. The right and left skin panels are each made in one piece from CFRP (Carbon Fiber Reinforced Plastic). The panels cover the area between front and rear spars. I-section stringers are co-bonded to the uncured panels. Disbond arrestment fasteners are through the skin/stinger interface at each rib centerline. Clips are attached at the outboard end of the stringer runouts. Stringers are parallel to the rear spar.The spars are C-channels made from CFRP (Carbon Fiber Reinforced Plastic). The front spar provides the closeout of the main torque box assembly. Fittings are made from aluminum and titanium, with galvanic cell protection where appropriate (aluminum and graphite interfaces). System support structure is in the structure design.Thirteen in-spar ribs are made of Nomex honeycomb core and CFRP (Carbon Fiber Reinforced Plastic) woven fabric. One rib is machined from aluminum. The ribs also have integral rib posts common to the front and rear spar. Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - VERTICAL STABILIZER STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - VERTICAL STABILIZER STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-03a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation PECS Liquid Heat Exchanger \u2013 Component Description\nSystems Description Section\n787Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation PECS Liquid Heat Exchanger\nComponent Description\nDescription1.PurposeThe LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger) decreases the temperature of the PECS (Power Electronics Cooling System) cooling fluid as it flows through the HX (Heat Exchanger).2.GeneralThere are two HX (Heat Exchanger)s, one for each PECS (Power Electronics Cooling System) half system. The HX (Heat Exchanger)s use the lavatory/galley airflow to decrease the temperature of the hot PECS (Power Electronics Cooling System) cooling fluid. The LGV (Lavatory/Galley Ventilation) pulls the air through the HX (Heat Exchanger)s. The two PECS (Power Electronics Cooling System) loops have connections to the HX (Heat Exchanger)s for cooling fluid to flow through and become cool. The air made hot by the PECS (Power Electronics Cooling System) cooling fluid goes out of the airplane through the aft outflow valve.Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION PECS LIQUID HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION PECS LIQUID HEAT EXCHANGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

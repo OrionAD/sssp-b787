@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-00a-055c-a_009-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Standby Power \u2013 Component Location\nSystems Description Section\n787Standby Power\nComponent Location\nDescription1.Forward EE BayThe standby power system has these components in the P300 power distribution panel:\u25cfLeft BPCU (Bus Power Control Unit)\u25cfCenter 1 TRU (Transformer Rectifier Unit) isolation relay.The RGCU (RAT Generator Control Unit) is on the right side of the forward EE (Electronic Equipment) bay on the step between the NLG (Nose Landing Gear) bay and the EE (Electronic Equipment) bay sidewall.The standby power system has these components in the P400 power distribution panel:\u25cfRight BPCU (Bus Power Control Unit)\u25cfBackup ATU (Autotransformer Unit)\u25cfCenter 1 TRU (Transformer Rectifier Unit) relay\u25cfBB (Backup Bus)ISLN (Isolation) relay\u25cfRCB (RAT Control Breaker).2.Ram Air TurbineThe RAT (Ram Air Turbine) is in the aft right wing-to-body fairing just aft of the right main landing gear wheel well.The RAT (Ram Air Turbine) switch is on the hydraulics panel on the P5 panel.Figure\u00a01\u00a0\u00a0STANDBY POWER - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a02\u00a0\u00a0STANDBY POWER - COMPONENT LOCATION - AFT RIGHT WING-TO-BODY FAIRING AND P5 PANEL\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - COMPONENT LOCATION - AFT RIGHT WING-TO-BODY FAIRING AND P5 PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-88a-110a-a_003-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-88A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic System - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787Hydraulic System - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.LRU Replacement Test GeneralThese are the LRU (Line Replaceable Unit) replacement tests for the hydraulic system:\u25cfEDP (Engine Driven Pump) replacement (left, right)\u25cfEMP (Electric Motor Pump) replacement (left, right, C1, C2)\u25cfCD (Case Drain) filter element, EDP (Engine Driven Pump) (left, right) \u25cfCD (Case Drain) filter element, EMP (Electric Motor Pump) (left, right, C1, C2)\u25cfHX (Heat Exchanger) bypass valve (left, center, right).2.EDP Replacement TestThe purpose of the EDP (Engine Driven Pump) replacement test is to ensure that the new EDP (Engine Driven Pump) has been installed correctly. The test will verify that all indications are working properly and also test the depress function. The test will involve dry running an engine and will have an interactive screen to reset the pump cycles and hours.3.EMP Replacement TestThe purpose of the EMP (Electric Motor Pump) replacement test is to check that the interfaces between the EMP (Electric Motor Pump) and motor controller are connected and the EMP (Electric Motor Pump) indication is working properly. The test will also contain an interactive screen that will allow the pump cycles and hours to be reset.4.Case Drain Filter TestThere is one CD (Case Drain) filter test for each pump. This test will reset a latch fault when the CD (Case Drain) filter is clogged. The electric pump will be commanded to run. For the EMP (Electric Motor Pump), this will cause the latch in the fault detection logic to be reset automatically. For the EDP (Engine Driven Pump), this test will simply reset the CD (Case Drain) clogged filter fault.5.Heat Exchanger Bypass Valve TestThe purpose of the HX (Heat Exchanger) valve test is to reset the HX (Heat Exchanger) bypass valve fault. The fault is set when a hydraulic system does not warm up to the temperature threshold after a defined period of time because the HX (Heat Exchanger) bypass valve is stuck closed. The precondition test screen has the operator verify that the valve or temperature transducer has been replaced. The test will set a latch reset command to true.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

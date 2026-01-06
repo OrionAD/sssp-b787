@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-00a-110a-a_008-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Distance Measuring Equipment System \u2013 Operation\nSystems Description Section\n787Distance Measuring Equipment System\nOperation\nDescription1.GeneralDME (Distance Measuring Equipment) ground stations are paired with VOR (VHF Omnidirectional Range) or ILS (Instrument Landing System)-GLS (GPS Landing System) stations. Because of this, when you tune a VOR (VHF Omnidirectional Range) or ILS (Instrument Landing System)-GLS (GPS Landing System) function, you also tune the paired DME (Distance Measuring Equipment) interrogator.Use the ACP (Audio Control Panel) to control DME (Distance Measuring Equipment) audio.2.Control Display UnitSelect the NAV RAD button on the CDU (Control Display Unit) to see the navigation radio page. To manually tune a DME (Distance Measuring Equipment) interrogator, enter a valid VOR (VHF Omnidirectional Range) or ILS (Instrument Landing System)-GLS (GPS Landing System) frequency or identifier.The FMF (Flight Management Function) automatically tunes to DME (Distance Measuring Equipment) stations that provide good position geometry when the airplane flies the selected FMF (Flight Management Function) flight plan.3.Audio Control PanelThese are the controls on the ACP (Audio Control Panel) that let you hear DME (Distance Measuring Equipment) audio:\u25cfVOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) selector\u25cfVOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) volume control\u25cfNAV filter selector\u25cfApproach receiver selector\u25cfApproach audio volume control. The VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) selector lets you select VOR (VHF Omnidirectional Range) or ADF (Automatic Direction Finder) as the source of audio. When the switch is in the L or R VOR position, you hear the DME (Distance Measuring Equipment) station identifier audio and the VOR (VHF Omnidirectional Range) station audio.VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) volume control turns on the audio and controls the volume.The NAV filter selector has three positions:\u25cfV (voice) to hear voice audio\u25cfB (both) to hear voice and range audio\u25cfR (range) to hear range audio.The approach receiver selector lets you select approach (APP) or marker beacon (MKR) as the source of audio. Select L to hear DME (Distance Measuring Equipment) audio paired with the left ILS (Instrument Landing System)-GLS (GPS Landing System) function. Select R to hear DME (Distance Measuring Equipment) audio paired with the right ILS (Instrument Landing System)-GLS (GPS Landing System) function.The approach audio volume control turns on the approach audio and controls the volume.Figure\u00a01\u00a0\u00a0DME SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DME SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

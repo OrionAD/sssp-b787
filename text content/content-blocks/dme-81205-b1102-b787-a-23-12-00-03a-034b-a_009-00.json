@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-12-00-03a-034b-a_009-00",
+  "ata": "23",
+  "subAta": "12",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-12-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "VHF Communication System - VHF Communication Antenna \u2013 Component Description\nSystems Description Section\n787VHF Communication System - VHF Communication Antenna\nComponent Description\nDescription1.PurposeThe VHF (Very High Frequency) communication antennas receive and transmit RF (Radio Frequency) signals in the VHF (Very High Frequency) frequency range.There are three antennas, one for each system.The VHF (Very High Frequency) antenna has these properties:\u25cfBlade antenna\u25cfOmnidirectional radiation pattern \u25cfFrequency range of 118 to 137 MHz (Megahertz)\u25cfHeight: 16.0\u00a0in. (406.4\u00a0mm) \u25cfWidth: 2.78\u00a0\u00b10.08\u00a0in. (7.06\u00a0\u00b10.20\u00a0cm)\u25cfLength: 12.58\u00a0\u00b10.10\u00a0in. (31.95\u00a0\u00b10.26\u00a0cm)\u25cfWeight: 3.9\u00a0lb (1.77\u00a0kg) maximum.The antennas connect to the VHF (Very High Frequency) transceivers with coaxial cables.Figure\u00a01\u00a0\u00a0VHF COMMUNICATION SYSTEM - VHF COMMUNICATION ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - VHF COMMUNICATION ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0VHF COMMUNICATION SYSTEM - VHF COMMUNICATION ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - VHF COMMUNICATION ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

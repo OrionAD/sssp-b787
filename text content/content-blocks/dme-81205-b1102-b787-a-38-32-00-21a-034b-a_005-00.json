@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-21a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-21A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Tank Liquid Separator \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Tank Liquid Separator\nComponent Description\nDescription1.PurposeThe waste tank liquid separator is in the air outlet line of the waste tank. The separator prevents removal of liquid when air is pulled from the waste tank to create a low pressure condition.2.GeneralThe waste tank liquid separator lets air flow through while it stops liquid from going through. It has no external control.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK LIQUID SEPARATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK LIQUID SEPARATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

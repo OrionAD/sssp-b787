@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-08a-110a-a_004-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-08A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Lavatory/Galley Ventilation System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThere is one system test for chapter 21 Lavatory/Galley Ventilation System.Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

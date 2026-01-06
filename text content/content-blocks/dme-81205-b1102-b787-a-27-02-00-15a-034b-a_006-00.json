@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-15a-034b-a_006-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-15A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Hydraulic Check Valve \u2013 Component Description\nSystems Description Section\n787PFCF - Hydraulic Check Valve\nComponent Description\nDescription1.PurposeThe hydraulic check valve prevents reverse flow of hydraulic fluid in a system.2.GeneralThe in-line check valve in the PCU (Power Control Unit) return line prevents return fluid from other components from draining out through this line. There are four check valves installed in the wings (one left, two center, one right). There is also one check valve in the center system installed in the stabilizer compartment for the rudder.Figure\u00a01\u00a0\u00a0PFCF - HYDRAULIC CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - HYDRAULIC CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

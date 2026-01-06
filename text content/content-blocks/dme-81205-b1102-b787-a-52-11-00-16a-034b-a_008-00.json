@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-16a-034b-a_008-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-16A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Emergency Power Assist System Pressure Bottle Assembly \u2013 Component Description\nSystems Description Section\n787PED System - Emergency Power Assist System Pressure Bottle Assembly\nComponent Description\nDescription1.PurposeThe EPAS (Emergency Power Assist System) pressure bottle assembly holds pneumatic pressure to use as an energy source for emergency operation of the PED (Passenger Entry Door). The pressure bottle assembly holds compressed nitrogen pressurized to 2,900 to 3,000 PSIG (Pounds per Square Inch Gauge) at 70\u00b0F (21\u00b0C). When the EPAS (Emergency Power Assist System) is armed and you lift the door handle, a squib ruptures a disc in the pressure bottle assembly. The pneumatic pressure in the bottle discharges into the EPAS (Emergency Power Assist System) actuator to open the door.NOTE:The EPAS (Emergency Power Assist System) bottle is not refillable. It must be replaced after bottle operation.2.GeneralThe EPAS (Emergency Power Assist System) squib is a small electro-explosive device that breaks a diaphragm in the EPAS (Emergency Power Assist System) pressure bottle assembly.The squib is fired when the EPAS (Emergency Power Assist System) is armed and you lift the PED (Passenger Entry Door) handle. The squib is fired by a capacitor in the EPAS (Emergency Power Assist System) module. The squib releases the pneumatic pressure from the pressure bottle assembly into the EPAS (Emergency Power Assist System) actuator. This action helps the PED (Passenger Entry Door) open during emergency conditions. The disc will also self-rupture in a fire or when internal pressure is more than 5,500 PSIG (Pounds per Square Inch Gauge). Electrical current through the bridge wire activates the surrounding primer to fire the squib. The squib punctures the rupture disc to release the nitrogen gas to the discharge outlet.  A transducer attached to the bottle sends a signal through the EPAS (Emergency Power Assist System) module to show the status of the pressure in the bottle. The transducer is temperature-compensated so that it accurately measures the pressure in the storage vessel and also shows whether that pressure data is correct for the ambient temperature of the pressure reservoir.Figure\u00a01\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM PRESSURE BOTTLE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM PRESSURE BOTTLE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

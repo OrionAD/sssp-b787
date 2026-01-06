@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-15a-034b-a_014-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-15A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft EE Cooling Exhaust Overboard Exhaust (Skin Flush) Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft EE Cooling Exhaust Overboard Exhaust (Skin Flush) Shutoff Valve\nComponent Description\nDescription1.PurposeThe aft EE (Electronic Equipment) cooling exhaust overboard exhaust (skin flush) valve opens to send aft EE (Electronic Equipment) cooling exhaust air directly out of the airplane.2.GeneralThe valve is under the aft cargo floor and goes through the fuselage externally with a flush fit. The valve has a 7\u00a0in. (18\u00a0cm) bore. It uses a linear actuator to control the valve position. A manual drive tool can open or close it on the ground.The inlet to the valve is the outlet duct from the aft EE (Electronic Equipment) cooling exhaust fan. The parallel connection is to the duct that goes to the aft cargo heat valve. Usually, the skin flush valve opens to let some or all of the EE (Electronic Equipment) cooling exhaust air go directly out of the airplane instead of through the aft cargo heat valve. This helps to control the temperature of the aft cargo compartment.During the non-normal override/overboard and rotorburst modes, the valve goes to the full open position. The valve also goes open during the overboard mode. The overboard mode operates on the ground and when the airplane has less than 1 PSID (Pounds per Square Inch Differential) pressure external of the airplane for normal and non-normal conditions. This lets air go from the exhaust fan and out of the airplane. In this mode, the exhaust fan pulls cooling air through the equipment.The 28V (Volts)DC (Direct Current) power goes to the valve from a RPDU (Remote Power Distribution Unit). The CCS (Common Core System) controls the valve through a RDC (Remote Data Concentrator) and receives position data from the valve.Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYS - AFT EE COOLING EXHAUST OVBD EXHST (SKIN FLUSH) SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYS - AFT EE COOLING EXHAUST OVBD EXHST (SKIN FLUSH) SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

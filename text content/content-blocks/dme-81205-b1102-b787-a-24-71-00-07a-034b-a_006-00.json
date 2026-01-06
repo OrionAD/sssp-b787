@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-71-00-07a-034b-a_006-00",
+  "ata": "24",
+  "subAta": "71",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-71-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RPDS - DC Lightning Protection Unit \u2013 Component Description\nSystems Description Section\n787RPDS - DC Lightning Protection Unit\nComponent Description\nDescription1.PurposeThe DCLPU (DC Lightning Protection Unit)s supply lightning surge protection to some RPDU (Remote Power Distribution Unit)s.Figure\u00a01\u00a0\u00a0RPDS - DC LIGHTING PROTECTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RPDS - DC LIGHTING PROTECTION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

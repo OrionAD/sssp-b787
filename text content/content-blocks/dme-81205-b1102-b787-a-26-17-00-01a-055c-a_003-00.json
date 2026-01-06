@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-01a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-01A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System \u2013 Component Location\nSystems Description Section\n787Wheel Well Fire Detection System\nComponent Location\nDescription1.Left Main Wheel WellThere are six wheel well fire detectors in the left main wheel well ceiling.2.Right Main Wheel WellThere are six wheel well fire detectors in the right main wheel well ceiling.Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

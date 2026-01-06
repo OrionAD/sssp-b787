@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-06a-034b-a_013-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-06A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Electro-Mechanical Actuator \u2013 Component Description\nSystems Description Section\n787Spoiler and Speedbrake Control System - Electro-Mechanical Actuator\nComponent Description\nDescription1.PurposeEMA (Electro-Mechanical Actuator)s move the electrically operated spoilers up and down.2.GeneralSpoilers 4 and 5 on the left wing and spoilers 10 and 11 on the right wing are moved by an EMA (Electro-Mechanical Actuator) on each spoiler.The EMA (Electro-Mechanical Actuator) is a ballscrew actuator driven by an electric motor. Rotation of the motor drives a ballscrew actuator. Extension of the actuator causes the spoiler to move upward.The commands to the EMA (Electro-Mechanical Actuator)s are from the ACE (Actuator Control Electronics) modules to EMCU (Electric Motor Control Unit)s on the data buses. Each EMCU (Electric Motor Control Unit) controls an EMA (Electro-Mechanical Actuator) and spoiler in response to a command from the FCE (Flight Control Electronics) cabinets.The EMA (Electro-Mechanical Actuator) contains a brushless 650V (Volts)DC (Direct Current) electric motor with an integral electro-mechanical brake. The power-on brake on the electric motor holds the actuator when there is no spoiler command. The power-on brake also lets the actuator float to near the neutral position or be backdriven by the flaps if there is an electrical power loss.Each EMA (Electro-Mechanical Actuator) has a temperature sensor. If the motor overheats, the temperature sensor triggers a signal to remove power from the motor before the motor temperature can cause damage to structure and equipment.The motion of the EMA (Electro-Mechanical Actuator) is measured with a LVDT (Linear Variable Differential Transformer) and a spoiler panel resolver. The LVDT (Linear Variable Differential Transformer)s and spoiler panel resolvers provide position feedback to the EMCU (Electric Motor Control Unit).If there is a total failure of the fly-by-wire system, a direct path from the control wheel RVDT (Rotary Variable Differential Transformer) is provided for spoilers 4 and 11.The EMA (Electro-Mechanical Actuator) can be manually extended or retracted by removing the cap and using it as a turning tool.Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ELECTRO-MECHANICAL ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ELECTRO-MECHANICAL ACTUATOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ELECTRO-MECHANICAL ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ELECTRO-MECHANICAL ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

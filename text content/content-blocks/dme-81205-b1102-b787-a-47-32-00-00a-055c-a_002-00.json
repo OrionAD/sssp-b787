@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-00a-055c-a_002-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-00A-055C-A_002-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Control Valves \u2013 Component Location\nSystems Description Section\n787Control Valves\nComponent Location\nDescription1.FuselageThese NGS (Nitrogen Generation System) control system components are in the fuselage, in the right wing-to-body fairing:\u25cfFlow control valve\u25cfRam air control valve\u25cfTAT (Total Air Temperature) aspiration valve\u25cfMotor cooling SOV (Shutoff Valve)\u25cfGround cooling valve\u25cfStator cooling check valve.Figure\u00a01\u00a0\u00a0CONTROL VALVES - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

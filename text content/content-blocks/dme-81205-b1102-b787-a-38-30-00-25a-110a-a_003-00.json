@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-30-00-25a-110a-a_003-00",
+  "ata": "38",
+  "subAta": "30",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-30-00-25A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Waste Water System - Cabin Attendant Panel \u2013 Operation\nSystems Description Section\n787Waste Water System - Cabin Attendant Panel\nOperation\nDescription1.Cabin Services System DisplayThe waste tank quantity and operational condition show on the CAP (Cabin Attendant Panel). Cabin attendants select WASTE/WATER TANK STATUS to see the waste tank quantity. A pop-up display shows on the CAP (Cabin Attendant Panel) if a waste tank is full.Figure\u00a01\u00a0\u00a0WASTE WATER SYSTEM - CABIN ATTENDANT PANEL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WASTE WATER SYSTEM - CABIN ATTENDANT PANEL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

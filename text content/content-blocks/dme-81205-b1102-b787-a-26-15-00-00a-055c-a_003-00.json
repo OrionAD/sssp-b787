@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-15-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "15",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-15-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Fire Detection System \u2013 Component Location\nSystems Description Section\n787APU Fire Detection System\nComponent Location\nDescription1.APU CompartmentAPU (Auxiliary Power Unit) fire detectors are in the APU (Auxiliary Power Unit) compartment. One detector is on the vertical APU (Auxiliary Power Unit) mount, one detector is on the forward APU (Auxiliary Power Unit) firewall, and one detector is on the left APU (Auxiliary Power Unit) access door.Figure\u00a01\u00a0\u00a0APU FIRE DETECTION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE DETECTION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

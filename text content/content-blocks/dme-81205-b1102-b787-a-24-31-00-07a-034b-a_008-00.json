@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-07a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-07A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Vent Tube Assembly \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Vent Tube Assembly\nComponent Description\nDescription1.PurposeThe battery vent tube assembly connects the battery enclosure to the vent on the skin of the airplane. When the battery pressure burst disk opens because of a battery event, the gas goes into the vent tube assembly and then overboard.LINE 15, 22 PRE B787-81205-SB240064-00;\nFigure\u00a01\u00a0\u00a0BATTERIES - BATTERY VENT TUBE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY VENT TUBE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\nFigure\u00a02\u00a0\u00a0BATTERIES - BATTERY VENT TUBE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY VENT TUBE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;LINE 15, 22 PRE B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

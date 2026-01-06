@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-83a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-83A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Extended Faults \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Faults Reports - Extended Faults\nOperation\nDescription1.GeneralThe CABIN FAULTS REPORTS - EXTENDED FAULTS menu gives a list of different fault reports. These are the fault reports and menu options:\u25cfQUICK TEST FAULTS-MASKED & UNMASKED\u25cfALL TEST FAULTS-MASKED & UNMASKED\u25cfQUICK TEST FAULTS-UNCONFIGURED\u25cfALL TEST FAULTS-UNCONFIGURED\u25cfQUICK TEST REDUNDANT FAULTS\u25cfALL TEST REDUNDANT FAULTS.The screens for the extended faults are the same as these:\u25cfCABIN FAULTS REPORTS - QUICK TEST FAULTS\u25cfCABIN FAULTS REPORTS - ALL TEST FAULTS.2.Masked and Unmasked FaultsMasked faults do not normally show because they do not normally change the function of the cabin configuration. These are masked faults:\u25cfFaults on an interface that is set to masked in the CDB (Configuration Database)\u25cfLRU (Line Replaceable Unit) internal failures on interface ports that are not specified in the CDB (Configuration Database).Use these CABIN FAULTS REPORTS - EXTENDED FAULTS menus to show masked faults:\u25cfQUICK TEST FAULTS-MASKED & UNMASKED\u25cfALL TEST FAULTS-MASKED & UNMASKED.Unmasked faults show in the CABIN FAULTS REPORTS menu for ALL TEST and QUICK TEST because they do change the function of the cabin configuration.3.Unconfigured FaultsUnconfigured faults are those faults that identify equipment on the airplane but are not specified in the CDB (Configuration Database). Unconfigured faults do not normally show because they do not normally change the function of the cabin configuration.Use these CABIN FAULTS REPORTS - EXTENDED FAULTS menus to show unconfigured faults:\u25cfQUICK TEST FAULTS-UNCONFIGURED\u25cfALL TEST FAULTS-UNCONFIGURED.4.Redundant FaultsRedundant faults are faults for redundant circuits or an end-of-life condition.Redundant faults do not change the system function. A fault for a redundant circuit does not have a change the system function until the other circuit has a fault. Other types of redundant faults show that LED (Light Emitting Diode) lights are at the end of life. An LED (Light Emitting Diode) light in this condition will slowly degrade until the condition becomes noticeable.Use these CABIN FAULTS REPORTS - EXTENDED FAULTS menus to show redundant faults:\u25cfQUICK TEST REDUNDANT FAULTS\u25cfALL TEST REDUNDANT FAULTS.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - EXTENDED FAULTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN FAULTS REPORTS - EXTENDED FAULTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

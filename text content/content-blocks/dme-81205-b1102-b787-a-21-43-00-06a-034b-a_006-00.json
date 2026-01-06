@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-06a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Supply Duct Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Supply Duct Temperature Sensor\nComponent Description\nDescription1.PurposeThe forward cargo heat supply duct temperature sensor measures the heat of hot supply air downstream of the in-line forward cargo heat electric heater.2.GeneralThe forward cargo heat supply duct temperature sensor measures the heat of the supply air downstream of the in-line electric heater. The CCS (Common Core System) gets temperature data from the sensor to control the heater. An overheat condition in the duct can cause the heater to go off. When an overheat condition occurs, the heater goes off, and an EICAS (Engine Indication and Crew Alerting System) status message shows.The duct temperature sensor gets 5V (Volts)DC (Direct Current) power from a RDC (Remote Data Concentrator) to sense temperature.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT SUPPLY DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT SUPPLY DUCT TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

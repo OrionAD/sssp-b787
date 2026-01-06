@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-13-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "13",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-13-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Smoke Detection - Lavatory Smoke Detector \u2013 Component Description\nSystems Description Section\n787Lavatory Smoke Detection - Lavatory Smoke Detector\nComponent Description\nDescription1.PurposeThe lavatory smoke detector monitors the lavatories for smoke and high temperature.2.LocationA lavatory smoke detector is in the ceiling of each lavatory.3.Physical DescriptionEach lavatory smoke detector has these assembly parts:\u25cfLED (Light Emitting Diode) status light \u25cfSelf-test button \u25cfSmoke detector horn \u25cfHorn cancel button\u25cfLabyrinth assembly (internal)\u25cfMCU (Microprocessor Control Unit) (internal)\u25cfTemperature sensors (2). Figure\u00a01\u00a0\u00a0LAVATORY SMOKE DETECTION - LAVATORY SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY SMOKE DETECTION - LAVATORY SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

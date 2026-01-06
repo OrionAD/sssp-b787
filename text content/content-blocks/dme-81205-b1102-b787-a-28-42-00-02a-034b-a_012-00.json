@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-42-00-02a-034b-a_012-00",
+  "ata": "28",
+  "subAta": "42",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-42-00-02A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Pressure Indicating System - Fuel Pump Pressure Switch \u2013 Component Description\nSystems Description Section\n787Fuel Pressure Indicating System - Fuel Pump Pressure Switch\nComponent Description\nDescription1.PurposeThe fuel pump pressure switches monitor fuel pump pressure for these pumps:\u25cfBoost pumps (4)\u25cfOJ (Override/Jettison) pumps (2)\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump.2.GeneralEach fuel pump has a pressure switch. These fuel pump pressure switches control pressure indication lights on the FCP (Fuel Control Panel) in the flight deck. When low fuel pump pressure is sensed, the applicable PRESS light comes on. The APU (Auxiliary Power Unit)DC (Direct Current) fuel pump does not have a pressure light indication. 3.Physical DescriptionThe fuel pump pressure switch is a gauge type switch. This is because the top part of the switch is open to external air. The switch measures the difference between external air pressure and fuel line pressure. The switch gives a pump outlet pressure signal.The switches operate on a pressure increase of 5 to 7 PSI (Pounds per Square Inch) and a pressure decrease of 3 to 6 PSI (Pounds per Square Inch).Figure\u00a01\u00a0\u00a0FUEL PRESSURE INDICATING SYSTEM - FUEL PUMP PRESSURE SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL PRESSURE INDICATING SYSTEM - FUEL PUMP PRESSURE SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

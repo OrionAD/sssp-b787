@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-35a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-35A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Ram Air Inlet and Outlet Doors \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Ram Air Inlet and Outlet Doors\nComponent Description\nDescription1.PurposeThe ram air inlet and outlet doors opens to let cooling air go to the HX (Heat Exchanger)s.2.GeneralThe RAI (Ram Air Inlet) door is in the RAI (Ram Air Inlet) duct near its opening in the fuselage. The ram air outlet door is in the aft end of the ram air outlet duct and opens through the fuselage. Each door has a linear actuator to control the movement of the door. The actuator is controlled by the PCU (Pack Control Unit).The RAI (Ram Air Inlet) door opens to get external air through the HX (Heat Exchanger)s. The ram air outlet door opens to let the ram air flow through the HX (Heat Exchanger)s and out of the airplane. The PCU (Pack Control Unit) controls the positions of the RAI (Ram Air Inlet) and outlet doors to control the quantity of ram air flow through the HX (Heat Exchanger)s. Movement of the ram air inlet and outlet doors controls these:\u25cfPECS (Power Electronics Cooling System) liquid temperature\u25cfACM (Air Cycle Machine) compressor outlet temperature \u25cfSecondary HX (Heat Exchanger) outlet temperature\u25cfFCAC (Forward Cargo Air Conditioning) liquid loop temperature\u25cfPack outlet temperature after the ACM (Air Cycle Machine) bypass valve and the LLV (Low Limit Valve) are out of authority.The positions of the RAI (Ram Air Inlet) door and ram air outlet door are controlled to minimize drag and to avoid unstable airflow in the ram air duct. For some circumstances, this control schedule is changed to make sure that these conditions are true:\u25cfThere is sufficient cooling air to the NGS (Nitrogen Generation System)\u25cfThere is correct CAC (Cabin Air Compressor) motor cooling flow\u25cfThe load on the exit door is not too high.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMP. CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMP. CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOORS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOORS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - RAM AIR INLET AND OUTLET DOORS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-12-00-10a-034b-a_010-00",
+  "ata": "23",
+  "subAta": "12",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-12-00-10A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "VHF Communication System - Tuning Control Panel \u2013 Component Description\nSystems Description Section\n787VHF Communication System - Tuning Control Panel\nComponent Description\nDescription1.General DescriptionThe TCP (Tuning Control Panel) lets you control many airplane systems from one location in the flight compartment.These are the properties of the TCP (Tuning Control Panel):\u25cfHeight: 6.375\u00a0in. (161.92\u00a0mm)\u25cfWidth: 5.750\u00a0in. (146.05\u00a0mm)\u25cfLength: 5.588\u00a0in. (141.94\u00a0mm)\u25cfWeight: 4.5\u00a0lb (2.04\u00a0kg)\u25cfOne circular 100-pin connector on the rear of the unit.2.Controls and IndicationsThe mode select switches at the top of the TCP (Tuning Control Panel) give you access to menus to control these systems or functions:\u25cfVHF \u2013VHF (Very High Frequency) communication system\u25cfHF \u2013HF (High Frequency) communication system\u25cfSAT \u2013SATCOM (Satellite Communication) system\u25cfCAB \u2013CIS (Cabin Interphone System)\u25cfGPWS \u2013GPWS (Ground Proximity Warning System)/terrain avoidance warning functions\u25cfWXR \u2013WXR (Weather Radar) function\u25cfXPDR \u2013ATC (Air Traffic Control)/traffic collision avoidance functions.There are four LSK (Line Select Key)s on each side of the menu screen. You use the LSK (Line Select Key)s to move data from the scratchpad or to make a selection on a menu.A numeric keypad lets you put data into the scratchpad area of the menu screens.The transfer (XFR) key switch lets you move data between the STANDBY and ACTIVE windows and tunes the radio to the new frequency.The PREV PAGE/NEXT PAGE switches let you see the next or the previous pages on menus with many pages.The STEP up/down rocker switch lets you control a frequency list for the VHF (Very High Frequency) and the HF (High Frequency) radios.The NAV switch lets you see the NAV page. This gives you access to alternate navigation functions.The MENU switch lets you see the MENU page, which gives you access to other system control functions.The PANEL OFF switch controls power to the panel.Figure\u00a01\u00a0\u00a0VHF COMMUNICATION SYSTEM - TUNING CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - TUNING CONTROL PANEL - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0VHF COMMUNICATION SYSTEM - TUNING CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VHF COMMUNICATION SYSTEM - TUNING CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

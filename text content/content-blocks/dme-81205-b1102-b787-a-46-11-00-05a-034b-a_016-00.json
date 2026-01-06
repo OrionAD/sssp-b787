@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-05a-034b-a_016-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-05A-034B-A_016-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EFB - Terminal Wireless LAN Unit Module \u2013 Component Description\nSystems Description Section\n787EFB - Terminal Wireless LAN Unit Module\nComponent Description\nDescription1.GeneralThe TWLU (Terminal Wireless LAN Unit) module connects to the TWLU (Terminal Wireless LAN Unit) antenna. The TWLU (Terminal Wireless LAN Unit) module changes digital signals to RF (Radio Frequency) signals for transmission. When it receives RF (Radio Frequency) signals, the TWLU (Terminal Wireless LAN Unit) module changes them to digital signals.The TWLU (Terminal Wireless LAN Unit) module is the same as the CWLU (Crew Wireless LAN Unit) module. They are interchangeable. They have different software.The TWLU (Terminal Wireless LAN Unit) module gets the next airport data from FMCF (Flight Management Computer Function). The module uses the airport data and the CIS (Crew Information System)AMI (Airline Modifiable Information) to determine these:\u25cfAirport\u25cfCountry\u25cfSignal strength\u25cfChannels used.The CSM (Controller Server Module), in the core network cabinet, sends the security data from the OAS (Onboard Authentication Service) to check security of the TWLU (Terminal Wireless LAN Unit) connection.You use the ODLF (Onboard Data Load Function) to move a LSAP (Loadable Software Airplane Part) from the core network FSM (File Server Module) to the TWLU (Terminal Wireless LAN Unit) module.2.Physical DescriptionThe TWLU (Terminal Wireless LAN Unit) module has six captive screws.The TWLU (Terminal Wireless LAN Unit) module has one electrical connector that has two parts (J1-A, J1-B) and one antenna connector (J2).These are the dimensions of the TWLU (Terminal Wireless LAN Unit):\u25cfLength: 11.5\u00a0in. (29.2\u00a0cm)\u25cfWidth: 6.85\u00a0in. (17.40\u00a0cm)\u25cfHeight: 2.5\u00a0in. (6.4\u00a0cm).The TWLU (Terminal Wireless LAN Unit) module weighs 6\u00a0lb (3\u00a0kg).There are no indications on the front panel of the TWLU (Terminal Wireless LAN Unit).Figure\u00a01\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

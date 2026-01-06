@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-01a-110a-a_007-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-01A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System \u2013 Operation\nSystems Description Section\n787Ground Crew Call System\nOperation\nDescription1.Ground Crew Call to the Flight DeckThe ground crew uses the FLIGHT DECK CALL SW (switch) on the P40 panel to send a call signal to the flight deck. These are the related flight deck indications:\u25cfACP (Audio Control Panel) FLT (flight interphone) CALL light\u25cfEICAS (Engine Indication and Crew Alerting System) message\u25cfAural chime.The indications go off when you push the FLT switch on the ACP (Audio Control Panel).2.Ground Crew Call From the Flight DeckYou use the TCP (Tuning Control Panel) or the FDH (Flight Deck Handset) to send a call signal to the ground crew.The CAB select key on the TCP (Tuning Control Panel) shows the CABIN INTERPHONE main page. You use the GND CALL line select key or enter the ground call station code to make the call. You can also enter the ground call station code on the FDH (Flight Deck Handset).The ground crew call operates the ground crew call horn in the nose wheel well.Figure\u00a01\u00a0\u00a0GROUND CREW CALL SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

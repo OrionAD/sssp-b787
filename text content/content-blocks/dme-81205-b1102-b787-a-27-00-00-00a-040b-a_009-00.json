@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-00-00-00a-040b-a_009-00",
+  "ata": "27",
+  "subAta": "00",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-00-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Flight Controls \u2013 General System Description\nSystems Description Section\n787Flight Controls\nGeneral System Description\nDescription1.GeneralThree main applications make up the IFCS (Integrated Flight Controls System):\u25cfPFCF (Primary Flight Control Function)\u25cfHLF (High Lift Function)\u25cfAFF (Autoflight Function).The PFCF (Primary Flight Control Function) controls these surfaces:\u25cfElevators\u25cfStabilizer\u25cfRudder\u25cfSpoilers\u25cfFlaperons\u25cfAilerons.The HLF (High Lift Function) increases the camber of the wing to improve performance at low speed and stall characteristics. The wing camber increases by extending the slats and flaps and by drooping the ailerons, flaperons, and spoilers.The AFF (Autoflight Function) automatically controls and provides FD (Flight Director) guidance of the airplane to selected flight path and airspeed targets.The PFCF (Primary Flight Control Function), HLF (High Lift Function), and AFF (Autoflight Function) use flight deck equipment, electronics, computers, sensors, and actuation components associated with controlling the flight control surfaces.2.DescriptionThe flight control surfaces control the airplane attitude in the three axes. Two elevators and one movable horizontal stabilizer control the airplane pitch in the lateral axis.Two ailerons, two flaperons, and 14 spoiler panels control the airplane roll in the longitudinal axis.A rudder controls the airplane yaw in the vertical axis.These flight control surfaces change the camber of the wing:\u25cf12 slats\u25cf14 spoilers\u25cfFour flaps\u25cfTwo ailerons\u25cfTwo flaperons\u25cfTwo Krueger flaps.Figure\u00a01\u00a0\u00a0FLIGHT CONTROLS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT CONTROLS - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT CONTROLS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT CONTROLS - GENERAL SYSTEM DESCRIPTIONFigure\u00a03\u00a0\u00a0SYNOPTIC - FLIGHT CONTROLS (27-00)\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FLIGHT CONTROLS (27-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

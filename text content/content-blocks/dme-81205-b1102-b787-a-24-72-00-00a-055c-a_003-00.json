@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-72-00-00a-055c-a_003-00",
+  "ata": "24",
+  "subAta": "72",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-72-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Current Return Network \u2013 Component Location\nSystems Description Section\n787Current Return Network\nComponent Location\nDescription1.GeneralThe CRN (Current Return Network) has these components:\u25cfBars\u25cfStraps\u25cfWiring\u25cfTie brackets.CRN (Current Return Network) cables are green in color.NOTE:The terminal blocks for the CRN (Current Return Network) are color-coded. This designates the wire size only. More information about the CRN (Current Return Network) is in the SWPM (Standard Wiring Practices Manual).Figure\u00a01\u00a0\u00a0CURRENT RETURN NETWORK - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CURRENT RETURN NETWORK - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

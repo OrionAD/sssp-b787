@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-68a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-68A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Engine Fuel Shutoff Valve Body and Driveshaft \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Engine Fuel Shutoff Valve Body and Driveshaft\nComponent Description\nDescription1.PurposeThe engine fuel shutoff (spar) valve lets fuel go to the engine.2.GeneralThere is an engine fuel shutoff valve for each engine. The valve body is in the main fuel tank and connects two fuel manifolds. An engine fuel shutoff valve actuator moves the valve. The actuator attaches to the wing rear spar with an engine fuel shutoff valve adapter.These flight deck switches control the valve:\u25cfFuel control switch (P10 panel)\u25cfFire switch (P5 panel)\u25cfStart switch (P5 panel). The start switch controls the valve for the FRTT (Fuel Return To Tank) function when the airplane is on the ground.3.Physical DescriptionThe engine fuel shutoff valve is a motor-operated ball valve with these components:\u25cfValve body\u25cfDriveshaft.The valve body is aluminum alloy. The driveshaft connects the valve assembly to the valve actuator and adapter. There is a universal joint at the end of the driveshaft that connects to the valve. There is also a universal joint at the other end of the driveshaft. This end of the driveshaft connects to an aluminum mounting plate in the fuel tank. The mounting plate has studs that go through the spar. The adapter is on the external face of the spar, at the mounting studs.The driveshaft is normally connected to the valve body. But, if you remove an installation pin, you can easily disconnect the driveshaft from the valve body.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - ENGINE FUEL SHUTOFF VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - ENGINE FUEL SHUTOFF VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

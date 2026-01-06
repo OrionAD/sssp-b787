@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-00-00-26a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "00",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-00-00-26A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fire Protection - Engine Fire Control Panel \u2013 Component Description\nSystems Description Section\n787Fire Protection - Engine Fire Control Panel\nComponent Description\nDescription1.GeneralThe engine fire control panel gives control and indication to the engine fire detection and extinguishing systems.2.Functional DescriptionThe engine fire control panel has a fire switch for each engine and a discharge light for each fire bottle. The control panel has a fire override switch for each engine fire switch. The fire override switch manually unlocks the engine fire switch so that it can be pulled.You can pull the engine fire switch when it is unlocked.There are three conditions that unlock an engine fire switch:\u25cfWhen a fire occurs, a solenoid electrically unlocks the related switch\u25cfTo unlock the switch manually, push the fire override switch\u25cfWhen the related fuel control switch is in the CUTOFF position, a solenoid electrically unlocks the related switch.Figure\u00a01\u00a0\u00a0FIRE PROTECTION - ENGINE FIRE CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FIRE PROTECTION - ENGINE FIRE CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

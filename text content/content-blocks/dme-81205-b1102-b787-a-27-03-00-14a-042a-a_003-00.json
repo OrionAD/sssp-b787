@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-14a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-14A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Secondary Mode Indication \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Secondary Mode Indication\nDescription of Function\nDescription1.GeneralThe HLF (High Lift Function) secondary indication operation shows below the landing gear indication on the right side of the EICAS (Engine Indication and Crew Alerting System) display. The indications show as four white bars. The LE (Leading Edge) devices and the TE (Trailing Edge) flaps show surface positions for both wings.2.Functional DescriptionThe HLF (High Lift Function) secondary mode indication shows when the flaps or slats are in the HLF (High Lift Function) secondary mode. The HLF (High Lift Function) secondary mode has separate indications for slats and flaps. The indication is removed when the flaps and slats are fully retracted. When the flaps or slats extend, two white tapes show for the slats and two white tapes for the flaps. The slat tapes fill the indication from the bottom upward and the flap tapes fill the indication from the top downward. A command bar and detent number show the selected flap lever position. When you move the flap lever, the flap lever detent number and command bar show. While the flaps and slats are moving, the command bar and detent number are magenta. When the flaps and slats are at the commanded position, the command bar and detent number are green. The secondary mode indication is removed 10 seconds after the flaps and slats fully retract.The ACE (Actuator Control Electronics)s in the four FCE (Flight Control Electronics) cabinets send excitation power to the four flap lever position sensors. The flap lever position sensors send an analog signal of flap lever position to the four ACE (Actuator Control Electronics)s. The ACE (Actuator Control Electronics)s convert this analog signal to digital and send it to the three FCM (Flight Control Module)s. The FCM (Flight Control Module)s send the flap command position data to the DCAF (Display and Crew Alerting Function). The FCM (Flight Control Module)s use this data to calculate flap position commands and send this data to the ACE (Actuator Control Electronics)s to control the TE (Trailing Edge) flaps.A Load Relief message shows to the right of the flap indication when airspeed is too high for the current slat position. The LE (Leading Edge) slats move from the extend position to the mid position. The Load Relief message cancels when the airspeed is correct for the current LE (Leading Edge) slat position. The secondary mode indications show the same for either or both systems being driven hydraulically or electrically.Flap extension is limited to 20 units by the FCOM (Flight Crew Operating Manual).Slat extension is commanded to the full extension position only, unless a load relief condition exists. Then it will retract to the mid position.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - SECONDARY MODE INDICATION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - SECONDARY MODE INDICATION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

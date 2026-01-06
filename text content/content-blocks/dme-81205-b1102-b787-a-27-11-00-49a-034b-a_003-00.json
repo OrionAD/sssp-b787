@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-49a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-49A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Flaperon \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Flaperon\nComponent Description\nDescription1.PurposeThe flaperon moves on a hinge at the trailing edge of the wing to do these functions:\u25cfGive roll control around the longitudinal axis of the airplane\u25cfHelp high lift operation\u25cfHelp speedbrake operation.27-11-24 FLAPERON - Illustration (Photographs), MTP B787-A-27-11-24-01A-911E-T2.Physical DescriptionEach flaperon is made of a composite material and weighs 287\u00a0lb (130\u00a0kg).Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - FLAPERON - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

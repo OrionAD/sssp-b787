@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-63-00-03a-034b-a_001-00",
+  "ata": "25",
+  "subAta": "63",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-63-00-03A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Signaling Equipment - Portable Emergency Locator Transmitter \u2013 Component Description\nSystems Description Section\n787Emergency Signaling Equipment - Portable Emergency Locator Transmitter\nComponent Description\nDescription1.GeneralA portable ELT (Emergency Locator Transmitter) is required for overwater operations certification.The portable ELT (Emergency Locator Transmitter)s are programmable and require a choice of country code. This is so that the portable ELT (Emergency Locator Transmitter) can be recognized by search and rescue satellite systems in an emergency. The portable ELT (Emergency Locator Transmitter) transmits a distress signal that can be detected and located by search and rescue organizations.2.LocationThe portable ELT (Emergency Locator Transmitter)s can be installed in these general stowage locations:\u25cfAMOD (Attendant Module)s\u25cfClosets\u25cfGalleys\u25cfLavatories\u25cfLife rafts\u25cfOFCR (Overhead Flight Crew Rest)\u25cfPassenger compartment stowage boxes.3.Physical DescriptionThe portable ELT (Emergency Locator Transmitter) is a compact, buoyant, and automatic unit. The portable ELT (Emergency Locator Transmitter) typically has these parts:\u25cfAntenna\u25cfBattery (not shown)\u25cfControl panel\u25cfLanyard\u25cfTransmitter (not shown).4.OperationThe portable ELT (Emergency Locator Transmitter)s can be triggered manually or automatically by an internal water sensor or by an internal GCS (Ground Crash Sensor).The portable ELT (Emergency Locator Transmitter)s transmit on these frequencies:\u25cf121.5 MHz (Megahertz)\u25cf243 MHz (Megahertz)\u25cf406 MHz (Megahertz).LINE 15, 22 POST-001~POST-999 SB B787-81205-SB250303-00;\nFigure\u00a01\u00a0\u00a0Emergency Signaling Equipment - Portable Emergency Locator Transmitter - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Emergency Signaling Equipment - Portable Emergency Locator Transmitter - Component DescriptionLINE 15, 22 PRE SB B787-81205-SB250303-00;\nFigure\u00a02\u00a0\u00a0Emergency Signaling Equipment - Portable Emergency Locator Transmitter - Component Description\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0Emergency Signaling Equipment - Portable Emergency Locator Transmitter - Component DescriptionLINE 15, 22;LINE 15, 22 POST-001~POST-999 SB B787-81205-SB250303-00;LINE 15, 22 PRE SB B787-81205-SB250303-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

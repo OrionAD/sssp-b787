@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-30-00-30a-040b-a_011-00",
+  "ata": "38",
+  "subAta": "30",
+  "system": "Water/Waste",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-30-00-30A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Waste Water System \u2013 General System Description\nSystems Description Section\n787Waste Water System\nGeneral System Description\nDescription1.GeneralThe waste water system has left and right systems for gray water drain and waste removal. Each system uses an electric vacuum blower to pull the waste material to the tank while on the ground or at low altitude. At higher altitudes, the difference between internal and external pressure supplies the vacuum to pull the waste material into the tank. Each system has a waste tank to hold the waste material removed from the lavatories and galleys. The tanks have quantity sensors. Quantity data appears on the CAP (Cabin Attendant Panel). During servicing operations, waste goes through drain valves to a fitting at the service panel.2.Components and InterfacesThe two waste water systems are the same. These are the components of each system:\u25cfLavatory GWIV (Gray Water Interface Valve)\u25cfGalley GWIV (Gray Water Interface Valve)\u25cfToilet assembly\u25cfWaste drain valve\u25cfToilet flush switch\u25cfVacuum blower\u25cfVacuum check valve\u25cfWaste tank liquid separator\u25cfWaste drain valve\u25cfWaste tank rinse fitting assembly\u25cfWaste tank rinse nozzle\u25cfWaste tank inlet\u25cfWaste tank point level sensor\u25cfWaste tank continuous level sensor\u25cfWaste service panel\u25cfWaste tank.These are the fluid lines and their functions:\u25cfTrunk line to waste tank\u25cfToilet connections to main line\u25cfSink connections to main line\u25cfWaste disposal connections to main line\u25cfRinse nipple at waste service panel\u25cfTank connection to waste drain valve\u25cfService panel drain valve connection to the two waste drain valves\u25cfPotable water connections to the toilet rinse valves.There is a vacuum line that connects the vacuum blower and external vent to the waste tank. This line also has a check valve to isolate the two vacuum sources from each other.3.System DescriptionThe gray water and the waste water systems have the same function and operation. A vacuum line connects to the air outlet of the waste tank. The vacuum in the waste tank pulls the gray water or waste material into the waste tank through the waste drain lines. Gray water goes into the drain lines through the GWIV (Gray Water Interface Valve)s. Other waste material goes into the drain line through a flush valves operated by a flush sensor/switches. The toilet flush sequence includes a rinse cycle.The water/waste control function in the CCR (Common Computing Resource) cabinets controls the system. If a lavatory waste tank is full, the toilets will not flush. Draining and servicing the tank is required to restore operation.Each waste tank has a waste drain system that connects through its waste drain valve to a drain valve at the waste service panel for use during ground servicing. There is a waste tank rinse system for use by ground service personnel to flush the tank to clean it.Figure\u00a01\u00a0\u00a0SYNOPTIC - VACUUM WASTE SYSTEM (38-30)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - VACUUM WASTE SYSTEM (38-30)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

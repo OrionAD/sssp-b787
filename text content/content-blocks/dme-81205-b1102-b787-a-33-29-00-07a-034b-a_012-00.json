@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-07a-034b-a_012-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-07A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFCR Stair Light and Night Light \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFCR Stair Light and Night Light\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) stair light gives low-level lighting to the stairs. The OFCR (Overhead Flight Crew Rest) night lights give low-level lighting to the entry areas.2.Physical DescriptionThe stair lights are under the steps in the entry to the rest area. Each stair light is a LED (Light Emitting Diode). If the light fails, you must change the assembly.The night lights are on the wall in the entry to the rest area. The night light is an LED (Light Emitting Diode). If the light fails, you must change the assembly.The stair lights and night lights are controlled by the PSM (Passenger Service Module)s. The PSM (Passenger Service Module)s give a ground or open signal to control the light. There is no switch to control the lights.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFCR STAIR LIGHT AND NIGHT LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFCR STAIR LIGHT AND NIGHT LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

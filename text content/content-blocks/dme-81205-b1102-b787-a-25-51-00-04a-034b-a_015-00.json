@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-51-00-04a-034b-a_015-00",
+  "ata": "25",
+  "subAta": "51",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-51-00-04A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "OFCR - Seat \u2013 Component Description\nSystems Description Section\n787OFCR - Seat\nComponent Description\nDescription1.PurposeThe OFCR (Overhead Flight Crew Rest) seat gives a secondary flight crew member a place to sit.2.GeneralThere is a seat at the top of the OFCR (Overhead Flight Crew Rest) entrance enclosure module that faces aft. The seat has a seat harness and a bottom that can retract.Figure\u00a01\u00a0\u00a0OFCR - SEAT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OFCR - SEAT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

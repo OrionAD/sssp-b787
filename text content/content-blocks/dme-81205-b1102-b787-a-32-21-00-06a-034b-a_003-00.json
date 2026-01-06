@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-21-00-06a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "21",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-21-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear - NLG Pressure Transducer Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear - NLG Pressure Transducer Shutoff Valve\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) pressure transducer shutoff valve isolates strut gas pressure from the nose gear pressure transducers.Nitrogen is in the top part of the strut, and hydraulic fluid is in the bottom part of the strut. Seals keep the nitrogen and hydraulic fluid in the strut. A shutoff valve at the top of the strut next to the pressure transducer shutoff valve connects strut gas pressure to a manifold.This valve would be put in the shutoff position if you were to remove a pressure transducer.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR - NLG PRESSURE TRANSDUCER SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR - NLG PRESSURE TRANSDUCER SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

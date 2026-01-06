@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-09a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-09A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Interior Doors - EE Bay Access Hatch \u2013 Component Description\nSystems Description Section\n787Interior Doors - EE Bay Access Hatch\nComponent Description\nDescription1.PurposeThe EE (Electronic Equipment) bay access hatch gives access to the forward EE (Electronic Equipment) bay. The hatch is in the floor of the door 1 entry area.The hatch has hinges on the inboard edge. It has a locking latch mechanism on the passenger side of the hatch and a handle on the EE (Electronic Equipment) bay side.Figure\u00a01\u00a0\u00a0INTERIOR DOORS - EE BAY ACCESS HATCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS - EE BAY ACCESS HATCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

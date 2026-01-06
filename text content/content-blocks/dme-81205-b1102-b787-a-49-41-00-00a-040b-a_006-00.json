@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-41-00-00a-040b-a_006-00",
+  "ata": "49",
+  "subAta": "41",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-41-00-00A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Ignition System \u2013 General System Description\nSystems Description Section\n787APU Ignition System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) ignition system has these components:\u25cfAPU (Auxiliary Power Unit) ignition exciter \u25cfAPU (Auxiliary Power Unit) ignition leads (2)\u25cfAPU (Auxiliary Power Unit) igniter plugs (2).The APU (Auxiliary Power Unit) ignition system has these interfaces:\u25cfAPU (Auxiliary Power Unit) selector switch\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfBPCU (Bus Power Control Unit)\u25cfCMSC (Common Motor Start Controller) (3)\u25cfFuel module\u25cfASG (APU Starter Generator)s (2)\u25cfAPU (Auxiliary Power Unit) air inlet door\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve.The APU (Auxiliary Power Unit) ignition system has an interface with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFuel management function.The APU (Auxiliary Power Unit) ignition system interfaces with the core network to communicate with the UMD (Universal Maintenance Device).2.System DescriptionTo start the APU (Auxiliary Power Unit), set the APU (Auxiliary Power Unit) selector switch on the P5 electrical panel to the START position, then release the switch. From the START position, the switch is spring-loaded to the ON position. The APUC (Auxiliary Power Unit Controller) controls the start sequence. The APUC (Auxiliary Power Unit Controller) sends a signal to the inlet door and the APU (Auxiliary Power Unit) fuel shutoff valve to open.There are two ASG (APU Starter Generator)s. Only one is necessary to start the APU (Auxiliary Power Unit). There are three CMSC (Common Motor Start Controller)s available for an APU (Auxiliary Power Unit) start. Only one is necessary to start the APU (Auxiliary Power Unit). The APUC (Auxiliary Power Unit Controller) sends an APU (Auxiliary Power Unit) start signal to the BPCU (Bus Power Control Unit). The BPCU (Bus Power Control Unit) selects a CMSC (Common Motor Start Controller) and an ASG (APU Starter Generator). The APUC (Auxiliary Power Unit Controller) sends the signal to the CMSC (Common Motor Start Controller) to apply power to the ASG (APU Starter Generator). The ASG (APU Starter Generator) turns the APU (Auxiliary Power Unit) engine for the APU (Auxiliary Power Unit) start.At a specified speed, the APUC (Auxiliary Power Unit Controller) makes sure that fuel flows to the fuel manifold. At the same time, it also energizes the APU (Auxiliary Power Unit) ignition exciter. The exciter energizes one of the two APU (Auxiliary Power Unit) igniter plugs. (If ignition does not occur, the other igniter comes on 12 seconds later.)The igniter burns the fuel and air mixture. When the APUC (Auxiliary Power Unit Controller) senses that ignition occurs, it de-energizes the igniter and the APU (Auxiliary Power Unit) speed continues to increase. Fuel continues to go to the fuel manifolds.When the APU (Auxiliary Power Unit) gets to the starter cutout speed, the APUC (Auxiliary Power Unit Controller) sends a signal to stop the ASG (APU Starter Generator) and de-energize the ignition exciter.The APU (Auxiliary Power Unit) also has an automatic start function. The BPCU (Bus Power Control Unit) sends a signal to the APUC (Auxiliary Power Unit Controller) to start the APU (Auxiliary Power Unit) when the APU (Auxiliary Power Unit) is necessary for the airplane electrical load.Figure\u00a01\u00a0\u00a0APU IGNITION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU IGNITION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-05a-110a-a_006-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-05A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function - Quick Report \u2013 Operation\nSystems Description Section\n787Airplane Condition Monitoring Function - Quick Report\nOperation\nDescription1.GeneralThe quick report page gives you a time history for a group of signals. The quick report results show on the EFB (Electronic Flight Bag)DU (Display Unit) or the UMD (Universal Maintenance Device) during data collection.You can select these parameters for the quick report:\u25cfReport title\u25cfSignal collection rate\u25cfCollection signals.You can identify up to seven collection signals for data collection.The date and time will show when the report results show.Command buttons show at the bottom of the display.2.Start and StopSelect START to cause the quick report function to collect data. The report collects and shows 60 values for each collection signal.Select STOP to stop the data collection before all 60 values are collected.3.Search and Delete ParametersSelect SEARCH PARAMETER to add a collection signal to the list.Select DELETE PARAMETER to delete a collection signal from the list.4.Clear ReportSelect CLEAR REPORT to clear the current quick report specifications.5.PrintSelect PRINT to send the quick report to the flight compartment printer.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - QUICK REPORT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - QUICK REPORT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

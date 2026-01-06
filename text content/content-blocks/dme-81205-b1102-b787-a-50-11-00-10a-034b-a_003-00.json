@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-10a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Forward and Aft Cargo Compartment Floor Panel \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Forward and Aft Cargo Compartment Floor Panel\nComponent Description\nDescription1.PurposeThe forward and aft cargo compartment floor panels let ground personnel move around on the cargo compartment floor. Along with the cargo compartment linings and other panels, the floor panels supply Class C fire protection in the cargo compartment.2.GeneralThe forward and aft cargo compartments have honeycomb panels between, and attached to, the L/RBL 3.32, 21.05, 39.2, and 59.0 roller trays outside the doorway areas. The floor panels between the L/RBL 21.05 and 39.2 roller trays have strips of grit tape that give slip resistance. The floor panels at the forward and aft end of the forward cargo compartment and the forward end of the aft cargo compartment form a seal with the roller trays, airframe, or endwalls to keep smoke and Halon in the compartment if there is a cargo fire. In all other areas of the cargo compartments, the floor panels do not provide a sealed floor.Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - FORWARD AND AFT CARGO COMPARTMENT FLOOR PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - FORWARD AND AFT CARGO COMPARTMENT FLOOR PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

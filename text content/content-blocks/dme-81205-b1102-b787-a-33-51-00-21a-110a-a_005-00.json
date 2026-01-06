@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-21a-110a-a_005-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-21A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Emergency Lights - CMCF Other Functions - Special Functions \u2013 Operation\nSystems Description Section\n787Emergency Lights - CMCF Other Functions - Special Functions\nOperation\nDescription1.Special FunctionsThe WELS (Wireless Emergency Lighting System) has a special function. If the BITE (Built-In-Test Equipment) test finds a fault, a white LED (Light Emitting Diode) comes on. The LED (Light Emitting Diode) is in the EMER LIGHTS TEST switch on the M-ASP (Master Attendant Switch Panel). The LED (Light Emitting Diode) stays on until one of these events occurs:\u25cfA successful BITE (Built-In-Test Equipment) test happens\u25cfThe Reset Test Switch CMCF (Central Maintenance Computing Function) special function is done.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - CMCF OTHER FUNCTIONS - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

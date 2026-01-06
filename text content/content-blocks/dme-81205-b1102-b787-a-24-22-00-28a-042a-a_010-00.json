@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-28a-042a-a_010-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-28A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control \u2013 Description of Function\nSystems Description Section\n787AC Generation and Bus Control\nDescription of Function\nDescription1.GeneralThe left BTB (Bus Tie Breaker) and the right BTB (Bus Tie Breaker) connect the left and the right 115V (Volts)AC (Alternating Current) buses together during the applicable modes of airplane operation.The BTB (Bus Tie Breaker)s are normally open and energize to close.The 115V (Volts)AC (Alternating Current) feeder bus normally supplies the 115V (Volts)AC (Alternating Current) buses through the BSB (Bus Source Breaker). The left side supplies the left bus and the right side supplies the right bus. The left and right BTB (Bus Tie Breaker)s are open in this configuration.The BPCU (Bus Power Control Unit) control the BTB (Bus Tie Breaker)s. The left BPCU (Bus Power Control Unit) controls the left BTB (Bus Tie Breaker). The right BPCU (Bus Power Control Unit) controls the right BTB (Bus Tie Breaker). The BPCU (Bus Power Control Unit)s monitor voltages on these 115V (Volts)AC (Alternating Current) buses:\u25cfLeft 115V (Volts)AC (Alternating Current) feeder bus\u25cfLeft 115V (Volts)AC (Alternating Current) bus\u25cf115V (Volts)AC (Alternating Current) tie bus\u25cfRight 115V (Volts)AC (Alternating Current) bus\u25cfRight 115V (Volts)AC (Alternating Current) feeder bus.The two BPCU (Bus Power Control Unit)s monitor the position of the related BTB (Bus Tie Breaker)s and BSB (Bus Source Breaker)s.The BTB (Bus Tie Breaker)s operate with the BSB (Bus Source Breaker)s. The BPCU (Bus Power Control Unit)s control the BSB (Bus Source Breaker)s.2.BTB OperationThe left and right BTB (Bus Tie Breaker)s energize and close during these conditions:\u25cfForward external power source is connected (ground handling mode)\u25cfForward external power source is connected (ground service mode)\u25cfSingle forward external power source is connected (single external power general operations mode)\u25cfLeft ATU (Autotransformer Unit) failure\u25cfRight ATU (Autotransformer Unit) failure.These close when one forward external power source supplies power to the airplane:\u25cfLeft BSB (Bus Source Breaker)\u25cfLeft BTB (Bus Tie Breaker)\u25cfRight BTB (Bus Tie Breaker)\u25cfRight BSB (Bus Source Breaker).In this condition, the left and the right 115V (Volts)AC (Alternating Current) buses have power.If an ATU (Autotransformer Unit) does not operate, these energize:\u25cfLeft BSB (Bus Source Breaker)\u25cfLeft BTB (Bus Tie Breaker)\u25cfRight BTB (Bus Tie Breaker)\u25cfRight BSB (Bus Source Breaker).In this condition, the left and the right 115V (Volts)AC (Alternating Current) buses have power.Figure\u00a01\u00a0\u00a0AC GENERATION AND BUS CONTROL - DESCRIPTION OF FUNCTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - DESCRIPTION OF FUNCTION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

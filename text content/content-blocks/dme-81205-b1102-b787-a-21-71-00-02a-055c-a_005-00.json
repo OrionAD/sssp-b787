@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-71-00-02a-055c-a_005-00",
+  "ata": "21",
+  "subAta": "71",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-71-00-02A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Humidification System \u2013 Component Location\nSystems Description Section\n787Humidification System\nComponent Location\nDescription1.Forward Cargo Compartment(The flight deck humidifier and the flight deck humidifier SOV (Shutoff Valve) are in the forward cargo compartment on the left sidewall. The flight deck humidifier pad is in the humidifier.2.Passenger Crown AreasThese components are in the mid crown area near the OFCR (Overhead Flight Crew Rest) installation:\u25cfOFCR (Overhead Flight Crew Rest) humidifier\u25cfOFCR (Overhead Flight Crew Rest)HIU (Humidifier Interface Unit)\u25cfOFCR (Overhead Flight Crew Rest)SOV (Shutoff Valve).These components are in the mid crown area near the OFAR (Overhead Flight Attendant Rest) installation:\u25cfOFAR (Overhead Flight Attendant Rest) humidifier\u25cfOFAR (Overhead Flight Attendant Rest)HIU (Humidifier Interface Unit)\u25cfOFAR (Overhead Flight Attendant Rest)SOV (Shutoff Valve).Figure\u00a01\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HUMIDIFICATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

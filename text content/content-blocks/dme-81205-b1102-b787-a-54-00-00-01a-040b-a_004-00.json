@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-01a-040b-a_004-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-01A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons\nGeneral System Description\nDescription1.GeneralThe purpose of the pylon is to transfer engine loads to the wing.The engine pylon structure consists of these components:\u25cfForged aluminum and titanium bulkheads\u25cfCorrosion resistant steel (CRES) forgings, 15-5PH CRES spar chords, titanium webs, and fittings\u25cfAluminum plate frame elements\u25cfAluminum and titanium sheet/plate side skins, mechanically fastened to frames, bulkheads, and chords\u25cfAl-Ni-Br bushings\u25cfAluminum sheet metal access doors\u25cfCorrosion resistant steel fuse pins.Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

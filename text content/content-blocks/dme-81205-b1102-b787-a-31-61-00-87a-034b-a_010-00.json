@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-87a-034b-a_010-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-87A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Primary Display System - Head-Up Display Declutter Switch \u2013 Component Description\nSystems Description Section\n787Primary Display System - Head-Up Display Declutter Switch\nComponent Description\nDescription1.PurposeThe HUD (Head-Up Display) declutter switch controls the quantity of data that shows on the HUD (Head-Up Display). 2.GeneralThe switch sends a momentary ground discrete to a RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal to the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network).3.OperationWhen the HUD (Head-Up Display) shows the full display, push the declutter switch to show the decluttered display. When the HUD (Head-Up Display) shows the decluttered display, push the declutter switch to show the full display.The declutter switch on the captain control wheel controls the captain HUD (Head-Up Display). The declutter switch on the first officer control wheel controls the first officer HUD (Head-Up Display). Push the declutter switch to decrease or increase the data shown on the combiner. The switch makes an analog signal that goes to the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network).These show as digital readouts on the decluttered display:\u25cfSpeed tape\u25cfAltitude tape\u25cfCompass rose.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY DECLUTTER SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY DECLUTTER SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

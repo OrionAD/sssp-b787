@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-04a-110a-a_009-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-04A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - CDU Ident Page \u2013 Operation\nSystems Description Section\n787Flight Management Function - CDU Ident Page\nOperation\nDescription1.GeneralThe IDENT (identification) page shows this information:\u25cfAirplane model number\u25cfNavigation database configuration\u25cfFMC (Flight Management Computer)OP (Operational Program)\u25cfEngine identification\u25cfDrag factors\u25cfFuel flow factors.2.Page AccessAt power-up and when the airplane is on the ground, the CDU (Control Display Unit) IDENT page shows the two sides of the lower display. You can also select IDENT from the INIT/REF INDEX page.3.Page InformationThis information shows on the IDENT page:\u25cfLine 1L (Left)\u2013 shows the airplane model number\u25cfLine 2L (Left)\u2013 shows the active navigation database identification number\u25cfLine 4L (Left)\u2013 shows the FMF (Flight Management Function)OP (Operational Program) part number\u25cfLine 1R (Right)\u2013 shows the engine model number. This number comes from the aero-engine database.\u25cfLine 2R (Right)\u2013 shows the active navigation database\u25cfLine 3R (Right)\u2013 shows the inactive navigation database\u25cfLine 4L (Left)\u2013 shows the effectivity date of the supplemental navigation database\u25cfLine 5R (Right)\u2013 shows drag and fuel flow correction factors.4.Page OperationYou can do these operations on the IDENT page:\u25cfLine 6L (Left)\u2013 select to show the INIT/REF INDEX page\u25cfLine 3R (Right)\u2013 update the navigation database. This copies the inactive navigation database to the scratchpad. Select line 2R to make the inactive database active.\u25cfLine 5R (Right)\u2013 use this line to enter drag and fuel flow correction factors\u25cfLine 6R (Right)\u2013 select to show the POS INIT page.Figure\u00a01\u00a0\u00a0FMF SYSTEM - OPERATION - CDU IDENT PAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FMF SYSTEM - OPERATION - CDU IDENT PAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

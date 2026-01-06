@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-45a-110a-a_006-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-45A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Window Print Manager \u2013 Operation\nSystems Description Section\n787EFB - Window Print Manager\nOperation\nDescription1.GeneralDo this to go to the WINDOWS PRINT MANAGER page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect WIN PRINT MGR on the EFB MAINTENANCE page.The WINDOWS PRINT MANAGER page shows a reference graphical image and gives access to the TEST PRINT function.The TEST PRINT function causes the EFB (Electronic Flight Bag) to send the reference image to a printer that can print graphics.The EFB (Electronic Flight Bag) uses an Ethernet connection for this function.The Windows print manager is applicable only to graphical, or bitmap images. The EFB (Electronic Flight Bag) uses a different procedure to print ARINC (Aeronautical Radio Incorporated) 429 text.Push the TEST PRINT button to print the image shown in the WINDOWS PRINT MANAGER page on the flight compartment printer.Figure\u00a01\u00a0\u00a0EFB - WINDOWS PRINT MANAGER - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - WINDOWS PRINT MANAGER - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-00a-040b-a_011-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System \u2013 General System Description\nSystems Description Section\n787APU Fuel Feed System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) fuel feed system has these components: \u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump housing\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve adapter\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve actuator\u25cfAPU (Auxiliary Power Unit) check valve\u25cfAPU (Auxiliary Power Unit) fuel feed tubes and shroud\u25cfAPU (Auxiliary Power Unit) fuel thermal relief valve\u25cfAPU (Auxiliary Power Unit) shroud drain valve\u25cfAPU (Auxiliary Power Unit) shroud drain mast\u25cfAPU (Auxiliary Power Unit) shroud drain flame arrestor.The APU (Auxiliary Power Unit) fuel feed system interfaces with the APUC (Auxiliary Power Unit Controller). It also has an interface with the FQMS (Fuel Quantity Management System) function in the CCS (Common Core System).2.System DescriptionThe APU (Auxiliary Power Unit) fuel feed system supplies fuel to the APU (Auxiliary Power Unit) during APU (Auxiliary Power Unit) operation. Fuel comes from the engine fuel feed manifold or from the APU (Auxiliary Power Unit)DC (Direct Current) pump.The APU (Auxiliary Power Unit)DC (Direct Current) pump has a pump housing and a motor-impeller. The APUC (Auxiliary Power Unit Controller) sends a digital command to the CCS (Common Core System) for pump control. The FQMS (Fuel Quantity Management System) function sends a command to the motor-impeller to operate the pump.An APU (Auxiliary Power Unit) check valve lets fuel in from the engine fuel feed system. The check valve also prevents fuel from the APU (Auxiliary Power Unit)DC (Direct Current) pump from going to the engine fuel feed manifold.Fuel goes to the APU (Auxiliary Power Unit) fuel shutoff valve. Control signals from the FQMS (Fuel Quantity Management System) function go to the valve actuator for valve control. The APU (Auxiliary Power Unit) fuel shutoff valve actuator moves the valve through the APU (Auxiliary Power Unit) fuel shutoff valve adapter.The APU (Auxiliary Power Unit) fuel thermal relief valve opens when there is too much fuel pressure in the APU (Auxiliary Power Unit) fuel feed manifold. This protects the manifold from increased pressure due to high temperature.Fuel from the APU (Auxiliary Power Unit) fuel shutoff valve goes to the APU (Auxiliary Power Unit) through the feed tubes and a fuel hose. The fuel hose is in a fuel shroud. Fuel leakage in the shroud goes to a drain mast through a drain line.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

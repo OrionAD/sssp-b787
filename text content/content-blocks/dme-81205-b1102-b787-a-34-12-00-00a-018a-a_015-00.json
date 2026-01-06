@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-00a-018a-a_015-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-00A-018A-A_015-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Air Data System \u2013 Introduction\nSystems Description Section\n787Air Data System\nIntroduction\nDescription1.PurposeThe Air Data System (ADS) uses components and software functions to calculate this air data:\u25cfComputed airspeed\u25cfPressures\u25cfBARO (Barometric Altitude)\u25cfTemperatures\u25cfMach.This data comes from the pitot-static system and air data system components. The Air Data Reference Function (ADRF) uses the pressures and data from the components to calculate air data.The ADRF sends the data to the Common Data Network (CDN) for display and use by other systems.2.Abbreviations and Acronyms\u25cfA/D (Analog to Digital)\u25cfACE (Actuator Control Electronics)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfADM (Air Data Module)\u25cfADRF (Air Data Reference Function)\u25cfADS (Air Data System)\u25cfAFF (Autoflight Function)\u25cfA/R (Altitude Rate)\u25cfAOA (Angle of Attack)\u25cfBIT (Built-In-Test)\u25cfBARO (Barometric Altitude)\u25cfC (Celsius)\u25cfCAC (Cabin Air Compressor)\u25cfCAS (Computed Airspeed)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDU (Control Display Unit)\u25cfCIPS (CAC Inlet Ice Protection System)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDSP (Display Select Panel)\u25cfEE (Electronic Equipment)\u25cfEEC (Engine Electronic Controller)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEFIS (Electronic Flight Instrument System)\u25cfF (Fahrenheit)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFETS (Flight Emulation Test Set)\u25cfGNSS (Global Navigation Satellite System)\u25cfGPS (Global Positioning System)\u25cfHLF (High Lift Function)\u25cfHUD (Head-Up Display)\u25cfHp (Pressure Altitude)\u25cfHPA (Hectopascal)\u25cfHz (Hertz)\u25cfIFCS (Integrated Flight Controls System)\u25cfIP (Impact Pressure)\u25cfINR (Integrated Navigation Radio)\u25cfISFD (Integrated Standby Flight Display)\u25cfLGI (Landing Gear Indication)\u25cfMc (Calculated Mach)\u25cfMd (Delta Mach)\u25cfMFD (Multi Function Display)\u25cfOAT (Outside Air Temperature)\u25cfOPS (Operational Program Software)\u25cfPCM (Power Conditioning Module)\u25cfPDS (Power Distribution System)\u25cfPDS (Primary Display System)\u25cfPFCF (Primary Flight Control Function)\u25cfPFD (Primary Flight Display)\u25cfPs (Static Pressure)\u25cfPs(v) (Voted Static Pressure)\u25cfPsc (Corrected Static Pressure)\u25cfPsc (Corrected Static Pressure)C (Center)\u25cfPsc (Corrected Static Pressure)L (Left)\u25cfPsc (Corrected Static Pressure)R (Right)\u25cfPSM (Power Supply Module)\u25cfPFD (Primary Flight Display)\u25cfPT (Total Pressure)\u25cfPt(v) (Voted Total Pressure)\u25cfPtc (Corrected Total Pressure)\u25cfPtc (Corrected Total Pressure)C (Center)\u25cfPtc (Corrected Total Pressure)L (Left)\u25cfPtc (Corrected Total Pressure)R (Right)\u25cfRDC (Remote Data Concentrator)\u25cfSAT (Static Air Temperature)\u25cfSTD (Standard)\u25cfSSEC (Static Source Error Correction)\u25cfTAS (True Airspeed)\u25cfTAT (Total Air Temperature)\u25cfTSEC (Total Source Error Correction).Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

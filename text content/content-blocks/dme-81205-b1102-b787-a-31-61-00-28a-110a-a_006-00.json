@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-28a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-28A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Plan Mode Formats \u2013 Operation\nSystems Description Section\n787Primary Display System - Plan Mode Formats\nOperation\nDescription1.GeneralYou use the plan mode to make a flight plan.The plan mode shows the route from the FMF (Flight Management Function). The plan mode always shows a north-up view.The plan mode can show in the wide or the narrow ND (Navigation Display) display format. You use the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s and the menu selection at the top of the navigation display to select the plan mode. You can also use the CCD (Cursor Control Device) to select PLAN on the ND (Navigation Display).2.Display DataThere is a drop-down menu at the top of the display and menu selections at the bottom of the display. These let you control the data that shows in the plan mode.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PLAN MODE FORMATS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - PLAN MODE FORMATS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

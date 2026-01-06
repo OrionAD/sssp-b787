@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-00a-055c-a_012-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Integrated Navigation Radio System \u2013 Component Location\nSystems Description Section\n787Integrated Navigation Radio System\nComponent Location\nDescription1.GeneralThe left INR (Integrated Navigation Radio) receiver is on the E2 equipment rack. The E2 rack is in the forward EE (Electronic Equipment) bay.The right INR (Integrated Navigation Radio) receiver is on the E8 equipment rack. The E8 rack is aft of the forward cargo door.2.AntennasThe ILS (Instrument Landing System)G/S (Glideslope) and ILS (Instrument Landing System)LOC (Localizer) antennas are on the forward fuselage under the radome.The left and right GNSS (Global Navigation Satellite System)/GPS (Global Positioning System) antennas are on the upper forward fuselage.The MB (Marker Beacon) antenna is on the lower forward fuselage.TheVOR (VHF Omnidirectional Range) antenna is at the top of the vertical stabilizer. This antenna has these functions:\u25cfVDB (VHF Data Broadcast)\u25cfVOR (VHF Omnidirectional Range)\u25cfLOC (Localizer) capture.Figure\u00a01\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 1Figure\u00a02\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 2Figure\u00a03\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 3\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED NAVIGATION RADIO SYSTEM - COMPONENT LOCATION - 3LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-14a-034b-a_012-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-14A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights - OFAR Reading Light \u2013 Component Description\nSystems Description Section\n787Attendant and Crew Rest Lights - OFAR Reading Light\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) reading light gives light to individual areas.2.Physical DescriptionA reading light has these parts:\u25cfSlot (4)\u25cfBezel/lens retainer\u25cfLens\u25cfTab (4)\u25cfLED (Light Emitting Diode) module\u25cfLever.You use the lever to lock the light into position.The reading lights above the bunks have a 17\u00a0in. (43\u00a0cm) focal point. Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR READING LIGHT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OFAR READING LIGHTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

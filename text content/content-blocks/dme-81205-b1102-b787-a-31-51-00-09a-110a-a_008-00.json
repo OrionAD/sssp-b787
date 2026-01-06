@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-09a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-09A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Altitude Alerts \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Altitude Alerts\nOperation\nDescription1.GeneralThe altitude alert function gives alerts when the airplane is in these conditions:\u25cfGets near the MCP (Mode Control Panel)-selected altitude\u25cfGoes away from the MCP (Mode Control Panel)-selected altitude\u25cfGoes through specified altitudes (altitude callouts).The altitude alert function is part of the DCAF (Display and Crew Alerting Function).2.Approaching MCP-Selected AltitudeThe altitude alert function gets MCP (Mode Control Panel)-selected altitude and ADRF (Air Data Reference Function) barometric altitude data on the CDN (Common Data Network). When the airplane is 900 feet from the MCP (Mode Control Panel)-selected altitude, a white box shows around the current altitude and the magenta MCP (Mode Control Panel)-selected altitude on the PFD (Primary Flight Display). There is also an optional aural alert (C-chord). When the airplane is 200 feet from the MCP (Mode Control Panel)-selected altitude, the white box goes away.3.Departing MCP-Selected AltitudeWhen the airplane flies near the MCP (Mode Control Panel)-selected altitude by a preset amount and then flies away from this altitude by the preset amount, the altitude alert function makes these indications:\u25cfEICAS (Engine Indication and Crew Alerting System) caution message\u25cfMaster caution light\u25cfAural beeper\u25cfAn amber box around the altitude indication on the PFD (Primary Flight Display).The airline selects the quantity of the preset. These are the options:\u25cf200 feet\u25cf250 feet\u25cf275 feet\u25cf300 feet.The alert indications stop during these conditions:\u25cfThe airplane is 200 feet of the altitude selected on the MCP (Mode Control Panel)\u25cfYou select a new altitude on the MCP (Mode Control Panel)\u25cfThe airplane goes away from the MCP (Mode Control Panel)-selected altitude by more than 900 feet.The departing MCP (Mode Control Panel)-selected altitude alert is inhibited for either of these conditions:\u25cfGlideslope is captured\u25cfLanding flaps are set (25 or 30) and the landing gear is down and locked.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - ALTITUDE ALERTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - ALTITUDE ALERTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

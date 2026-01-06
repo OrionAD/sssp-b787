@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-29a-040b-a_016-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-29A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Electronic Flight Bag \u2013 General System Description\nSystems Description Section\n787Electronic Flight Bag\nGeneral System Description\nDescription1.GeneralThe EFB (Electronic Flight Bag) lets the flight crew plan the flight and fly the airplane without paper charts and manuals. It also increases the quality of the information available to the flight crew.2.Components and InterfacesThese are the components of the EFB (Electronic Flight Bag):\u25cfEFB (Electronic Flight Bag)EU (Electronic Unit)\u25cfEFB (Electronic Flight Bag)DU (Display Unit)\u25cfTWLU (Terminal Wireless LAN Unit) module\u25cfTWLU (Terminal Wireless LAN Unit) antenna.The EFB (Electronic Flight Bag) has these interfaces:\u25cfCCD (Cursor Control Device)\u25cfVirtual and wired keyboards\u25cfRDC (Remote Data Concentrator)s\u25cfIDN (Isolated Data Network) in the NIM (Network Interface Module)\u25cfVSS (Video Surveillance System)SCIU (Surveillance Camera Interface Unit)\u25cfODN (Open Data Network) in the EGM (Ethernet Gateway Module).3.OperationThe flight crew uses the EFB (Electronic Flight Bag) for preflight, flight, and landing data. The maintenance crew uses the EFB (Electronic Flight Bag) to see airplane system faults and to sign off maintenance actions.The TWLU (Terminal Wireless LAN Unit)ANT (Antenna) and module let the airline ground server and the airplane communicate when the airplane is on the ground. This is through a Wi-Fi network. The airline uses the TWLU (Terminal Wireless LAN Unit) to automatically send files from the ground server to the airplane. The airplane uses the TWLU (Terminal Wireless LAN Unit) to send airplane reports, files, and logbook data to the airline ground server.Figure\u00a01\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)Figure\u00a02\u00a0\u00a0ELECTRONIC FLIGHT BAG - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRONIC FLIGHT BAG - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

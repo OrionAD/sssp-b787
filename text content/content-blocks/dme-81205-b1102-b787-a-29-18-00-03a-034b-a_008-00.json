@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-03a-034b-a_008-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Ground Servicing System - Reservoir Manual Fill Hand Pump \u2013 Component Description\nSystems Description Section\n787Ground Servicing System - Reservoir Manual Fill Hand Pump\nComponent Description\nDescription1.PurposeThe reservoir manual fill hand pump lets you fill the hydraulic reservoirs manually.2.Physical DescriptionThe manual fill hand pump is a dual-action type that operates by the movement of a handle.3.GeneralYou use the pump handle to operate the manual fill hand pump. The manual pump suction hose connects on one end to the manual pump. The other end of the hose goes in the hydraulic fluid container. When the hose is not in use, put the suction end in a protective cover.Figure\u00a01\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR MANUAL FILL HAND PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - RESERVOIR MANUAL FILL HAND PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

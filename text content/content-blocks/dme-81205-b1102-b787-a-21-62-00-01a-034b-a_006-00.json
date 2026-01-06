@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-01a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-01A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zone Trim System - Trim Air Pressure Regulator Valve \u2013 Component Description\nSystems Description Section\n787Zone Trim System - Trim Air Pressure Regulator Valve\nComponent Description\nDescription1.PurposeThe trim air pressure regulator valve controls the pressure of the trim air to the three trim valves in each pack bay. The regulator valve makes sure that the trim air pressure is more than the conditioned air pressure in the zone distribution ducts.2.GeneralThere is a trim air pressure regulator valve for each air conditioning pack. The valve is in-line with the trim air branch duct immediately downstream of the ozone converter. The inlet of the valve is the high-pressure, high-temperature air from the CAC (Cabin Air Compressor)s through the ozone converter. The outlet of the valve is the duct to the three trim valves. Control of the regulator is from the PCU (Pack Control Unit). The PCU (Pack Control Unit) also sends 3-phase electrical power to the valve. Normally, with the P5 TRIM AIR switch in AUTO, the PCU (Pack Control Unit) causes the valve to operate when the pack operates. The PCU (Pack Control Unit) uses different airplane data from the CCS (Common Core System) and data from the trim air pressure sensor to calculate control of the regulator valve. In normal operation, the regulator valve causes the trim air pressure to be 5 PSI (Pounds per Square Inch) more than the cabin pressure. The pressure range is 2.0 to 9.5 PSI (Pounds per Square Inch) relative to the cabin pressure. If cabin pressure data does not go to the PCU (Pack Control Unit), the PCU (Pack Control Unit) can use a software cabin pressure table for control of the valve. Trim air pressure changes occur at less than 1 PSI (Pounds per Square Inch) per second.For the non-normal condition, when the pack is on and the trim switch is on, if the pack trim pressure sensor data condition becomes invalid or if there is a loss of CCS (Common Core System) data for air conditioning, the PCU (Pack Control Unit) controls the valve to the full open position.For the non-normal condition, when the pack is on and the ACM (Air Cycle Machine) operates normally, when different conditions occur, the PCU (Pack Control Unit) controls the valve to the full closed position:\u25cfRelated zone duct temperature is more than 190\u00b0F (88\u00b0C) for 10 seconds\u25cfRelated zone duct leak\u25cfPack off mode\u25cfTrim switch is off\u25cfPack start or shut down modes.For the non-normal condition during pack operation if the ACM (Air Cycle Machine) speed is less than 6,000 RPM (Revolutions Per Minute) for 90 seconds, the PCU (Pack Control Unit) closes the valve. It will operate the valve again if the ACM (Air Cycle Machine) speed is 9,000 RPM (Revolutions Per Minute) for 30 seconds. For the non-normal condition or OFF selection of TRIM AIR at the P5 panel, if a zone temperature in the cabin or flight deck goes above 85\u00b0F (29\u00b0C) or below 65\u00b0F (18\u00b0C), the PCU (Pack Control Unit) changes the compact mixer reference temperature as necessary to correct the problem.Figure\u00a01\u00a0\u00a0ZONE TRIM SYSTEM - TRIM AIR PRESSURE REGULATOR VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TRIM SYSTEM - TRIM AIR PRESSURE REGULATOR VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

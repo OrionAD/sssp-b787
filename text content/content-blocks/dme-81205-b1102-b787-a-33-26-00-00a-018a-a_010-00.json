@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-00a-018a-a_010-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-00A-018A-A_010-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs \u2013 Introduction\nSystems Description Section\n787Lavatory Lights and Signs\nIntroduction\nDescription1.PurposeLavatory lights supply light in the lavatories.Lavatory signs tell when lavatories are in use and when to lock lavatory doors.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfCAP (Cabin Attendant Panel)\u25cfCDN (Common Data Network)\u25cfCSS (Cabin Services System)\u25cfCSSC (Cabin Services System Controller)\u25cfCZU (Cabin Zone Unit)\u25cfDC (Direct Current)\u25cfLAV (Lavatory)\u25cfLED (Light Emitting Diode)\u25cfMCL (Master Call Light)\u25cfPSM (Passenger Service Module)\u25cfRDC (Remote Data Concentrator)\u25cfRPDS (Remote Power Distribution System)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

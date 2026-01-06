@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-27a-040b-a_004-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-27A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "ISS - Terrain Awareness And Warning System \u2013 General System Description\nSystems Description Section\n787ISS - Terrain Awareness And Warning System\nGeneral System Description\nDescription1.GeneralThe TAWS (Terrain Awareness Warning System) function compares many airplane parameters to find if any of these alert conditions exist:\u25cfPossible conflict with terrain or obstacles\u25cfDeviation from established parameters such as altitude, bank angle, or glideslope\u25cfWindshear.The TAWS (Terrain Awareness Warning System) function includes basic (modes 1 through 7) and EGPWS (Enhanced Ground Proximity Warning System) functions.The enhanced function has a worldwide terrain and obstacle database. It compares airplane position, track, and speed with this database to find if there is a threat.The enhanced function also has a worldwide airport database. On approach, TAWS (Terrain Awareness Warning System) creates protected areas around the airport to give premature descent alerts. There are two premature descent alert types: the TCF (Terrain Clearance Floor) alerts, and RFCF (Runway Field Clearance Floor) alerts. TAWS (Terrain Awareness Warning System) compares airplane position, altitude, and runway location to find if there is an alert condition.If an alert condition exists, the TAWS (Terrain Awareness Warning System) function sends the alert data to the DCAF (Display and Crew Alerting Function).The TAWS (Terrain Awareness Warning System) function also sends terrain data to the DCAF (Display and Crew Alerting Function) through the CDN (Common Data Network). The DCAF (Display and Crew Alerting Function) shows terrain data on the PFD (Primary Flight Display) mini-map and the ND (Navigation Display).TAWS (Terrain Awareness Warning System) control data comes from these:\u25cfEFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s (2)\u25cfTCP (Tuning Control Panel)s (3)\u25cfATCP (Alerting and Transponder Control Panel).The EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s send selected range values and terrain display selection commands to the CDN (Common Data Network) to control the terrain display.You use the TCP (Tuning Control Panel)s to choose which ISSPU (Integrated Surveillance System Processor Unit) controls the TAWS (Terrain Awareness Warning System) function and to inhibit some TAWS (Terrain Awareness Warning System) alerts and warnings.You use the ATP (Alerting and Transponder Panel) to inhibit below glideslope (mode 5) alerts.The FCE (Flight Control Electronics) send ADRF (Air Data Reference Function) data, ERS (Earth Reference System) data, and RA (Radio Altitude) data to the ISSPU (Integrated Surveillance System Processor Unit) through the CDN (Common Data Network). TAWS (Terrain Awareness Warning System) uses the values to calculate alerts and warnings.The INR (Integrated Navigation Radio) sends ILS (Instrument Landing System) deviation data and GPS (Global Positioning System) data to TAWS (Terrain Awareness Warning System) through the CDN (Common Data Network). TAWS (Terrain Awareness Warning System) uses the data to calculate alerts and warnings. The INR (Integrated Navigation Radio) also sends a time mark signal directly to the ISSPU (Integrated Surveillance System Processor Unit). TAWS (Terrain Awareness Warning System) uses the time mark signal to prevent errors between the terrain display data and airplane position data shown on the display system.Figure\u00a01\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - TERRAIN AWARENESS AND WARNING SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

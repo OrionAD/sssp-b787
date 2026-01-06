@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-02a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Cargo Handling System Net \u2013 Component Description\nSystems Description Section\n787CHS - Cargo Handling System Net\nComponent Description\nDescription1.GeneralNets are provided in fixed positions to prevent loose cargo from shifting in the cargo compartments.2.Barrier NetThe barrier net separates the aft and bulk cargo compartments. It keeps bulk-loaded cargo from shifting forward and non-certified ULD (Unit Loading Devices) from shifting aft. It limits the airflow between the aft and bulk cargo compartments to control the temperature in the bulk cargo compartment.The barrier net is attached to the floor and ceiling with tie-down fittings and attachment hook fittings. It extends from the right side to the left side of the bulk cargo compartment at the forward edge of the bulk cargo door opening.The top part of the barrier net acts as a forward-blowing vent. The bottom part of the barrier net acts as an aft-blowing vent. Air flows in the aft direction during a decompression event.3.Door NetThe door net, which is installed inboard of the bulk cargo door, does two things:\u25cfIt keeps bulk-loaded cargo from shifting in flight and interfering with the opening of the bulk cargo door on the ground.\u25cfIt keeps cargo away from the decompression vent of the SCU (Supplemental Cooling Unit) enclosure panel.The door net is attached to the floor and ceiling with tie-down fittings.Figure\u00a01\u00a0\u00a0CHS - CARGO HANDLING SYSTEM NET - BARRIER NET - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CARGO HANDLING SYSTEM NET - BARRIER NET - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CHS - CARGO HANDLING SYSTEM NET - DOOR NET - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CARGO HANDLING SYSTEM NET - DOOR NET - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

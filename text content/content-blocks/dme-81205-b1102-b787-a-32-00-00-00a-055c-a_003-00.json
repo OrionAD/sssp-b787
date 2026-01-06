@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-00-00-00a-055c-a_003-00",
+  "ata": "32",
+  "subAta": "00",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-00-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Landing Gear \u2013 Component Location\nSystems Description Section\n787Landing Gear\nComponent Location\nDescription1.GeneralInstall the downlock pins to make sure that the landing gear does not retract when you do maintenance to the airplane.Figure\u00a01\u00a0\u00a0LANDING GEAR - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

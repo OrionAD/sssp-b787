@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-21-00-04a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "21",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-21-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear - NLG Torque Links \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear - NLG Torque Links\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) torque links let the shock strut inner cylinder move up and down.2.GeneralThe NLG (Nose Landing Gear) torque links that connect to the shock strut inner cylinder and a steering collar let the inner cylinder move up and down. The NWS (Nose Wheel Steering) can turn the inner cylinder in the outer cylinder through the steering collar.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR - NLG TORQUE LINKS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR - NLG TORQUE LINKS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

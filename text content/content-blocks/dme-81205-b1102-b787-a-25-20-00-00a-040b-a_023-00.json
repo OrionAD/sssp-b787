@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-20-00-00a-040b-a_023-00",
+  "ata": "25",
+  "subAta": "20",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-20-00-00A-040B-A_023-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment \u2013 General System Description\nSystems Description Section\n787Passenger Compartment\nGeneral System Description\nDescription1.ComponentsThese are the components of the passenger compartment:\u25cfPSU (Passenger Service Unit) (customer configuration)\u25cfCloset (customer configuration)\u25cfPartition (customer configuration)\u25cfClass divider (customer configuration)\u25cfCurtain (customer configuration)\u25cfPassenger compartment seat (customer configuration)\u25cfPassenger seat track cover (customer configuration)\u25cfAttendant seat (customer configuration)\u25cfOutboard stowage bin (customer configuration)\u25cfCenter stowage bin (customer configuration)\u25cfStowage bin snubber (customer configuration)\u25cfFloor-mounted stowage box (customer configuration)\u25cfAttendant module (customer configuration)\u25cfService outlet (one pair at each PED (Passenger Entry Door))\u25cfMedical outlet (frequency converter) (2)\u25cfReveal assembly (one at each passenger window)\u25cfFloor coverings - carpet and floor mats\u25cfSidewall panels and ceiling panels.2.InterfacesThere are 10 seat tracks in the passenger cabin. Some components of the passenger area are attached to seat tracks and airplane structure in adaptable zones. The adaptable zones are set areas in the passenger cabin that have provisions for these components. There are floor reinforcements and systems attachments in the adaptable zones where lavatories and galleys can be. You can move components in the adaptable zones if a different passenger cabin configuration is necessary.There are some fixed zones where you can only have a set configuration of components.3.General DescriptionThe passenger compartment seats are attached to the seat tracks on the floor. IFE (In-Flight Entertainment) connections between seats are in the passenger seat track covers. There are different configurations of passenger compartment seats.PSU (Passenger Service Unit)s are above the passenger seats and supply different passenger services.The inboard and outboard overhead stowage bins are places where passengers can put their belongings.The full-height and underbin closets are attached to the seat tracks on the floor. Closets have LED (Light Emitting Diode) lighting, coat rods, and adjustable shelves.The full-height partitions, underbin partitions, and class dividers are attached to the seat tracks on the floor. These partitions and class dividers are between groups of passenger seats. Curtains can be across an aisle.Each flight attendant seat has an attendant pod above for stowage of emergency equipment. The flight attendant seat is attached to the floor. Floor-mounted stowage boxes can be at different locations in the passenger cabin. Stowage compartments and boxes hold emergency equipment and other equipment.Service outlets adjacent to the PED (Passenger Entry Door)s give an electrical connection for cabin servicing equipment on the ground.Medical outlets in PSU (Passenger Service Unit)s and frequency converters supply power for medical equipment in flight.Each passenger window has a reveal assembly around the window.Figure\u00a01\u00a0\u00a0SYNOPTIC - PASSENGER COMPARTMENT (25-20)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PASSENGER COMPARTMENT (25-20)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

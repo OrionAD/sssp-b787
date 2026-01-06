@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-07a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-07A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Autobrake Selector Switch \u2013 Component Description\nSystems Description Section\n787Electro-Mechanical Brake Control System - Autobrake Selector Switch\nComponent Description\nDescription1.PurposeThe autobrake selector switch gives discrete outputs for the autobrake selection.2.ControlThe autobrake selector switch has these positions:\u25cfOFF \u2013 deactivates and resets the autobrake system\u25cfDISARM \u2013 disengages the autobrake system and releases brakes\u25cf1, 2, 3, 4, and MAX AUTO \u2013 selects the desired deceleration rate with 1 being the lowest and MAX AUTO being the highest level of deceleration\u25cfRTO (Rejected Take-Off)\u2013 automatically commands maximum brake force when the thrust levers are set to idle above 85 KTS (Knots).3.GeneralThe autobrake selector switch is on the landing gear control lever module. Each switch position gives a discrete input to the outboard channel of the left BSCU (Brake System Control Unit). The left BSCU (Brake System Control Unit) controls operation of a solenoid that holds the autobrake selector switch in position.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - AUTOBRAKE SELECTOR SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - AUTOBRAKE SELECTOR SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-26a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-26A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit\nComponent Description\nDescription1.IntroductionThe TE (Trailing Edge) flap PDU (Power Drive Unit) operates the torque tube system that drives the TE (Trailing Edge) flaps.The PDU (Power Drive Unit) drives the TE (Trailing Edge) flaps torque drive system with hydraulic pressure or with electrical power.The TE (Trailing Edge) flap PDU (Power Drive Unit) and the LE (Leading Edge) slat PDU (Power Drive Unit) are the same part number, and are interchangeable.2.PDU ComponentThe TE (Trailing Edge) flap PDU (Power Drive Unit) is in the upper aft, inboard corner of the right MLG (Main Landing Gear) wheel well.The PDU (Power Drive Unit) has these components: \u25cfGearbox\u25cfHydraulic motor\u25cfHydraulic motor pressure-off brake\u25cfElectric motor\u25cfElectric motor power-off brake\u25cfTorque brakes.3.DescriptionThe TE (Trailing Edge) flap PDU (Power Drive Unit) turns torque tubes (transmission shafts) that cause the flaps to extend or retract.The PDU (Power Drive Unit)s use hydraulic power in the primary mode. In the secondary mode, the PDU (Power Drive Unit)s use hydraulic or electric power. In the alternate mode, the PDU (Power Drive Unit)s use electric power. Control of the hydraulic power to the PDU (Power Drive Unit)s is by a HCM (Hydraulic Control Module). Control of the electrical power to the PDU (Power Drive Unit)s is by the EMCU (Electric Motor Control Unit).Depending on the HLF (High Lift Function) mode, the correct motor runs through the PDU (Power Drive Unit) gearbox. At the same time, the non-driving motor is held by a brake that engages when either electrical power or hydraulic pressure is removed from that brake.In the HLF (High Lift Function) primary mode, the PDU (Power Drive Unit) output has two speeds: high and low. In the HLF (High Lift Function) secondary and alternate modes, the PDU (Power Drive Unit) output speed is only low speed.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

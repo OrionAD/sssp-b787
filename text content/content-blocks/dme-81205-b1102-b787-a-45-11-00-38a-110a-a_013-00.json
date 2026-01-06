@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-38a-110a-a_013-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-38A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Central Maintenance Computer Switch Control Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Central Maintenance Computer Switch Control Dialog Box\nOperation\nDescription1.GeneralThe CMC (Central Maintenance Computer) switch control dialog box lets you change the source of CMCF (Central Maintenance Computing Function) data to the left or right CMCF (Central Maintenance Computing Function).The left CMCF (Central Maintenance Computing Function) source is the default.2.Display CharacteristicsThe dialog box has these features:\u25cfTitle\u25cfMessage field\u25cfButtons.3.Message FieldThe CMCF (Central Maintenance Computing Function) shows the CMCF (Central Maintenance Computing Function) in control. When necessary, it also shows other messages that relate to inhibits.Push the HELP button to show the Help dialog box for the shop faults shop faults status dialog box. Help must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for the HELP selection to show.Push the GO BACK button to show all messages, except Request Is In Progress. Select GO BACK to go back to the previous screen.When the left CMC (Central Maintenance Computer) is in control, SWITCH TO RIGHT shows. To change to the right CMCF (Central Maintenance Computing Function), push the SWITCH TO RIGHT button.When the right CMC (Central Maintenance Computer) is in control, SWITCH TO LEFT shows. To change to the left CMCF (Central Maintenance Computing Function), push the SWITCH TO LEFT button.Select SWITCH TO LEFT or SWITCH TO RIGHT to do these:\u25cfRemove the dialog box\u25cfShow an inhibit dialog box or confirmation dialog box.4.CMCF Switch Control Inhibit Dialog BoxThe CMC (Central Maintenance Computer) switch control inhibit dialog box shows if a condition exists that affects the ability of the CMCF (Central Maintenance Computing Function) to change sources. These are the inhibit conditions that prevent switching CMCF (Central Maintenance Computing Function):\u25cfATE INITIATED GROUND TEST IS IN PROGRESS\u25cfCMCF INITIATED GROUND TEST IS IN PROGRESS\u25cfCMCF OPTIONS IS IN PROGRESS\u25cfENGINE BALANCING IS IN PROGRESS\u25cfFAULT HISTORY CROSSLOAD IS IN PROGRESS\u25cfFAULT HISTORY LOAD IS IN PROGRESS.The inhibit dialog box also warns you if these maintenance conditions are in progress:\u25cfInput Monitoring\u25cfSpecial Functions\u25cfReports\u25cfProximity Sensor Rigging.For these conditions, you still have the option to change CMCF (Central Maintenance Computing Function) control.Figure\u00a01\u00a0\u00a0CMCF - CENTRAL MAINTENANCE COMPUTER SWITCH CONTROL DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - CENTRAL MAINTENANCE COMPUTER SWITCH CONTROL DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

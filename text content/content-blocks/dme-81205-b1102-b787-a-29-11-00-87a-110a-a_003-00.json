@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-87a-110a-a_003-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-87A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic System - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787Hydraulic System - CMCF Ground Tests - Operational Test\nOperation\nDescription1.Operational Tests GeneralThese are the operational tests for the hydraulic system:\u25cfAlternate extension isolation valve\u25cfNLG (Nose Landing Gear) isolation valve\u25cfRSIV (Reserve Steering Isolation Valve)\u25cfAuto-bleed valve (center, left, right)\u25cfEDP (Engine Driven Pump) depressurization valve (left, right)\u25cfRAT (Ram Air Turbine) auto/manual deploy\u25cfRAT (Ram Air Turbine) heater.2.Alternate Extension Isolation Valve TestThe purpose of the AEIV (Alternate Extension Isolation Valve) test is to test the operation and indication of the valve. The valve will be commanded open and then closed. The commands will be long enough for the HYDIF (Hydraulic Interface Function) to accurately determine the health of the valve and reset any faults that were previously detected.3.Nose Landing Gear Isolation Valve TestThe purpose of the NLG (Nose Landing Gear) isolation valve test is to test the operation and indication of the valve. The valve will be commanded open and then closed.4.Reserve Steering Isolation Valve TestThe purpose of the reserve steering isolation valve test is to test the operation and indication of the valve.5.Auto-Bleed Valve TestThe purpose of the auto-bleed valve test is to reset the reservoir auto-bleed valve fault. The test will consist of interactive screens that will ask the mechanic to check for the presence of air in the system (this can be done by pressurizing and depressurizing the system and measuring the change in quantity). If there is no measurable air detected, the test will reset the fault.6.EDP Depress Valve TestThe purpose of the EDP (Engine Driven Pump) depress valve test is to verify that the pump depress function is working correctly. This test will involve sending a command to the DCAF (Display and Crew Alerting Function) to activate the depress function. The test is done while the engine is dry-motored.7.RAT Auto/Manual Deploy TestThe purpose of the RAT (Ram Air Turbine) auto/manual deploy test is to check that the deploy solenoids are connected and then energize and deploy the RAT (Ram Air Turbine).8.RAT Heater TestThe purpose of the RAT (Ram Air Turbine) heater operational test is to determine if the RAT (Ram Air Turbine) heater coils are correctly installed and functional. The RAT (Ram Air Turbine) heaters will be commanded OFF and ON long enough for the HYDIF (Hydraulic Interface Function) to detect a fault or reset any faults previously set.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

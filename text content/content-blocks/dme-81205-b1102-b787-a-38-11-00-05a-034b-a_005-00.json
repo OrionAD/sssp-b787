@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-05a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-05A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Fill/Drain Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Fill/Drain Valve\nComponent Description\nDescription1.PurposeThe fill/drain valve opens to fill, flush, or drain the water system.2.GeneralThe fill/drain valve is a MOV (Motor Operated Valve). Control of the valve is from the water/waste control function in the CCR (Common Computing Resource) cabinets. During fill operations, the valve receives an open command 80 seconds after FILL is selected on the service panel. This delay provides time for the UV (Ultraviolet) treatment module to warm up before water flows into the system. During flush or drain operations, the valve opens immediately.The valve has a handle for manual operation.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - FILL/DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

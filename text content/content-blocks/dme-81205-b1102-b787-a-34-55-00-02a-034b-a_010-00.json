@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-02a-034b-a_010-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-02A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "DME System - DME Interrogator \u2013 Component Description\nSystems Description Section\n787DME System - DME Interrogator\nComponent Description\nDescription1.GeneralThe DME (Distance Measuring Equipment) interrogators are five channel-scanning type interrogators. They calculate distance data.The DME (Distance Measuring Equipment) Interrogators can tune to five DME (Distance Measuring Equipment) frequencies at the same time, and determine distance information for one to five frequencies.Each of the DME (Distance Measuring Equipment) interrogators does these functions:\u25cfProduces the interrogation signal and sends it to the DME (Distance Measuring Equipment) antennas\u25cfReceives ground station reply signals from the DME (Distance Measuring Equipment) antennas\u25cfCalculates slant range distance to the ground station\u25cfReceives and processes the DME (Distance Measuring Equipment) ground station audio identifier signals.The DME (Distance Measuring Equipment) interrogators transmit and receive RF (Radio Frequency) signals through the onside DME (Distance Measuring Equipment) antenna.Each DME (Distance Measuring Equipment) interrogator can tune a maximum of five different DME (Distance Measuring Equipment) frequencies at the same time. The FMF (Flight Management Function) automatically tunes the channels.These functions affect the channels:\u25cfRadio position updates\u25cfVOR (VHF Omnidirectional Range) frequency\u25cfILS (Instrument Landing System) frequency.2.OperationThe interrogator transmits interrogation signals in the frequency range of 1025 to 1150 MHz (Megahertz).Received frequencies from the ground station are in the range of 962 to 1213 MHz (Megahertz).There is always a difference of 63 MHz (Megahertz) between the transmitted frequency and the received frequency.If a DME (Distance Measuring Equipment) interrogator temporarily loses a station reply signal, it enters the memory mode and continues to provide updated slant range data at the last known rate for 10 +/- 2 seconds.A DME (Distance Measuring Equipment) interrogator location on the airplane (left or right interrogator) is set by program pins. DME (Distance Measuring Equipment) interrogator connector pins are jumpered differently at the interrogator connector by the airplane wiring, to establish the SDI (Source Destination Identifier) coding for each DME (Distance Measuring Equipment) output data message. This needs to be done so that each interrogator can recognize its own replies from a ground station in response to interrogations.3.Controls and IndicationsThe interrogator has LED (Light Emitting Diode)s on the front panel for fault annunciation.The DME (Distance Measuring Equipment) interrogators are supplied with forced air cooling.The left DME (Distance Measuring Equipment) interrogator gets 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 71. The right DME (Distance Measuring Equipment) interrogator gets 115V (Volts)AC (Alternating Current) power from RPDU (Remote Power Distribution Unit) 74.Figure\u00a01\u00a0\u00a0DME SYSTEM - DME INTERROGATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DME SYSTEM - DME INTERROGATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

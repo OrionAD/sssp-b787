@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-00a-055c-a_006-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System \u2013 Component Location\nSystems Description Section\n787Fuel Jettison System\nComponent Location\nDescription1.WingThese fuel jettison system components are in each wing:\u25cfFuel jettison nozzle valve\u25cfFuel jettison nozzle valve actuator.2.Wing Center SectionThese fuel jettison system components are in the wing center section:\u25cfFuel jettison isolation valve body and driveshaft\u25cfFuel jettison isolation valve actuator\u25cfFuel jettison isolation valve adapter\u25cfFuel jettison isolation check valve.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

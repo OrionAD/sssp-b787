@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-43a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-43A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Page Main Menu Selections \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Page Main Menu Selections\nOperation\nDescription1.GeneralThe maintenance page main menu bar lets you choose an action for the selected data. These are the available actions:\u25cfDISPLAY SELECTION \u2013 show real-time, manual snapshots, or auto snapshots of maintenance page data\u25cfPRINT SELECTION \u2013 print real-time or existing manual snapshots, or auto snapshots of maintenance page data\u25cfDATALINK SELECTION \u2013 downlink (send) real-time manual snapshots, or auto snapshots of maintenance page data\u25cfERASE SELECTION \u2013 lets you erase manual or auto snapshot data. If there is not a MANUAL or AUTO snapshot for a system, the ERASE or SHOW LIST selection for that system does not show.The maintenance pages are in ATA (Air Transport Association) sequence on all the menu pages.If there is only one MANUAL or AUTO snapshot for a system, the selection shows the action such as DISPLAY, SEND, or ERASE. If there is more than one snapshot, the selection shows SHOW LIST.There are three pages of maintenance data. The scroll bar at the right lets you select and view the other menu pages. Move the cursor to select a page or use the up and down arrows. When you are on page 1, the up arrow is not available. When you are on page 3, the down arrow is not available.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE MAIN MENU SELECTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE MAIN MENU SELECTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

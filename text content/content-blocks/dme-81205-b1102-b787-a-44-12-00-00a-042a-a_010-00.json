@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-12-00-00a-042a-a_010-00",
+  "ata": "44",
+  "subAta": "12",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-12-00-00A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Passenger Address System \u2013 Description of Function\nSystems Description Section\n787Passenger Address System\nDescription of Function\nDescription1.GeneralYou make PA (Passenger Address) announcements through the CIS (Cabin Interphone System). The CSSC (Cabin Services System Controller) has the software for the PAS (Passenger Address System).2.Functional DescriptionThe PA (Passenger Address) audio inputs go to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) puts a priority on the audio signals. The priorities are in this order:\u25cfFlight crew announcements\u25cfFlight attendant announcements\u25cfPriority recorded announcements from the IFE (In-Flight Entertainment)CS (Content Server)\u25cfAudio from the IFE (In-Flight Entertainment).The CSSC (Cabin Services System Controller) sends the highest priority audio to the CZU (Cabin Zone Unit) and the IFE (In-Flight Entertainment). The CZU (Cabin Zone Unit) sends the audio to the SDM (Speaker Drive Module). The SDM (Speaker Drive Module) sends the audio to the speakers. The call priority is set in the CDB (Configuration Database) in the SDM (Speaker Drive Module).The CSSC (Cabin Services System Controller) sends the audio to the IFE (In-Flight Entertainment) system. The IFE (In-Flight Entertainment) system stops lower priority entertainment media during crew announcements.The CSSC (Cabin Services System Controller) has an automatic audio level control. Use the CAP (Cabin Attendant Panel) menus to check operation and set sound levels.The SDM (Speaker Drive Module) has preset volume settings for different sounds.To do the highest priority PA (Passenger Address) announcement, push and hold the button above the PA switch on the ACP (Audio Control Panel). PA (Passenger Address) audio goes to all areas.Figure\u00a01\u00a0\u00a0PASSENGER ADDRESS SYSTEM \u2013 DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ADDRESS SYSTEM \u2013 DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

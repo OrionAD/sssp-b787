@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-16a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-16A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Fuselage Skin Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Fuselage Skin Structure\nGeneral System Description\nDescription1.GeneralThe primary purpose of the fuselage skin is to carry the internal pressurization and fuselage body bending loads. The fuselage skin is a CFRP (Carbon Fiber Reinforced Plastic) laminate stiffened longitudinally with primarily hat-shaped, co-cured stringers. There are also local areas that use mechanically fastened titanium or aluminum stringers in areas of concentrated load introduction or rapid contour change. The fuselage skin-stringer bond assembly for each section is fabricated on an inner mold line tool as a single barrel. The skin is constructed primarily of BMS (Boeing Material Specification) 8-276 carbon tape with fabric surface plies.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FUSELAGE SKIN STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FUSELAGE SKIN STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

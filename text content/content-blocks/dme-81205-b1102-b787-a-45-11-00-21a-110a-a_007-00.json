@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-21a-110a-a_007-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-21A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Tests Display 2 \u2013 Operation\nSystems Description Section\n787CMCF - Ground Tests Display 2\nOperation\nDescription1.Test Passed DisplayThe ground tests display with test passed shows the test condition PASSED and the OPERATE TEST AGAIN button.2.Test Failed DisplayThe ground tests display with test failed shows the test condition FAILED and the OPERATE TEST AGAIN button.The title of the variable text field is CAUSE. The variable text field shows the MM (Maintenance Message) groups or messages applicable to the fault.3.Test Stopped DisplayThe ground test display with test stopped shows the test condition STOPPED and the TO TEST button.You or the system can stop the test.These are the indications when the test stops:\u25cfTest condition is STOPPED\u25cfThe button changes to TO TEST\u25cfThe variable text field title is CAUSE.If you stop the test, the variable text field shows the message Test stopped due to user request.If the system stops the test, the variable text field shows the message Test stopped due to member system request.The MAINTENANCE MESSAGE DATA selection is not available from this display.Figure\u00a01\u00a0\u00a0CMCF - GROUND TESTS DISPLAY 2 - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - GROUND TESTS DISPLAY 2 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

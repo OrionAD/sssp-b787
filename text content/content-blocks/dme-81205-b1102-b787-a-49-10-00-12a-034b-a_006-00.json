@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-12a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-12A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Plenum Drain Tube \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Plenum Drain Tube\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) plenum drain tube lets water that gets in through the inlet door drain out of the APU (Auxiliary Power Unit) plenum. Fluids go through the drain tube and into the bottom of the APU (Auxiliary Power Unit) compartment. The fluids then drain overboard through holes in the APS (Auxiliary Power System) doors.2.Physical DescriptionThe APU (Auxiliary Power Unit) plenum drain tube is at the low point of the APU (Auxiliary Power Unit) inlet plenum.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU PLENUM DRAIN TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU PLENUM DRAIN TUBE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

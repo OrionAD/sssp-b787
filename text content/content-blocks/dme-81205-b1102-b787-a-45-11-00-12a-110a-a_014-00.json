@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-12a-110a-a_014-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-12A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Multifunction Display Menu Display \u2013 Operation\nSystems Description Section\n787CMCF - Multifunction Display Menu Display\nOperation\nDescription1.Start CMCF on the Multifunction DisplayYou select the SYS switch on a EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or a MFK (Multi-Function Keypad) to show the SYS (System)MFD (Multi Function Display). To see the CMCF (Central Maintenance Computing Function) menu on the MFD (Multi Function Display), select MAINT (Maintenance) on the second row of the SYS (System) menu. The MFD (Multi Function Display) changes to show the maintenance data pages (MAINT DATA PGS) menu. You select central maintenance (CENTRAL MAINT) on the first row of the MAINT (Maintenance) menu to start the CMCF (Central Maintenance Computing Function) session. The MFD (Multi Function Display) changes to show the CMCF (Central Maintenance Computing Function).The CMCF (Central Maintenance Computing Function) menu on the MFD (Multi Function Display) has these selections:\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS.These CMCF (Central Maintenance Computing Function) functions are not available on the MFD (Multi Function Display):\u25cfFault history\u25cfMaintenance enable/disable\u25cfInput monitoring\u25cfEngine balance\u25cfShop faults\u25cfProximity sensor rigging\u25cfCMCF (Central Maintenance Computing Function) switching\u25cfHelp\u25cfReports.2.Stop CMCF on the Multifunction DisplayTo stop a CMCF (Central Maintenance Computing Function) session on the MFD (Multi Function Display), select any of these menu selections in the top row of the MFD (Multi Function Display):\u25cfSYS MENU\u25cfMAINT DATA PGS\u25cfLATCHED MSG ERASE\u25cfMAINT CTRL PGS.Figure\u00a01\u00a0\u00a0CMCF - MULTIFUNCTION DISPLAY MENU DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - MULTIFUNCTION DISPLAY MENU DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

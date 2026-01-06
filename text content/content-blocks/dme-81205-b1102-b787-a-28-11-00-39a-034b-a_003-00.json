@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-39a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-39A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Fuel Sump Drain Valve \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Fuel Sump Drain Valve\nComponent Description\nDescription1.PurposeThere is a fuel sump drain valve at the low point of each fuel tank. You use the fuel sump drain valves to do these functions: \u25cfGet fuel samples\u25cfRemove water and contamination from the fuel tanks\u25cfDrain all the fuel that stays after the defuel procedure\u25cfCheck for fuel in a tank before you open an access panel.2.Physical DescriptionThere are six fuel sump drain valves. The valves in the center tank are different from the valves in the main tank and the surge tank.The center tank has two fuel sump drain valves. The valves are at the low points of the center wing section. You get access to each valve through an access door in the wing-to-body fairing. A flexible hose connects the valve to a drain hole in the fairing. Push up on the hose and fitting at the valve to let fluid get out.Each main tank has one fuel sump drain valve in the lower wing skin adjacent to rib 10. A sump drain valve for each surge tank is adjacent to rib 32. Push up on the valve to let fluid get out.The valve has a composite body with a composite drain valve insert. The insert is removable without draining fuel. The valve is attached to the inside of the tank with a integral flange. The valve head is accessible outside the tank.The valves also have a service lock open function. The lock open function is used to change the O-ring seal without defueling the tank. The valve is turned counter-clockwise with a standard tool to lock open.Figure\u00a01\u00a0\u00a0FUEL TANKS - FUEL SUMP DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - FUEL SUMP DRAIN VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FUEL TANKS - FUEL SUMP DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - FUEL SUMP DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-28a-110a-a_011-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-28A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Vertical Speed/Flight Path Angle \u2013 Operation\nSystems Description Section\n787AFDS - Vertical Speed/Flight Path Angle\nOperation\nDescription1.GeneralThe VS/FPA (Vertical Speed/Flight Path Angle) mode is used to climb or descend to the altitude set on the MCP (Mode Control Panel).The VS/FPA (Vertical Speed/Flight Path Angle) mode is engaged during these conditions:\u25cfNo A/P (Autopilot) is engaged, and the FD (Flight Director) is ON and the airplane is in the air\u25cfNo FD (Flight Director) is ON and the A/P (Autopilot) is engaged\u25cfAn FD (Flight Director) is ON in either G/S (Glideslope) or G/P (Glide Path) mode and the A/P (Autopilot) is engaged\u25cfThe VS/FPA (Vertical Speed/Flight Path Angle) mode select switch is pushed while mode changes are allowed.Subsequent activations of the VS/FPA (Vertical Speed/Flight Path Angle) mode select switch synchronize the display to the current V/S (Vertical Speed) or FPA (Flight Path Angle) or show zero in the conditions described above.When you push the VS/FPA (Vertical Speed/Flight Path Angle) mode select switch to select the VS/FPA (Vertical Speed/Flight Path Angle) mode, the light bar in the switch comes on and the annunciation in the pitch active mode column shows on the PFD (Primary Flight Display).2.OperationThese occur when you select a V/S (Vertical Speed) or FPA (Flight Path Angle) in the VS/FPA (Vertical Speed/Flight Path Angle) window on the MCP (Mode Control Panel) and push the VS/FPA (Vertical Speed/Flight Path Angle) mode select switch:\u25cfV/S (Vertical Speed) or FPA (Flight Path Angle) shows on the PFD (Primary Flight Display) and HUD (Head-Up Display)\u25cfThe LED (Light Emitting Diode) in the VS/FPA (Vertical Speed/Flight Path Angle) mode select switch is on\u25cfThe airplane holds the selected V/S (Vertical Speed) or FPA (Flight Path Angle).3.Mode DeactivationThe VS/FPA (Vertical Speed/Flight Path Angle) mode deactivates during these conditions:\u25cfWhen a different vertical control mode is activated\u25cfWhen the A/P (Autopilot) disconnects and the two FD (Flight Director) switches are in the OFF position.Figure\u00a01\u00a0\u00a0AFDS - VERTICAL SPEED/FLIGHT PATH ANGLE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - VERTICAL SPEED/FLIGHT PATH ANGLE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

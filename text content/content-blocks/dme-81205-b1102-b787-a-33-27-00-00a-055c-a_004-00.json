@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-27-00-00a-055c-a_004-00",
+  "ata": "33",
+  "subAta": "27",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-27-00-00A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Galley Lights \u2013 Component Location\nSystems Description Section\n787Galley Lights\nComponent Location\nDescription33-27 - Lights - Galley Lights - Illustration (3D Location Diagram), 3DLD B787-A-33-27-00-01A-911C-T1.Galley (Typical)The galley area lights are in the ceiling above each galley.Figure\u00a01\u00a0\u00a0GALLEY LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

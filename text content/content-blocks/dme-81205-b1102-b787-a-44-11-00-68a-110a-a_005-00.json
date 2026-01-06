@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-68a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-68A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - IP Addressing \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Data Load - Software Management - IP Addressing\nOperation\nDescription1.GeneralThe IP ADDRESSING function supplies an interface with IP (Internet Protocol) addresses. The IP ADDRESSING function gives new addresses to LRU (Line Replaceable Unit)s but does not change the configuration table.When you make this screen selection, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.If the BITE (Built-In-Test Equipment) Enable is active, the screen shows this data:\u25cfTime Remaining 00:00:00\u25cfSTART button.These buttons do not operate:\u25cfSAVE\u25cfPRINT.Selecting the START button starts the IP (Internet Protocol) addressing function. The CAP (Cabin Attendant Panel) screen has these indications during the function:\u25cfThe timer in the Time Remaining field is 00:02:00 and starts to decrement.\u25cfThe SAVE button does not operate.\u25cfThe PRINT button does not operate.\u25cfThe START button does not operate.The CAP (Cabin Attendant Panel) screen has these indications when the function completes:\u25cfThe timer in the Time Remaining field is 00:00:00.\u25cfThe SAVE button operates.\u25cfThe PRINT button operates.\u25cfThe START button operates.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - IP ADDRESSING - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN DATA LOAD - SOFTWARE MANAGEMENT - IP ADDRESSING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

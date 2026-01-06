@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-14-00-02a-034b-a_006-00",
+  "ata": "44",
+  "subAta": "14",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-14-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CIS - Flight Deck Handset/Cabin Attendant Handset \u2013 Component Description\nSystems Description Section\n787CIS - Flight Deck Handset/Cabin Attendant Handset\nComponent Description\nDescription1.PurposeThe crew uses the FDH (Flight Deck Handset) and the CAH (Cabin Attendant Handset) to speak with each other. They also use the handsets to make PA (Passenger Address) calls.The CAH (Cabin Attendant Handset) and FDH (Flight Deck Handset) are the same. Both handsets are connected to the CSS (Cabin Services System).2.GeneralThe CSS (Cabin Services System) handsets have a magnet switch to detect on-hook and off-hook conditions. The handset cradles have a magnet that opens the off-hook switch when the handset is in the cradle.The CSS (Cabin Services System) handsets have one speaker for audio output. The CSS (Cabin Services System) handsets have one microphone for audio input.3.Controls and IndicationsThe CSS (Cabin Services System) handsets have these controls and indications:\u25cfStandard 12-digit keypad \u2013 to enter the dial code\u25cfRESET button to end a call \u25cfPTT (Push-To-Talk) button for PA (Passenger Address) announcements\u25cfUP, DOWN, and ENTER switch \u2013 selects a dial code from the directory list\u25cfON/OFF hook \u2013 magnetic switch senses handset cradle\u25cfLCD (Liquid Crystal Display)\u2013 shows dial code directory and messages.The CSS (Cabin Services System) handsets have an Ethernet (100Base-TX) interface that is used for audio stream communication with the CSS (Cabin Services System) and software download from the CSSC (Cabin Services System Controller).Each CAH (Cabin Attendant Handset) or FDH (Flight Deck Handset) has this software:\u25cfOperational\u25cfConfiguration.The operational software lets the handset do basic functions.The configuration software supports the system and airplane interior configuration.When it is necessary to update the software, it can be downloaded from the CSSC (Cabin Services System Controller).The CZU (Cabin Zone Unit) gives power to the CSS (Cabin Services System) handset.Figure\u00a01\u00a0\u00a0CIS - FLIGHT DECK HANDSET/CABIN ATTENDANT HANDSET - COMPONENT LOCATION - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CIS - FLIGHT DECK HANDSET/CABIN ATTENDANT HANDSET - COMPONENT LOCATION - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

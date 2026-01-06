@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-32-00-00a-042a-a_007-00",
+  "ata": "21",
+  "subAta": "32",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-32-00-00A-042A-A_007-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Relief \u2013 Description of Function\nSystems Description Section\n787Cabin Pressure Relief\nDescription of Function\nDescription1.GeneralThere are two pressure relief systems:\u25cfThe positive pressure relief system\u25cfThe negative pressure relief system.The positive pressure relief system uses two PPRV (Positive Pressure Relief Valve)s. The two valves operate in the same way. The negative pressure relief system uses four NPRV (Negative Pressure Relief Valve)s. The four valves operate in the same way.2.PowerThere is no electrical power to the pressure relief systems.3.Positive Pressure ReliefThe PPRV (Positive Pressure Relief Valve)s use pneumatic power to operate. Positive pressure relief occurs when a maximum over-pressure condition occurs. At that time, differential air pressure overrides the two internal valve springs. The valves open to let air out of the airplane. When open, the two doors stay fully open by spring action. You must manually close the doors on the ground.The PPRV (Positive Pressure Relief Valve)s use two different pressure sensor devices. The primary sensor connects to the remote sensor port. The secondary sensor connects to a different port that is part of the PPRV (Positive Pressure Relief Valve). The primary sensor causes the PPRV (Positive Pressure Relief Valve) to open at 9.78 PSID (Pounds per Square Inch Differential). The secondary sensor is a backup sensor and opens the PPRV (Positive Pressure Relief Valve) at 10.23 PSID (Pounds per Square Inch Differential). The usual airplane pressure is 9.43 PSID (Pounds per Square Inch Differential) is 6000\u00a0ft (1829\u00a0m) altitude.4.Negative Pressure ReliefThe NPRV (Negative Pressure Relief Valve)s are flapper valves that open when there is a higher air pressure on the outside of the airplane. Negative pressure relief occurs when the external air pressure is sufficient to override the springs that hold the flapper valves closed. The valves open to let air into the airplane. When the pressure difference sufficiently decreases, the flappers fully close.Figure\u00a01\u00a0\u00a0SYNOPTIC - CABIN PRESSURE CONTROL SYSTEM (CPCS) (21-31/32)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CABIN PRESSURE CONTROL SYSTEM (CPCS) (21-31/32)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-09a-040b-a_006-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-09A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons - Pylon-to-Wing Attachment Structure \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons - Pylon-to-Wing Attachment Structure\nGeneral System Description\nDescription1.GeneralThe pylon-to-wing attachment structure consists of:\u25cfUpper link\u25cfSide links\u25cfDiagonal brace\u25cfAssociated shear pins\u25cfWing and pylon attachment fitting.The upper link, shear pins, and attaching lugs are accessible within the wing LE (Leading Edge) and pylon underwing fairings. The remainder of this structure is accessible within the pylon aft fairing.The primary pylon attachment lugs are integral parts of the pylon aft upper spar fitting. Two Ti-5AL-5V-5Mo-3Cr machined die forging fittings attach the pylon aft upper corners to the front spar fittings of the wing. The shear pins for this attachment are made of 15-5PH CRES (Corrosion Resistant Steel) forgings.The upper link attaches the pylon upper spar to the wing front spar. It is made of Ti-5AL-5V-5Mo-3Cr. The pylon upper spar fitting is made of Ti-5Al-5V-5MO-3Cr and has two Al-Ni-Br flanged bushings. The shear pins for both ends of the link are made of 15-5PH CRES (Corrosion Resistant Steel).The side links connect the pylon aft bulkhead to the wing lower surface. They are made of Ti-6AL-4V. The side link ends have CRES (Corrosion Resistant Steel) bushings. The pylon attachment lugs are integral to the aft upper spar fitting and have spherical bearings. The shear pins for both ends of the link are made of 15-5PH CRES (Corrosion Resistant Steel).The pylon diagonal brace attach fitting mounts to the lower spar at the aft bulkhead and is a Ti-5AL-5V-5Mo-3Cr machined die forging. The diagonal brace attach fitting lug also uses two AL-Ni-Br flanged bushings. The diagonal brace attaches to the diagonal brace attach fitting and to the lower wing surface fitting. The diagonal brace is made of Ti-5AL-5V-5Mo3Cr end fittings and a CFRP (Carbon Fiber Reinforced Plastic)BMS (Boeing Material Specification) 8-276 tube. The shear pin for both ends is made of 15-5PH CRES (Corrosion Resistant Steel). Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - PYLON-TO-WING ATTACHMENT STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - PYLON-TO-WING ATTACHMENT STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

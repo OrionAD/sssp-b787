@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-31-00-09a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "31",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-31-00-09A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service Lights - Refuel Control Panel Service Light \u2013 Component Description\nSystems Description Section\n787Service Lights - Refuel Control Panel Service Light\nComponent Description\nDescription1.PurposeThe RCP (Refuel Control Panel) service lights give light to the panel area on the left wing.2.Physical DescriptionThe RCP (Refuel Control Panel) service lights have these components:\u25cfSocket \u25cfBulb\u25cfShade.The socket holds the bulb and shade.The RCP (Refuel Control Panel) service lights use an incandescent bulb.You can turn the shade to aim the light.Figure\u00a01\u00a0\u00a0SERVICE LIGHTS - REFUEL CONTROL PANEL SERVICE LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - REFUEL CONTROL PANEL SERVICE LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-20-00-00a-055c-a_024-00",
+  "ata": "25",
+  "subAta": "20",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-20-00-00A-055C-A_024-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Passenger Compartment \u2013 Component Location\nSystems Description Section\n787Passenger Compartment\nComponent Location\nDescription1.Passenger CompartmentThese components are in the passenger compartment:\u25cfPSU (Passenger Service Unit)s\u25cfClosets\u25cfPartitions\u25cfClass dividers\u25cfCurtains\u25cfPassenger compartment seats\u25cfPassenger seat track cover\u25cfAttendant seats\u25cfOutboard stowage bin\u25cfCenter stowage bin\u25cfStowage bin snubber\u25cfFloor-mounted stowage box\u25cfAttendant module\u25cfService outlets\u25cfMedical outlets (frequency converter)\u25cfReveal assembly.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

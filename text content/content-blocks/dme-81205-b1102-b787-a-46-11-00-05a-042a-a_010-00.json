@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-05a-042a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-05A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "EFB - Terminal Wireless LAN Unit Module \u2013 Description of Function\nSystems Description Section\n787EFB - Terminal Wireless LAN Unit Module\nDescription of Function\nDescription1.Functional DescriptionThe power supply accepts 28V (Volts)DC (Direct Current) power input. The power supply supplies two outputs: 1.27V (Volts)DC (Direct Current) and 3.3V (Volts)DC (Direct Current).The microprocessor is a specific communications processor for wireless network traffic. It has 256 KB (kilobyte) of program SRAM (Static Random Access Memory) and 64 KB (kilobyte) of data SRAM (Static Random Access Memory). It also has a true random number generator for security algorithms. It operates at 250 MHz (Megahertz).The PLD (Programmable Logic Device) is the interface between the external JTAG (Joint Test Action Group) programming input and flash memory microcircuits. The PLD (Programmable Logic Device) is also the interface between the microprocessor and the discrete inputs and outputs. It communicates with the microprocessor through an 8-bit data bus.There are two 4-MB (MEGABYTE) flash memories. They contain the boot and operational code for the TWLU (Terminal Wireless LAN Unit).The SDRAM (Synchronous Dynamic Random Access Memory) microcircuit gives the SDRAM (Synchronous Dynamic Random Access Memory) for microprocessor operation. It has 64 MB (MEGABYTE) of RAM (Random Access Memory).The EEPROM (Electronically Erasable Programmable Read Only Memory) microcircuit has 256 bytes of programmable memory.The Ethernet transceivers are the interface between the aircraft network and microprocessor. The transceivers support both 10Base-T and 100Base-TX.Figure\u00a01\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT MODULE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

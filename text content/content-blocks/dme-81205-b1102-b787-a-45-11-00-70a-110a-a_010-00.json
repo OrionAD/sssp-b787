@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-70a-110a-a_010-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-70A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Shop Faults Status Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Shop Faults Status Dialog Box\nOperation\nDescription1.GeneralThe status dialog box shows the status of the shop faults operation. The dialog box shows the shop faults for the selected LRU (Line Replaceable Unit).Some shop faults data goes to the core network cabinet FSM (File Server Module) as an alternative to showing in the dialog box. A message shows in the dialog box with information about the shop fault file.2.ButtonsSelect HELP to show the Help dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Select GO BACK to show the previous display.Figure\u00a01\u00a0\u00a0CMCF - Shop Faults Status Dialog Box - Operation\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - Shop Faults Status Dialog Box - OperationLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-56-31-00-00a-055c-a_005-00",
+  "ata": "56",
+  "subAta": "31",
+  "system": "Windows",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-56-31-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Door-Mounted Windows \u2013 Component Location\nSystems Description Section\n787Door-Mounted Windows\nComponent Location\nDescription1.Passenger Entry DoorsThere are eight door-mounted windows, one on each PED (Passenger Entry Door).Figure\u00a01\u00a0\u00a0DOOR-MOUNTED WINDOWS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED WINDOWS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

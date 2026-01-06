@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-07a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - Out-of-Tank Wiring Harness \u2013 Component Description\nSystems Description Section\n787FQIS - Out-of-Tank Wiring Harness\nComponent Description\nDescription1.PurposeThe fuel indicating system out-of-tank wire harnesses give the electrical connection for the dry side of the wire harness. The connection is between the FQDC (Fuel Quantity Data Concentrator) and the rear spar of the tank.2.GeneralEach tank has two wire harnesses from the rear spar connector to the FQDC (Fuel Quantity Data Concentrator).Figure\u00a01\u00a0\u00a0FQIS - OUT-OF-TANK WIRING HARNESSES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - OUT-OF-TANK WIRING HARNESSES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

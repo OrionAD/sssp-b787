@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-02a-042a-a_014-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-02A-042A-A_014-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "EFB - EFB Electronic Unit \u2013 Description of Function\nSystems Description Section\n787EFB - EFB Electronic Unit\nDescription of Function\nDescription1.InterfacesThe EFB (Electronic Flight Bag)EU (Electronic Unit)s have an interface with these:\u25cfIDN (Isolated Data Network) in the NIM (Network Interface Module)\u25cfODN (Open Data Network) captain EU (Electronic Unit) only)\u25cfCDN (Common Data Network).The IDN (Isolated Data Network) has interfaces with these:\u25cfLogbook data to and from the core network FSM (File Server Module)\u25cfVSS (Video Surveillance System)\u25cfThe airplane sends logbook data to the airline.This is the data on the ODN (Open Data Network) interface to the captain EU (Electronic Unit) from the airline:\u25cfAirport maps\u25cfDB (Database)s\u25cfFlight manuals.The CDN (Common Data Network) has interfaces with these:\u25cfCMCF (Central Maintenance Computing Function) application\u25cfACMF (Airplane Condition Monitoring Function) application\u25cfAirplane performance data.2.Functional DescriptionThe EU (Electronic Unit) uses this data to make the graphics that show on the DU (Display Unit):\u25cfConfiguration\u25cfOperator selections\u25cfInput data. Each EU (Electronic Unit) has these internal components:\u25cfLVPS (Low Voltage Power Supply)\u25cfI/O (Input/Output)CCA (Circuit Card Assembly)\u25cfHard disk assembly\u25cfProcessor CCA (Circuit Card Assembly).The LVPS (Low Voltage Power Supply) gets 115V (Volts)AC (Alternating Current) airplane power. It supplies 28V (Volts)DC (Direct Current) power to the internal circuits in the EU (Electronic Unit) and the applicable DU (Display Unit).The I/O (Input/Output)CCA (Circuit Card Assembly) has ARINC (Aeronautical Radio Incorporated) 429 and discrete interfaces to airplane systems. The I/O (Input/Output)CCA (Circuit Card Assembly) also has internal interfaces to the processor CCA (Circuit Card Assembly).The hard disk assembly is an internal MSD (Mass Storage Device) with two 40 GB (Gigabyte) hard drives that operate independently. The hard drives store this data:\u25cfOS (Operating System)s\u25cfOptional applications\u25cfData for the EU (Electronic Unit) internal processors.The EU (Electronic Unit) has two partitions that operate independently. One partition has a special Linux OS (Operating System). The second partition has a special Windows 2000 OS (Operating System).The Linux OS (Operating System) contains the EFB (Electronic Flight Bag)S/W (Software) and the taxi positional awareness S/W (Software).The Linux partition in the captain EU (Electronic Unit) has an Ethernet connection to the EGM (Ethernet Gateway Module) for data load. The EGM (Ethernet Gateway Module) is in the core networkThere is a cross-channel Ethernet connection to the Linux partition in the right EU (Electronic Unit) for cross load.The Linux partition also has a fiber-optic connection to the applicable DU (Display Unit).The Windows partition operates certified optional S/W (Software) applications selected by the airline.The Windows partition has Ethernet connections to optional equipment and to the Windows partition in the opposite EU (Electronic Unit).There is an Ethernet interface between the partitions.Each partition also has an interface to one of the hard disk assemblies.Figure\u00a01\u00a0\u00a0EFB - EFB ELECTRONIC UNIT - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - EFB ELECTRONIC UNIT - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

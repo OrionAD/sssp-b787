@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-03a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System - Fuel Jettison Nozzle Valve Actuator \u2013 Component Description\nSystems Description Section\n787Fuel Jettison System - Fuel Jettison Nozzle Valve Actuator\nComponent Description\nDescription1.PurposeThe fuel jettison nozzle valve actuator opens and closes the fuel jettison nozzle valve.2.GeneralThere are two fuel jettison nozzle valves. They are on the fixed trailing edge, inboard of the surge tank on each wing. The actuator is attached directly on the valve. You must remove the actuator before you can remove the valve.The actuator receives open and close signals from the nozzle valve switches on the fuel control panel.The actuator is a 28V (Volts)DC (Direct Current) motor. Position indication switches in the actuator show when the valve is open or closed.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON NOZZLE VALVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON NOZZLE VALVE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

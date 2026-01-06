@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-26-00-04a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "26",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-26-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory Lights and Signs - Lavatory Return-To-Seat Sign \u2013 Component Description\nSystems Description Section\n787Lavatory Lights and Signs - Lavatory Return-To-Seat Sign\nComponent Description\nDescription1.PurposeThe lavatory return-to-seat sign tells passengers in the lavatory to return to their cabin seat.The return-to-seat sign is controlled by the CSSC (Cabin Services System Controller) software. The SEAT BELTS switch in the flight deck sends command signals.2.Physical DescriptionThe return-to-seat sign is below the mirror in the lavatory.The lavatory return-to-seat sign is an information sign backlit by LED (Light Emitting Diode)s. If the LED (Light Emitting Diode)s fail, you must replace the sign.Figure\u00a01\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY RETURN-TO-SEAT SIGN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY LIGHTS AND SIGNS - LAVATORY RETURN-TO-SEAT SIGN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-00-00-04a-110a-a_010-00",
+  "ata": "32",
+  "subAta": "00",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-00-00-04A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Landing Gear - Maintenance Pages \u2013 Operation\nSystems Description Section\n787Landing Gear - Maintenance Pages\nOperation\nDescription1.787-8 and -9 IndicationsThe landing gear control maintenance page (1 of 2) shows the following information:\u25cfAlternate extension commands \u2013 NORMAL or DOWN\u25cfLanding gear lever position commands \u2013 UP or NOT UP, DOWN or NOT DOWN\u25cfVoted landing gear lever commands \u2013 UP or DOWN\u25cfNose gear CONTROL sensor condition\u25cfMain gear CONTROL sensor indication\u25cfAuto-off system conditions \u2013 ENGAGED (shows 10 seconds after landing gear is up and doors are closed) or NOT ENGAGED\u25cfPriority command from the flight control system for autogap operation \u2013 CMD or NOT CMDThe landing gear control maintenance page (2 of 2) shows the following information:\u25cfSystem reset relays \u2013 RESET or NOT RESET\u25cfInhibit relays \u2013 INHIBIT or NOT INHIBIT\u25cfBypass/auto-off valve modules -\u2013 ENABLE or NOT ENABLE\u25cfGear control valve modules \u2013 UP or NOT UP, DOWN or NOT DOWN\u25cfDoor safety valve modules \u2013 CLOSE or NOT CLOSE\u25cfTruck actuators \u2013 TILT or NOT TILT2.787-10 IndicationsThe landing gear control maintenance page (1 of 3) shows the following information:\u25cfAlternate extension commands \u2013 NORMAL or DOWN\u25cfLanding gear lever position commands \u2013 UP or NOT UP, DOWN or NOT DOWN\u25cfVoted landing gear lever commands \u2013 UP or DOWN\u25cfNose gear control sensor indications\u25cfMain gear control sensor indications\u25cfAuto-off system conditions \u2013 ENGAGED (shows 10 seconds after landing gear is up and doors are closed) or NOT ENGAGED\u25cfPriority command from the flight control system for autogap operation \u2013 CMD or NOT CMD.The landing gear control maintenance page (3 of 3) shows the following SLG (Semi-Levered Gear) information:\u25cfHydraulic pressure\u25cfGas pressure\u25cfGas temperature\u25cfIsolation valve module \u25cfLeft and right SLG (Semi-Levered Gear) lockup valveFigure\u00a01\u00a0\u00a0LANDING GEAR - MAINTENANCE PAGES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR - MAINTENANCE PAGES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

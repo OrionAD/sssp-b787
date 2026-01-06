@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-61-00-03a-034b-a_007-00",
+  "ata": "49",
+  "subAta": "61",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-61-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Control System - APU Inlet Sensor Module \u2013 Component Description\nSystems Description Section\n787APU Control System - APU Inlet Sensor Module\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) inlet sensor module supplies primary ambient temperature and pressure data to the APUC (Auxiliary Power Unit Controller).The APUC (Auxiliary Power Unit Controller) uses TAT (Total Air Temperature) sensor data when data from the APU (Auxiliary Power Unit) sensor module is not available.2.GeneralThe APU (Auxiliary Power Unit) inlet sensor module attaches to the APU (Auxiliary Power Unit) inlet plenum. It has these parts:\u25cfStatic pressure (P1) sensor\u25cfInlet temperature (T1) sensor\u25cfThe cold junction for the EGT (Exhaust Gas Temperature) thermocouples\u25cfA DMM (Data Memory Module).The APUC (Auxiliary Power Unit Controller) uses the inlet temperature (T1) and static pressure (P1) data to schedule the correct fuel during the APU (Auxiliary Power Unit) start.The APU (Auxiliary Power Unit) inlet sensor module DMM (Data Memory Module) stores APUC (Auxiliary Power Unit Controller) operation data in the NVM (Non Volatile Memory). The DMM (Data Memory Module) stores the APU (Auxiliary Power Unit) serial number and operating hours.The APU (Auxiliary Power Unit) inlet sensor module and APUC (Auxiliary Power Unit Controller) should not be replaced together. Loss of data will occur if this happens.The fire detection system uses the temperature data to show a fire in the APU (Auxiliary Power Unit) inlet duct.Figure\u00a01\u00a0\u00a0APU CONTROL SYSTEM - APU INLET SENSOR MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU CONTROL SYSTEM - APU INLET SENSOR MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

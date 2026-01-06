@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-28-00-00a-040b-a_006-00",
+  "ata": "33",
+  "subAta": "28",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-28-00-00A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Passenger Call Lights \u2013 General System Description\nSystems Description Section\n787Passenger Call Lights\nGeneral System Description\nDescription1.GeneralThe passenger call lights are above each passenger seat area. They are controlled by the CSS (Cabin Services System).The flight deck entry area light is above the flight deck door.Figure\u00a01\u00a0\u00a0SYNOPTIC - PASSENGER COMPARTMENT LIGHTS/PASSENGER CALL LIGHTS (33-20/28)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PASSENGER COMPARTMENT LIGHTS/PASSENGER CALL LIGHTS (33-20/28)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

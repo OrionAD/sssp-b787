@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-07a-034b-a_013-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-07A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Engine-Driven Pump Check Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Engine-Driven Pump Check Valve\nComponent Description\nDescription1.PurposeThe EDP (Engine Driven Pump)CD (Case Drain) check valve lets fluid flow from the EDP (Engine Driven Pump) to the CD (Case Drain) filter module and prevents reverse flow from the CD (Case Drain) filter module to the EDP (Engine Driven Pump).The EDP (Engine Driven Pump) pressure check valve lets fluid flow from the EDP (Engine Driven Pump) to the pressure filter module and prevents reverse flow from the pressure filter module to the EDP (Engine Driven Pump). The attenuator operates as a ripple damper to decrease large pressure surges. Pressure surges can cause fatigue in hydraulic system components.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ENGINE-DRIVEN PUMP CHECK VALVE (RR) - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ENGINE-DRIVEN PUMP CHECK VALVE (RR) - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

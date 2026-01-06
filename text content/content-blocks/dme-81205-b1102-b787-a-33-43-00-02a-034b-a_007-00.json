@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-43-00-02a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "43",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-43-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Position Light System - Forward Position Light \u2013 Component Description\nSystems Description Section\n787Position Light System - Forward Position Light\nComponent Description\nDescription1.PurposeThe forward position lights show the position, attitude, and direction of flight of the airplane.2.Physical DescriptionThe left forward (wingtip) position light is a red LED (Light Emitting Diode). The right forward (wingtip) position light is a green LED (Light Emitting Diode). The primary components of the position lights are not interchangeable. The forward position lights are on the wing anti-collision strobe lights.Each forward position light assembly has these parts:\u25cfTwo LED (Light Emitting Diode) modules\u25cfHousing with a control module and circuit cards.If an LED (Light Emitting Diode) does not operate, you must change the module.Remove the lens to get access to the LED (Light Emitting Diode) modules. The procedure to replace the LED (Light Emitting Diode) module is the same for the two modules.An access panel on the bottom of the wing gives access to the housing electrical connector.NOTE:When the LED (Light Emitting Diode) module is at the EOL (End of Life) of 19,800 to 22,000 serviceable hours, the light will immediately go off. It is possible that if the power is cycled, it will briefly turn on and shut off. It is possible that if the power goes off and comes on, the light can come on and go off.Figure\u00a01\u00a0\u00a0POSITION LIGHT SYSTEM - FORWARD POSITION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POSITION LIGHT SYSTEM - FORWARD POSITION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

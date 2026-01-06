@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-03a-034b-a_006-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Distribution Manifold \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Distribution Manifold\nComponent Description\nDescription1.PurposeThe distribution manifold has these three functions:\u25cfSupply oxygen to the flight compartment through three oxygen lines\u25cfIsolate a broken supply line\u25cfDetect distribution pressure.2.GeneralThere is an oxygen supply line to the captain, first officer, and observers positions. The distribution manifold has three flow fuses to stop oxygen flow through a broken supply oxygen line. The manifold pressure sensor does these things:\u25cfSenses regulated oxygen pressure from the cylinder\u25cfSends data through an RDC (Remote Data Concentrator) to the CCS (Common Core System) when oxygen pressure is not present.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - DISTRIBUTION MANIFOLD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - DISTRIBUTION MANIFOLD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

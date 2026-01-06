@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-02a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flaps extend to increase the lift of the wing.2.Physical DescriptionThe TE (Trailing Edge) flaps are composite material structures that have these weights:\u25cfInboard TE (Trailing Edge) flap \u2013 587\u00a0lb (266\u00a0kg)\u25cfOutboard TE (Trailing Edge) flap \u2013 519\u00a0lb (235\u00a0kg).Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-00a-042a-a_008-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-00A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear Extension and Retraction System \u2013 Description of Function\nSystems Description Section\n787Nose Landing Gear Extension and Retraction System\nDescription of Function\nDescription1.OperationNormal extension of the NLG (Nose Landing Gear) will start with the NLG (Nose Landing Gear) retracted in flight.These are normal conditions before an NLG (Nose Landing Gear) extension starts:\u25cfThe NLG (Nose Landing Gear) bypass/auto-off valve module is closed \u2013 there is no hydraulic pressure to the NLG (Nose Landing Gear) components\u25cfThe NLG (Nose Landing Gear) control valve module and NLG (Nose Landing Gear) door control valve module are in the neutral positions\u25cfThe NLG (Nose Landing Gear) door safety valve modules are in the open position.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - DESCRIPTION OF FUNCTIONFigure\u00a02\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR EXTENSION AND RETRACTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

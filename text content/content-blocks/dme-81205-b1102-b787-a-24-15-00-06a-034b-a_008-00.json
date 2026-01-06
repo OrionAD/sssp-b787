@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-06a-034b-a_008-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CMSC System - Common Motor Start Controller Contactor \u2013 Component Description\nSystems Description Section\n787CMSC System - Common Motor Start Controller Contactor\nComponent Description\nDescription1.PurposeThe CMSC (Common Motor Start Controller) contactor connects electrical power from the CMSC (Common Motor Start Controller) to a related motor. The CMSC (Common Motor Start Controller) controls the related CMSC (Common Motor Start Controller) contactor.2.GeneralThese are the CMSC (Common Motor Start Controller) contactors in the P700 (E5):\u25cfL (Left)1 CC (CAC Contactor)\u25cfR (Right)1 RFC (Ram Fan Contactor)\u25cfRFCL (Ram Fan Contactor Left)\u25cfL (Left)2 RFCL (Ram Fan Contactor Left)\u25cfL (Left)2 CC (CAC Contactor).These are the CMSC (Common Motor Start Controller) contactors in the P800 (E6):\u25cfR (Right)1 CC (CAC Contactor)\u25cfL (Left)2 RFCR (Ram Fan Contactor Right)\u25cfRFCR (Ram Fan Contactor Right)\u25cfR (Right)2 RFC (Ram Fan Contactor)\u25cfR (Right)2 CC (CAC Contactor)\u25cfCNGC (CAC Nitrogen Generation Contactor)\u25cfHNGC (Hydraulic Nitrogen Generation Contactor)\u25cfR (Right)2 HD (Hydraulic Demand).Figure\u00a01\u00a0\u00a0CMSC SYSTEM - COMMON MOTOR START CONTROLLER CONTACTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - COMMON MOTOR START CONTROLLER CONTACTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

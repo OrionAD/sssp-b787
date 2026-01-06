@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-06a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Fan FOD Screen \u2013 Component Description\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System - Bulk Cargo Heat Supply Fan FOD Screen\nComponent Description\nDescription1.PurposeThe bulk cargo heat supply fan FOD (Foreign Object Damage) screen gives protection to the supply fan from FOD (Foreign Object Damage).2.GeneralThe bulk cargo heat supply fan has a metal grille FOD (Foreign Object Damage) screen upstream of the fan. Its inlet is the free air in the right cheek area of the aft cargo compartment. Its outlet is the duct to the fan.Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY FAN FOD SCREEN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - BULK CARGO HEAT SUPPLY FAN FOD SCREEN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

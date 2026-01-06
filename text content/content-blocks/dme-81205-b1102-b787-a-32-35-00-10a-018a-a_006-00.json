@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-10a-018a-a_006-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-10A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System \u2013 Introduction\nSystems Description Section\n787Landing Gear Alternate Extension System\nIntroduction\nDescription1.PurposeThe landing gear alternate extension system releases the main and nose landing gears and doors in flight to let the gear extend by gravity. On the ground, the system opens the landing gear doors for maintenance access to the wheel wells.2.Abbreviations and Acronyms\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfHA (Hosted Application)\u25cfHBB (Hot Battery Bus)\u25cfISFD (Integrated Standby Flight Display)\u25cfLGA/NWS (Landing Gear Actuation/Nose Wheel Steering)\u25cfMLG (Main Landing Gear)\u25cfMWW (Main Wheel Well)\u25cfNLG (Nose Landing Gear)\u25cfNWW (Nose Wheel Well)\u25cfPSI (Pounds per Square Inch)\u25cfPTT (Press To Test)\u25cfPRV (Pressure Relief Valve)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

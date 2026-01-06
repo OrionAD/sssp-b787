@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-76a-110a-a_006-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-76A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Hydraulic System - CMCF Ground Tests - System Test\nOperation\nDescription1.Ground Test PurposeThe CMCF (Central Maintenance Computing Function) ground test is used to check fluid leakage for each system.2.DescriptionThe purpose of the internal leakage system test is to verify that the internal leakage is below limits.Before the test, the EMP (Electric Motor Pump) will be selected to AUTO and the mechanic will be notified not to move the flight controls. Once the test is started, HYDIF (Hydraulic Interface Function) will command the EMP (Electric Motor Pump) to run until the reservoir temperature is greater than 80\u00b0F (27\u00b0C) for 2 minutes. Once the temperature has reached 80\u00b0F (27\u00b0C) for 2 minutes, HYDIF (Hydraulic Interface Function) will command the pump off.HYDIF (Hydraulic Interface Function) will calculate the time it takes the system pressure to decay from 4,500 PSIA (Pounds Per Square Inch Ambient) to 500 PSI (Pounds per Square Inch). If the time for the decay is less than 3 seconds, then HYDIF (Hydraulic Interface Function) will give a Sys L(C)(R) high internal leakage message.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

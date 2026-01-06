@@ -1,0 +1,11 @@
+{
+  "id": "dme-81205-b1102-b787-a-00-40-02-00a-018a-a_004-00",
+  "classification": "control",
+  "excludeFromUI": true,
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-00-40-02-00A-018A-A_004-00.HTM",
+    "taskCode": "018A",
+    "ata": "00",
+    "subAta": "40"
+  }
+}

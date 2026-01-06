@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-10a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-10A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Takeoff \u2013 Operation\nSystems Description Section\n787Thrust Management System - Takeoff\nOperation\nDescription1.GeneralYou use the AFDS (Autopilot Flight Director System)MCP (Mode Control Panel) to set the necessary parameters for the takeoff phase of the flight. These displays show the modes and mode changes.\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfPFD (Primary Flight Display)\u25cfHUD (Head-Up Display).Before the A/T (Auto throttle) engages, the tests of the servo control motors must operate correctly to make sure of correct system operation. These tests do a check of the function of the TMS (Thrust Management System) to remove power from the A/T (Auto throttle) servo motors.2.Mode SelectionThe T/O (Take Off) mode engages with these conditions:\u25cfA/T ARM switches selected on\u25cfAirplane on the ground\u25cfFlap position not zero\u25cfThrust limit mode T/O (Take Off)\u25cfTO/GA (Takeoff/Go-Around) switch push with less than 50 KTS (Knots) airspeed.3.Takeoff StartAt the start of the takeoff roll, you push a TO/GA (Takeoff/Go-Around) switch on the TL (Thrust Lever)s. The A/T (Auto throttle) mode annunciation is THR REF (Thrust Reference). The A/T (Auto throttle) servo control motors move the TL (Thrust Lever)s to the takeoff thrust value that the master FMF (Flight Management Function) calculates.4.Takeoff RollWhen the CAS (Computed Airspeed) is 80 KTS (Knots), the A/T (Auto throttle) mode changes to HOLD. In the HOLD mode, the TMF (Thrust Management Function) removes power from the A/T (Auto throttle) servo control motors. The TL (Thrust Lever)s stay at the target TRA (Thrust Resolver Angle) for the takeoff thrust limit. You can override the A/T (Auto throttle) servo control motors if necessary.5.ClimboutDuring the initial climbout above a barometric altitude of 400 feet AGL (Above Ground Level), this occurs:\u25cfPower goes to the A/T (Auto throttle) servo control motors\u25cfThe A/T (Auto throttle) mode shows THR REF (Thrust Reference) on the PFD (Primary Flight Display) and the HUD (Head-Up Display)\u25cfThe thrust limit mode on the EICAS (Engine Indication and Crew Alerting System) shows CLB (Climb).Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - TAKEOFF - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - TAKEOFF - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

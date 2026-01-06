@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-11-00-00a-018a-a_007-00",
+  "ata": "34",
+  "subAta": "11",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-11-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Pitot-Static System \u2013 Introduction\nSystems Description Section\n787Pitot-Static System\nIntroduction\nDescription1.PurposeThe pitot-static system uses pitot probes and flush static ports to sense total and static air pressures.2.Abbreviations and Acronyms\u25cfARINC (Aeronautical Radio Incorporated)\u25cfADM (Air Data Module)\u25cfADRF (Air Data Reference Function)\u25cfATU (Autotransformer Unit)\u25cfBPCU (Bus Power Control Unit)\u25cfCDN (Common Data Network)\u25cfFCE (Flight Control Electronics)\u25cfISFD (Integrated Standby Flight Display)\u25cfRPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0PITOT-STATIC SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

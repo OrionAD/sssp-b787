@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-23a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-23A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Service Panel Drain Valve \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Service Panel Drain Valve\nComponent Description\nDescription1.PurposeThe waste service panel drain valve provides the connection from the airplane waste tank drain to the GSE (Ground Support Equipment) waste tank hose adapter.2.GeneralThe waste service panel drain valve is on the external surface of the waste service panel. There is a hinged outer cap and a latch handle controlled inner flapper. When the two are closed, they provide a double seal for the waste system.When the outer cap is open, a GSE (Ground Support Equipment) hose adapter inserts into the waste service panel drain valve nipple. The adapter pushes the inner flapper open to drain the waste tank when the waste drain valve is open.When the GSE (Ground Support Equipment) adapter is removed, the inner flapper is spring-loaded to the close position. Then the outer cap can be manually closed.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE SERVICE PANEL DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE SERVICE PANEL DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

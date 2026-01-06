@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-08a-034b-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-08A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Forward EE Cooling Exhaust Overboard Exhaust Valve \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Forward EE Cooling Exhaust Overboard Exhaust Valve\nComponent Description\nDescription1.PurposeThe forward EE (Electronic Equipment) cooling exhaust overboard exhaust valve opens to send some, or all, of the forward equipment cooling system exhaust air to go to the area of the forward OFV (Outflow Valve) and out of the airplane.2.GeneralThe exhaust valve is below the forward cargo floor and downstream of the EE (Electronic Equipment) cooling exhaust fan and smoke detector. The valve gets a 30-second BIT (Built-In-Test) when each flight completes. This makes sure that the CCS (Common Core System) can control the valve position.The duct connects in parallel to the duct to the forward cargo heat supply valve. The inlet to the valve is the EE (Electronic Equipment) cooling exhaust air from the exhaust fan. The outlet of the duct lets air go to the area of the forward OFV (Outflow Valve). The power for the valve is 28V (Volts)DC (Direct Current) to a valve open winding or 28V (Volts)DC (Direct Current) to a valve close winding from a RPDU (Remote Power Distribution Unit). The CCS (Common Core System) controls the RPDU (Remote Power Distribution Unit) to control the valve. Valve position data goes to a RDC (Remote Data Concentrator) for the CCS (Common Core System).Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - FWD EE COOLING EXHAUST OVERBOARD EXHAUST VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - FWD EE COOLING EXHAUST OVERBOARD EXHAUST VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

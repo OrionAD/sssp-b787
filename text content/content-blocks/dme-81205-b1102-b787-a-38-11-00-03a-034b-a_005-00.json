@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-03a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-03A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Mid Drain Valve \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Mid Drain Valve\nComponent Description\nDescription1.PurposeThe mid drain valve opens to remove potable water from the middle distribution lines and the lavatories and galleys.2.GeneralThe mid drain valve is one of four MOV (Motor Operated Valve)s of the potable water drain system. The drain valves operate together. Select the DRAIN mode at the service panel. The water/waste control function in the CCR (Common Computing Resource) cabinets controls the mode. The output of the drain valves connects to external drain ports. Close the drain ports with a plug to do a leak test of the system.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

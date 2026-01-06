@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-10-00-00a-018a-a_018-00",
+  "ata": "24",
+  "subAta": "10",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-10-00-00A-018A-A_018-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Generator Drive \u2013 Introduction\nSystems Description Section\n787Generator Drive\nIntroduction\nDescription1.GeneralThe Variable Frequency Starter Generator (VFSG)s are for both engine starting and power generation.The VFSGs are the primary source of power and are used for Main Engine Start (MES) and motoring.The APU Starter Generator (ASG)s are secondary sources of electrical power and are used for Auxiliary Power Unit (APU) starting.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAFF (Autoflight Function)\u25cfAGCR (Auxiliary Generator Control Relay)\u25cfAGCU (APU Generator Control Unit)\u25cfAOHE (Air/Oil Heat Exchanger)\u25cfASG (APU Starter Generator)\u25cfAutotransformer Rectifier Unit (ATRU)\u25cfATRUC (Autotransformer Rectifier Unit Contactor)\u25cfAPB (Auxiliary Power Breaker)\u25cfAPU (Auxiliary Power Unit)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfAUTO (Automatic)\u25cfAVAIL (Available)\u25cfBATT (Battery)\u25cfBPCU (Bus Power Control Unit)\u25cfBTB (Bus Tie Breaker)\u25cfBU (Backup)\u25cfCAPT (Captain)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCHGR (Charger)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCMSC (Common Motor Start Controller)\u25cfCONV (Converter)\u25cfCPU (Central Processing Unit)\u25cfCT (Current Transformer)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDISC (Disconnect)\u25cfEMP (Electric Motor Pump)\u25cfEEC (Engine Electronic Controller)\u25cfECS (Environmental Control System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfELCU (Electrical Load Control Unit)\u25cfEMI (Electro-Magnetic Interference)\u25cfENG (Engine)\u25cfEP (External Power)\u25cfEPC (External Power Contactor)\u25cfESDS (Electrostatic Discharge Sensitive)\u25cfETOPS (Extended Twin Operations)\u25cfEXT (External)\u25cfFAR (Federal Aviation Regulation)\u25cfFBW (Fly-by-Wire)\u25cfFC (Flight Control)\u25cfFDE (Flight Deck Effect)\u25cfFLT (Flight)\u25cfF/O (First Officer)\u25cfFOHE (Fuel/Oil Heat Exchanger)\u25cfFRTT (Fuel Return To Tank)\u25cfGCB (Generator Circuit Breaker)\u25cfGCR (Generator Control Relay)\u25cfGCS (Generator Control Switch)\u25cfGCU (Generator Control Unit)\u25cfGEN (Generator)\u25cfGH (Ground Handling)\u25cfGND (Ground)\u25cfHDLG (Handling)\u25cfINST (Instrument)\u25cfI/O (Input/Output)\u25cfISLN (Isolation)\u25cfKVA (Kilovolt Amperes)\u25cfLRM (Line Replaceable Module)\u25cfLRU (Line Replaceable Unit)\u25cfMES (Main Engine Start)\u25cfMFD (Multi Function Display)\u25cfNGS (Nitrogen Generation System)\u25cfNVM (Non Volatile Memory)\u25cfOVHT (Overheat)\u25cfPECS (Power Electronics Cooling System)\u25cfPFCF (Primary Flight Control Function)\u25cfPMG (Permanent Magnetic Generator)\u25cfPOR (Point of Regulation)\u25cfPRIM (Primary)\u25cfPSA (Power Supply Assembly)\u25cfPSU (Power Supply Unit)\u25cfPWR (Power)\u25cfQAD (Quick Attach/Detach)\u25cfRAT (Ram Air Turbine)\u25cfRDC (Remote Data Concentrator)\u25cfRLY (Relay)\u25cfSEC (Secondary)\u25cfSC (Start Contactor)\u25cfSPS (Sustained Parallel Source)\u25cfSPSP (Sustained Parallel Source Protection)\u25cfSPU (Start Power Unit)\u25cfSTBY (Standby)\u25cfSERV (Service)\u25cfTBB (Transfer Bus Breaker)\u25cfTRU (Transformer Rectifier Unit)\u25cfV (Volts)\u25cfVFSG (Variable Frequency Starter Generator)\u25cfXFER (Transfer)Figure\u00a01\u00a0\u00a0GENERATOR DRIVE - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GENERATOR DRIVE - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

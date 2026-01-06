@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-07a-034b-a_006-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Ball Mat \u2013 Component Description\nSystems Description Section\n787CHS - Ball Mat\nComponent Description\nDescription1.PurposeThe ball mat gives a location to manually align the ULD (Unit Loading Devices) (containers) and pallets during loading operations.2.GeneralThe ball mats are in the cargo door area. It is easy to manually move ULD (Unit Loading Devices) and pallets in any direction when they are on the ball mats. Self-lift PDU (Power Drive Unit)s are installed in openings in the ball mats.The BTU (Ball Transfer Unit) is the part of the ball mat that lets cargo move easily in all directions. It supports cargo loads during handling and during flight. BTU (Ball Transfer Unit)s are LRU (Line Replaceable Unit)s.Figure\u00a01\u00a0\u00a0CHS - BALL MAT -COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - BALL MAT -COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-00a-055c-a_009-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-00A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Batteries \u2013 Component Location\nSystems Description Section\n787Batteries\nComponent Location\nDescription1.Forward EE BayThese components are in the bottom of the E2 rack in the forward EE (Electronic Equipment) bay:\u25cfMain battery \u2013 inside the battery enclosure\u25cfBCU (Battery Charger Unit)LINE 15, 22 PRE B787-81205-SB240064-00;\n\u25cfPressure BDI (Burst Disk Indicator)\u2013 aft of the column to the right of the battery enclosure (facing forward).LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfE-BDI (Electric Burst Disk Indicator).LINE 15, 22;\nThe BDM (Battery Diode Module) is below the access to the left side of the forward EE (Electronic Equipment) bay.2.Aft EE BayThese components are in the aft EE (Electronic Equipment) bay.\u25cfAPU (Auxiliary Power Unit) battery \u2013 inside the battery enclosure\u25cfBCU (Battery Charger Unit)LINE 15, 22 PRE B787-81205-SB240064-00;\n\u25cfPressure BDI (Burst Disk Indicator)\u2013 above the battery enclosure.LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\n\u25cfE-BDI (Electric Burst Disk Indicator).LINE 15, 22 PRE B787-81205-SB240064-00;\nFigure\u00a01\u00a0\u00a0BATTERIES - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - COMPONENT LOCATION - FORWARD EE BAYLINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\nFigure\u00a02\u00a0\u00a0BATTERIES - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - COMPONENT LOCATION - FORWARD EE BAYLINE 15, 22 PRE B787-81205-SB240064-00;\nFigure\u00a03\u00a0\u00a0BATTERIES - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - COMPONENT LOCATION - AFT EE BAYLINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;\nFigure\u00a04\u00a0\u00a0BATTERIES - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - COMPONENT LOCATION - AFT EE BAYLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB240064-00;LINE 15, 22 PRE B787-81205-SB240064-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

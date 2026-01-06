@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-24-00-07a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "24",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-24-00-07A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Closets, Partitions, and Outlets - Medical Outlets \u2013 Component Description\nSystems Description Section\n787Closets, Partitions, and Outlets - Medical Outlets\nComponent Description\nDescription1.PurposeMedical outlets give electrical power to medical equipment.2.GeneralMedical outlet receptacles are in the first PSU (Passenger Service Unit)s forward of PED (Passenger Entry Door)s 2L and 4L. Each PSU (Passenger Service Unit) has a universal AC (Alternating Current) receptacle and a 28V (Volts)DC (Direct Current) receptacle. Each AC (Alternating Current) receptacle receives power from a frequency converter in the crown area above the passenger cabin. The customer selects the voltage and frequency supplied by the converter. The frequency converter can supply approximately 0.8 KVA (Kilovolt Amperes) to the AC (Alternating Current) receptacle.These RPDU (Remote Power Distribution Unit)s supply electrical power to the medical outlets:\u25cfRPDU (Remote Power Distribution Unit) 33 (left AC (Alternating Current) bus) \u2013 115V (Volts)AC (Alternating Current) to the frequency converter that supplies the PSU (Passenger Service Unit)AC (Alternating Current) receptacle at PED (Passenger Entry Door) 2L\u25cfRPDU (Remote Power Distribution Unit) 21 (left DC (Direct Current) bus) \u2013 28V (Volts)DC (Direct Current) for the PSU (Passenger Service Unit)DC (Direct Current) receptacle at PED (Passenger Entry Door) 2L\u25cfRPDU (Remote Power Distribution Unit) 41 (left AC (Alternating Current) bus) \u2013 115V (Volts)AC (Alternating Current) to the frequency converter that supplies the PSU (Passenger Service Unit)AC (Alternating Current) receptacle at PED (Passenger Entry Door) 4L\u25cfRPDU (Remote Power Distribution Unit) 41 (left DC (Direct Current) bus) \u2013 28V (Volts)DC (Direct Current) for the PSU (Passenger Service Unit)DC (Direct Current) receptacle at PED (Passenger Entry Door) 4L.Figure\u00a01\u00a0\u00a0CREW REST AREAS AND CREW ACCOMMODATIONS - MEDICAL OUTLETS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREAS AND CREW ACCOMMODATIONS - MEDICAL OUTLETS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

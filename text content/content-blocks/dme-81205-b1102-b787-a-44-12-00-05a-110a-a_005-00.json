@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-12-00-05a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "12",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-12-00-05A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PA System - Flight Attendant \u2013 Operation\nSystems Description Section\n787PA System - Flight Attendant\nOperation\nDescription1.Flight Attendant CallsYou use the CIS (Cabin Interphone System) to make a PA (Passenger Address) call.The CAH (Cabin Attendant Handset)s are in several areas in the passenger compartment.The CAH (Cabin Attendant Handset)s have an LCD (Liquid Crystal Display) that shows the dial code for a PA (Passenger Address) call. Push the step up/step down switch to select a dial code. Then use the select switch to start the call. A dial code can be manually entered with the keypad. An INVALID ENTRY message shows if an incorrect entry is made. Use the RESET switch to start a new call.Figure\u00a01\u00a0\u00a0PA SYSTEM - FLIGHT ATTENDANT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PA SYSTEM - FLIGHT ATTENDANT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

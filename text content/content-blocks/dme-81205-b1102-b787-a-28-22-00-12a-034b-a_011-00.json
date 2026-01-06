@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-12a-034b-a_011-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-12A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Override/Jettison Pump Motor Controller \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Override/Jettison Pump Motor Controller\nComponent Description\nDescription1.PurposeThe OJMC (Override/Jettison Pump Motor Controller)s supply power and protection to the OJ (Override/Jettison) pumps.2.GeneralThe OJMC (Override/Jettison Pump Motor Controller)s supply conditioned electrical power to operate the OJ (Override/Jettison) pumps at a constant voltage and frequency.The OJMC (Override/Jettison Pump Motor Controller) get power from the 270V (Volts)DC (Direct Current) buses. They give 320V (Volts)AC (Alternating Current) output to the OJ (Override/Jettison) pump.The OJMC (Override/Jettison Pump Motor Controller) is rated at 7.5 KW (Kilowatt). The OJMC (Override/Jettison Pump Motor Controller) output is:\u25cf3-phase AC (Alternating Current) power\u25cf320 V (Volts)\u25cf360 Hz (Hertz).The OJMC (Override/Jettison Pump Motor Controller)s provide these protective functions for the OJ (Override/Jettison) pumps:\u25cfOutput overcurrent\u25cfGround fault interruption\u25cfInput overcurrent\u25cfInput overvoltage\u25cfPhase imbalance\u25cfThermal.The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) supplies control to prevent operation of the OJ (Override/Jettison) pumps because of failures. There is no software in the OJMC (Override/Jettison Pump Motor Controller)s.3.Physical DescriptionOne OJMC (Override/Jettison Pump Motor Controller) for each OJ (Override/Jettison) pump is in the aft EE (Electronic Equipment) bay, aft of the wheel well bulkhead.A cold plate cooled by the PECS (Power Electronics Cooling System) cools the OJMC (Override/Jettison Pump Motor Controller)s.The OJMC (Override/Jettison Pump Motor Controller) dry weight is approximately 16.4\u00a0lb (7.4\u00a0kg). It is 15.4\u00a0in. (39.1\u00a0cm) long, 6.1\u00a0in. (15.5\u00a0cm) wide, and 6.1\u00a0in. (15.5\u00a0cm) high.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP MOTOR CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP MOTOR CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

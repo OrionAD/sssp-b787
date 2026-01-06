@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-28a-055c-a_009-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-28A-055C-A_009-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control \u2013 Component Location\nSystems Description Section\n787AC Generation and Bus Control\nComponent Location\nDescription1.P100 PanelThe AC (Alternating Current) generation and bus control system has these components in the P100 power distribution panel:\u25cfGCU (Generator Control Unit)\u25cfGCB (Generator Control Breaker)\u25cfGNR (Generator Neutral Relay)\u25cfBTB (Bus Tie Breaker)\u25cfL (Left)ATUC (Autotransformer Unit Contactor)\u25cfOVTPU (Over Voltage Transient Protection Unit).2.P150 PanelThese AC (Alternating Current) generation and bus control system components are in the P150 auxiliary power panel:\u25cfAGCU (APU Generator Control Unit)\u25cfAPB (Auxiliary Power Breaker)\u25cfGNR (Generator Neutral Relay).3.P200 PanelThe AC (Alternating Current) generation and bus control system has these components in the P200 power distribution panel:\u25cfGCU (Generator Control Unit)\u25cfGCB (Generator Control Breaker)\u25cfGNR (Generator Neutral Relay)\u25cfBTB (Bus Tie Breaker)\u25cfR (Right)ATUC (Autotransformer Unit Contactor)\u25cfOVTPU (Over Voltage Transient Protection Unit).4.P300 PanelThe AC (Alternating Current) generation and bus control system has these components in the P300 power distribution panel:\u25cfGCU (Generator Control Unit)\u25cfGCB (Generator Control Breaker)\u25cfGNR (Generator Neutral Relay)\u25cfBTB (Bus Tie Breaker)\u25cfR (Right)ATUC (Autotransformer Unit Contactor)\u25cfOVTPU (Over Voltage Transient Protection Unit).5.P400 PanelThe AC (Alternating Current) generation and bus control system has these components in the P400 power distribution panel:\u25cfGCU (Generator Control Unit)\u25cfGCB (Generator Control Breaker)\u25cfGNR (Generator Neutral Relay)\u25cfBTB (Bus Tie Breaker)\u25cfR (Right)ATUC (Autotransformer Unit Contactor)\u25cfOVTPU (Over Voltage Transient Protection Unit).Figure\u00a01\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P100\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P100Figure\u00a02\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P150\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P150Figure\u00a03\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P200\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P200Figure\u00a04\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P300 AND P400\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0AC GENERATION AND BUS CONTROL - COMPONENT LOCATION - P300 AND P400LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-57a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-57A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Accumulator Charging Manifold Pressure Gage \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Accumulator Charging Manifold Pressure Gage\nComponent Description\nDescription1.PurposeThe ACM (Accumulator Charging Manifold) pressure gauge shows the accumulator gas charge pressure.2.GeneralUse the ACM (Accumulator Charging Manifold) pressure gauge to see if the bootstrap reservoir circuit is pressurized. If the circuit is pressurized, the gauge shows a pressure more than the 2,000 PSI (Pounds per Square Inch) pre-charge.NOTE:When you service or check the accumulator gas pre-charge, you must remove pressure from the bootstrap reservoir hydraulic circuit.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR CHARGING MANIFOLD PRESSURE GAGE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

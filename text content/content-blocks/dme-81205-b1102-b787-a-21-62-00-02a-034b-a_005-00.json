@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-62-00-02a-034b-a_005-00",
+  "ata": "21",
+  "subAta": "62",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-62-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Zone Trim System - Trim Air Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Zone Trim System - Trim Air Pressure Sensor\nComponent Description\nDescription1.PurposeThe trim air pressure sensor measures the trim air pressure out of the trim air pressure regulator and sends pressure data to the PCU (Pack Control Unit).2.GeneralThe trim air pressure sensor is downstream of the trim air pressure regulator. The PCU (Pack Control Unit) uses the sensor data to calculate control of the trim air pressure through the trim air pressure regulator to the related zone trim valves.Figure\u00a01\u00a0\u00a0ZONE TRIM SYSTEM - TRIM AIR PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TRIM SYSTEM - TRIM AIR PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

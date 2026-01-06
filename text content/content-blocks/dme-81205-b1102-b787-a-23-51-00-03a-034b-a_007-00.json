@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-03a-034b-a_007-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Comm/Warning Speaker \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Comm/Warning Speaker\nComponent Description\nDescription1.PurposeThe captain and first officer COMM (Communication)/warning speakers let the flight crew hear the audio that the ACP (Audio Control Panel)s process. The audio comes from these systems:\u25cfCommunication\u25cfNavigation\u25cfInterphone\u25cfWarning.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - COMM/WARNING SPEAKER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - COMM/WARNING SPEAKER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

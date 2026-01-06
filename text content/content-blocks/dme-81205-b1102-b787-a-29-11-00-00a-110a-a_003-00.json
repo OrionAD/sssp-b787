@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-00a-110a-a_003-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-00A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Hydraulic System \u2013 Operation\nSystems Description Section\n787Hydraulic System\nOperation\nDescription1.Hydraulic Panel Controls and IndicationsThese hydraulic system controls and related indications are on the HYDRAULIC control panel on the P5 panel:\u25cfRAM AIR TURBINE switch (momentary) \u2013 guarded switch that releases the RAT (Ram Air Turbine)\u25cfRAM AIR TURBINE PRESS (pressure) white indicator \u2013 the RAT (Ram Air Turbine) supplies hydraulic pressure (more than 2,000 PSIG (Pounds per Square Inch Gauge))\u25cfRAM AIR TURBINE UNLKD (unlocked) amber indicator \u2013 the RAT (Ram Air Turbine) is not up and locked\u25cfPRIMARY L ENG and R ENG switches (alternate action) \u2013 ON position sets the related EDP (Engine Driven Pump) for operation by the HYDIF (Hydraulic Interface Function)\u25cfPRIMARY L ENG and R ENG switches FAULT indications \u2013 pump overheat, low pressure (less than 2,000 PSIG (Pounds per Square Inch Gauge)), or fault condition\u25cfDEMAND L ELEC, R ELEC, C1 ELEC, and C2 ELEC selectors \u2013 ON sets the related EMP (Electric Motor Pump) to on. AUTO sets operation by HYDIF (Hydraulic Interface Function). OFF sets the EMP (Electric Motor Pump) to off\u25cfDEMAND L ELEC, R ELEC, C1 ELEC, and C2 ELEC FAULT indications \u2013 pump overheat or pump LP (Low-Pressure) condition.2.Engine Fire Panel ControlsWhen you pull an engine fire switch on the P8 panel, the ESSOV (Engine Supply Shutoff Valve) stops hydraulic fluid flow to the related EDP (Engine Driven Pump) and energizes the depressurization solenoid valve.NOTE:When the left or right primary pump switches are in the OFF position, the depressurization solenoid can become hot.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - OPERATION-A\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - OPERATION-ALINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

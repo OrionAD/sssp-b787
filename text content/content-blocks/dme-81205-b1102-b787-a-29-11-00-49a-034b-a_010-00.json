@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-49a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-49A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Return Filter Module \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Return Filter Module\nComponent Description\nDescription1.PurposeThe return filter module removes contamination from the hydraulic fluid before the fluid returns to the reservoir.2.Physical DescriptionThe left, right, and center system return filter modules are the same. Each return filter module has these parts:\u25cfFilter element\u25cfDifferential pressure indicator\u25cfFilter bypass valve\u25cfCheck valve.3.GeneralThe filter element removes particles from the hydraulic fluid before the fluid goes back to the reservoir. The filter elements are paper and cannot be reused. You must replace them.The red differential pressure indicator extends to show a clogged filter. Replace the filter and manually reset the indicator.If the filter has too much contamination, an internal bypass valve opens. The bypass valve lets unfiltered hydraulic fluid flow for continued system operation. The bypass valve opens when pressure across the filter element is more than 120 PSID (Pounds per Square Inch Differential).The check valve prevents opposite flow of the hydraulic fluid from the reservoir.4.PurposeEach of the three systems has its own return filter module that removes particles from the return fluid before it goes back to the reservoir. If the filter clogs, the bypass valve permits continued unfiltered return flow so that the system will still be able to operate.5.DescriptionThe left, right, and center system return filter modules are the same. Each return filter module has these parts:\u25cfFilter element\u25cfDifferential pressure indicator (pop-up indicator)\u25cfFilter bypass valve.6.Filter ElementThe return filter module filter element removes contamination from the hydraulic fluid before the fluid goes back to the reservoirs.7.Differential Pressure IndicatorEach return filter module differential pressure indicator has a red pop-up button that shows a clogged condition.8.Filter Bypass ValveThe return filter module bypass valve cracks open when pressure across the filter element is greater than 120 PSID (Pounds per Square Inch Differential).Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

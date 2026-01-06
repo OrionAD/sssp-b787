@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-71-00-01a-110a-a_003-00",
+  "ata": "52",
+  "subAta": "71",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-71-00-01A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Door Warning System - Displays \u2013 Operation\nSystems Description Section\n787Door Warning System - Displays\nOperation\nDescription1.GeneralThe EPAS (Emergency Power Assist System) module controls the indications on the door:\u25cfLOCKED light\u25cfARMED/DISARMED lights.The EPAS (Emergency Power Assist System) module gets and sends signals to the CCS (Common Core System) software.Signals from the closed and latched sensor go to the PSS (Proximity Sensing System), then to the CDN (Common Data Network), then to the CCS (Common Core System) software.The CCS (Common Core System) software sends signals to these:\u25cfEPAS (Emergency Power Assist System) modules\u25cfDisplays\u25cfCSSC (Cabin Services System Controller)\u25cfM-ASP (Master Attendant Switch Panel).EICAS (Engine Indication and Crew Alerting System) messages show PED (Passenger Entry Door) system faults.PED (Passenger Entry Door) indications such as OPEN, ARMED, and INVALID appear on the PDS (Primary Display System) DOOR synoptic.The CAP (Cabin Attendant Panel) shows the status of the PED (Passenger Entry Door)s.Figure\u00a01\u00a0\u00a0DOOR WARNING SYSTEM - DISPLAYS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM - DISPLAYS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

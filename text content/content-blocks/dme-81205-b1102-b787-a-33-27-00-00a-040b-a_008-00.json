@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-27-00-00a-040b-a_008-00",
+  "ata": "33",
+  "subAta": "27",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-27-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Galley Lights \u2013 General System Description\nSystems Description Section\n787Galley Lights\nGeneral System Description\nDescription1.GeneralThe galleys have area lights in the ceiling.2.Components and InterfacesThe galley area lights have these interfaces:\u25cfCSS (Cabin Services System)\u25cfCZU (Cabin Zone Unit)s\u25cfGalley area light switch (on some galley inserts).3.System DescriptionThe galley area lights are LED (Light Emitting Diode)s. The galley insert has an electrical control panel with a galley area light switch. The galley area light switch selects between preset brightness settings and AUTO (Automatic) control with the cabin area lights. These are the galley area light switch positions:\u25cfOFF\u25cfDIM\u25cfBRT\u25cfAUTO.When the galley area light switch is in AUTO (Automatic), you use the CAP (Cabin Attendant Panel) to control the galley lights. The galley area lights can show scenes like the cabin area lights.The galley inserts have LED (Light Emitting Diode) work lights. The galley work lights, power supply, and control switches are part of the galley insert.Figure\u00a01\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LAVATORY CALL LIGHTS AND MASTER CALL LIGHT MODULES/LAVATORY LIGHTS AND SIGNS/GALLEY LIGHTS (33-25/26/27)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

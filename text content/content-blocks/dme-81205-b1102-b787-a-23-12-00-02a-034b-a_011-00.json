@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-12-00-02a-034b-a_011-00",
+  "ata": "23",
+  "subAta": "12",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-12-00-02A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "VHF Communication System - VHF Communication Transceiver \u2013 Component Description\nSystems Description Section\n787VHF Communication System - VHF Communication Transceiver\nComponent Description\nDescription1.GeneralThe VHF (Very High Frequency) communication transceiver changes RF (Radio Frequency) signals to an audio or a datalink signal during receive operations. The transceiver changes datalink and audio signals to RF (Radio Frequency) signals during transmit operations.2.Mode A and Mode 2Mode A and Mode 2 are data modes. This is the VDL (VHF Data Link). While operating in these modes, the primary function of the VHF (Very High Frequency) transceiver is to operate as a data communication bridge between the DCMF (Data Communication Management Function) on the airplane and other compatible units on the ground.The data communications protocol controls the frequency for the operation.The external PTT (Push-To-Talk) and data keyline functions are disabled. All transmitting and receiving functions are initiated internally by the VHF (Very High Frequency) transceiver. The VHF (Very High Frequency) receive audio functions do not operate while in Mode A and Mode 2.The data transmission rates are 2.4 KBPS (kilobits per second) for Mode A and 31.5 KBPS (kilobits per second) for Mode 2.Mode A is for ACARS (Aircraft Communications Addressing And Reporting System) communications. Mode 2 is for ACARS (Aircraft Communications Addressing And Reporting System) and ATN (Aeronautical Telecommunications Network) communications.The operation frequency range for Mode A and Mode 2 is from 118.0000 MHz (Megahertz) to 136.9750 MHz (Megahertz) with 25 kHz (kilohertz) spacing.The transceiver has these properties:\u25cfSize 3 MCU (Modular Concept Unit)\u25cfHeight: 7.87\u00a0in. (200\u00a0mm) maximum\u25cfWidth: 3.74\u00a0in. (94.9\u00a0mm) maximum\u25cfLength: 14.90\u00a0in. (378.54\u00a0mm) maximum\u25cfWeight: 8.3\u00a0lb (3.76\u00a0kg) maximum, 8.0\u00a0lb (3.63\u00a0kg) nominal\u25cfAnalog voice \u2013 8.33-kHz (kilohertz) spacing, 118.000 to 136.992 MHz (Megahertz)\u25cfAnalog data \u2013 8.33-kHz (kilohertz) spacing, receive only 118.000 to 136.992 MHz (Megahertz)\u25cfVDL (VHF Data Link) Mode 3 \u2013 digital voice and digital voice/data with a 25-kHz (kilohertz) spacing (118.000 to151.975 MHz (Megahertz))\u25cf25 W (Watts)s minimum output power.\u25cfTransceiver is not data loadable.3.Controls and Indications The front panel has a TEST switch, but you use the CMCF (Central Maintenance Computing Function) to do a ground test.These are the LED (Light Emitting Diode) indicators on the front panel:\u25cfLRU (Line Replaceable Unit) FAIL \u2013 shows a failure of the transceiver\u25cfCONTROL FAIL \u2013 shows a failure of the ARINC (Aeronautical Radio Incorporated) 429 input\u25cfANTENNA FAIL \u2013 shows a failure of the antenna.The transceiver has a headphone and a microphone jack that lets you operate the system from the equipment center.Figure\u00a01\u00a0\u00a0VHF SYSTEM - VHF TRANSCEIVER\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VHF SYSTEM - VHF TRANSCEIVERLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

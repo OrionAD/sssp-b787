@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-13a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-13A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer Trailing Edge Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer Trailing Edge Structure\nGeneral System Description\nDescription1.GeneralThe FTE (Fixed Trailing Edge) structure attaches the elevator to the horizontal stabilizer and provides a continuous aerodynamic surface. Honeycomb-core-stiffened panels form the outer surface. The internal support structure consists of:\u25cfHinge ribs\u25cfAir load ribs\u25cfActuator attach fittings\u25cfTE (Trailing Edge) beams\u25cfAccompanying systems runs.TE (Trailing Edge) panels are constructed from hybrid fiberglass and CFRP (Carbon Fiber Reinforced Plastic) standard-modulus pre-preg fabric with Nomex core.The hinge ribs, truss ribs, and actuator attach fittings are made from aluminum.The beams are T cross-sections made of CFRP (Carbon Fiber Reinforced Plastic). The upper beam is one piece. The lower beam is three pieces to permit removal.Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER TRAILING EDGE STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER TRAILING EDGE STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

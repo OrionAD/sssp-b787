@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-21-00-16a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "21",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-21-00-16A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pressure Refueling System - Refuel/Jettison Manifold Components \u2013 Component Description\nSystems Description Section\n787Pressure Refueling System - Refuel/Jettison Manifold Components\nComponent Description\nDescription1.PurposeThe refuel/jettison manifold lets fuel go from the refuel adapter to the refuel valves. The refuel/jettison manifold has these components:\u25cfTubes\u25cfClamps\u25cfFittings\u25cfIsolators\u25cfCouplings.2.TubesThe tubes in the refuel/jettison manifold are similar in construction to the tubes in the engine fuel feed manifold. They are made of aluminum. The tubes supply fuel from the refuel/jettison manifold into the fuel tank. The tubes have openings that let fuel spray into the tank through multiple openings. This makes sure that a large spray of fuel does not damage the tank sealant and finish. These tubes are in the pressure refueling system:\u25cfCenter tank refuel distribution tube \u2013 section 11\u25cfCenter tank refuel distribution tube \u2013 section 12\u25cfFuel jettison tube \u2013 section 12\u25cfFuel jettison tube \u2013 section 15\u25cfMain tank inboard refuel valve tubes\u25cfMain tank outboard refuel valve tubes\u25cfRefuel tubes\u25cfFuel compensator sensor manifold\u25cfFDS (Fuel Density Sensor) bracket.The fuel compensator sensor manifold and the FDS (Fuel Density Sensor) bracket let new fuel go the fuel compensator sensor and the FDS (Fuel Density Sensor) while refueling. This lets the system have a new supply of fuel for calculations.3.ClampsClamps in the fuel tanks hold the tubes.4.FittingsFittings let the tubes connect through structural bulkheads, ribs, and spars. Fittings isolate the manifold from composite structure. They let fuel manifold sections electrically bond for lightning protection. Fittings also give a path to ground to permit electrical discharge. 5.IsolatorsThe wings use composite materials as an alternative to aluminum for most of their structure. Composite materials do not supply a good electrical ground. They also do not give the same protection from radio frequency and lightning as aluminum. Electrical current and voltage can collect on the tubing in the fuel tank. Isolators are dielectric tubes with fittings on each end that connect with adjacent tubing or components. The dielectric material supplies a high impedance path to lightning currents. It also supplies a conductive surface to decrease the static electricity.6.CouplingsCouplings assemble the tubes into manifold sections. Couplings connect with locking devices and electrically bond the sections together. These are the three types of couplings used in the fuel system:\u25cfRigid\u25cfFlexible\u25cfFlareless.Figure\u00a01\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD COMPONENTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD COMPONENTS - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD COMPONENTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURE REFUELING SYSTEM - REFUEL/JETTISON MANIFOLD COMPONENTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

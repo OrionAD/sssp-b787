@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-00-00-06a-110a-a_011-00",
+  "ata": "24",
+  "subAta": "00",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-00-00-06A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Electrical Power - Maintenance Page 2 \u2013 Operation\nSystems Description Section\n787Electrical Power - Maintenance Page 2\nOperation\nDescription1.GeneralThe electrical power system has two maintenance pages. Page 2 has this data:\u25cfCMSC (Common Motor Start Controller) status\u25cfRFMC (Ram Fan Motor Controller) status\u25cfStatus of all electrical power buses.2.CMSC StatusThis is the CMSC (Common Motor Start Controller) status data that shows on electrical maintenance page 2:\u25cfPWR IN \u2013 input power (KW (Kilowatt))\u25cfAC-V OUT \u2013 output voltage (V (Volts)RMS (Root Mean Square))\u25cfFREQ OUT \u2013 output frequency (Hz (Hertz))\u25cfTEMP \u2013CMSC (Common Motor Start Controller) internal temperature (degrees C (Celsius)).The electrical maintenance page has a highlight box around the mode of the CMSC (Common Motor Start Controller) if the CMSC (Common Motor Start Controller) has different uses.3.RFMC StatusThis is the RFMC (Ram Fan Motor Controller) status data that shows on electrical maintenance page 2:\u25cfPWR IN \u2013 input power (KW (Kilowatt))\u25cfAC-V OUT \u2013 output voltage (V (Volts)RMS (Root Mean Square))\u25cfFREQ OUT \u2013 output frequency (Hz (Hertz))\u25cfTEMP \u2013RFMC (Ram Fan Motor Controller) internal temperature (degrees C (Celsius)).4.Status of Electrical Power BusesThe status of these electrical power buses shows as ON or OFF:\u25cf235 AC BUS\u25cf+/-270 DC BUS\u25cf115 AC BUS\u25cf28 DC MAIN BUS\u25cf235 AC BACKUP BUS\u25cfCAPT INST BUS\u25cfF/O INST BUS.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER - MAINTENANCE PAGE 2 - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - MAINTENANCE PAGE 2 - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-02a-034b-a_010-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-02A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Common Core System - Common Computing Resource Cabinet \u2013 Component Description\nSystems Description Section\n787Common Core System - Common Computing Resource Cabinet\nComponent Description\nDescription1.PurposeThe CCS (Common Core System) has two CCR (Common Computing Resource) cabinets. The two CCR (Common Computing Resource) cabinets are the primary interface between these components:\u25cfCCS (Common Core System) components external to the CCR (Common Computing Resource)s\u25cfOther airplane systems\u25cfCCR (Common Computing Resource) modules.Each CCR (Common Computing Resource) cabinet has modules that process data for airplane systems that connect to the CDN (Common Data Network). The two CCR (Common Computing Resource) cabinets have these modules:\u25cfACS (ARINC 664 Network Cabinet Switch) (two per CCR (Common Computing Resource) cabinet)\u25cfFOX (Fiber Optic Translator) module (two per CCR (Common Computing Resource) cabinet)\u25cfGPM (General Processor Module) (eight per CCR (Common Computing Resource) cabinet)\u25cfPCM (Power Conditioning Module) (two per CCR (Common Computing Resource) cabinet).The two CCR (Common Computing Resource) cabinets have a CCR (Common Computing Resource) cabinet fan and a valve assembly for alternative cooling.The CCR (Common Computing Resource) cabinets have the GG (Graphics Generator) modules. The GG (Graphics Generator)s are part of the PDS (Primary Display System).The CCR (Common Computing Resource) cabinet has these interfaces:\u25cfConnections between the CCR (Common Computing Resource) modules and the ACS (ARINC 664 Network Cabinet Switch)\u25cfConnections between the FOX (Fiber Optic Translator) and the CDN (Common Data Network)\u25cfInternal power distribution from the PCM (Power Conditioning Module)s\u25cfBus routing for internal communications for all modules in the cabinet.Figure\u00a01\u00a0\u00a0CCS - CCR CABINET\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CCS - CCR CABINETFigure\u00a02\u00a0\u00a0CCR CABINET - MODULES\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CCR CABINET - MODULESLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

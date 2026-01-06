@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-43-00-00a-040b-a_010-00",
+  "ata": "33",
+  "subAta": "43",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-43-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Position Light System \u2013 General System Description\nSystems Description Section\n787Position Light System\nGeneral System Description\nDescription1.Components and InterfacesThe position light system has these components:\u25cfGreen forward position light on the right wingtip\u25cfRed forward position light on the left wingtip\u25cfWhite rear position lights, one on each wingtip\u25cfWhite tailcone position lights (2).The position light system has these interfaces:\u25cfLighting panel on the P5 overhead panel\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfBATT (Battery) switch\u25cfTOWING POWER switch on P5.The position lights have an interface with the CCS (Common Core System) for the exterior lighting function.2.System DescriptionYou use the NAV (navigation) switch to control the position lights. The signal from the switch goes through an RDC (Remote Data Concentrator) to a switch in the CDN (Common Data Network). The signal then goes to an RPDU (Remote Power Distribution Unit). When the TOWING POWER switch on P5 is in the ON position, the GND TOW NAV LIGHTS relay is in the ON position. This causes the APU (Auxiliary Power Unit) battery bus to send 28V (Volts)DC (Direct Current) to the position lights.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)Figure\u00a02\u00a0\u00a0POSITION LIGHT SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0POSITION LIGHT SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

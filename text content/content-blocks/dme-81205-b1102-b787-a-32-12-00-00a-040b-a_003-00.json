@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-12-00-00a-040b-a_003-00",
+  "ata": "32",
+  "subAta": "12",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-12-00-00A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear Doors \u2013 General System Description\nSystems Description Section\n787Main Landing Gear Doors\nGeneral System Description\nDescription1.PurposeThe MLG (Main Landing Gear) body door closes to make an aerodynamic cover for the MWW (Main Wheel Well) when the MLG (Main Landing Gear) is fully retracted or extended.The shock strut doors close as an aerodynamic cover for the shock strut area of the MLG (Main Landing Gear) when the MLG (Main Landing Gear) is fully retracted.The drag brace door closes as an aerodynamic cover for the drag brace area of the MLG (Main Landing Gear) when the MLG (Main Landing Gear) is fully retracted.The trunnion door closes as an aerodynamic cover for the trunnion area of the MLG (Main Landing Gear) when the MLG (Main Landing Gear) is fully retracted.2.GeneralThe MLG (Main Landing Gear) body door attaches with a hinge at the inboard edge of the MWW (Main Wheel Well). An aft MLG (Main Landing Gear) body door stop sets the closed position of the MLG (Main Landing Gear) body door. An MLG (Main Landing Gear) body door fuse pin holds the forward MLG (Main Landing Gear) body door top fitting that engages the MLG (Main Landing Gear) door uplock.An MLG (Main Landing Gear) shock strut door is mounted to the shock strut by pedestal mounts.An MLG (Main Landing Gear) lower shock strut door attaches at the bottom of the MLG (Main Landing Gear) shock strut door.The MLG (Main Landing Gear) drag brace door attaches with a hinge at the bottom of the wing. A link connects the MLG (Main Landing Gear) drag brace door to the MLG (Main Landing Gear) drag brace.The MLG (Main Landing Gear) trunnion door attaches with a hinge at the bottom of the wing. A link connects the MLG (Main Landing Gear) trunnion door to the top of the MLG (Main Landing Gear) shock strut.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR DOORS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR DOORS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

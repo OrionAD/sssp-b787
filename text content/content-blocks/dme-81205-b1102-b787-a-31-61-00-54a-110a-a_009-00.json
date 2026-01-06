@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-54a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-54A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Controls Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Controls Overview\nOperation\nDescription1.GeneralThe MAINT CTRL PGS key on the maintenance menu gives you access to MAINT CTRL PGS menu page. This page gives you access to these:\u25cfACD (Airplane Configuration Data) page\u25cfESIC (Electrical System Indication and Control) pages\u25cfFDA (Flight Deck Access) page\u25cfMiscellaneous system controls.2.Maintenance Control Pages Menu AccessUse a cursor control selector on an MFK (Multi-Function Keypad) or a CCD (Cursor Control Device) to navigate to the maintenance pages.Select SYS on any EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or MFK (Multi-Function Keypad). From the SYS main menu, select MAINT. This shows the MAINT menu. Then select MAINT CTRL PGS. This gives you access to the MAINT CTRL PGS menu.3.Airplane Configuration Data Page IndicationsThe ACD (Airplane Configuration Data) page shows this data:\u25cfAirplane tail number\u25cfAirplane ID\u25cfICAO (International Civil Aviation Organization) ID\u25cfSELCAL (Selective Call System) code\u25cfEngine type\u25cfHUD (Head-Up Display) projector HPU BORESIGHT OFFSETS\u25cfSATCOM (Satellite Communication) channel IDs\u25cfAIRFRAME TYPE\u25cfAPL (airplane) SEQ (sequence) NUMBER.The HPU BORESIGHT OFFSETS align the projector image with the combiner. These offsets are set at the factory. It should not be necessary to change them unless there is damage to the HUD (Head-Up Display) projector mounts. The boresight values are stored in the DCAF (Display and Crew Alerting Function) and are on a placard inboard of the HUD (Head-Up Display) cover assembly.The UNLOCK PAGE button lets you unlock and change the data entered on this page. The SYNC GPM DATA button synchronizes the new data with the related software applications in the GPM (General Processing Module)s. The PRINT PAGE button sends the data to the flight deck printer.You cannot change the AIRFRAME TYPE and APL SEQ NUMBER.4.Electrical System Indication and ControlsThe ESIC (Electrical System Indication and Control) pages gives indication and control for circuit breakers that are not controlled by CBIC (Circuit Breaker Indication and Control). Highlight and select the P100, P200, P300, or P400 panel to show the controls for that panel.ESIC (Electrical System Indication and Control) pages are available only on the ground.5.Flight Deck Access System Page Indications and ControlsThe FDAS (Flight Deck Access System) shows this data:\u25cfFlight deck door status\u25cfAny active EICAS (Engine Indication and Crew Alerting System) messages that relate to the flight deck door\u25cfFlight deck door settings.There are also controls to change the door settings and to change the entry code.6.Miscellaneous System Controls and IndicationsThis page has controls and gives indications for these nine functions or systems:\u25cfECL (Electronic Check List) (ENABLE/DISABLE)\u25cfExternal power level (ACTIVE/DEFAULT KVA)\u25cfOverspeed warning (NORM/GEAR DOWN)\u25cfAPU (Auxiliary Power Unit) maintenance (NORM/TEST)\u25cfEMU (Engine Monitoring Unit) maintenance (NORM/TEST)\u25cfEEC (Electronic Engine Control) maintenance (NORM/TEST)\u25cfCruise flaps (ON/DISABLE)\u25cfRAF (Ram Air Fan)s (AUTO/OFF)\u25cfCAC (Cabin Air Compressor)s (AUTO/OFF).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE CONTROLS OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE CONTROLS OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-10a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Power Plant - APU Air Inlet Door Position Switch \u2013 Component Description\nSystems Description Section\n787APU Power Plant - APU Air Inlet Door Position Switch\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) air inlet door position switch supplies a DOOR OPEN signal to the APUC (Auxiliary Power Unit Controller). This is a backup signal for the signal switch (S3) that is in the APU (Auxiliary Power Unit) air inlet door actuator.2.GeneralThe APU (Auxiliary Power Unit) air inlet door position switch is attached to the rear face of the air inlet door frame. It is sealed for protection from contamination. A cam on the inlet door assembly pushes the actuator arm in to close the switch contacts. During the APU (Auxiliary Power Unit) start, the APUC (Auxiliary Power Unit Controller) sends a signal to open the APU (Auxiliary Power Unit) air inlet door. The door must be open a minimum of 26 degrees to start the APU (Auxiliary Power Unit). When the door is open a minimum of 26 degrees, the APUC (Auxiliary Power Unit Controller) receives a door open signal from the air inlet door position switch. The APUC (Auxiliary Power Unit Controller) will not let the APU (Auxiliary Power Unit) start if it does not get the door open signal. This prevents damage to the APU (Auxiliary Power Unit) air inlet door and APU (Auxiliary Power Unit) air inlet duct.During APU (Auxiliary Power Unit) operation, a door closed indication causes an automatic shutdown of the APU (Auxiliary Power Unit) by the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) also sends an APU (Auxiliary Power Unit) advisory message. A defective switch that is electrically open sends a door closed signal. This causes an automatic shutdown of the APU (Auxiliary Power Unit).A defective switch with an electrical short circuit sends an open door signal to the APUC (Auxiliary Power Unit Controller). For this condition, a fault occurs during the APU (Auxiliary Power Unit) shutdown because the S3 switch in the door actuator shows that the door is closed. Because these signals do not agree, the APUC (Auxiliary Power Unit Controller) sends an APU (Auxiliary Power Unit) status message.Figure\u00a01\u00a0\u00a0APU POWER PLANT - APU AIR INLET DOOR POSITION SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - APU AIR INLET DOOR POSITION SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

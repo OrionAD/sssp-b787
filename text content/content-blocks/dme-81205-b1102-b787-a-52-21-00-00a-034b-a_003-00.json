@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-21-00-00a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "21",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-21-00-00A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Exit Door System - Flight Deck Overhead (Crew Escape) Door \u2013 Component Description\nSystems Description Section\n787Emergency Exit Door System - Flight Deck Overhead (Crew Escape) Door\nComponent Description\nDescription1.PurposeThe flight deck overhead (crew escape) door is an emergency exit. It lets the flight crew go out of the airplane through the top of the flight deck. The crew escape door has a vent to decrease flight deck temperature if conditioned air is not available.Figure\u00a01\u00a0\u00a0EMERGENCY EXIT DOOR SYSTEM - FLIGHT DECK OVERHEAD (CREW ESCAPE) DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY EXIT DOOR SYSTEM - FLIGHT DECK OVERHEAD (CREW ESCAPE) DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

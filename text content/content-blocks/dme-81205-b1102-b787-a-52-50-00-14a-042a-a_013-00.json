@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-50-00-14a-042a-a_013-00",
+  "ata": "52",
+  "subAta": "50",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-50-00-14A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Interior Doors - Flight Deck Door \u2013 Description of Function\nSystems Description Section\n787Interior Doors - Flight Deck Door\nDescription of Function\nDescription1.GeneralThe FDAS (Flight Deck Access System) controls access to the flight deck with a power door lock system.The door opens on its hinge automatically during cabin decompression.2.PowerThe 28V (Volts)DC (Direct Current) right main power bus energizes the FDAS (Flight Deck Access System). One RPDU (Remote Power Distribution Unit) gives power to two circuit breakers. One circuit breaker gives power to the flight deck panel and keypad. The other circuit breaker gives power to the flight deck door latch and strike mechanism. The strike mechanism unlocks when the system power is not available. The flight crew must use the deadbolt to lock the door when no power is available.3.Functional DescriptionThe FDAS (Flight Deck Access System) controls the functions of the door lock mechanism. The FDAS (Flight Deck Access System) locks or unlocks the electric strike mechanism when you operate the controls. The FDAS (Flight Deck Access System) uses two software functions, one in the CCS (Common Core System) and another in the keypad unit. The software uses inputs from the flight deck door power switch, the keypad, and the flight deck door module.The flight deck door power switch lets the crew remove power from the flight deck door electric strike assembly.The keypad is for normal access and emergency access to the flight deck. The FDAS (Flight Deck Access System) keypad connects to a RDC (Remote Data Concentrator) through a CAN (Controller Area Network) bus. The keypad interface is with the electric strike mechanism through the CCS (Common Core System).The flight deck door module is a three-position switch that sends signals to the CCS (Common Core System) through the RDC (Remote Data Concentrator)s. The CCS (Common Core System) uses these signals to send a commands to the strike mechanism.The strike mechanism contains a solenoid that locks and unlocks the mechanism. Sensors in the mechanism monitor faults. This fault data goes through the flight deck RDC (Remote Data Concentrator)s to the CCS (Common Core System).Figure\u00a01\u00a0\u00a0INTERIOR DOORS (52-50)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTERIOR DOORS (52-50)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

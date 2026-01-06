@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-65a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-65A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Override/Jettison Pump Housing \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Override/Jettison Pump Housing\nComponent Description\nDescription1.PurposeThe OJ (Override/Jettison) pump housing holds an OJ (Override/Jettison) pump. The housing is in the center fuel tank. When you remove the pump for maintenance, the housing prevents fuel leakage.2.GeneralEach pump assembly has a centrifugal motor-impeller and a housing. The pump is installed horizontally in the housing. It is not necessary to defuel the tank to remove and install the OJ (Override/Jettison) pump. A guillotine valve in the housing prevents fuel leakage when the pump is removed.3.Physical DescriptionThe OJ (Override/Jettison) pump housing has these parts:\u25cfInlet port\u25cfOutlet port \u25cfVapor discharge port\u25cfPressure relief valve port.There is a valve closure lever in the inlet port. When you remove the pump, you turn the pump 30 degrees before you pull it out of the housing. This closes the guillotine valve. When you install the pump in the housing, a pin engages with a slot in the valve plate. Turn the pump 30 degrees. This lets the pin move the plate to open the valve. There is a flap valve in the outlet port. When a pump is not installed, the pressure of the fuel in the fuel tank holds the flap valve closed. When the pump is installed and operates, the pressure from the pump opens the flap valve.There is a check valve in the vapor discharge outlet. When a pump is not installed, the valve is in the closed position. The pressure of the fuel in the fuel tank and spring pressure holds the valve in the closed position. When the pump is installed and operates, pressurized air and gas bubbles in the fuel open the check valve. Then the air and fuel goes back to the fuel tank through a fuel reservoir in the pump housing assembly.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP HOUSING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - OVERRIDE/JETTISON PUMP HOUSING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

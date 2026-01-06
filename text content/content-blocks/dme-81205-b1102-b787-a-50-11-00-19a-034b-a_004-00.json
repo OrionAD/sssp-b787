@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-19a-034b-a_004-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-19A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Bulk Cargo Compartment Floor Panel \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Bulk Cargo Compartment Floor Panel\nComponent Description\nDescription1.PurposeThe bulk cargo compartment floor panels let ground personnel move around inside the bulk cargo compartment and load loose cargo. Along with the cargo compartment linings and other panels, the floor panels supply Class C fire protection and are part of the cargo compartment isolation system.2.GeneralThe floor panels make up the floor of the bulk cargo compartment. They are between the sloping sidewalls on the right side and the SCU (Supplemental Cooling Unit) enclosure panels and the bulk cargo door on the left side. They extend from the barrier net to the bulk cargo compartment endwall. The bulk cargo compartment floor panels are aluminum with a nonskid surface.Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT FLOOR PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - BULK CARGO COMPARTMENT FLOOR PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

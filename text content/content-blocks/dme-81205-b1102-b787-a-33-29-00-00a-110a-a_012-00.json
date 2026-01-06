@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-00a-110a-a_012-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-00A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights \u2013 Operation\nSystems Description Section\n787Attendant and Crew Rest Lights\nOperation\nDescription1.GeneralSet the OFAR (Overhead Flight Attendant Rest) lights with the OFAR (Overhead Flight Attendant Rest) area light switch panels. Set the OFCR (Overhead Flight Crew Rest) lights with the OFCR (Overhead Flight Crew Rest) area light switch panels.The closet and reading lights are set with separate controls.2.ControlThe area light switch panels have switches for the area lights. Push the switch to set a light.The backup lights are set with the emergency escape lighting system.Figure\u00a01\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ATTENDANT AND CREW REST LIGHTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

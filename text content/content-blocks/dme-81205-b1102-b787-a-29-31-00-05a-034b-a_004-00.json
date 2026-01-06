@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-31-00-05a-034b-a_004-00",
+  "ata": "29",
+  "subAta": "31",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-31-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic Pressure Indicating System - Pressure Filter Module System Pressure Transducer \u2013 Component Description\nSystems Description Section\n787Hydraulic Pressure Indicating System - Pressure Filter Module System Pressure Transducer\nComponent Description\nDescription1.PurposeThe pressure filter module system pressure transducer measures the hydraulic system pressure at the module outlet.Figure\u00a01\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE SYSTEM PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

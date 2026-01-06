@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-13a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-13A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - CACTCS Duct \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - CACTCS Duct\nComponent Description\nDescription1.PurposeThe CACTCS (Cabin Air Conditioning and Temperature Control System) duct moves air from one air conditioning system to another in the air conditioning pack.2.GeneralThe CACTCS (Cabin Air Conditioning and Temperature Control System) duct is a rigid metal duct that connects the air conditioning devices to each other in the air conditioning pack.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CACTCS DUCT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CACTCS DUCT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

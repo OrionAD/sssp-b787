@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-31-00-01a-034b-a_004-00",
+  "ata": "29",
+  "subAta": "31",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-31-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic Pressure Indicating System - Pressure Filter Module Pressure Transducer \u2013 Component Description\nSystems Description Section\n787Hydraulic Pressure Indicating System - Pressure Filter Module Pressure Transducer\nComponent Description\nDescription1.PurposeThe pressure filter module pressure transducer measures the hydraulic fluid pressure at the transducer location.2.GeneralThere are three pressure filter module pressure transducers on each hydraulic system pressure filter module. There is a transducer at each of the two pump inlets and a transducer at the outlet.Figure\u00a01\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTION Figure\u00a02\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a04\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC PRESSURE INDICATING SYSTEM - PRESSURE FILTER MODULE PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

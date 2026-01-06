@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-21-00-01a-040b-a_008-00",
+  "ata": "49",
+  "subAta": "21",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-21-00-01A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Engine \u2013 General System Description\nSystems Description Section\n787APU Engine\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) engine has these components:\u25cfOne-stage centrifugal compressor\u25cfReverse flow annular combustor\u25cfTwo-stage axial turbine.The APU (Auxiliary Power Unit) engine interfaces with these components:\u25cfASG (APU Starter Generator)s (2)\u25cfAPU (Auxiliary Power Unit) air inlet ducts (silencer duct and cooling ducts)\u25cfAPU (Auxiliary Power Unit) fuel hose.2.System DescriptionThe APU (Auxiliary Power Unit) engine is a continuous-cycle engine. It uses a centrifugal compressor and a two-stage axial flow turbine. The compressor and turbine are on the same shaft. The shaft turns the AGB (Accessory Gear Box). The AGB (Accessory Gear Box) turns the two ASG (APU Starter Generator)s that supply electrical power to the airplane electrical system. During the APU (Auxiliary Power Unit) start, one of the ASG (APU Starter Generator)s changes to a starter to supply the torque to turn the engine.The engine uses air that flows through the APU (Auxiliary Power Unit) air inlet ducts. The engine uses fuel that flows through the APU (Auxiliary Power Unit) fuel hose.Figure\u00a01\u00a0\u00a0APU ENGINE - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0APU AIR INLET (49-15) - APU ENGINE (49-21) - APU IGNITION SYSTEM (49-41)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0APU AIR INLET (49-15) - APU ENGINE (49-21) - APU IGNITION SYSTEM (49-41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-61a-110a-a_010-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-61A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Normal Power Up \u2013 Operation\nSystems Description Section\n787Primary Display System - Normal Power Up\nOperation\nDescription1.GeneralThe PDS (Primary Display System) shows these three types of display formats on five HDD (Head-Down Display)s:\u25cfPFD (Primary Flight Display)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfMFD (Multi Function Display).These are the MFD (Multi Function Display) formats:\u25cfSYS (System) formats\u25cfCDU (Control Display Unit)\u25cfInfo (Information)\u25cfECL (Electronic Check List)\u25cfCOMM (Communication)\u25cfND (Navigation Display).2.Normal OperationAt initial power-up, these display formats show on the left side:\u25cfPFD (Primary Flight Display) with auxiliary display on the LOB (Left Outboard)HDD (Head-Down Display)\u25cfND (Navigation Display) (half) on the outboard side of the LIB (Left Inboard)HDD (Head-Down Display)\u25cfEICAS (Engine Indication and Crew Alerting System) on the inboard side of the LIB (Left Inboard)HDD (Head-Down Display)\u25cfCDU (Control Display Unit) on the left side of the lower HDD (Head-Down Display).At initial power-up, these display formats show on the right side:\u25cfPFD (Primary Flight Display) with auxiliary on the ROB (Right Outboard)HDD (Head-Down Display)\u25cfND (Navigation Display) (full-screen format) on the RIB (Right Inboard)HDD (Head-Down Display)\u25cfCDU (Control Display Unit) on the right side of the lower HDD (Head-Down Display).Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - NORMAL POWER UP - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - NORMAL POWER UP - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

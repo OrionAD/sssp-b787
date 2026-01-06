@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-56a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-56A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Automatic Display Switching \u2013 Operation\nSystems Description Section\n787Primary Display System - Automatic Display Switching\nOperation\nDescription1.GeneralThe PFD (Primary Flight Display) on the outboard HDD (Head-Down Display) and the EICAS (Engine Indication and Crew Alerting System) display on an inboard HDD (Head-Down Display) automatically move to alternate locations if that display fails.2.Outboard DU FailuresThe PFD (Primary Flight Display) normally shows on an outboard HDD (Head-Down Display) in the wide format with the AUX display. If the captain outboard HDD (Head-Down Display) fails, the display moves to the outboard side of the inboard HDD (Head-Down Display). The PFD (Primary Flight Display) now shows in the narrow format without the AUX display.If the first officer outboard HDD (Head-Down Display) fails, the PFD (Primary Flight Display) moves to the outboard side of the inboard HDD (Head-Down Display). The navigation display changes from the wide format to the narrow format.3.Inboard DU FailuresThe EICAS (Engine Indication and Crew Alerting System) display usually shows on the inboard side of the captain inboard HDD (Head-Down Display). If that display fails, the EICAS (Engine Indication and Crew Alerting System) display moves to the inboard side of the first officer inboard HDD (Head-Down Display).If the EICAS (Engine Indication and Crew Alerting System) display is on the first officer side and that HDD (Head-Down Display) fails, the display moves to the captain side.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - AUTOMATIC DISPLAY SWITCHING - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - AUTOMATIC DISPLAY SWITCHING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

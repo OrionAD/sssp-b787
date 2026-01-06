@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-45-00-00a-040b-a_012-00",
+  "ata": "33",
+  "subAta": "45",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-45-00-00A-040B-A_012-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Logo Light System \u2013 General System Description\nSystems Description Section\n787Logo Light System\nGeneral System Description\nDescription1.GeneralThe logo light system has a flush-mounted light on the top of each horizontal stabilizer.2.Components and InterfacesThe logo light system has one component: the logo light.The logo light system has interfaces with these components:\u25cfThe lighting panel on the P5 overhead panel\u25cfRDC (Remote Data Concentrator)s\u25cfRPDU (Remote Power Distribution Unit).3.System DescriptionYou use the LOGO switch on the lighting panel to control the logo lights.The signals go to an RDC (Remote Data Concentrator), through network switches in the CDN (Common Data Network), and then to an RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit) sends 115V (Volts)AC (Alternating Current) power to the light.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-10a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-10A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer Main Torque Box Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer Main Torque Box Structure\nGeneral System Description\nDescription1.GeneralThe horizontal stabilizer main torque box transfers the primary torsion, shear, and bending loads to the fuselage. The outboard main torque box assembly is a co-cured structure that uses a multi-spar design. It has:\u25cfUpper panel\u25cfLower panel\u25cfFront spar\u25cfRear spar\u25cfIntermediate spars (3).The primary difference between the 787 horizontal stabilizer torque box and previous Boeing horizontal stabilizers is the use of a multi-spar rather than multi-rib arrangement and the use of a completely co-cured composite torque box. Panels and spars are made from CFRP (Carbon Fiber Reinforced Plastic) tape, with honeycomb in all spar webs except the rear spar.The upper and lower skin panels form the aerodynamic surfaces of the horizontal stabilizer. The panels cover the area between the LE (Leading Edge) and FTE (Fixed Trailing Edge). They are each solid laminates made from CFRP (Carbon Fiber Reinforced Plastic). The skin panel plies are laid up with a numerically controlled contour tape-laminating machine and are laid up on a layup mandrel. The skins are then combined with the spars into the overall torque box as noted in the description above.The spars are back-to-back C-channels made from CFRP (Carbon Fiber Reinforced Plastic). The intermediate and front spars have honeycomb in the web. The rear spar is a solid laminate.Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER MAIN TORQUE BOX STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER MAIN TORQUE BOX STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

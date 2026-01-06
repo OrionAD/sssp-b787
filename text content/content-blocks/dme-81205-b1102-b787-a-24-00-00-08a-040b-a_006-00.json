@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-00-00-08a-040b-a_006-00",
+  "ata": "24",
+  "subAta": "00",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-00-00-08A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Electrical Power - Electrical System Indication and Control \u2013 General System Description\nSystems Description Section\n787Electrical Power - Electrical System Indication and Control\nGeneral System Description\nDescription1.GeneralThe ESIC (Electrical System Indication and Control) system provides an interface to control electrical system breakers and contactors that CBIC (Circuit Breaker Indication and Control) does not control.Use ESIC (Electrical System Indication and Control) to control and see the condition of electrical system components in these panels:\u25cfP100 power distribution panel\u25cfP200 power distribution panel\u25cfP300 power distribution panel\u25cfP400 power distribution panel.ESIC (Electrical System Indication and Control) also shows the condition of these components:\u25cfASG (APU Starter Generator)\u25cfAPB (Auxiliary Power Breaker)\u25cfAEP (Aft External Power)\u25cfAEPC (Aft External Power Contactor)\u25cfHVDC (High Voltage DC) buses\u25cfRAT (Ram Air Turbine).Use ESIC (Electrical System Indication and Control) to do these functions:\u25cfReset a contactor or breaker\u25cfDo bus isolation during specific ground tests\u25cfCheck contactor or breaker status\u25cfRemove power from components for troubleshooting purposes\u25cfRemove power from a component to let the airplane dispatch under MEL (Minimum Equipment List) requirements.Use a MFD (Multi Function Display) or a UMD (Universal Maintenance Device) to access ESIC (Electrical System Indication and Control). ESIC (Electrical System Indication and Control) operates when the airplane is on the ground and the ground test (GND TEST) switch on the P5 panel is in the ENABLE position.In the air, ESIC (Electrical System Indication and Control) control functions are not available. There are only indications.The ESIC (Electrical System Indication and Control) main page shows the electrical system schematic and the condition of the components. Use this page to access the four individual power distribution panels.The individual panel control pages let you control the contactors and breakers in the applicable panel.These selection buttons can show for each contactor or breaker:\u25cfCTRL \u2013 set the mode for the contactor or breaker\u25cfLOCK \u2013 open a contactor or breaker\u25cfAUTO \u2013 set a contactor or breaker to automatic mode\u25cfCANCEL \u2013 cancel a mode selection\u25cfDO NOT CLOSE \u2013 identify a contactor or breaker that has a tag.Figure\u00a01\u00a0\u00a0ELECTRICAL POWER - ELECTRICAL SYSTEM INDICATION AND CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER - ELECTRICAL SYSTEM INDICATION AND CONTROL - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

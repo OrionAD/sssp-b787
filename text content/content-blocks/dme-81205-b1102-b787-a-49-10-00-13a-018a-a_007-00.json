@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-10-00-13a-018a-a_007-00",
+  "ata": "49",
+  "subAta": "10",
+  "system": "APU",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-10-00-13A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Power Plant \u2013 Introduction\nSystems Description Section\n787APU Power Plant\nIntroduction\nDescription1.PurposeThe APU (Auxiliary Power Unit) power plant is the APU (Auxiliary Power Unit) and the components that are a part of the APU (Auxiliary Power Unit) installation.The APU (Auxiliary Power Unit) is in the aftmost part of the non-pressurized 48 section of the airplane, in the tailcone. The tailcone has a forward and an aft section. The APU (Auxiliary Power Unit) compartment is in the forward section of the tailcone. The forward section is CFRP (Carbon Fiber Reinforced Plastic), on a structure of aluminum frames and longerons. Flexible insulation blankets are installed over the frames. The aft section is titanium. There are titanium baffles in the tailcone to decrease the level of noise from APU (Auxiliary Power Unit) operation.Access to the APU (Auxiliary Power Unit) is through two APS (Auxiliary Power System) access doors on the bottom of the APU (Auxiliary Power Unit) compartment.Figure\u00a01\u00a0\u00a0APU POWER PLANT - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU POWER PLANT - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

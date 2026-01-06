@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-12a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-12A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Magnetic Ring \u2013 Component Description\nSystems Description Section\n787Electro-Mechanical Brake Control System - Magnetic Ring\nComponent Description\nDescription1.PurposeThe magnetic ring holds magnets that supply magnetic pulses in proportion to MLG (Main Landing Gear) wheel speed.2.GeneralWheel speed is calculated by monitoring the rotation of a magnetic ring attached to the hubcap. The magnetic ring has 16 magnets and is attached to the axle flange of the wheel. When the magnetic ring is rotating, sensors sense change in the magnetic fields and give a signal that is proportional to the speed of the rotating ring. The flux link is attached to the tire pressure sensor to improve the reading of the wireless signal by the ARDC (Axle Remote Data Concentrator). The flux link is made from aluminum alloy and nickel alloy.The ARDC (Axle Remote Data Concentrator) software converts the wheel rotation measurement into a digital signal and computes reference velocity and velocity error. This error feeds into a control algorithm that determines the antiskid control command needed to control wheel slip.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - MAGNETIC RING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - MAGNETIC RING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

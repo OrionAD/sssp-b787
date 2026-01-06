@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-35a-110a-a_010-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-35A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests\nOperation\nDescription1.GeneralUse the CABIN TEST menu to go to one of these menus:\u25cfQUICK TEST\u25cfALL TEST\u25cfENGINEERING TESTS\u25cfLAMPS TEST.2.QUICK TEST FunctionThe CSSC (Cabin Services System Controller) monitors the condition of the CSS (Cabin Services System). The QUICK TEST function is a static picture of the condition of the system. This test does not stop the operation of the system.3.ALL TEST FunctionThe ALL TEST function does these functions for the CSS (Cabin Services System)LRU (Line Replaceable Unit)s and the interfaces to other systems:\u25cfFinds faults\u25cfCollects faults\u25cfRecords faults\u25cfShows faults.This test stops the normal operation of the CSS (Cabin Services System). It is done in less than 1 minute.4.ENGINEERING TESTS FunctionThese are the tests in the ENGINEERING TESTS function:\u25cfInput/Output Monitor\u25cfCommanded Output\u25cfShop Faults.5.LAMPS TEST FunctionThis function does a test of the lamps and signs in the interiors configuration.Refer to Chapter 33 for this function.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

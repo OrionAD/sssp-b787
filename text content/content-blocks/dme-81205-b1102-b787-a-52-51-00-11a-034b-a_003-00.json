@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-51-00-11a-034b-a_003-00",
+  "ata": "52",
+  "subAta": "51",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-51-00-11A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Security Door - Flight Deck Door Module \u2013 Component Description\nSystems Description Section\n787Flight Deck Security Door - Flight Deck Door Module\nComponent Description\nDescription1.PurposeThe flight deck door module has a three-position rotary switch to control access to the flight deck.2.GeneralThe module is on the left aft corner of the P8 aisle stand. The rotary FD DOOR ACCESS switch in the module has these three positions:\u25cfUNLKD (unlocked) \u2013 When the switch is in the AUTO position, push and turn the switch counterclockwise to UNLKD to unlock the door. The door remains unlocked while you hold the switch in the UNLKD position.\u25cfAUTO \u2013 This is the normal switch position. It lets the automatic door unlock sequence function. The switch is set by a spring to this position.\u25cfDENY \u2013 When the switch is in the AUTO position, turn the switch clockwise to DENY to deny entry. It is not necessary to push the switch when you move it to DENY. The DENY position starts a programmable time delay. When the airplane is delivered, the programmable time delay is set to 5 minutes.Door status is provided by messages on the EICAS (Engine Indication and Crew Alerting System).Figure\u00a01\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK SECURITY DOOR - FLIGHT DECK DOOR MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

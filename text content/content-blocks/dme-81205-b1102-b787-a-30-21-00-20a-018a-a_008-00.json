@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-20a-018a-a_008-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-20A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice \u2013 Introduction\nSystems Description Section\n787Engine Anti-Ice\nIntroduction\nDescription1.PurposeThe Engine Anti-Ice (EAI) system uses hot engine bleed air to prevent ice from forming on the engine cowl leading edges. The EAI system uses ice condition data from the Primary Ice Detection System (PIDS) to operate in the automatic mode, or it can be manually set to on and operate continuously.2.Abbreviations and Acronyms\u25cfBAI (Booster Anti-Ice)\u25cfCAC (Controller Air Cooler)\u25cfCCS (Common Core System)\u25cfCMCF (Central Maintenance Computing Function)\u25cfEAI (Engine Anti-Icing)\u25cfEAI (Engine Anti-Ice)\u25cfESS (Engine Section Stator)\u25cfHP (High-Pressure)\u25cfMEDC (Main Engine Data Concentrator)\u25cfPIDS (Primary Ice Detection System)\u25cfPRSOV (Pressure Regulating and Shutoff Valve)\u25cfPRV (Pressure Regulating Valve)Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - PROTECTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - PROTECTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

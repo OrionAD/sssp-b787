@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-08a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-08A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar Antenna Flat Plate \u2013 Component Description\nSystems Description Section\n787ISS - Weather Radar Antenna Flat Plate\nComponent Description\nDescription1.PurposeThe WXR (Weather Radar) antenna transmits RF (Radio Frequency) pulses. It receives the reply pulses reflected off precipitation formations or ground features.Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR ANTENNA FLAT PLATE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR ANTENNA FLAT PLATE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

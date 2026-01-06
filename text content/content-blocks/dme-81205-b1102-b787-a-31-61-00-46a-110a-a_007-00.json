@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-46a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-46A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Page Print Menus \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Page Print Menus\nOperation\nDescription1.GeneralThe PRINT SELECTION menu lets you send maintenance page data to the flight compartment printer. You can print this data:\u25cfReal-time displays\u25cfManual snapshots\u25cfAuto snapshots.When you select the PRINT SELECTION page, a PRINT prompt shows for the real-time displays. A PRINT prompt also shows for manual or auto snapshots when only one snapshot is in memory.A SHOW LIST prompt shows when more than one auto or manual snapshot is in memory.Selecting the SHOW LIST prompt causes a menu page to show the maintenance pages in memory. The PRINT prompt lets you print the individual pages.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE PRINT MENUS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGE PRINT MENUS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

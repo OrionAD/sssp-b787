@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-10a-034b-a_006-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-10A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Direct Mode Rate Sensor \u2013 Component Description\nSystems Description Section\n787PFCF - Direct Mode Rate Sensor\nComponent Description\nDescription1.PurposeThe DMRS (Direct Mode Rate Sensor)s supply analog signals to the ACE (Actuator Control Electronics) modules:\u25cfPitch rate\u25cfRoll rate\u25cfYaw rate.2.GeneralThe DMRS (Direct Mode Rate Sensor)s provide data to the PFCF (Primary Flight Control Function).In the normal mode, the DMRS (Direct Mode Rate Sensor)s are monitored for faults only.In the secondary mode, the FCM (Flight Control Module)s include DMRS (Direct Mode Rate Sensor) data in the voted rate calculations.In the direct mode, the ACE (Actuator Control Electronics) uses DMRS (Direct Mode Rate Sensor) data as the primary source of roll, pitch, and yaw data. In the direct mode, the ACE (Actuator Control Electronics)s do not get inertial data from the ERS (Earth Reference System).3.DescriptionThe purpose of the DMRS (Direct Mode Rate Sensor) is to measure angular velocity in these three axes:\u25cfVertical\u25cfLongitudinal\u25cfLateral.The DMRS (Direct Mode Rate Sensor) sends the angular velocity as digital data to the FCE (Flight Control Electronics) cabinets. The FCE (Flight Control Electronics) cabinets use the data for secondary and direct mode control.There is a dedicated DMRS (Direct Mode Rate Sensor) for each FCE (Flight Control Electronics) cabinet. Each device interfaces electrically with one ACE (Actuator Control Electronics). All DMRS (Direct Mode Rate Sensor)s report the same parameters.Figure\u00a01\u00a0\u00a0PFCF - DIRECT MODE RATE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - DIRECT MODE RATE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

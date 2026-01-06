@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-06a-110a-a_007-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-06A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ERS - Display - Primary Flight Display \u2013 Operation\nSystems Description Section\n787ERS - Display - Primary Flight Display\nOperation\nDescription1.Primary Flight DisplayThis ERS (Earth Reference System) data shows on the PFD (Primary Flight Display) when the air data/attitude source select switch is in the AUTO (Automatic) position:\u25cfPitch attitude\u25cfRoll attitude\u25cfVertical speed\u25cfSlip/skid indication\u25cfFPV (Flight Path Vector).This ERS (Earth Reference System) data shows on the PFD (Primary Flight Display) mini-map:\u25cfGround speed\u25cfTRK (Track)/HDG (Heading) pointer and scale\u25cfWindspeed and direction (backup to FMF (Flight Management Function) wind data)\u25cfMAG (Magnetic)/TRU (True North) annunciation\u25cfTIME TO ALIGN in minutes shows when at least one IRS (Inertial Reference System) switch is ON and the ERS (Earth Reference System) is in the ALIGN mode.These amber fail flags show on the PFD (Primary Flight Display) if the related ERS (Earth Reference System) input fails:\u25cfFPV (Flight Path Vector)\u25cfATT (Attitude)\u25cfV/S (Vertical Speed)\u25cfHDG (Heading).Figure\u00a01\u00a0\u00a0ERS - DISPLAY - PRIMARY FLIGHT DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - DISPLAY - PRIMARY FLIGHT DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

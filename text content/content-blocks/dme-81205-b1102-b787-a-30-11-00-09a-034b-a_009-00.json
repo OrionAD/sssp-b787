@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-09a-034b-a_009-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-09A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System - Wing Ice Protection Translating Wire Bundle \u2013 Component Description\nSystems Description Section\n787Wing Ice Protection System - Wing Ice Protection Translating Wire Bundle\nComponent Description\nDescription1.PurposeThe wing ice protection TWB (Translating Wire Bundle)s let the electrical connection to the heater mats move when the slats move.2.GeneralThere is a TWB (Translating Wire Bundle) for each of the protected slats. The TWB (Translating Wire Bundle) connects the heater mats electrically to the control card. Each of the eight TWB (Translating Wire Bundle)s is almost the same. Because each slat is physically different, each slat has a different TWB (Translating Wire Bundle). Also, the TWB (Translating Wire Bundle)s for slats 5 and 8 have a skew sensor connection cable. The skew sensor sends signals to the DMA (Detection Mechanism Assembly) and the FCE (Flight Control Electronics). The skew connector on slats 5 and 8 has a lanyard attached to the breakaway connector. If the slat skews, the lanyard pulls on the connector and breaks the connection. The signal is then removed and the LE (Leading Edge) slats stop movement to prevent asymmetrical lift.Figure\u00a01\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION TRANSLATING WIRE BUNDLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION TRANSLATING WIRE BUNDLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

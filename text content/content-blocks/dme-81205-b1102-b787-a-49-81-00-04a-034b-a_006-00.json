@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-81-00-04a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "81",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-81-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Exhaust System - APU Exhaust Duct Acoustic Liner \u2013 Component Description\nSystems Description Section\n787APU Exhaust System - APU Exhaust Duct Acoustic Liner\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) exhaust duct acoustic liner decreases the noise from the APU (Auxiliary Power Unit) exhaust system. 2.GeneralThe liner has a short forward section and a longer aft section. The forward section is a solid wall duct. The aft section is a tube with a pattern of holes in it.The liner is in the tailcone muffler assembly. The pattern of holes lets the sound from the exhaust gas interface with the baffles in the muffler assembly. This helps to decrease the noise from the exhaust system.The aft firewall of the APU (Auxiliary Power Unit) compartment holds the forward flange of the acoustic liner. The aft liner support springs hold the aft end of the liner. The liner support springs are in the tailcone muffler assembly.Figure\u00a01\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST DUCT ACOUSTIC LINER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST DUCT ACOUSTIC LINER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

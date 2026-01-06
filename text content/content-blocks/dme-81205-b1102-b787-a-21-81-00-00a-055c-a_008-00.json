@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-00a-055c-a_008-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System \u2013 Component Location\nSystems Description Section\n787Power Electronics Cooling System\nComponent Location\nDescription1.Pack BaysThe ram air HX (Heat Exchanger)s are in the left and right pack bays.2.Wheel WellThese PECS (Power Electronics Cooling System) equipment components are in each of the main landing gear wheel wells:\u25cfPECS (Power Electronics Cooling System) liquid cooling pump package (2)\u25cfPECS (Power Electronics Cooling System) liquid temperature and 3-way diverter valve (2)\u25cfPECS (Power Electronics Cooling System) liquid supply check valve (2)\u25cfPECS (Power Electronics Cooling System) liquid pump filter (2)\u25cfPECS (Power Electronics Cooling System) liquid temperature sensor (2).3.Aft Equipment CenterThese PECS (Power Electronics Cooling System) equipment components are in the aft equipment center:\u25cfPECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) supply SOV (Shutoff Valve) (2)\u25cfPECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) return check valve (2)\u25cfPECS (Power Electronics Cooling System) liquid ICS (Integrated Cooling System) and SCU (Supplemental Cooling Unit) supply pressure sensor (2).Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

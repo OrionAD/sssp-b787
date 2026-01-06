@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-07a-110a-a_003-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-07A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787Forward Cargo Compartment Heating System - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralThese are the CMCF (Central Maintenance Computing Function) ground test LRU replacement tests for 21 Cargo Heat System.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

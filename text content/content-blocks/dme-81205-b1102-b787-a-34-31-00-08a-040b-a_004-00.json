@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-08a-040b-a_004-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-08A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "INR System - VOR \u2013 General System Description\nSystems Description Section\n787INR System - VOR\nGeneral System Description\nDescription1.GeneralThe VOR (VHF Omnidirectional Range) function receives and processes signals from ground VOR (VHF Omnidirectional Range) beacons. It calculates the magnetic bearing of the airplane from the beacon. The VOR (VHF Omnidirectional Range) function decodes the station identifier signal.The VOR (VHF Omnidirectional Range) antenna has two elements. The output from one element goes to the VOR (VHF Omnidirectional Range) receiver in the left INR (Integrated Navigation Radio) receiver. The output from one element goes to the VOR (VHF Omnidirectional Range) receiver in the right INR (Integrated Navigation Radio) receiver.2.TuningThere are two procedures for tuning the VOR (VHF Omnidirectional Range):\u25cfAutomatic tuning\u25cfManual tuning.The FMF (Flight Management Function) does the automatic tune function for the VOR (VHF Omnidirectional Range).Use the CDU (Control Display Unit) to manually tune the VOR (VHF Omnidirectional Range). Manual tune data goes through the FMF (Flight Management Function).3.VOR DataThe INR (Integrated Navigation Radio) receivers send the VOR (VHF Omnidirectional Range) data through the CDN (Common Data Network) to these functions:\u25cfFMF (Flight Management Function)\u25cfDCAF (Display and Crew Alerting Function).The FMF (Flight Management Function) uses the data for radio position update.The DCAF (Display and Crew Alerting Function) shows the VOR (VHF Omnidirectional Range) data on the navigation displays.4.AudioThe VOR (VHF Omnidirectional Range) function decodes the station identifier signals. The analog audio signals go to the AGU (Audio Gateway Unit).The AGU (Audio Gateway Unit) changes the analog audio to digital audio. The AGU (Audio Gateway Unit) sends the digital audio on the CDN (Common Data Network) to the ACP (Audio Control Panel). The ACP (Audio Control Panel) changes the digital audio to analog audio for the audio devices.Figure\u00a01\u00a0\u00a0INR SYSTEM - VOR - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

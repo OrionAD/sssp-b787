@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-34a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-34A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Communication Display Overview \u2013 Operation\nSystems Description Section\n787Primary Display System - Communication Display Overview\nOperation\nDescription1.GeneralThe COMM (Communication) display shows on any MFD (Multi Function Display). One COMM (Communication) display can show on the captain side and one COMM (Communication) display on the first officer display. They operate independently.2.COMM ControlsUse the COMM (Communication) switch on an EFIS (Electronic Flight Instrument System)/DSP (Display Select Panel) or a MFK (Multi-Function Keypad) to show the COMM (Communication) display main menu. Use the cursor control selector on the onside MFK (Multi-Function Keypad) or the onside CCD (Cursor Control Device) to move the cursor on the display. When the cursor is in the correct position, use any of these onside controls to make a selection:\u25cfMFK (Multi-Function Keypad) cursor select switch\u25cfMFK (Multi-Function Keypad) enter key\u25cfOne of the cursor select switches on the CCD (Cursor Control Device).You also use the onside accept (ACPT), CANC (Cancel), or RJCT (Reject) switches to control communication messages.3.COMM Menu IndicationsThe top-level COMM (Communication) menu gives access to these menus and functions:\u25cfATC menu \u2013 lets you manage uplink and downlink messages\u25cfFLIGHT INFORMATION \u2013 shows flight information services menus that let you request services\u25cfCOMPANY \u2013 shows AOC (Airline Operational Communications) pages\u25cfREVIEW \u2013 shows all messages that need a crew response\u25cfMANAGER \u2013 shows ADS (Automatic Dependent Surveillance) controls\u25cfNEW MESSAGES \u2013 shows all messages that require action.There is a scratchpad at the bottom of the display. Use the onside MFK (Multi-Function Keypad) to enter data as necessary.4.PFD COMM IndicationsThere is a COMM (Communication) area on the auxiliary display area of each PFD (Primary Flight Display). Messages and message status show in this area.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMMUNICATION DISPLAY OVERVIEW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMMUNICATION DISPLAY OVERVIEW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

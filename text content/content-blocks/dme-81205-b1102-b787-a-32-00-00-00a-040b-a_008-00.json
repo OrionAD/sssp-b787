@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-00-00-00a-040b-a_008-00",
+  "ata": "32",
+  "subAta": "00",
+  "system": "Landing Gear",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-00-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Landing Gear \u2013 General System Description\nSystems Description Section\n787Landing Gear\nGeneral System Description\nDescription1.GeneralThe LG (Landing Gear) system uses these:\u25cfHydraulic power for actuation\u25cfControl proximity sensors for electrically sequenced operation \u2013 no sequence valves\u25cfIndication proximity sensors for flight deck indications\u25cfA/G (Air/Ground) proximity sensors for air/ground indications\u25cfElectric brakes \u2013 no hydraulics\u25cfSteer-by-wire control for NWS (Nose Wheel Steering)\u2013 no cables\u25cfThe LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) function in the common core cabinets for landing gear and NWS (Nose Wheel Steering) control and indications.2.SubsystemsThe LG (Landing Gear) system has these subsystems:\u25cfPSS (Proximity Sensing System)\u25cfA/G (Air/Ground) system\u25cfMLG (Main Landing Gear) and doors\u25cfNLG (Nose Landing Gear) and doors\u25cfLG (Landing Gear) control system\u25cfMLG (Main Landing Gear) extension and retraction system\u25cfNLG (Nose Landing Gear) extension and retraction system\u25cfLG (Landing Gear) alternate extension system\u25cfWheels and brake system\u25cfNWS (Nose Wheel Steering) system\u25cfLG (Landing Gear) position indicating and warning system\u25cfTail strike protection system.Figure\u00a01\u00a0\u00a0LANDING GEAR - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

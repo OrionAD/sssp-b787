@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication \u2013 Operation\nSystems Description Section\n787Trailing Edge Flap Position Indication\nOperation\nDescription1.GeneralThe HLF (High Lift Function) FLAP/SLAT maintenance page shows data from the FCE (Flight Control Electronics) cabinets. This data shows for the TE (Trailing Edge) flaps:\u25cfFlap lever position sensors\u25cfSystem interface data\u25cfTEVC (Trailing Edge Variable Camber) system status\u25cfAlternate flaps control status\u25cfTE (Trailing Edge) flaps drive status\u25cfTE (Trailing Edge) flaps skew sensor data.When data is not valid, the indication for that data is blank.The FLAP/SLAT maintenance page has only one page. The previous page and next page keys at the bottom of the page are not active. The current date and time of an auto event message shows at the bottom of the page.2.Flap Lever Position SensorsThe four flap lever position sensors show the sine/cosine angle that the ACE (Actuator Control Electronics) modules in the FCE (Flight Control Electronics) cabinets receive. The angle varies based on flap lever position.3.SystemThe system section shows the data that the FCM (Flight Control Module)s send and receive over the CDN (Common Data Network).4.Variable CamberThe variable camber section shows the status of the TEVC (Trailing Edge Variable Camber) and current altitude. This section also shows the TE (Trailing Edge) flap position command to both the inboard and outboard TE (Trailing Edge) flaps in degrees. The status of the brakes in the VCTU (Variable Camber Trim Unit) also shows.5.Alternate SwitchThe alternate flaps switch section shows the arm status of the alternate flaps arm switch. This section also shows the command status of the alternate flaps control switch.6.FlapsThe flaps section shows the drive command status and mode status of the TE (Trailing Edge) flaps. This section also shows the command status of the flap shutoff valve in the flap/slat HCM (Hydraulic Control Module).7.Inboard Flap PositionThe inboard flap position section shows the variable sine/cosine angle of the inboard dual-channel TE (Trailing Edge) flap position sensors. These sensors are on the VCTU (Variable Camber Trim Unit).8.Outboard Flap PositionThe outboard flap position section shows the variable sine/cosine angle of the outboard dual-channel TE (Trailing Edge) flap position sensors. These sensors are outboard of the outboard TE (Trailing Edge) flaps.9.Flap SkewThe flap skew section shows the variable sine/cosine angle of the dual-channel flap skew sensors. There are two skew sensors for each inboard flap and for each outboard flap.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

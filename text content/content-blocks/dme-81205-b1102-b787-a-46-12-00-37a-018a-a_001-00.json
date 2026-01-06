@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-37a-018a-a_001-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-37A-018A-A_001-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Core Network System - ODLF \u2013 Introduction\nSystems Description Section\n787Core Network System - ODLF\nIntroduction\nDescription1.PurposeThe ODLF (Onboard Data Load Function) lets you move LSAP (Loadable Software Airplane Part)s from the airplane core network FSM (File Server Module) to airplane systems. The ODLF (Onboard Data Load Function) also lets you show the software configuration of airplane systems.2.Acronyms and Abbreviations\u25cfAMM (Aircraft Maintenance Manual)\u25cfCAN (Controller Area Network)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCIS (Crew Information System)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCWLU (Crew Wireless LAN Unit)\u25cfDB (Database)\u25cfDU (Display Unit)\u25cfEFB (Electronic Flight Bag)\u25cfEGM (Ethernet Gateway Module)\u25cfEU (Electronics Unit)\u25cfFSM (File Server Module)\u25cfGND (Ground)\u25cfIDN (Isolated Data Network)\u25cfLSAP (Loadable Software Airplane Part)\u25cfMCDF (Maintenance Control Display Function)\u25cfUMD (Universal Maintenance Device)\u25cfMS (Maintenance System)\u25cfNIM (Network Interface Module)\u25cfOBEDS (Onboard Boeing Electronic Distribution of Software)\u25cfODLF (Onboard Data Load Function)\u25cfODN (Open Data Network)\u25cfOPS (Operational Program Software)\u25cfOSM (Onboard Storage Management)\u25cfOVHD (Overhead)\u25cfRDC (Remote Data Concentrator)\u25cfSMT (Software Maintenance Tool)\u25cfTWLU (Terminal Wireless LAN Unit)Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - ODLF - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - ODLF - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

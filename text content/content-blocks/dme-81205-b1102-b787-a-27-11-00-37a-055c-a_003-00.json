@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-37a-055c-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-37A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System \u2013 Component Location\nSystems Description Section\n787Aileron and Flaperon Control System\nComponent Location\nDescription1.Forward CompartmentThese roll control components are in the forward EE (Electronic Equipment) bay, below the flight deck:\u25cfWheel position transducer (two, captain and first officer)\u25cfWheel force transducer (two, captain and first officer)\u25cfWheel damper\u25cfForce limiter.2.Left and Right Wing Trailing EdgeThese roll control components are on the trailing edge of each wing:\u25cfAileron (two, one on each wing)\u25cfFlaperon (two, one on each wing)\u25cfFlaperon fixed hinge panel (two, one at each flaperon)\u25cfAileron PCU (Power Control Unit) (four, two per aileron)\u25cfAileron and flaperon REU (Remote Electronics Unit) (eight, one at each aileron PCU (Power Control Unit) and one at each flaperon manifold)\u25cfFlaperon manifold (four, two per flaperon)\u25cfFlaperon PCU (Power Control Unit) (four, two per flaperon).Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - COMPONENT LOCATION - FORWARD EE BAYFigure\u00a02\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - COMPONENT LOCATION - WING TRAILING EDGE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - COMPONENT LOCATION - WING TRAILING EDGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

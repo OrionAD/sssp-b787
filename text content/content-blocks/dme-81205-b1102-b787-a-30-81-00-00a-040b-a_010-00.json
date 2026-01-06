@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-81-00-00a-040b-a_010-00",
+  "ata": "30",
+  "subAta": "81",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-81-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Primary Ice Detection System \u2013 General System Description\nSystems Description Section\n787Primary Ice Detection System\nGeneral System Description\nDescription1.GeneralThe PIDS (Primary Ice Detection System) has ice detectors to sense the moisture in the air. The detectors use the moisture data to calculate for possible ice conditions. This system makes it possible to sense ice conditions before the moisture in the air changes to ice.The PIDS (Primary Ice Detection System) operation is automatic.2.Components and InterfacesThe PIDS (Primary Ice Detection System) has two ice detectors.The detector has two assemblies:\u25cfSensor assembly\u25cfElectronics assembly.The detector has an interface through a RDC (Remote Data Concentrator) with the CDN (Common Data Network).The detector gets ADRF (Air Data Reference Function) data from the FCE (Flight Control Electronics) cabinets.The detector gets OAT (Outside Air Temperature) from the four CIPS (CAC Inlet Ice Protection System) temperature sensors.The detector sends ice conditions data on the CDN (Common Data Network). The data causes the ice protection systems to operate during possible ice conditions.The data shows on the PIDS (Primary Ice Detection System) data display.Figure\u00a01\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - GENERAL DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY ICE DETECTION SYSTEM - GENERAL DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - PRIMARY ICE DETECTION SYSTEM (30-81)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - PRIMARY ICE DETECTION SYSTEM (30-81)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

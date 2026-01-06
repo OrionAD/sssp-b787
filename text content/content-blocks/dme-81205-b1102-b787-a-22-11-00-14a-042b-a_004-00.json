@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-14a-042b-a_004-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-14A-042B-A_004-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "AFDS - Takeoff/Go-Around Switch \u2013 Description of Interface\nSystems Description Section\n787AFDS - Takeoff/Go-Around Switch\nDescription of Interface\nDescription1.Takeoff/Go-Around SwitchesThere are three sets of contacts in the two TO/GA (Takeoff/Go-Around) switches. The contacts connect to the FCE (Flight Control Electronics) cabinets.These three FCE (Flight Control Electronics) cabinets send a ground to the TO/GA (Takeoff/Go-Around) switches:\u25cfL (Left)\u25cfC (Center)1\u25cfC (Center)2.The ground from the FCE (Flight Control Electronics) cabinet goes through the contacts in the left thrust lever TO/GA (Takeoff/Go-Around) switch to the contacts of the right thrust lever TO/GA (Takeoff/Go-Around) switch and to the applicable ACE (Actuator Control Electronics). When you operate one of the two thrust lever TO/GA (Takeoff/Go-Around) switches, you remove the ground from the ACE (Actuator Control Electronics). The ACE (Actuator Control Electronics) send the TO/GA (Takeoff/Go-Around) data to the FCM (Flight Control Module)s on the intermodule data bus.The FCE (Flight Control Electronics) process the TO/GA (Takeoff/Go-Around) signals and send the data to the CCR (Common Computing Resource) cabinets through the CDN (Common Data Network). The DCAF (Display and Crew Alerting Function) in the CCR (Common Computing Resource) cabinets sends the applicable display to the PFD (Primary Flight Display)s. The TMF (Thrust Management Function) uses the TO/GA (Takeoff/Go-Around) data.Figure\u00a01\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - TAKEOFF/GO-AROUND SWITCH - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

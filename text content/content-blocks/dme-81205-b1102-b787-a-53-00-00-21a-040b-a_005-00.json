@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-21a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-21A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Cargo Floor Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Cargo Floor Structure\nGeneral System Description\nDescription1.GeneralThe primary purpose of the cargo floor beam structure is to span the cargo loads to the circumferential frames and skins.The cargo floor structure consists primarily of:\u25cfCargo floor beams\u25cfStanchions\u25cfRoller trays\u25cfShear webs.The cargo floor beams are fabricated from BMS (Boeing Material Specification) 8-276 tape composite J sections.The stanchions are also BMS (Boeing Material Specification) 8-276 tape. There are six stanchions at each frame station that connect the cargo floor beam to the circumferential frame assembly. The roller trays have lock, stops, and guides for the cargo containers and pallets. They are attached to the cargo floor beams. They also provide stabilization for the beams.The shear webs react fore-aft cargo loads into the fuselage skin. The horizontal shear webs, spanning from frame to frame, are made from CFRP (Carbon Fiber Reinforced Plastic)BMS (Boeing Material Specification) 8-276 material.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - CARGO FLOOR STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - CARGO FLOOR STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-00a-110a-a_011-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-00A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System \u2013 Operation\nSystems Description Section\n787Integrated Cooling System\nOperation\nDescription1.GeneralThe ICS (Integrated Cooling System) supplies a continuous flow of cold cooling fluid in a loop system to do these functions:\u25cfGive cooling to the galley carts (food chillers) through the galley refrigeration system\u25cfGive cooling to lower recirculation air before distribution to the passenger compartment.Control of the ICS (Integrated Cooling System) is from the CCS (Common Core System). When power is available, the ICS (Integrated Cooling System) operates. The CCS (Common Core System) uses sensors and manual controls from the cabin and galley areas to calculate control data for the GCU (Galley Cooling Unit)s. A liquid diverter valve in each GCU (Galley Cooling Unit) controls the flow of cold ICS (Integrated Cooling System) cooling fluid through the GCU (Galley Cooling Unit) air-to-liquid HX (Heat Exchanger). Control of the speed of a fan that moves air through the HX (Heat Exchanger) keeps the food chillers at the correct temperature.2.Cabin Services System Cabin Attendant PanelThe CAP (Cabin Attendant Panel) has controls for the galley cooling system. The controls are AUTO ON or OFF. There is an ICS (Integrated Cooling System) status display on the CAP (Cabin Attendant Panel) that shows these system operation conditions:\u25cfON and system prepared to control food temperature (the AUTO ON switch symbol and a status bar are green)\u25cfON but not prepared to control food temperature (the AUTO ON switch symbol is green and the status bar is yellow)\u25cfOFF (the OFF switch symbol shows active and the status bar is empty).The display shows the operation conditions for each galley installation. A red symbol for the galley location shows a defective system condition. There are also on/off controls on the CAP (Cabin Attendant Panel) display for each galley.3.Local Galley Control PanelEach galley has a local galley control panel that permits on/off selection at the galley. There is an on/off switch that shows yellow for WAIT and green for ON. When the switch shows ON, the temperature in the GCU (Galley Cooling Unit) is sufficiently low. There is a red FAULT light that shows that the system has a defective condition. 4.Head-Down DisplayThe HDD (Head-Down Display) has an air synoptic display that shows the operation of the air conditioning system. This shows by manually selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). There are EICAS (Engine Indication and Crew Alerting System) status messages when a defective condition causes a lack of ICS (Integrated Cooling System) cooling. Maintenance pages show operational and functional data for the ICS (Integrated Cooling System).Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - OPERATION - 2\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - OPERATION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

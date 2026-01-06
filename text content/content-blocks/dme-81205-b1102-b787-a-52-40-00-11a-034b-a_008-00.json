@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-11a-034b-a_008-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-11A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Refueling Station Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Refueling Station Door\nComponent Description\nDescription1.PurposeThe refueling station door gives access to the refuel control panel and the refuel adapter.2.GeneralThe refueling station door is on the forward, bottom side of the left wing, outboard of the engine pylon. It has these parts:\u25cfQuick-release latches (5)\u25cfBonding jumpers (2)\u25cfHold-open struts (2).The door has a proximity sensor target at the inboard end for indication of door position on the DOOR synoptic page of the door warning system.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - REFUELING STATION DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - REFUELING STATION DOOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - REFUELING STATION DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - REFUELING STATION DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-26a-034b-a_006-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-26A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Girt Bar Floor Fittings \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Girt Bar Floor Fittings\nComponent Description\nDescription1.PurposeThe escape slide/raft attaches to the girt bar with the girt material. When the PED (Passenger Entry Door) is in the automatic (armed) mode, the girt bar is connected to the girt bar floor fittings. When the door moves, the girt material pulls taut and the lanyard is pulled to start the deployment process. When the PED (Passenger Entry Door) is in the manual (disarmed) mode, the girt bar moves with the PED (Passenger Entry Door) by the girt bar handling mechanism.2.GeneralThe aft girt bar handling mechanism contains the girt bar engaged sensor that shows when the mechanism engages the girt bar with the floor fittings and disengages it from the girt bar handling mechanism on the door.The girt bar engaged sensor near signal provides one of the necessary conditions for emergency door operation.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR FLOOR FITTINGS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR GIRT BAR FLOOR FITTINGS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

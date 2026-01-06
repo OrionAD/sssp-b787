@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-04a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-04A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Side Brace Assembly \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Side Brace Assembly\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) side brace assembly helps absorb the lateral loads on the MLG (Main Landing Gear) strut. The side brace assembly transmits inboard landing gear forces to the airplane structure during airplane movement on the ground. The side brace assembly also helps to hold the MLG (Main Landing Gear) in the down and locked position.2.GeneralThe MLG (Main Landing Gear) side brace assembly has these parts:\u25cfUpper side brace\u25cfLower side brace\u25cfLock links (2).Each MLG (Main Landing Gear) is held in the extended position by folding side and drag braces and locked down by overcenter lock links.The upper side brace connects to airplane structure. The lower side brace connects to the MLG (Main Landing Gear) outer shock strut. A hinged pivot fitting connects the upper and lower side braces. The fitting also connects the side braces to the lower link of the side brace downlock assembly.The upper and lower side braces are in an overcenter position when the MLG (Main Landing Gear) is down and locked. The lock links are held in the overcenter position by two springs and hydraulic pressure is not necessary to stay locked.A downlock pin goes in the lock link to safety the MLG (Main Landing Gear) on the ground.3.Physical DescriptionLINE 15, 22 POST-001~POST-999 B787-81205-SB320017-00;\nThe upper and lower side braces are titanium.LINE 15, 22 PRE B787-81205-SB320017-00;\nThe upper and lower side braces are composite material.LINE 15, 22;\nFigure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG SIDE BRACE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG SIDE BRACE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;LINE 15, 22 PRE B787-81205-SB320017-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB320017-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

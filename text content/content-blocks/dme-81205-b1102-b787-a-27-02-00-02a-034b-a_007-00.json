@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-02-00-02a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "02",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-02-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PFCF - Flight Control Electronics \u2013 Component Description\nSystems Description Section\n787PFCF - Flight Control Electronics\nComponent Description\nDescription1.PurposeThe FCE (Flight Control Electronics) cabinets are the computational platform for the IFCS (Integrated Flight Controls System).2.GeneralThese are the four FCE (Flight Control Electronics) cabinets:\u25cfL (left)\u25cfC1 (center 1)\u25cfC2\u25cfR (right)These components are in each FCE (Flight Control Electronics) cabinet:\u25cfACE (Actuator Control Electronics) module\u25cfPCM (Power Conditioning Module).There is a FCM (Flight Control Module) in each of these FCE (Flight Control Electronics) cabinets:\u25cfL\u25cfC1\u25cfR.3.FCE Dedicated BatteriesThe FCE (Flight Control Electronics) dedicated batteries provide backup and fill-in power for FCE (Flight Control Electronics) cabinets L and R for a minimum of 10 minutes. These batteries are lithium-ion.4.LocationThese FCE (Flight Control Electronics) cabinets are in the forward EE (Electronic Equipment) bay:\u25cfL\u25cfC1\u25cfC2.FCE (Flight Control Electronics) cabinet R is in the aft EE (Electronic Equipment) bay.Figure\u00a01\u00a0\u00a0PFCF - FLIGHT CONTROL ELECTRONICS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PFCF - FLIGHT CONTROL ELECTRONICS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

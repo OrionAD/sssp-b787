@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-36a-110a-a_015-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-36A-110A-A_015-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Airplane Maintenance Page \u2013 Operation\nSystems Description Section\n787EFB - Airplane Maintenance Page\nOperation\nDescription1.GeneralThe AIRPLANE MAINTENANCE page lets you use the EFB (Electronic Flight Bag) to do certain system and application maintenance functions usually available on the UMD (Universal Maintenance Device).Use the SYSTEM PAGE to get to the AIRPLANE MAINTENANCE page. These functions are available from the AIRPLANE MAINTENANCE page:\u25cfCMCF (Central Maintenance Computing Function)\u25cfODLF (Onboard Data Load Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfOSMF (Onboard Storage Management Function)\u25cfCNMF (Core Network Maintenance Function).2.CMCFPush the CMCF button on the EFB (Electronic Flight Bag) AIRPLANE MAINTENANCE page to get access to these CMCF (Central Maintenance Computing Function)s that are available on the UMD (Universal Maintenance Device):\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS\u25cfHELP\u25cfREPORT.The CMCF (Central Maintenance Computing Function) is available on the EFB (Electronic Flight Bag) when the airplane is on the ground and above 10,000 feet altitude.3.ODLFPush the ODLF button on the EFB (Electronic Flight Bag) AIRPLANE MAINTENANCE page to use the ODLF (Onboard Data Load Function) to put LSAP (Loadable Software Airplane Part)s into airplane systems. The ODLF (Onboard Data Load Function) moves the LSAP (Loadable Software Airplane Part)s from the airplane core network FSM (File Server Module) to the airplane systems.The ODLF (Onboard Data Load Function) is available on the EFB (Electronic Flight Bag) only when the airplane is on the ground.4.ACMFPush the ACMF button on the EFB (Electronic Flight Bag) AIRPLANE MAINTENANCE page to get access to all the ACMF (Airplane Condition Monitoring Function)s that are available on the UMD (Universal Maintenance Device).The ACMF (Airplane Condition Monitoring Function) is available on the EFB (Electronic Flight Bag) when the airplane is on the ground and above 10,000 feet altitude.5.OSMFPush the OSMF button on the EFB (Electronic Flight Bag) AIRPLANE MAINTENANCE page to get access to these OSMF (Onboard Storage Management Function)s that are available on the UMD (Universal Maintenance Device):\u25cfView loaded LSAP (Loadable Software Airplane Part)s\u25cfDelete loaded LSAP (Loadable Software Airplane Part)s.The OSMF (Onboard Storage Management Function) is available on the EFB (Electronic Flight Bag) when the airplane is on the ground and above 10,000 feet altitude.6.CNMFPush the CNMF button on the EFB (Electronic Flight Bag) AIRPLANE MAINTENANCE page to use the CNMF (Core Network Maintenance Function) to load the operational software into these components of the core network cabinet:\u25cfCSM (Controller Server Module)FSM (File Server Module)\u25cfEGM (Ethernet Gateway Module)\u25cfNIM (Network Interface Module)\u25cfCIS/MS (Crew Information System/Maintenance System)FSM (File Server Module).The CNMF (Core Network Maintenance Function) is available on the EFB (Electronic Flight Bag) when the airplane is on the ground and above 10,000 feet altitude.7.Return to EFB Main MenuUse the MENU LSK (Line Select Key) to return to the EFB (Electronic Flight Bag) MAIN MENU page from any function. If the function is active, it stops.Figure\u00a01\u00a0\u00a0EFB - AIRPLANE MAINTENANCE PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - AIRPLANE MAINTENANCE PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

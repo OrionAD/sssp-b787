@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-08a-034b-a_009-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-08A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Spoiler Electric Motor Control Unit \u2013 Component Description\nSystems Description Section\n787Spoiler and Speedbrake Control System - Spoiler Electric Motor Control Unit\nComponent Description\nDescription1.PurposeThe spoiler EMCU (Electric Motor Control Unit) provides a remote interface between the FCE (Flight Control Electronics) and electro-mechanical spoilers. There are four spoiler EMCU (Electric Motor Control Unit)s:\u25cfOne for outboard spoiler 4\u25cfOne for outboard spoiler 11\u25cfOne for inboard spoiler 5\u25cfOne for inboard spoiler 10.2.Physical DescriptionThe EMCU (Electric Motor Control Unit) is sealed to protect it from moisture. The EMCU (Electric Motor Control Unit) also contains cooling fins on the upper, lower, and side surfaces to help in cooling.3.GeneralThere are four identical spoiler EMCU (Electric Motor Control Unit)s to control the EMA (Electro-Mechanical Actuator)s for spoiler panels 4, 5, 10, and 11. The spoiler EMCU (Electric Motor Control Unit) also has a data concentrator function for high lift sensors.The FCE (Flight Control Electronics) cabinets control each EMA (Electro-Mechanical Actuator) through its associated EMCU (Electric Motor Control Unit). The EMA (Electro-Mechanical Actuator) then moves the spoiler panel. For outboard spoiler pair 4 and 11, the EMCU (Electric Motor Control Unit)s also power and receive signals from a control wheel position sensor for alternate position command. There is no alternate command for inboard spoiler pair 5 and 10.The EMCU (Electric Motor Control Unit) powers and receives signals from a flap position sensor for spoilers 5 and 10 for alternate droop position control if FCE (Flight Control Electronics) cabinet communications are lost.This also applies to spoilers 4 and 11 if the control wheel position sensor signal is not available or is out of range.4.Functional DescriptionThe EMCU (Electric Motor Control Unit) is powered by 235V (Volts)AC (Alternating Current), variable frequency, 3-phase airplane power. The EMCU (Electric Motor Control Unit) provides motor drive and brake activation outputs, monitors motor temperature, and excites and monitors the motor resolver. Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - SPOILER ELECTRIC MOTOR CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

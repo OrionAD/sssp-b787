@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-70-00-03a-040b-a_011-00",
+  "ata": "49",
+  "subAta": "70",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-70-00-03A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Indicating \u2013 General System Description\nSystems Description Section\n787APU Indicating\nGeneral System Description\nDescription1.Components and InterfacesThe only components of the APU (Auxiliary Power Unit) indicating system are the APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) thermocouples.The APU (Auxiliary Power Unit) indicating system has these interfaces:\u25cfAPU (Auxiliary Power Unit) speed sensor\u25cfAPU (Auxiliary Power Unit) inlet sensor module (T1)\u25cfAPUC (Auxiliary Power Unit Controller).The APU (Auxiliary Power Unit) indicating system interfaces with the CCS (Common Core System) for the DCAF (Display and Crew Alerting Function).The APU (Auxiliary Power Unit) indicating system interfaces with the core network to communicate with the UMD (Universal Maintenance Device).2.System DescriptionThe APU (Auxiliary Power Unit) indicating system supplies APU (Auxiliary Power Unit) speed and EGT (Exhaust Gas Temperature) to the APUC (Auxiliary Power Unit Controller). The APUC (Auxiliary Power Unit Controller) monitors this data during start, operation, and shutdown modes. It uses them to monitor and control fuel flow and engine speed. The APUC (Auxiliary Power Unit Controller) sends this data to the CCS (Common Core System) to show in the APU (Auxiliary Power Unit) data field on the status page. The APU (Auxiliary Power Unit) speed and the EGT (Exhaust Gas Temperature) also show on the APU (Auxiliary Power Unit) maintenance page.Figure\u00a01\u00a0\u00a0APU INDICATING - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU INDICATING - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

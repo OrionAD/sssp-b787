@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-05a-034b-a_011-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-05A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AFDS - Mode Control Panel \u2013 Component Description\nSystems Description Section\n787AFDS - Mode Control Panel\nComponent Description\nDescription1.PurposeThe MCP (Mode Control Panel) is the primary interface between the flight crew and the AFDS (Autopilot Flight Director System). You use the MCP (Mode Control Panel) to do these things:\u25cfEngage the A/P (Autopilot)\u25cfEngage the A/T (Auto throttle)\u25cfEngage the FD (Flight Director)\u25cfSelect AFF (Autoflight Function) modes\u25cfSelect target values.2.DescriptionThe displays on the MCP (Mode Control Panel) show these values:\u25cfSpeed\u25cfHeading\u25cfVS/FPA (Vertical Speed/Flight Path Angle)\u25cfAltitude.Four screws hold the MCP (Mode Control Panel) to the glareshield structure. There are two quick-disconnect connectors on the rear of the MCP (Mode Control Panel).Forced air from the forward equipment cooling system supplies cooling to the MCP (Mode Control Panel).There are six non-annunciated momentary pushbutton switches. There are 10 annunciated momentary pushbutton switches that have internal variable-intensity LED (Light Emitting Diode)s against a black background. They are variable intensity, but are set to be off, low, or high.Each pushbutton switch has multiple rows of LED (Light Emitting Diode)s for redundancy. The master dim and test system controls the brightness of the annunciated pushbutton switches.There are four LCD (Liquid Crystal Display)s. The light for the LCD (Liquid Crystal Display)s is from internal variable LED (Light Emitting Diode)s.These are the physical characteristics of the MCP (Mode Control Panel):\u25cfLength: 12.65\u00a0in. (321.3\u00a0mm)\u25cfWidth: 16.24\u00a0in. (412.5\u00a0mm)\u25cfHeight: 3.46\u00a0in. (87.9\u00a0mm)\u25cfWeight: 12\u00a0lb (5.44\u00a0kg) (maximum).Figure\u00a01\u00a0\u00a0AFDS - MODE CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - MODE CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

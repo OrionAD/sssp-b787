@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-00a-042b-a_008-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-00A-042B-A_008-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "High Frequency Communication System \u2013 Description of Interface\nSystems Description Section\n787High Frequency Communication System\nDescription of Interface\nDescription1.PowerThe HF (High Frequency) transceivers get 3-phase power from variable frequency 115V (Volts)AC (Alternating Current) buses through the RPDU (Remote Power Distribution Unit)s.The left 115V (Volts)AC (Alternating Current) main bus sends power to the left HF (High Frequency) transceiver ECB (Electronic Circuit Breaker). The ECB (Electronic Circuit Breaker) is in RPDU (Remote Power Distribution Unit) 33. The ECB (Electronic Circuit Breaker) sends power to the left HF (High Frequency) transceiver. The left transceiver supplies single-phase 115V (Volts)AC (Alternating Current) power to the left coupler.The right 115V (Volts)AC (Alternating Current) main bus sends power to the right HF (High Frequency) transceiver ECB (Electronic Circuit Breaker). The ECB (Electronic Circuit Breaker) is in RPDU (Remote Power Distribution Unit) 34. The ECB (Electronic Circuit Breaker) sends power to the right HF (High Frequency) transceiver. The right transceiver supplies single-phase 115V (Volts)AC (Alternating Current) power to the right coupler.The ECB (Electronic Circuit Breaker)s have a 5 AMP (Ampere) rating.Use the CBIC (Circuit Breaker Indication and Control) to show and control the ECB (Electronic Circuit Breaker)s.2.Tuning Control PanelsThe three TCP (Tuning Control Panel)s connect to other avionics systems through the RDC (Remote Data Concentrator)s.The three TCP (Tuning Control Panel)s send these two types of data to the left and right CCR (Common Computing Resource) cabinets:\u25cfTuning\u25cfHF (High Frequency) system fault and status.If the CDN (Common Data Network) does not operate, there is not an interface to send data to tune the two HF (High Frequency) transceivers.3.System InterfacesThe two HF (High Frequency) radios connect to antenna couplers and to one antenna.During a transmission, the digital audio goes to the AGU (Audio Gateway Unit)s. The AGU (Audio Gateway Unit)s change the digital audio to analog audio and send the analog audio to the HF (High Frequency) transceivers. The HF (High Frequency) transceivers change the audio to an RF (Radio Frequency) signal and send the RF (Radio Frequency) to the coupler. The coupler sends the RF (Radio Frequency) to the antenna.The DCMF (Data Communication Management Function) is a HA (Hosted Application). It is in the two CCR (Common Computing Resource) cabinets.You can tune the HF (High Frequency) transceivers with the three TCP (Tuning Control Panel)s. Tuning data from the TCP (Tuning Control Panel)s goes on the ARINC (Aeronautical Radio Incorporated) 429 data buses to RDC (Remote Data Concentrator)s and to the CDN (Common Data Network).Figure\u00a01\u00a0\u00a0HF SYSTEM - POWER INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HF SYSTEM - POWER INTERFACEFigure\u00a02\u00a0\u00a0HF SYSTEM - INTERFACES - TUNING CONTROL PANELS\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HF SYSTEM - INTERFACES - TUNING CONTROL PANELSFigure\u00a03\u00a0\u00a0HF SYSTEM - SYSTEM INTERFACES\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HF SYSTEM - SYSTEM INTERFACESLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

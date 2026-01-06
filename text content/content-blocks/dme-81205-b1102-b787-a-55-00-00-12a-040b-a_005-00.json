@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-12a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-12A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer Center Box Structure \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer Center Box Structure\nGeneral System Description\nDescription1.GeneralThe center box is the horizontal stabilizer carry-through structure. The upper and lower surfaces are one-piece skin panels stiffened with spanwise stringers. Upper and lower splice chords that run from the pivot fittings to the jackscrew fitting attach the main box skin to the center box skins. Attached splice ribs are between the upper and lower splice chords They react the shear loads. A third rib is at the centerline of the box. It is attached to the forward splice plate and the rear spar with angles, and to the upper and lower skin panels with shear ties and gussets. The rear spar is the closeout element for the center box.The skin panels are constructed from CFRP (Carbon Fiber Reinforced Plastic) tape.Titanium splice chords join the main torque box skins to the center box skins. These chords also attach to shear ribs that close out the root end of the main torque box. These chords redistribute panel bending loads aft to the pivot fittings. The splice chords also attach the splice rib web. This rib is made from CFRP (Carbon Fiber Reinforced Plastic) tape with co-bonded stiffeners. Access holes in the rib permit attachment of the main box spar cleats to the splice rib web.The terminal fittings provide a load path between the main torque box rear spar and center box rear spar. The pivot fitting consists of two back-to-back fittings that are attached to the terminal fitting as a subassembly before final assembly of the stabilizer. The main box and center box skins and the pivot strap provide a load path between the pivot fitting and the pivot rib chords. The terminal fittings, pivot fittings, splice straps, and chords are made from titanium. The rear spar is a solid laminate made from CFRP (Carbon Fiber Reinforced Plastic) tape. The access holes in the rear spar have removable covers to prevent pressurization of the interior of the stabilizer structure if there is a fuselage pressure bulkhead failure. At the forward end of the center box, the splice chords terminate at the front spar splice fittings and the jackscrew attach fittings. The spar splice fittings are made from titanium and the jackscrew fittings are aluminum. Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER CENTER BOX STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER CENTER BOX STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

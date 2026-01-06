@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-24a-110a-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-24A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - Special Functions \u2013 Operation\nSystems Description Section\n787Landing Gear Control System - Special Functions\nOperation\nDescription1.GeneralThis is the 32 Landing Gear Actuation System - Special Function.2.OperationYou cannot use the landing gear control lever to close the landing gear doors on the ground in normal operation. An inhibit prevents this operation. You use this special function in some maintenance procedures to do an override of the inhibit.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-28a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-28A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Cabin Air Supply Pack Outlet Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Cabin Air Supply Pack Outlet Temperature Sensor\nComponent Description\nDescription1.PurposeThe cabin air supply pack outlet temperature sensors sense the outlet temperature of the pack.2.GeneralThere are two cabin air supply pack outlet temperature sensors in each air conditioning pack. They are at the outlet of the compact mixer.The PCU (Pack Control Unit) uses the temperature data to calculate control data for the CACTCS (Cabin Air Conditioning and Temperature Control System). Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CABIN AIR SUPPLY PACK OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - CABIN AIR SUPPLY PACK OUTLET TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-43-00-01a-034b-a_009-00",
+  "ata": "33",
+  "subAta": "43",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-43-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Position Light System - Rear Position Light \u2013 Component Description\nSystems Description Section\n787Position Light System - Rear Position Light\nComponent Description\nDescription1.PurposeThe rear position lights show the position, attitude, and direction of flight of the airplane.2.Physical DescriptionThe rear position lights are white LED (Light Emitting Diode)s. The rear position lights are on the aft end of each wingtip.Each rear position light assembly has these parts:\u25cfLED (Light Emitting Diode) module with lens\u25cfHousing with a circuit card.The LED (Light Emitting Diode) module has four LED (Light Emitting Diode)s. All four LED (Light Emitting Diode)s must show light.If an LED (Light Emitting Diode) does not operate, you must change the LED (Light Emitting Diode) module assembly with lens.NOTE:When the LED (Light Emitting Diode) module is at the EOL (End of Life) of 44,000 serviceable hours, the light will immediately go off. It is possible if the power is cycled, it will briefly turn on and shut off. It is possible that if the power goes off and comes on, the light can come on and go off.Figure\u00a01\u00a0\u00a0POSITION LIGHT SYSTEM - REAR POSITION LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POSITION LIGHT SYSTEM - REAR POSITION LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

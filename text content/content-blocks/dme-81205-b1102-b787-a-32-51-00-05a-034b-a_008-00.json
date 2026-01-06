@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-05a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - NWS Valve Module \u2013 Component Description\nSystems Description Section\n787Nose Wheel Steering System - NWS Valve Module\nComponent Description\nDescription1.PurposeThe NWS (Nose Wheel Steering) valve module controls center hydraulic pressure to the NWS (Nose Wheel Steering) actuators.2.ControlsThe NWS (Nose Wheel Steering) valve module has a towing disconnect lever.3.GeneralThe NWS (Nose Wheel Steering) valve module has these internal parts:\u25cfEHSV (Electro-Hydraulic Servo Valve)\u25cfSOPV (Solenoid Operated Pilot Valve)\u25cfBypass relief/safety valve \u2013 permits fluid flow to the actuators\u25cfDLD (Dynamic Load Damper)\u2013 decreases nose wheel oscillations\u25cfCompensator \u2013 holds an internal back pressure\u25cfTow switches.The NWS (Nose Wheel Steering)REU (Remote Electronics Unit) controls operation of the EHSV (Electro-Hydraulic Servo Valve) and the SOPV (Solenoid Operated Pilot Valve). The towing disconnect lever sets the DLD (Dynamic Load Damper) to let the nose wheel turn freely during towing. The tow switches give the NWS (Nose Wheel Steering)REU (Remote Electronics Unit) indications of the towing disconnect lever position.4.Physical DescriptionThe NWS (Nose Wheel Steering) valve module weighs 42\u00a0lb (19\u00a0kg).Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - NWS VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

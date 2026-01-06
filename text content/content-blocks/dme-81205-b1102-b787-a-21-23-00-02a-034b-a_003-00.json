@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-23-00-02a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "23",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-23-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Cabin Conditioned Air Distribution - Cabin Air Supply Muffler \u2013 Component Description\nSystems Description Section\n787Passenger Cabin Conditioned Air Distribution - Cabin Air Supply Muffler\nComponent Description\nDescription1.PurposeThe cabin air supply mufflers decrease air conditioning pack noise in the conditioned air supply ducts to the passenger compartment and galley areas.2.GeneralThere is one cabin air supply muffler for each temperature control zone.These are the control zones:\u25cfZone A1\u25cfZone A2\u25cfZone B1\u25cfZone B2\u25cfZone C\u25cfZone D.The cabin air supply mufflers are in the passenger cabin air distribution ducts. They reduce the noise at the cabin air supply distribution outlets for each temperature control zone. A drain hose removes condensation that forms in the muffler.There are no external controls for the mufflers.Figure\u00a01\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - CABIN AIR SUPPLY MUFFLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - CABIN AIR SUPPLY MUFFLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

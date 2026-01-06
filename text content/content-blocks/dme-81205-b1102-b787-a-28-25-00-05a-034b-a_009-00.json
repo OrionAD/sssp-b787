@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-05a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Check Valve \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Check Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) check valve lets fuel in from the engine fuel feed system. The check valve also stops fuel flow from the APU (Auxiliary Power Unit)DC (Direct Current) pump to the engine fuel feed manifold.2.GeneralThe check valve is in the APU (Auxiliary Power Unit) fuel feed tubes in the center fuel tank. It is between the APU (Auxiliary Power Unit) fuel feed tubes and the engine fuel feed manifold.3.Physical DescriptionThe check valve is a poppet-type valve. It is spring-loaded to close. It is made of aluminum and has a spring-loaded valve head in a body and housing. The body and housing have threaded connections for installation.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

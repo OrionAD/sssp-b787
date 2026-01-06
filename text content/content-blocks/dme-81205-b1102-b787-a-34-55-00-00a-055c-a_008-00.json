@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-00a-055c-a_008-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Distance Measuring Equipment System \u2013 Component Location\nSystems Description Section\n787Distance Measuring Equipment System\nComponent Location\nDescription1.Forward Cargo CompartmentThe two DME (Distance Measuring Equipment) interrogators are in the forward cargo compartment on the E8 rack:\u25cfThe left DME (Distance Measuring Equipment) interrogator is on the number 1 shelf.\u25cfThe right DME (Distance Measuring Equipment) interrogator is on the number 2 shelf.2.Lower Forward FuselageThe two DME (Distance Measuring Equipment) antennas are on the lower forward fuselage.Figure\u00a01\u00a0\u00a0DISTANCE MEASURING EQUIPMENT - COMPONENT LOCATION - FORWARD CARGO COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DISTANCE MEASURING EQUIPMENT - COMPONENT LOCATION - FORWARD CARGO COMPARTMENTFigure\u00a02\u00a0\u00a0DISTANCE MEASURING EQUIPMENT - COMPONENT LOCATION - LOWER FUSELAGE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0DISTANCE MEASURING EQUIPMENT - COMPONENT LOCATION - LOWER FUSELAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

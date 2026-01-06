@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-10a-110a-a_008-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-10A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - System Page \u2013 Operation\nSystems Description Section\n787EFB - System Page\nOperation\nDescription1.Main Menu PageYou use the SYSTEM selection on the EFB (Electronic Flight Bag) MAIN MENU page to go to the SYSTEM PAGE.These functions are available from the EFB (Electronic Flight Bag) SYSTEM PAGE:\u25cfACKNOWLEDGE NEW FAULTS\u25cfEFB MAINTENANCE\u25cfRESTART.2.SYSTEM PAGEThe SYSTEM PAGE lets you see the faults that the EFB (Electronic Flight Bag) finds, and do some functions.The SYSTEM PAGE shows faults that the EFB (Electronic Flight Bag) finds. The flight crew must do procedures for these faults.The faults can include names and dates of applications, documents, or charts that are not current. The amber FAULT shows at the top of the screen and adjacent to the SYSTEM PAGE button. The amber FAULT shows when there are faults that are not acknowledged.You erase the amber FAULT message when you go to the SYSTEM PAGE and acknowledge the new faults.Use ACKNOWLEDGE NEW FAULTS to acknowledge all faults in the fault list. This button does not operate until you look at all the faults that are not acknowledged. If there are more faults than can show on the SYSTEM PAGE, use these to look at the other faults in the list:\u25cfTouch screen arrows\u25cfBezel key arrows.Push the ACKNOWLEDGE NEW FAULTS button to cause the FAULT indication shown adjacent to the SYSTEMS button to erase. A fault that is not acknowledged is white. A fault that is acknowledged is cyan.Use EFB MAINTENANCE to go to all the system maintenance functions and all the application maintenance functions.Use RESTART to stop the EFB (Electronic Flight Bag) operation and reboot the Windows OS (Operating System).The airline can use an AMI (Airline Modifiable Information) to change the EFB (Electronic Flight Bag) main menu display.Figure\u00a01\u00a0\u00a0EFB - SYSTEM PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - SYSTEM PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

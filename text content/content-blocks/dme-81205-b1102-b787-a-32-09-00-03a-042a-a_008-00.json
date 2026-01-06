@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-03a-042a-a_008-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-03A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Air/Ground System \u2013 Description of Function\nSystems Description Section\n787Air/Ground System\nDescription of Function\nDescription1.Air/Ground SystemThe position inputs from the two strut compressed proximity sensors and the two truck tilt proximity sensors on each MLG (Main Landing Gear) control the air/ground indications. Each AGS (Air/Ground System) proximity sensor connects to one of the four PSDC (Proximity Sensing Data Concentrator)s in the MWW (Main Wheel Well)s. These are the sensors to the PSDC (Proximity Sensing Data Concentrator) connections:\u25cfStrut compressed left 1 and truck tilt left 1 proximity sensors \u2013PSDC (Proximity Sensing Data Concentrator) 5 (right MWW (Main Wheel Well))\u25cfStrut compressed left 2 and truck tilt left 2 proximity sensors \u2013PSDC (Proximity Sensing Data Concentrator) 2 (left MWW (Main Wheel Well))\u25cfStrut compressed right 1 and truck tilt right 1 proximity sensors \u2013PSDC (Proximity Sensing Data Concentrator) 4 (right MWW (Main Wheel Well))\u25cfStrut compressed right 2 and truck tilt right 2 proximity sensors \u2013PSDC (Proximity Sensing Data Concentrator) 3 (left MWW (Main Wheel Well)).The PSDC (Proximity Sensing Data Concentrator)s change the analog proximity sensor data to digital data and put the data on CAN (Controller Area Network) buses. The RDC (Remote Data Concentrator)s receive this data and put the data on the CDN (Common Data Network). The PSS (Proximity Sensing System) ground door control function in the CCS (Common Core System) uses this position data. The PSS (Proximity Sensing System) ground door control function sets the correct air/ground data for other airplane systems to use. This is the on-ground data that the PSS (Proximity Sensing System) ground door control function can put on the CDN (Common Data Network):\u25cfFast on ground (12.5-ms (Millisecond) rate) \u2013 two MLG (Main Landing Gear) trucks in the not tilted position at touchdown\u25cfSlow on ground (12.5-ms (Millisecond) rate) \u2013 two MLG (Main Landing Gear) shock struts compressed (disables fast on ground)\u25cfOn ground (12.5-ms (Millisecond) rate) \u2013 slow on ground data or fast on ground data\u25cfSlow one side on ground (12.5-ms (Millisecond) rate) \u2013 left or right MLG (Main Landing Gear) at slow on ground\u25cfOn ground (200-ms (Millisecond) rate) \u2013 same as on ground but sent at a 200-ms (Millisecond) rate.Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

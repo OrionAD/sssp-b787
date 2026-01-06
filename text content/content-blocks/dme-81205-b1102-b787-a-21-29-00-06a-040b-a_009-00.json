@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-29-00-06a-040b-a_009-00",
+  "ata": "21",
+  "subAta": "29",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-29-00-06A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Air Distribution System \u2013 General System Description\nSystems Description Section\n787Crew Rest Area Air Distribution System\nGeneral System Description\nDescription1.GeneralThe overhead crew rest distribution system moves conditioned air to and can remove air from these areas:\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest).2.System DescriptionThe overhead crew rest distribution system includes ducts for air supply and ducts for air exhaust. The overhead crew rest distribution system has connections to these systems:\u25cfMain distribution system (zone D)\u25cfLGV (Lavatory/Galley Ventilation) system\u25cfCrew rest heat systems\u25cfMoisture/air contaminant control system. The ducts used by this system have structural interfaces with in-line devices: \u25cfIn-line heaters\u25cfHumidifiers.The supply air for the overhead crew rest distribution system comes from the zone D distribution system. The air goes through an in-line heater and humidifier of the related crew rest to the supply SOV (Shutoff Valve). PAO (Personal Air Outlet) ducts of the overhead crew rests go from a connection with the crew rest distribution duct downstream of the supply SOV (Shutoff Valve) to the PAO (Personal Air Outlet)s of the crew rest.The exhaust SOV (Shutoff Valve) connects to the overhead crew rest distribution system downstream of the supply SOV (Shutoff Valve). The outlet of the valve connects to the LGV (Lavatory/Galley Ventilation) duct system.The overhead crew rest distribution system has an interface with the CCS (Common Core System) for control and display.Figure\u00a01\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

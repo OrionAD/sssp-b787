@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-22-00-01a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "22",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-22-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Boost Fan \u2013 Component Description\nSystems Description Section\n787Flight Deck Conditioned Air Distribution - Flight Deck Air Supply Boost Fan\nComponent Description\nDescription1.PurposeThe flight deck air supply boost fan pulls conditioned air from the zone A supply duct and sends it to the flight deck during specified conditions.2.GeneralThe boost fan is in the left sidewall of the forward cargo compartment. The fan comes on for either of these conditions:\u25cfAirplane on the ground and flight deck temperature selector set to full \"C\" or \"W\" selection\u25cfForward equipment cooling system detects smoke and both upper and lower recirculation fan switches selected off\u25cfForward equipment cooling in override position and both upper and lower recirculation fan switches selected offThe boost fan does not operate if the boost valve cannot open. The fan has a 28V (Volts)DC (Direct Current) motor. The 28V (Volts)DC (Direct Current) power comes from the P300 power panel. The CCS (Common Core System) controls the SSPC (Solid State Power Controller) of the P300 power panel to cause the fan to come on.Figure\u00a01\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY BOOST FAN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT DECK CONDITIONED AIR DISTRIBUTION - FLIGHT DECK AIR SUPPLY BOOST FAN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

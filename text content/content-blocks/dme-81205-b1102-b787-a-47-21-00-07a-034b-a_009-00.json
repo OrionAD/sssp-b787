@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-07a-034b-a_009-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Isolation Valve Actuator \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Isolation Valve Actuator\nComponent Description\nDescription1.PurposeThe three isolation valve actuators move the three isolation valve bodies and driveshafts.2.GeneralThe isolation valve actuator is a 28V (Volts)DC (Direct Current) electric motor actuator that operates the isolation valve body to control the flow of NEA (Nitrogen Enriched Air) into the fuel tanks. When the isolation valve actuator turns to open or close, it moves the driveshaft, which causes the isolation valve body to open or close. There is an isolation valve actuator for each fuel tank. They are on isolation valve adapters on the front spar of the wing and connect to the driveshaft.The NGS (Nitrogen Generation System) function in the CCS (Common Core System) operates the isolation valve actuators to open and close.The position of the isolation valve actuator shows by an indicator, which is also a manual drive to turn the isolation valve actuator.Access to the isolation valve actuators is on the forward wing spar:\u25cfLeft tank \u2013 leading edge to forward wing spar access panel 511FB\u25cfCenter tank \u2013 leading edge to forward wing access panel 611CB\u25cfRight tank \u2013 leading edge to forward wing access panel 611FB.The isolation valve actuators get 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit)s:\u25cfLeft and right main from RPDU (Remote Power Distribution Unit) 76\u25cfCenter from RPDU (Remote Power Distribution Unit) 22.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - ISOLATION VALVE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

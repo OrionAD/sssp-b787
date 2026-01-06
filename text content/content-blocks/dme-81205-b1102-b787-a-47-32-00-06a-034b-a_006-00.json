@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-32-00-06a-034b-a_006-00",
+  "ata": "47",
+  "subAta": "32",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-32-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Control Valves - Motor Cooling Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Control Valves - Motor Cooling Shutoff Valve\nComponent Description\nDescription1.PurposeThe motor cooling SOV (Shutoff Valve) changes MDC (Motor Driven Compressor) electric motor, rotor, and stator cooling from ram air to MDC (Motor Driven Compressor) first stage compressor outlet cooled air when the airplane is on ground and during final approach. The MDC (Motor Driven Compressor) first stage compressor outlet air is cooled by the motor cooler circuit of the HX (Heat Exchanger) and is usually used to cool only the air bearings of the MDC (Motor Driven Compressor) when the motor cooling SOV (Shutoff Valve) is closed. When the motor cooling SOV (Shutoff Valve) is open, the MDC (Motor Driven Compressor) air bearings and the MDC (Motor Driven Compressor) electric motor, rotor, and stator will be cooled.2.GeneralThe motor cooling SOV (Shutoff Valve) is a pneumatically actuated, electrically controlled, 28V (Volts)DC (Direct Current) solenoid gate, two-way valve. It is spring-loaded to the open position. During ground operations when ram air is not sufficient to provide the necessary cooling for the MDC (Motor Driven Compressor) electric motor, rotor, and stator, the motor cooling SOV (Shutoff Valve) is opened so that HX (Heat Exchanger) motor cooling circuit air can provide that cooling. This condition also occurs in flight during final approach. When the motor cooling SOV (Shutoff Valve) is open, the stator cooling check valve closes to prevent cooling air loss back to the ram air circuit. The valve uses a reed switch in the solenoid assembly to provide position feedback to the NGS (Nitrogen Generation System) function.The NGS (Nitrogen Generation System) function in the CCS (Common Core System) controls the operation of the motor cooling SOV (Shutoff Valve) through RDC (Remote Data Concentrator) 21. The motor cooling SOV (Shutoff Valve) gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 22 to close the valve. The reed switch gives position feedback to the NGS (Nitrogen Generation System) function through RDC (Remote Data Concentrator) 21.The valve is in the aft section of the NGS (Nitrogen Generation System) pack assembly between the HX (Heat Exchanger) motor cooler circuit outlet and the MDC (Motor Driven Compressor).Figure\u00a01\u00a0\u00a0CONTROL VALVES - MOTOR COOLING SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - MOTOR COOLING SHUTOFF VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CONTROL VALVES - MOTOR COOLING SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CONTROL VALVES - MOTOR COOLING SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

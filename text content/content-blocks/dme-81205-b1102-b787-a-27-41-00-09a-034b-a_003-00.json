@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-09a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Alternate Pitch Trim Switches \u2013 Component Description\nSystems Description Section\n787Horizontal Stabilizer Control System - Alternate Pitch Trim Switches\nComponent Description\nDescription1.PurposeThe alternate pitch trim (ALTN PITCH TRIM) switches on the aisle stand give manual control of the horizontal stabilizer.2.GeneralEach alternate pitch trim switch contact is hardwired to the two horizontal stabilizer EMCU (Electric Motor Control Unit)s. Each switch sends a nose-up or nose-down command electrical signal to the EMCU (Electric Motor Control Unit)s. There is an arm alternate pitch trim switch and a control alternate pitch trim switch. Each switch has a NOSE DN (nose-down) trim position and a NOSE UP (nose-up) trim position. Both switches must be moved to the same direction to make a command signal.On the ground, the alternate pitch trim switch gives direct command to move the stabilizer.In the air with the PFCF (Primary Flight Control Function) in normal mode, the alternate pitch trim switch commands a change in trim reference speed within the pitch control laws in the FCE (Flight Control Electronics) cabinets. The pitch control laws send the command to the EMCU (Electric Motor Control Unit)s, move the stabilizer, and maintain the trim reference speed with the elevators at neutral or faired position.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - ALTERNATE PITCH TRIM SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - ALTERNATE PITCH TRIM SWITCHES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

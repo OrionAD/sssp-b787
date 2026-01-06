@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-56a-034b-a_008-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-56A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Suction Feed Check Valve \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Suction Feed Check Valve\nComponent Description\nDescription1.PurposeThe suction feed check valve lets fuel go to the engine if there is no boost pump pressure. It makes sure that fuel flows in the correct direction. 2.GeneralThere is a suction feed check valve in the left and right main fuel tanks. There are no suction feed check valves in the center fuel tank.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - SUCTION FEED CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - SUCTION FEED CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

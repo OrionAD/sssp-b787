@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-11a-040b-a_010-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-11A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System \u2013 General System Description\nSystems Description Section\n787Crew Oxygen System\nGeneral System Description\nDescription1.GeneralThe crew oxygen system uses pressurized gaseous oxygen to supply oxygen to the flight crew and observers in the flight deck during an emergency. Each flight crew member has an oxygen mask stowed in a stowage box in the flight compartment. The system operates by removing the oxygen mask from its stowage box. In the stowage box there are pressure and flow indications to show that oxygen is available and flowing at the correct pressure.There are two pressurized cylinders in the forward EE (Electronic Equipment) bay.There is a remote fill port to refill the crew oxygen system from the ground.2.Components and InterfacesThese are the components of the crew oxygen system:\u25cfOxygen cylinders and regulator assemblies (2)\u25cfDistribution manifold\u25cfCrew oxygen pressure sensor\u25cfCrew oxygen flow fuse\u25cfOverboard discharge indicator disc\u25cfRemote fill panel\u25cfOxygen mask and stowage box (4).Oxygen lines supply pressurized oxygen to the crew oxygen masks and stowage boxes.The crew oxygen system has an interface with the CCS (Common Core System) for control and indication.3.System DescriptionThe oxygen system has these subsystems:\u25cfFill\u25cfSupply\u25cfDischarge\u25cfDistribution.The fill system connects the cylinder to the remote fill panel where the ground crew services the cylinder.The supply system connects the cylinders to the oxygen masks in the flight compartment for flight crew use.The discharge system connects the cylinder through an internal frangible disc to the overboard discharge indicator disc for oxygen release caused by over-pressure conditions.In the supply system, high-pressure oxygen goes through a regulator to decrease the pressure. A supply line connects the regulator to the distribution manifold. Three lines connect the distribution manifold to the masks and stowage boxes in the flight compartment. One line goes to the captain stowage box, a second line goes to the first officer stowage box, and a third line goes to the two observer stowage boxes.The supply line connects to a shutoff valve in the related oxygen mask stowage box. The oxygen mask stowage box has a flow indicator in the box. There is a hose connection from the shutoff valve to the mask.The mask has a pneumatic harness that inflates when the user removes the mask from the box and compresses (squeezes together) the inflation levers. There are controls on the mask. The crew member can control the oxygen/air mixture and oxygen pressure, or can do a test.Figure\u00a01\u00a0\u00a0SYNOPTIC - CREW OXYGEN SYSTEM (35-11)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CREW OXYGEN SYSTEM (35-11)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

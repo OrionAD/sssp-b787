@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-00a-055c-a_017-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-00A-055C-A_017-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Primary Display System \u2013 Component Location\nSystems Description Section\n787Primary Display System\nComponent Location\nDescription1.Flight CompartmentThese components of the PDS (Primary Display System) are in the flight compartment:\u25cfLeft outboard HDD (Head-Down Display)\u25cfRight outboard HDD (Head-Down Display)\u25cfLeft inboard HDD (Head-Down Display)\u25cfRight inboard HDD (Head-Down Display)\u25cfLower HDD (Head-Down Display)\u25cfLeft HUD (Head-Up Display) combiner and projector\u25cfRight HUD (Head-Up Display) combiner and projector\u25cfLeft HUD (Head-Up Display) declutter switch\u25cfRight HUD (Head-Up Display) declutter switch\u25cfCaptain clock and microphone control panel\u25cfFirst officer clock and microphone control panel\u25cfLeft EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)CP (Control Panel)\u25cfRight EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)CP (Control Panel)\u25cfLeft MFK (Multi-Function Keypad)\u25cfRight MFK (Multi-Function Keypad)\u25cfLeft CCD (Cursor Control Device)\u25cfRight CCD (Cursor Control Device)\u25cfLeft RLS (Remote Light Sensor)\u25cfRight RLS (Remote Light Sensor)\u25cfLeft ISSP (Instrument Source Select Panel)\u25cfRight ISSP (Instrument Source Select Panel)\u25cfBrightness controls\u25cfEICAS (Engine Indication and Crew Alerting System) event record switch.2.Forward Equipment CenterThese components of the PDS (Primary Display System) are in the forward EE (Electronic Equipment) bay:\u25cfThe L1 and L2 GG (Graphics Generator) modules, in the left CCR (Common Computing Resource) cabinet\u25cfThe R1 and R2 GG (Graphics Generator) modules, in the right CCR (Common Computing Resource) cabinet.The DCAF (Display and Crew Alerting Function) software applications are in these GPM (General Processor Module)s:\u25cfL2\u25cfL3\u25cfL4\u25cfR2\u25cfR3\u25cfR6.The GPM (General Processor Module)s are in the CCR (Common Computing Resource) cabinets.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMPONENT LOCATION - FLIGHT DECK\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMPONENT LOCATION - FLIGHT DECKFigure\u00a02\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMPONENT LOCATION - FORWARD EE BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - COMPONENT LOCATION - FORWARD EE BAYLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

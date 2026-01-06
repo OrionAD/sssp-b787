@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-03a-042a-a_001-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-03A-042A-A_001-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Test Switch \u2013 Description of Function\nSystems Description Section\n787CMCF - Ground Test Switch\nDescription of Function\nDescription1.PurposeThe purpose of the GND TEST switch is to configure the aircraft systems in ground maintenance mode and allows airplane systems to operate when ground test is performed.2.General DescriptionThe GND TEST switch is a three-position selector located on the P5/Overhead panel. The positions are manually-selected to NORM, ENABLE or DATA LOAD/ENABLE. The usual position is NORM when the airplane is on the ground or in flight. The GND TEST switch is not active when the airplane is in flight. It is used when the airplane is on the ground and maintenance procedure requires the switch in ENABLE or DATA LOAD/ENABLE position.In the NORM position, aircraft systems operate with protection by the system normal control logic. In the ENABLE or DATA LOAD/ENABLE positions, aircraft systems operate without protection by the normal control logic. In the ENABLE or DATA LOAD/ENABLE positions, the normal control logic is inactive and the inhibit logic is active.The inhibit logic allows maintenance ground tests on airplane systems to be performed when the airplane is on the ground. The inhibit logic can not enable or activate when the airplane is in the air. When GND TEST switch is in ENABLE or DATA LOAD/ENABLE position during ground test or software load operation, the specific airplane system being tested activates the inhibit logic which allows the ground test to operate the system components without affecting the other aircraft systems that are not needed for the test. Aircraft systems inhibit logic is activated when Air/Ground signal is Ground and some of these aircraft conditions:\u25cfGND TEST switch in ENABLE\u25cfAirspeed/Groundspeed less than 40 KTS (Knots)\u25cfEngine speed below idle\u25cfFuel Control switches in CUTOFF position\u25cfExternal Power connected\u25cfParking Brake set.3.OperationThe GND TEST switch on the P5/overhead panel is manually-selected to the ENABLE or DATA LOAD/ENABLE. The ENABLE position of the GND TEST switch is used when maintenance ground test is performed. The DATA LOAD/ENABLE position is usually used when loading LSAP (Loadable Software Airplane Part) to the airplane. When ENABLE or DATA LOAD/ENABLE is selected, a status message MAINTENANCE ENABLE shows on the status page. Select the NORM position when maintenance task is completed and ensure that the status message MAINTENANCE ENABLE does not show on the status page.Figure\u00a01\u00a0\u00a0CMCF - Ground Test Switch\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - Ground Test SwitchLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

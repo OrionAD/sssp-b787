@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-00a-018a-a_008-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-00A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System \u2013 Introduction\nSystems Description Section\n787Low Range Radio Altimeter System\nIntroduction\nDescription1.PurposeThe Low Range Radio Altimeter (LRRA) system measures the height of the airplane above the ground.These systems and functions use the LRRA data:\u25cfThe flight crew as a visual height indication on the Primary Flight Display (PFD)\u25cfFlight Control Electronics (FCE) cabinets during automatic approaches and landings\u25cfPrimary Display System (PDS)\u25cfPrimary Flight Control Function (PFCF)\u25cfTerrain Awareness Warning System (TAWS)\u25cfThrust Management Function (TMF)\u25cfTraffic Alert and Collision Avoidance System (TCAS)\u25cfWeather Radar (WXR).2.Abbreviations and Acronyms\u25cfAFF (Autoflight Function)\u25cfAGL (Above Ground Level)\u25cfAID (Aircraft Installation Delay)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfDSP (Display Select Panel)\u25cfEFIS (Electronic Flight Instrument System)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfGPWS (Ground Proximity Warning System)\u25cfHUD (Head-Up Display)\u25cfLED (Light Emitting Diode)\u25cfLRRA (Low Range Radio Altimeter)\u25cfLRU (Line Replaceable Unit)\u25cfMHz (Megahertz)\u25cfMFD (Multi Function Display)\u25cfPCM (Power Conditioning Module)\u25cfPDS (Primary Display System)\u25cfPFCF (Primary Flight Control Function)\u25cfPFD (Primary Flight Display)\u25cfPWS (Predictive Windshear System)\u25cfRA (Radio Altitude)\u25cfRF (Radio Frequency)\u25cfRDC (Remote Data Concentrator)\u25cfTAWS (Terrain Awareness Warning System)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfTMF (Thrust Management Function)\u25cfTRA (Thrust Resolver Angle)\u25cfWXR (Weather Radar)Figure\u00a01\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

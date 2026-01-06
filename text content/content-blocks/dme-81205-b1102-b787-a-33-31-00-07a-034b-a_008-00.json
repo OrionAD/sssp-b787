@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-31-00-07a-034b-a_008-00",
+  "ata": "33",
+  "subAta": "31",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-31-00-07A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service Lights - Service Area Light \u2013 Component Description\nSystems Description Section\n787Service Lights - Service Area Light\nComponent Description\nDescription1.PurposeThe service area lights illuminate the maintenance service areas on the ground.2.Physical DescriptionThe service area light has these:\u25cfLens\u25cfRetainer\u25cfHalogen lamp.Figure\u00a01\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - FORWARD EE BAY SERVICE LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - FORWARD EE BAY SERVICE LIGHT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - AFT EE BAY SERVICE LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - AFT EE BAY SERVICE LIGHT - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - AIR CONDITIONING COMPARTMENT SERVICE LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - SERVICE AREA LIGHT - AIR CONDITIONING COMPARTMENT SERVICE LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

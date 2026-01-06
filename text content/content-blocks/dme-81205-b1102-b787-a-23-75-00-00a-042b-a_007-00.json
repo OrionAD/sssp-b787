@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-042b-a_007-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 Description of Interface\nSystems Description Section\n787Video Surveillance System\nDescription of Interface\nDescription1.PowerThe right main bus sends 115V (Volts)AC (Alternating Current) power to the surveillance camera ECB (Electronic Circuit Breaker). The ECB (Electronic Circuit Breaker) is in RPDU (Remote Power Distribution Unit) 61. The ECB (Electronic Circuit Breaker) sends the 115V (Volts)AC (Alternating Current) power to the SCIU (Surveillance Camera Interface Unit).The SCIU (Surveillance Camera Interface Unit) sends 12V (Volts)DC (Direct Current) power to the three cameras.Use the CBIC (Circuit Breaker Indication and Control) to show and control the ECB (Electronic Circuit Breaker).2.VideoThe three cameras send video to the SCIU (Surveillance Camera Interface Unit).3.DataThe SCIU (Surveillance Camera Interface Unit) sends the video on the IDN (Isolated Data Network) to the NIM (Network Interface Module). The NIM (Network Interface Module) sends the video to the EFB (Electronic Flight Bag)EU (Electronic Unit)s. The EFB (Electronic Flight Bag)EU (Electronic Unit)s send the video to the EFB (Electronic Flight Bag)DU (Display Unit)s.Figure\u00a01\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTERFACE - POWER\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTERFACE - POWERFigure\u00a02\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTERFACE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

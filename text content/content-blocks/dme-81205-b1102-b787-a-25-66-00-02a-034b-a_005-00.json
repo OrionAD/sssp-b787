@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-66-00-02a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "66",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-66-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Door-Mounted Escape System - Door-Mounted Escape Slide Pack \u2013 Component Description\nSystems Description Section\n787Door-Mounted Escape System - Door-Mounted Escape Slide Pack\nComponent Description\nDescription1.PurposeThe door-mounted escape slide pack gives the passengers and crew a quick way to exit the airplane through a PED (Passenger Entry Door).2.GeneralA door-mounted escape slide pack is attached to each of the eight PED (Passenger Entry Door)s. The pack contains an escape slide/raft.Each pack has a pressurized inflation cylinder. You can see the cylinder pressure on a gauge through a view port in the top of the bustle.There are two types of slide packs:\u25cfDual-lane escape slide pack\u25cfSingle-lane escape slide pack.Doors can be configured by the type of escape slide pack installed on the door. Dual-lane escape slide packs are installed on Type A doors. Single-lane escape slide packs are installed on Type C doors. Door type configuration is based on passenger cabin configuration.The escape slide packs are not interchangeable. They extend from the airplane in different directions.The escape slide/rafts include survival kits and emergency light systems.Figure\u00a01\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - DOOR-MOUNTED ESCAPE SLIDE PACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR-MOUNTED ESCAPE SYSTEM - DOOR-MOUNTED ESCAPE SLIDE PACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

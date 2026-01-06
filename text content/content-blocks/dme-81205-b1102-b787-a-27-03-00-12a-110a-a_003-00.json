@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-12a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-12A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "High Lift Function - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787High Lift Function - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThe HLF (High Lift Function) system test is a maintenance initiated test from the line maintenance ground tests selection. The test is initiated through the CMCF (Central Maintenance Computing Function). When selected, the CMCF (Central Maintenance Computing Function) communicates with one of the FCM (Flight Control Module)s in a FCE (Flight Control Electronics) cabinet.System tests make sure that the systems listed for installation or re-installation meet the specifications and tolerances for that specific system. This normally occurs after a repair to the system.System tests cover both functionality and performance.2.System Test MenuThese are some of the system tests for HLF (High Lift Function): \u25cfFlap electric brake\u25cfFlap variable camber alignment\u25cfFlap VCTU (Variable Camber Trim Unit)\u25cfFlap/slat electric drive.These are some other HLF (High Lift Function) system tests:\u25cfSlat primary mode\u25cfSlat secondary mode electric\u25cfSlat primary brake\u25cfSlat electric brake\u25cfFlap primary brake\u25cfFlap primary mode\u25cfFlap secondary mode\u25cfHydraulic SOV (Shutoff Valve)\u25cfHydraulic power control\u25cfHigh lift power control.3.HLF System Test SelectionTo do an HLF (High Lift Function) system test, select 27 High Lift System from the Select ATA System menu. Select SYSTEM TEST from the Select Test Type menu. From the Select System Test menu, use the scroll bar to select the specific test. Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

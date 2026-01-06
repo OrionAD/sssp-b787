@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-59a-034b-a_008-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-59A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Reservoir Manual Bleed Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Reservoir Manual Bleed Valve\nComponent Description\nDescription1.PurposeThe reservoir manual bleed valve lets you manually bleed air from the reservoir.2.GeneralThe manual bleed valve also lets you remove fluid samples for analysis.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR MANUAL BLEED VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RESERVOIR MANUAL BLEED VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

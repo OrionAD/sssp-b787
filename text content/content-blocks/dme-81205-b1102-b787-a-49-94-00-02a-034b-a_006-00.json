@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-94-00-02a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "94",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-94-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Oil Indicating System - APU Oil Level Sensor \u2013 Component Description\nSystems Description Section\n787APU Oil Indicating System - APU Oil Level Sensor\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) oil level sensor supplies oil quantity indications to the flight deck.2.GeneralThe APU (Auxiliary Power Unit) oil level sensor is a capacitance type device. The sensor is in the gearbox oil sump. It is installed from the bottom of the gearbox. The oil level sensor is 8\u00a0in. (20\u00a0cm) long. The APUC (Auxiliary Power Unit Controller) uses the sensor to measure the level of the oil. The APUC (Auxiliary Power Unit Controller) does a BITE (Built-In-Test Equipment) check of the oil level sensor when the APUC (Auxiliary Power Unit Controller) first gets power. It then uses it to find the static oil level. The APU (Auxiliary Power Unit) data field on the EICAS (Engine Indication and Crew Alerting System) status page and the APU (Auxiliary Power Unit) maintenance page shows the oil quantity in quarts or liters.When the APU (Auxiliary Power Unit) does not operate, the oil full level is 9.63\u00a0qt (9.11\u00a0l). This agrees with the quantity of 9.75\u00a0qt (9.23\u00a0l) that shows on the status page. An EICAS (Engine Indication and Crew Alerting System) status message shows if the oil quantity decreases to less than 8.04\u00a0qt (7.61\u00a0l). This agrees with the quantity of 8\u00a0qt (8\u00a0l) that shows on the status page. When the APU (Auxiliary Power Unit) operates, the oil full level is 5.26\u00a0qt (4.98\u00a0l). This agrees with the quantity of 5.25\u00a0qt (4.97\u00a0l) that shows on the status page. When the APU (Auxiliary Power Unit) operates, an EICAS (Engine Indication and Crew Alerting System) status message shows if the oil quantity decreases to less than 3.68\u00a0qt (3.48\u00a0l). This agrees with the quantity of 3.75\u00a0qt (3.55\u00a0l) that shows on the status page. This is a sufficient quantity of oil to operate the APU (Auxiliary Power Unit) for 26 more hours at the maximum permitted oil consumption rate. There is no automatic shutdown for a low oil quantity. There is no flight crew procedure for a low oil quantity indication.In the unattended mode, a status message also shows if the sensor does not operate. The last known oil quantity shows on the EICAS (Engine Indication and Crew Alerting System) status and maintenance pages. In the attended mode, if the sensor does not operate, a status message and low quantity indication do not show.The APU (Auxiliary Power Unit) is in the attended mode for one of these conditions:\u25cfOne or two engines operate.\u25cfThe airplane is in the air.The APU (Auxiliary Power Unit) is in the unattended mode for these two conditions:\u25cfNo engines operate.\u25cfThe airplane is on the ground.Figure\u00a01\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL LEVEL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU OIL INDICATING SYSTEM - APU OIL LEVEL SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-10a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-10A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Pedal Damper \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Pedal Damper\nComponent Description\nDescription1.PurposeThe rudder pedal damper decreases rudder pedal vibrations and causes the rudder system to come to a stop with minimum oscillation.2.GeneralThere is one rudder pedal damper. The damper is sealed and has internal hydraulic fluid. A window on the damper shows fluid level. These are the indications on the window:\u25cfGreen \u2013 serviceable\u25cfRed \u2013 service required.Refer to the AMM (Aircraft Maintenance Manual) for correct fluid check quantities.The unit cannot be serviced on the airplane. The dampers for these controls are the same part numbers:\u25cfControl wheel\u25cfRudder pedal\u25cfColumn.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL DAMPER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL DAMPER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

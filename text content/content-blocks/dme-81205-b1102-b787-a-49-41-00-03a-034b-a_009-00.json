@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-41-00-03a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "41",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-41-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Ignition System - APU Ignition Exciter \u2013 Component Description\nSystems Description Section\n787APU Ignition System - APU Ignition Exciter\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) ignition exciter supplies high-voltage spark pulses to the APU (Auxiliary Power Unit) igniter plugs. This causes ignition of the fuel/air mixture in the combustor during APU (Auxiliary Power Unit) start. The ignition system operates only during the start sequence.2.GeneralThe ignition exciter changes 28V (Volts)DC (Direct Current) power to high-voltage pulses of electrical current and sends it to the igniter plugs. The ignition exciter has these three electrical connectors:\u25cfOne input connector\u25cfTwo output connectors.The input connector connects to the APUC (Auxiliary Power Unit Controller). Each output connector connects to an APU (Auxiliary Power Unit) igniter plug through an APU (Auxiliary Power Unit) ignition lead.The exciter has two channels (exciter A and exciter B), one for each igniter plug. Normally, only one channel is necessary to start the APU (Auxiliary Power Unit). The channels operate independently. If one channel of the exciter does not operate, it will not prevent the other channel from operating.The exciter gives high-voltage outputs and can be dangerous.Figure\u00a01\u00a0\u00a0APU IGNITION SYSTEM - APU IGNITION EXCITER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU IGNITION SYSTEM - APU IGNITION EXCITER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-08a-110a-a_005-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-08A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "FQIS - Fuel Quantity Maintenance Page \u2013 Operation\nSystems Description Section\n787FQIS - Fuel Quantity Maintenance Page\nOperation\nDescription1.GeneralThe fuel quantity maintenance data shows on two pages.2.Page 1 DataPage 1 shows this fuel system data:\u25cfFuel quantity \u2013 TOTAL FUEL, L (Left) MAIN, CENTER, and R (Right) MAIN \u25cfUPLIFT QUANTITY, VOLUME, and DENSITY \u2013 in the related sequence: pounds or kilograms, gallons or liters, (TBD DENSITY)\u25cfCapacitance data for each FHS (Fuel Height Sensor) (FH CAP) and FCS (Fuel Compensator Sensor) (FCS A and B)\u25cfVSO SET \u25cfFuel TEMP (Temperature) for each fuel tank shown in degrees C (Celsius).3.Page 2 DataPage 2 shows this fuel system data:\u25cfUnits designation \u2013 US STANDARD UNITS or METRIC UNITS\u25cfTotal fuel quantity \u2013 TOTAL FUEL\u25cfFuel TEMP (Temperature)\u2013 in degrees C (Celsius)\u25cfLoad select quantity \u2013 LOAD SEL QTY\u25cfCROSSCHECK fuel quantities for channel A and B for each fuel tank\u25cfFHS (Fuel Height Sensor) and FCS (Fuel Compensator Sensor) (A and B) low impedance to shield (LOZ/S) capacitance and resistance (RES) values\u25cfRCP (Refuel Control Panel) data to the FMS (Fuel Management System) function in the CCS (Common Core System).4.Discrete DataPage 2 shows this discrete data:\u25cfRFL PNL DOOR \u2013 refuel panel door position as sensed by the proximity sensor (CLOSED or OPEN)\u25cfRFL PNL BAT SW \u2013 refuel panel battery switch position (NORM or BATT)\u25cfRFL VLV MAN POS \u2013 refuel valves MANUAL FUELING switch position \u2013L (Left), R (Right), and C (Center) (OPEN or CLOSE)\u25cfRFL VLV ALL POS \u2013 refuel valves ALL VALVES switch position (ENABLE or CLOSE)\u25cfDFL SW POS \u2013 DEFUEL VALVES switch position (OPEN or CLOSED)\u25cfMAN RFL MODE \u2013 shows if the manual refueling mode is ACTIVE or NOT ACTIVE\u25cfBAT RFL MODE \u2013 shows if the BATTERY refueling mode is ACTIVE or NOT ACTIVE\u25cfAUTO RFL MODE \u2013 shows if the automatic LOAD SELECT QTY refueling mode is ACTIVE or NOT ACTIVE.Figure\u00a01\u00a0\u00a0FQIS - FUEL QUANTITY MAINTENANCE PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL QUANTITY MAINTENANCE PAGE - OPERATIONFigure\u00a02\u00a0\u00a0FQIS - FUEL QUANTITY MAINTENANCE PAGE - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL QUANTITY MAINTENANCE PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

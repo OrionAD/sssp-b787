@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-02a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-02A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System - Liquid Cooling Pump Package \u2013 Component Description\nSystems Description Section\n787Integrated Cooling System - Liquid Cooling Pump Package\nComponent Description\nDescription1.PurposeThe ICS (Integrated Cooling System) liquid cooling pump package moves the ICS (Integrated Cooling System) cooling fluid through the ICS (Integrated Cooling System) cooling fluid distribution lines.2.GeneralThe ICS (Integrated Cooling System) liquid cooling pump package includes these parts: \u25cfCentrifugal pumps (ICS (Integrated Cooling System) pumps) (2)\u25cfICS (Integrated Cooling System) liquid pump filter (refer to the Component Description page)\u25cfPump motors (2)\u25cfMC (Motor Controller)s (2)\u25cfBootstrap fluid reservoir\u25cfReservoir electronic level sensor \u25cfOverpressure relief valve.The pump package is in the right wheel well. The pumps use a 60/40 PGW (Propylene Glycol and Water) cooling fluid. One centrifugal pump operates at a time. The other pump is standby. The primary and secondary change after each flight. There are check valves to isolate one pump from the other for the use of one outlet line. There are two quick-disconnect couplings. One quick-disconnect is the fluid inlet for the system return. The other quick-disconnect is the fluid outlet for the system supply.The pumps operate at a constant speed. The pump package is almost the same as the PECS (Power Electronics Cooling System) pump package. The normal pressure is 199 PSI (Pounds per Square Inch). The flow rate is 7 GPM (Gallons Per Minute). The pump package uses a reservoir that operates with a piston and a cylinder assembly that, when off, has no pressure. The control of the pump package is from the CCS (Common Core System).LINE 15;\nLINE 22 POST-001~POST-999 B787-81205-SB210095-00;\nFigure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID COOLING PUMP PACKAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID COOLING PUMP PACKAGE - COMPONENT DESCRIPTIONLINE 22 PRE B787-81205-SB210095-00;\nFigure\u00a02\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID COOLING PUMP PACKAGE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - LIQUID COOLING PUMP PACKAGE - COMPONENT DESCRIPTIONLINE 15, 22;LINE 22 PRE B787-81205-SB210095-00;LINE 15;\nLINE 22 POST-001~POST-999 B787-81205-SB210095-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

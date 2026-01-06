@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-15a-034b-a_012-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-15A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid Temperature Control and 3-Way Diverter Valve \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid Temperature Control and 3-Way Diverter Valve\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid temperature control and 3-way diverter valve controls the temperature of the PECS (Power Electronics Cooling System) cooling fluid. This valve is also called the PECS (Power Electronics Cooling System) liquid TCV (Temperature Control Valve).2.GeneralThe valves are in the main gear wheel wells. A manual handle can change the valve position. There is an external position indicator. The one inlet to the valve is the cooling fluid from the pump. The TCV (Temperature Control Valve) has these two outlets:\u25cfCoolant supply line for direct coolant system supply (bypasses the ram air HX (Heat Exchanger))\u25cfCoolant line to the ram air HX (Heat Exchanger) (to decrease the temperature of the coolant).The 28V (Volts)DC (Direct Current) power goes to the valve from a RPDU (Remote Power Distribution Unit). The control and position feedback uses the same RDC (Remote Data Concentrator).The outlet that bypasses the HX (Heat Exchanger) connects to the line that comes from the HX (Heat Exchanger) outlet. When the valve goes more open, more cooling fluid goes to the HX (Heat Exchanger) to decrease the temperature of the cooling fluid.When the valve goes more closed, more cooling fluid bypasses the HX (Heat Exchanger). This happens when the temperature of the cooling fluid does not need to be decreased as much. The valve also goes to the closed position to isolate a cooling fluid leak in the HX (Heat Exchanger) area. The valve moves to the full open position when the PECS (Power Electronics Cooling System) liquid temperature sensor data is invalid. The control of the valve is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID TEMPERATURE CONTROL AND 3-WAY DIVERTER VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID TEMPERATURE CONTROL AND 3-WAY DIVERTER VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

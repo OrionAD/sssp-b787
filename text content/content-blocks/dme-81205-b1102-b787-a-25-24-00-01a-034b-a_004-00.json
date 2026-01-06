@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-24-00-01a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "24",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-24-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Closets, Partitions, and Outlets - Closets \u2013 Component Description\nSystems Description Section\n787Closets, Partitions, and Outlets - Closets\nComponent Description\nDescription1.PurposeThe closets are places where emergency equipment and other large items can be stowed.2.GeneralThe airline can select closets of different widths. These are the types of closets:\u25cfCenterline closet\u25cfCenterline closet, underbin\u25cfCenterline closet, lavatory combination\u25cfOutboard closet\u25cfOutboard closet, underbin.All closets have LED (Light Emitting Diode) lighting, are attached to the seat tracks, and are nonmetallic. Each full-length closet has a high compartment with two doors and a low compartment with two doors. Each underbin closet has one door.Figure\u00a01\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - CLOSETS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CLOSETS, PARTITIONS, AND OUTLETS - CLOSETS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

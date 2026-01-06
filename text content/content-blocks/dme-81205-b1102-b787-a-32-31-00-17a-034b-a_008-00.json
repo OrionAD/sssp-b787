@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-17a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-17A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - NLG Door Open Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - NLG Door Open Proximity Sensor\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) door open proximity sensor gives an output for these conditions:\u25cfNLG (Nose Landing Gear) forward doors open\u25cfNLG (Nose Landing Gear) forward doors not open.2.GeneralTwo NLG (Nose Landing Gear) door open proximity sensors are part of the same sensor assembly at the left NLG (Nose Landing Gear) forward door. A linkage in the assembly connects to a hinge on the left NLG (Nose Landing Gear) forward door. The linkage moves a target to a sensor near position approximately 10 degrees from the full open position of the NLG (Nose Landing Gear) forward doors.The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function uses this data to start the extend or retract sequence of the nose gear.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - NLG DOOR OPEN PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - NLG DOOR OPEN PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

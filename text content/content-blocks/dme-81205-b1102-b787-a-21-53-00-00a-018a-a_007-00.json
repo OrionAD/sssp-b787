@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-53-00-00a-018a-a_007-00",
+  "ata": "21",
+  "subAta": "53",
+  "system": "Air Conditioning",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-53-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Integrated Cooling System \u2013 Introduction\nSystems Description Section\n787Integrated Cooling System\nIntroduction\nDescription1.PurposeThe Integrated Cooling System (ICS) has two functions:\u25cfGive liquid cooling for galley refrigeration\u25cfGive cooling to recirculation air.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfCACTCS (Cabin Air Conditioning and Temperature Control System)\u25cfCAP (Cabin Attendant Panel)\u25cfCCS (Common Core System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEE (Electronic Equipment)\u25cfEFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfGCU (Galley Cooling Unit)\u25cfGPM (Gallons Per Minute)\u25cfHDD (Head-Down Display)\u25cfICS (Integrated Cooling System)\u25cfLRU (Line Replaceable Unit)\u25cfPECS (Power Electronics Cooling System)\u25cfPGW (Propylene Glycol and Water)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSCU (Supplemental Cooling Unit)Figure\u00a01\u00a0\u00a0INTEGRATED COOLING SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED COOLING SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

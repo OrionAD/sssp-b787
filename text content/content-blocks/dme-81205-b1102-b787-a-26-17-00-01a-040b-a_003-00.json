@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-01a-040b-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-01A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System \u2013 General System Description\nSystems Description Section\n787Wheel Well Fire Detection System\nGeneral System Description\nDescription1.GeneralThe WWFDS (Wheel Well Fire Detection System) alerts the flight crew of fire or overheat condition in the left or right main landing gear wheel well.2.DescriptionThe WWFDS (Wheel Well Fire Detection System) uses six detectors in each of the MLG (Main Landing Gear) wheel wells. The WWFDS (Wheel Well Fire Detection System) control function monitors and controls the operation of the WWFDS (Wheel Well Fire Detection System).The WWFDS (Wheel Well Fire Detection System) is automatic and operates when there is electrical power on the airplane.The wheel well fire detectors send signals to RDC (Remote Data Concentrator)s. The RDC (Remote Data Concentrator)s send the signals on the CDN (Common Data Network) to the WWFDS (Wheel Well Fire Detection System) control function in the CCR (Common Computing Resource) cabinets.The WWFDS (Wheel Well Fire Detection System) control function supplies signal processing and control of the WWFDS (Wheel Well Fire Detection System). It monitors the wheel well fire detectors for any detector failure. If failure is detected, an EICAS (Engine Indication and Crew Alerting System) message shows on the EICAS (Engine Indication and Crew Alerting System) display or maintenance status page.There are six fire detectors in each MLG (Main Landing Gear) wheel well. Each fire detector has two isolated sensing elements.The WWFDS (Wheel Well Fire Detection System) control function supplies a signal to the flight control electronics cabinet to set a small opening in spoilers number 6 and 9 when temperature in the wheel well is more than 140\u00b0F (60\u00b0C). The small opening on the spoilers pulls air from a small gap in the left and right MLG (Main Landing Gear) body doors. The air flows through the MLG (Main Landing Gear) wheel wells and cools the components.Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

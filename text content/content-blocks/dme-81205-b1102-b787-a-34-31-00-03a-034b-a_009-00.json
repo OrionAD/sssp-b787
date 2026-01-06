@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-03a-034b-a_009-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-03A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - VOR Antenna \u2013 Component Description\nSystems Description Section\n787INR System - VOR Antenna\nComponent Description\nDescription1.PurposeThe VOR (VHF Omnidirectional Range) antenna is horizontally polarized. It has an omnidirectional pattern in the horizontal plane. It receives these three signals:\u25cfVOR (VHF Omnidirectional Range)\u25cfLocalizer for initial capture during an ILS (Instrument Landing System) approach\u25cfVDB (VHF Data Broadcast) for use during a GLS (GNSS Landing System) approach.The VOR (VHF Omnidirectional Range) antenna has two elements. One element connects to the left INR (Integrated Navigation Radio) receiver. One element connects to the right INR (Integrated Navigation Radio) receiver.2.DescriptionThese are the dimensions and weight of the VOR (VHF Omnidirectional Range) antenna:\u25cfLength (maximum): 26.1\u00a0in. (663\u00a0mm)\u25cfWidth (maximum): 5.5\u00a0in. (140\u00a0mm)\u25cfHeight (maximum): 9.61\u00a0in. (244\u00a0mm)\u25cfWeight (maximum): 3.6\u00a0lb (1633\u00a0g).The VOR (VHF Omnidirectional Range) antenna has two TNC (Threaded Neill-Concelman) connectors. A TNC (Threaded Neill-Concelman) is a threaded version of the BNC (Bayonet Neill-Concelman) connector.Figure\u00a01\u00a0\u00a0INR SYSTEM - VOR ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - VOR ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-07a-042a-a_005-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-07A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Takeoff and Landing Configuration Warnings \u2013 Description of Function\nSystems Description Section\n787Caution and Warning Systems - Takeoff and Landing Configuration Warnings\nDescription of Function\nDescription1.GeneralThe DCAF (Display and Crew Alerting Function) receives airplane system data on the CDN (Common Data Network). It uses this data to calculate if the airplane is in an dangerous configuration for a takeoff or a landing. The DCAF (Display and Crew Alerting Function) calculates the alert and makes the indications. These are the configuration warning indications:\u25cfMaster warning lights\u25cfAural warning siren\u25cfRelated EICAS (Engine Indication and Crew Alerting System) messages.2.Takeoff Configuration WarningsThe takeoff configuration warning function arms when the airplane is on the ground and one of the two engines is in takeoff thrust. These are the messages that show on EICAS (Engine Indication and Crew Alerting System) during a takeoff configuration warning condition:\u25cfCONFIG DOORS \u2013 one or more passenger or cargo doors are not closed, latched, and locked\u25cfCONFIG FLAPS \u2013 flaps or slats are not in takeoff position\u25cfCONFIG PARKING BRAKE \u2013 parking brake is set\u25cfCONFIG RUDDER \u2013 rudder trim is not within two units of center position\u25cfCONFIG SPOILERS \u2013 speedbrake handle is not in the DOWN detent\u25cfCONFIG STABILIZER \u2013 stabilizer position is not within the stabilizer greenband indication.All the takeoff configuration warnings, except CONFIG RUDDER and CONFIG PARKING BRAKE, disarm when one of these occurs:\u25cfAirspeed is more than V1\u25cfPitch angle is more than 5 degrees.The CONFIG RUDDER disarms when the ground speed is more than 30 Kts (Knots). The CONFIG PARKING BRAKE disarms when the airspeed is more than 80 Kts (Knots).To stop all takeoff configuration warning indications, move the thrust levers to less than takeoff thrust. When a takeoff configuration warning occurs, you can push the master warning light to make the light go off. Doing this will not stop the siren or clear the EICAS (Engine Indication and Crew Alerting System) message.3.Landing Configuration WarningThe landing configuration warning function alerts the crew when the landing gear is not down and locked when the airplane is in landing configuration. These are the landing configuration warning indications:\u25cfMaster warning lights\u25cfAural warning siren\u25cfEICAS (Engine Indication and Crew Alerting System) warning message CONFIG GEAR.The landing configuration warning occurs if the landing gear is not down and locked and either of these conditions occurs:\u25cfThe flap lever is in the landing position (25 or 30)\u25cfOne of the two thrust levers is in the idle position and the radio altitude is less than 800 feet.If the warning is caused by the position of the flap lever, the siren will not stop if you push a master warning switch/light. To stop the siren, you must select GEAR OVRD on the GPWS (Ground Proximity Warning System) page of the TCP (Tuning Control Panel). If the warning is caused by the thrust lever and radio altitude conditions, the siren will stop if you push a master warning switch/light. For all configuration warnings, the siren will stop if you push the AURAL CANCEL switch on the ATP (Alerting and Transponder Panel).Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - TAKEOFF AND LANDING CONFIGURATION WARNINGS - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - TAKEOFF AND LANDING CONFIGURATION WARNINGS - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

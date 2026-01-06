@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-06a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-06A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - In-Tank Wiring Harness \u2013 Component Description\nSystems Description Section\n787FQIS - In-Tank Wiring Harness\nComponent Description\nDescription1.PurposeThe in-tank wire harnesses give the electrical connection for the wet side of the wire harness. The connections are between the in-tank sensors and the rear spar connectors.2.General Each tank has two wire harnesses, group A and group B. Group A connects to half of the FHS (Fuel Height Sensor)s and to the FDS (Fuel Density Sensor). Group B connects to the other FHS (Fuel Height Sensor)s and the FCS (Fuel Compensator Sensor).The temperature sensor is a part of the number one FHS (Fuel Height Sensor) and goes to the group B wiring harness.Each wiring harness stops at a connector at the rear spar.Figure\u00a01\u00a0\u00a0FQIS - IN-TANK WIRING HARNESSES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - IN-TANK WIRING HARNESSES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

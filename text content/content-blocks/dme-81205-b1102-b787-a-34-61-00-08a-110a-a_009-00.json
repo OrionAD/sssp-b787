@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-08a-110a-a_009-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-08A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - CDU Maintenance Index Page \u2013 Operation\nSystems Description Section\n787Flight Management Function - CDU Maintenance Index Page\nOperation\nDescription1.GeneralThe MAINTENANCE INDEX page gives access to these CDU (Control Display Unit) pages:\u25cfAIRLINE POLICY\u25cfINERTIAL MONITOR.2.Page AccessSelect line 6R on the INIT/REF INDEX page to show the MAINTENANCE INDEX page. The MAINTENANCE INDEX page shows on the ground.3.Airline Policy PagesThe AIRLINE POLICY pages show some of the operating parameters in the AMI (Airline Modifiable Information) file. You can enter data on line 1L of AIRLINE POLICY page 1/2 to change the takeoff derate values. Airlines use the GBST (Ground Based Software Tool) to modify the other parameters. If an airline chooses not to modify the parameters or if the parameters are not available, the FMS (Flight Management System) uses default values.Every set of AMI (Airline Modifiable Information) parameters has its own part number. The AMI (Airline Modifiable Information) part number loaded onto the airplane shows on line 6R of the AIRLINE POLICY page 1/2.4.Inertial Monitor PageThe INERTIAL MONITOR page shows this data:\u25cfLine 1L (Left) (IRU (Inertial Reference Unit)L (Left)) \u2013 shows the drift rate of the left IRU (Inertial Reference Unit) for the last flight leg\u25cfLine 2L (Left) (IRU (Inertial Reference Unit)R (Right)) \u2013 shows the drift rate of the right IRU (Inertial Reference Unit) for the last flight leg\u25cfLine 1R (Right) (TIME IN NAV) \u2013 shows the elapsed operating time for the left IRU (Inertial Reference Unit)\u25cfLine 2R (Right) (TIME IN NAV) \u2013 shows the elapsed operating time for the right IRU (Inertial Reference Unit)\u25cfLine 5L (Left) (MACH BIAS) \u2013ERS (Earth Reference System).Mach data can have errors caused by very small airframe differences from one airplane to another. This difference can affect fuel and performance calculations at cruise speeds of more than 0.75 Mach. There is a procedure for entering correction data on the MACH BIAS line. Valid entries are 0 through 5.Figure\u00a01\u00a0\u00a0FMF SYSTEM - OPERATION - CDU MAINTENANCE INDEX PAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FMF SYSTEM - OPERATION - CDU MAINTENANCE INDEX PAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

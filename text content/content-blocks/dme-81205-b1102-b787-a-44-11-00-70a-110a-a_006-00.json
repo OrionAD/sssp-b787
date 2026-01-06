@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-70a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-70A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Configuration Status \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Configuration Status\nOperation\nDescription1.GeneralThese are the selections in the CABIN CONFIGURATION STATUS menu:\u25cfCONFIGURATION CHECK\u25cfCONFIGURATION CHECK-EXTENDED\u25cfRESPONDING LRUS\u25cfSOFTWARE SUMMARY REPORT.The CONFIGURATION CHECK screen gives configuration data for the LRU (Line Replaceable Unit)s in the CSS (Cabin Services System).Figure\u00a01\u00a0\u00a0CSS - CAP CABIN MAINTENANCE - CABIN CONFIGURATION STATUS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP CABIN MAINTENANCE - CABIN CONFIGURATION STATUS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

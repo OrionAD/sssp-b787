@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-15a-034b-a_012-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-15A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Accumulator \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Accumulator\nComponent Description\nDescription1.GeneralThere are four accumulators for the hydraulic system. The left, right, and center systems each have an accumulator to maintain pressurization of the bootstrap reservoir. The center system\u2019s NLG (Nose Landing Gear) pressure system contains an additional accumulator to reduce pressure spikes.2.DescriptionThe accumulator has a hydraulic fluid side and a gas side. A fluid port connects the fluid side to the hydraulic line. You service the gas side of the accumulator with nitrogen using the ACM (Accumulator Charging Manifold). The accumulator is manufactured with composite material. The accumulators have a pre-charge of 2,000 PSI (Pounds per Square Inch).3.Accumulator Charging ManifoldYou use the ACM (Accumulator Charging Manifold) to service the accumulator.The ACM (Accumulator Charging Manifold) is a HP (High-Pressure) manifold assembly. During maintenance, the accumulators are pre-charged to 2,000 PSI (Pounds per Square Inch). The ACM (Accumulator Charging Manifold) gauge lets you do a visual check of the accumulator pre-charge. The ACM (Accumulator Charging Manifold) has a valve that you use to depressurize the accumulator or increase the pre-charge pressure of the accumulator with a ground cart.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ACCUMULATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

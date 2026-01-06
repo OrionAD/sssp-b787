@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-10a-042a-a_005-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-10A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Antiskid \u2013 Description of Function\nSystems Description Section\n787Electro-Mechanical Brake Control System - Antiskid\nDescription of Function\nDescription1.GeneralStopping an airplane with the brake system depends on tire/runway friction. A skidding wheel affects safety. The antiskid system requires no flight crew interface and uses information from each ARDC (Axle Remote Data Concentrator) for control. Antiskid is automatic using information from MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator)s.2.DescriptionThe ARDC (Axle Remote Data Concentrator)s calculate the wheels' speed, temperature, and pressure. The ARDC (Axle Remote Data Concentrator)s use this information to determine the clamping force needed, and send the data to the BSCU (Brake System Control Unit)s through the CAN (Controller Area Network) bus. The BSCU (Brake System Control Unit)s modify the control signal sent to the EBAC (Electric Brake Actuator Controller)s. This prevents the wheels from skidding.The BSCU (Brake System Control Unit)s also have these antiskid secondary functions:\u25cfLocked wheel protection\u25cfHydroplane/touchdown protection.3.Primary AntiskidThe ARDC (Axle Remote Data Concentrator) on each main wheel hub contains a primary antiskid function that prevents wheel skid. A magnetic ring that holds 16 magnets around it attaches to each MLG (Main Landing Gear) wheel. Sensors in the related MLG (Main Landing Gear)ARDC (Axle Remote Data Concentrator) monitor magnetic pulses from the ring as the wheel turns. The wheel speed is proportional to the magnetic pulse rate. If the wheel speed is too slow, the primary antiskid function sends an antiskid command to the related BSCU (Brake System Control Unit) channel on a CAN (Controller Area Network) bus. The BSCU (Brake System Control Unit) channel subtracts the antiskid command from the brake actuation inputs. This causes a decrease in the brake force command to prevent a wheel skid.The primary antiskid function operates in all brake modes.4.Secondary AntiskidThe BSCU (Brake System Control Unit)s control secondary antiskid operation for locked wheel protection and hydroplane/touchdown protection.Locked wheel protection compares the wheel speed of the forward and aft wheels on a wheel pair. If one of the wheels in a forward/aft pair is 30 percent slower than the other wheel, the related BSCU (Brake System Control Unit) channel releases the brake on the slower wheel. Locked wheel protection inhibits at ground speeds of less than 25 KTS (Knots).Hydroplane/touchdown protection compares aft wheel speed to the ERS (Earth Reference System) ground speed. If the ERS (Earth Reference System) ground speed is 50 KTS (Knots) or more than an aft wheel speed, the related BSCU (Brake System Control Unit) channel releases the brakes on the aft wheels.When the landing gear is retracted after takeoff, hydroplane/touchdown protection is inhibited. The brakes are applied to stop the wheels from spinning before they are stowed.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - ANTISKID - DESCRIPTION OF FUNCTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - ANTISKID - DESCRIPTION OF FUNCTION - 1Figure\u00a02\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - ANTISKID - DESCRIPTION OF FUNCTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - ANTISKID - DESCRIPTION OF FUNCTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

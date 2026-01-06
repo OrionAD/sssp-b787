@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-08a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-08A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Scavenge Pressure P3/P4 Sensor \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Scavenge Pressure P3/P4 Sensor\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) scavenge pressure P3/P4 sensor senses oil pressure upstream of each ASG (APU Starter Generator) scavenge filter. 2.GeneralThe APUC (Auxiliary Power Unit Controller) uses the sensor inputs to find the pressure difference between each filter. The sensor gives a signal before a filter gets clogged. If the pressure gets too high, a bypass valve opens to let oil go around the filter.The P3 sensor input is an absolute pressure sensed at the inlet side of the generator 1 scavenge filter. The P4 sensor input is an absolute pressure sensed at the inlet side of the generator 2 scavenge filter. The APUC (Auxiliary Power Unit Controller) calculates the difference between the two pressures. In normal operation, the P3 and P4 pressures are almost the same. A difference between the two pressures can show that there is contamination in a scavenge filter from its related generator. The APUC (Auxiliary Power Unit Controller) monitors and sends a report of the condition of each of the scavenge filters.The APU (Auxiliary Power Unit) scavenge pressure sensor is on the lower right side of the gearbox, above the scavenge filter bowls.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU SCAVENGE PRESSURE P3/P4 SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU SCAVENGE PRESSURE P3/P4 SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

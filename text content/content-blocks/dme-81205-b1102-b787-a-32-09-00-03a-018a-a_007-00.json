@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-09-00-03a-018a-a_007-00",
+  "ata": "32",
+  "subAta": "09",
+  "system": "Landing Gear",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-09-00-03A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Air/Ground System \u2013 Introduction\nSystems Description Section\n787Air/Ground System\nIntroduction\nDescription1.PurposeThe Air/Ground System (AGS) uses inputs from Main Landing Gear (MLG) strut compression and truck tilt proximity sensors to give air/ground indications to airplane systems.2.Abbreviations and Acronyms\u25cfAGS (Air/Ground System)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfMLG (Main Landing Gear)\u25cfMWW (Main Wheel Well)\u25cfms (Millisecond)\u25cfNLG (Nose Landing Gear)\u25cfNLGIV (Nose Landing Gear Isolation Valve)\u25cfNWS (Nose Wheel Steering)\u25cfPSDC (Proximity Sensing Data Concentrator)\u25cfPSS (Proximity Sensing System)\u25cfRDC (Remote Data Concentrator)\u25cfREU (Remote Electronics Unit)\u25cfRPDU (Remote Power Distribution Unit)\u25cfTCS (Terminal Cellular System)\u25cfTWLU (Terminal Wireless LAN Unit)\u25cfUMD (Universal Maintenance Device)Figure\u00a01\u00a0\u00a0AIR/GROUND SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR/GROUND SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

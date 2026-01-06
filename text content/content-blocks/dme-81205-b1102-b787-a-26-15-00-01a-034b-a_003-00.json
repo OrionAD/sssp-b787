@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-15-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "15",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-15-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fire Detection System - APU Fire Detector Element \u2013 Component Description\nSystems Description Section\n787APU Fire Detection System - APU Fire Detector Element\nComponent Description\nDescription1.GeneralThe fire detectors are resistance-type and have these parts:\u25cfNickel alloy sheath\u25cfThermistor core material\u25cfInternal electrical conductors (2).2.DescriptionOne of the conductors connects a ground to the sheath. When the temperature of the thermistor material increases, the electrical resistance between the two conductors decreases. When resistance decreases to a set level, the fire protection function sets a fire condition.When resistance decreases to the preset level, the detectors send signals to RDC (Remote Data Concentrator)s. The RDC (Remote Data Concentrator)s send the signals on the CDN (Common Data Network) to the PFPS (Propulsion Fire Protection System) function in the CCR (Common Computing Resource) cabinets. The PFPS (Propulsion Fire Protection System) sends the APU (Auxiliary Power Unit) fire signals to the DCAF (Display and Crew Alerting Function) to show indications in the flight deck and in the nose landing gear area.When the resistance increases to above the preset level, the APU (Auxiliary Power Unit) fire indications are removed. The rate of resistance change isolates faults from fires. Faults cause very fast change in resistance. Fire conditions cause a slower rate of change in resistance.Figure\u00a01\u00a0\u00a0APU FIRE DETECTION SYSTEM - APU FIRE DETECTOR ELEMENT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FIRE DETECTION SYSTEM - APU FIRE DETECTOR ELEMENT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

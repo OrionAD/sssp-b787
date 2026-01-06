@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-55-00-00-09a-040b-a_005-00",
+  "ata": "55",
+  "subAta": "00",
+  "system": "Stabilizers",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-55-00-00-09A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Stabilizers - Horizontal Stabilizer \u2013 General System Description\nSystems Description Section\n787Stabilizers - Horizontal Stabilizer\nGeneral System Description\nDescription1.GeneralThe horizontal stabilizer provides pitch control and stabilization. The horizontal stabilizer is a cantilever, semi-monocoque, cellular structure tapering in planform and depth. It has:\u25cfRemovable LE (Leading Edge) assembly\u25cfForward box assembly\u25cfCo-cured main torque box assembly\u25cfCenter box assembly\u25cfFTE (Fixed Trailing Edge) assembly\u25cfTip assembly\u25cfBlade seals\u25cfElevator assembly.The left and right sides are joined together at mechanically fastened joints to a triangular-shaped center box. The stabilizer attachment to fuselage section 48 has two pivot fittings and a jackscrew actuator fitting. To provide aircraft trim adjustment, the stabilizer rotates about an axis through the pivot fittings. The stabilizer trim limits are +4DEG (Degree)/\u201312.5 DEG (Degree). Horizontal stabilizer planform details show in the graphic. The elevator is a single hinge line, one-panel arrangement. The elevator has deflection limits of +25 DEG (Degree)/\u201330 DEG (Degree). Deflections are noted with the stabilizer TE (Trailing Edge) down as positive. Figure\u00a01\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZER\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STABILIZERS - GENERAL DESCRIPTION - HORIZONTAL STABILIZERLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

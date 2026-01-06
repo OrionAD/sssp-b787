@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-07a-034b-a_006-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating - Water Supply Heated Hose \u2013 Component Description\nSystems Description Section\n787Water/Waste Heating - Water Supply Heated Hose\nComponent Description\nDescription1.PurposeThe water supply heated hose prevents ice in the water supply line.2.GeneralThere are 11 water supply heated hoses in the water supply system. The water supply heated hoses are hoses that include an electrical heater without external controls. Heated hoses have the heater element built into the hose assembly. There are six temperature sensors in different areas of the potable water system that provide data to the CCS (Common Core System) for control.The majority of the heated hoses have no thermostat. The hoses that do not have a built-in thermostat are controlled by the Water-Waste System Control LSAP (Loadable Software Airplane Part) using data from the temperature sensors. The heated hoses used to connect to the sidewall galley and aft galley have a built-in thermostat. These heaters are not controlled by the Water-Waste System Control LSAP (Loadable Software Airplane Part).Figure\u00a01\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY HEATED HOSE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WATER/WASTE HEATING - WATER SUPPLY HEATED HOSE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

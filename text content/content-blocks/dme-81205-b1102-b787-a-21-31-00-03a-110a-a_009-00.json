@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-03a-110a-a_009-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-03A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System \u2013 Operation\nSystems Description Section\n787Cabin Pressure Control System\nOperation\nDescription1.GeneralThe pressurization control system does these three functions:\u25cfControls the airplane cabin pressure\u25cfProvides positive pressure relief\u25cfProvides negative pressure relief.The CPCS (Cabin Pressure Control System) uses two VCU (Valve Control Unit)s to change the position of two gates of each of two OFV (Outflow Valve)s to control the cabin pressure in the automatic mode of operation. The VCU (Valve Control Unit)s use data from the CCS (Common Core System) and local or RSU (Remote Sensor Unit) to calculate the control of the OFV (Outflow Valve)s.Manual control is from the pressurization panel in the flight deck to the manual motors of the OFV (Outflow Valve)s.2.Pressurization PanelThe pressurization panel on the P5 panel has these manual controls:\u25cfForward OFV (Outflow Valve)AUTO (Automatic)/MAN (Manual) selection\u25cfAft OFV (Outflow Valve)AUTO (Automatic)/MAN (Manual) selection\u25cfThree-position manual toggle switch for open/close control during a forward OFV (Outflow Valve)MAN (Manual) selection\u25cfThree-position manual toggle switch for open/close control during an aft OFV (Outflow Valve)MAN (Manual) selection\u25cfManual landing field elevation LDG ALT set switch.When the FWD or AFT OFV (Outflow Valve) control switch is in the AUTO (Automatic) position, control of the related OFV (Outflow Valve) is automatic by the VCU (Valve Control Unit), which uses CCS (Common Core System) data and cabin pressure data. The VCU (Valve Control Unit) controls the OFV (Outflow Valve) doors to keep the cabin pressure correct in all conditions and flight phases.3.Head-Down DisplayThe EICAS (Engine Indication and Crew Alerting System) display mode shows these indications on the ECS (Environmental Control System) data block:\u25cfGraphic of the position of each OFV (Outflow Valve)\u25cfLanding altitude\u25cfModes of control of the landing altitude and OFV (Outflow Valve)s.The applicable EICAS (Engine Indication and Crew Alerting System) status messages show for failure conditions in these parts of the CPCS (Cabin Pressure Control System):\u25cfVCU (Valve Control Unit) channel\u25cfOFV (Outflow Valve)\u25cfRSU (Remote Sensor Unit)\u25cfCPCS (Cabin Pressure Control System) communication bus.The cabin pressurization maintenance page shows operational and functional data for cabin pressurization. The page shows related airplane and flight data. Operational and functional data show for the two channels of each VCU (Valve Control Unit). At the top of the page, the mode of control for cabin pressurization shows either AUTO (Automatic) or MAN (Manual). At the bottom of the display page, the OFV (Outflow Valve) position and total pack flow show.Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

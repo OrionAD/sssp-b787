@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-02a-034b-a_014-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-02A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Core Network Cabinet \u2013 Component Description\nSystems Description Section\n787Core Network System - Core Network Cabinet\nComponent Description\nDescription1.PurposeThe core network cabinet contains the modules for the core network and other airplane functions.These components are in the core network cabinet:\u25cfABM (Air Blocking Module)\u25cfCIS/MS (Crew Information System/Maintenance System)FSM (File Server Module)\u25cfCSM (Controller Server Module)FSM (File Server Module)\u25cfEGM (Ethernet Gateway Module)\u25cfNIM (Network Interface Module).The cabinet supplies the connections between the modules.The forward equipment cooling system supplies air to the modules through an air plenum.The ABM (Air Blocking Module)s cover slots that do not have modules.There are no controls for the core network cabinet.The core network cabinet weighs 60\u00a0lb (27\u00a0kg).There are five FSM (File Server Module) slots in the core network cabinet. The CSM (Controller Server Module)FSM (File Server Module) is in the first slot. The CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) is in the second slot. There is a CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) in slot 3 as an airline option. The airline can add more FSM (File Server Module)s in the core network cabinet. This adds more memory and more functions.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - CORE NETWORK CABINET - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CORE NETWORK CABINET - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

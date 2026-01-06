@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-17a-034b-a_014-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-17A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice - Engine Anti-Ice Pressure Regulating and Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Engine Anti-Ice - Engine Anti-Ice Pressure Regulating and Shutoff Valve\nComponent Description\nDescription1.PurposeThe EAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve) sends hot air to the engine cowl area through the EAI (Engine Anti-Ice) duct.2.GeneralThe PRSOV (Pressure Regulating and Shutoff Valve) is a pneumatically controlled, 3-inch butterfly-type valve. It has a control air inlet and a hot air supply inlet. It has an outlet to the EAI (Engine Anti-Ice) duct that sends the controlled quantity of hot high-pressure air through the PRV (Pressure Regulating Valve) to the internal area of the engine cowl. This prevents ice on the external surface of the cowl. It is possible to lock the PRSOV (Pressure Regulating and Shutoff Valve) in the closed position or the mid-lock open position. The valve is in the core area of the engine.Figure\u00a01\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE PRESSURE REGULATING AND SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE ANTI-ICE - ENGINE ANTI-ICE PRESSURE REGULATING AND SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

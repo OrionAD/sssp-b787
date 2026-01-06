@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-40-00-00a-040b-a_014-00",
+  "ata": "21",
+  "subAta": "40",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-40-00-00A-040B-A_014-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Heating \u2013 General System Description\nSystems Description Section\n787Heating\nGeneral System Description\nDescription1.GeneralThe heating system divides into many different systems and subsystems with different procedures and devices to supply heat to different locations in the airplane. Some locations are in areas of the airplane that have temperature-controlled conditioned air. These locations receive heat from a supplemental heating system because more heat is necessary. Some areas of the airplane have heaters for the immediately related area. These are the heating subsystems:\u25cfPassenger compartment (zones A1 and B1)\u25cfSupplemental heating system (different areas and functions)\u25cfOverhead crew rests\u25cfForward cargo compartmentIn some installations, heaters have manual control. In other installations, there is automatic control only. Some heaters are in-line heaters that increase the temperature of the air that flows through the heater into the location. Some systems control the quantity of available warm air to the location. Some heaters are radiant heaters.2. Components and InterfacesThese are the components of the heating system:\u25cfIn-line heaters \u25cfRadiant heaters \u25cfTemperature selectors (overhead crew rests)\u25cfExhaust fans\u25cfSupply valves\u25cfSOV (Shutoff Valve)s \u25cfPiccolo ductsSome heating systems use ducts that are part of the air distribution system. The forward cargo compartment heating subsystems uses different ducts to increase the temperatures in these areas. There are temperature sensors in the ducts downstream of in-line heaters in those ducts. Some heating systems use area temperature sensors.Most of the heating subsystems have interfaces with the CCS (Common Core System) for control and display.Figure\u00a01\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - CABIN 787-8 (21-45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - CABIN 787-8 (21-45)Figure\u00a02\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - FLT DECK (21-45)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SUPPLEMENTAL HEATING SYSTEM - FLT DECK (21-45)Figure\u00a03\u00a0\u00a0SYNOPTIC - FORWARD CARGO HEATING SYSTEM 787-8 (21-43)\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FORWARD CARGO HEATING SYSTEM 787-8 (21-43)Figure\u00a04\u00a0\u00a0SYNOPTIC - AFT/BULK CARGO HEATING SYSTEM 787-8/9 (21-44)\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AFT/BULK CARGO HEATING SYSTEM 787-8/9 (21-44)Figure\u00a05\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - OVERHEAD FLIGHT ATTENDANT/CREW REST AIR DISTRIBUTION/HEATING SYSTEM (21-29/41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

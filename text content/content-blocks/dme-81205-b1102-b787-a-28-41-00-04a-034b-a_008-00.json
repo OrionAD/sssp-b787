@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-04a-034b-a_008-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - Fuel Density Sensor \u2013 Component Description\nSystems Description Section\n787FQIS - Fuel Density Sensor\nComponent Description\nDescription1.PurposeThe FDS (Fuel Density Sensor) measures the density of the fuel in the wing tanks.2.GeneralThe FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) uses density to calculate fuel weight. The center fuel tank does not have an FDS (Fuel Density Sensor). The FQMS (Fuel Quantity Management System) function uses density from the wing tanks to calculate fuel weight for the center tank.3.Physical DescriptionThe FDS (Fuel Density Sensor) is an electrical device that gives a signal related to the density of the fuel. It is a vibrating spool transducer with a sensor-mounted CCA (Circuit Card Assembly).The FDS (Fuel Density Sensor) is at the bottom of the fuel tank, where it is in fuel at all times. In this location, the sensor and the fuel in the cylinder make a resonant system. A change in the resonant frequency of the system shows that there is a change in fuel density.The FQDC (Fuel Quantity Data Concentrator) supplies the excitation signal to the sensor and receives the signal from the sensor. The FQDC (Fuel Quantity Data Concentrator) sends the data to the FQMS (Fuel Quantity Management System) function.Figure\u00a01\u00a0\u00a0FQIS - FUEL DENSITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL DENSITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

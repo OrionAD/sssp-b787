@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-12a-110a-a_003-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-12A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System - Roll Control Indication \u2013 Operation\nSystems Description Section\n787Spoiler and Speedbrake Control System - Roll Control Indication\nOperation\nDescription1.GeneralAt low speed, the ailerons, flaperons, and spoilers are drooped as a function of flap position to provide, together with the high lift surfaces, the desired performance during takeoff, approach, and landing.2.OperationAt low airspeed, once the flaps are extended from up to the takeoff position (20 units), the following roll control items will move:\u25cfAilerons extend\u25cfFlaperons extend.At low airspeed, once the flaps are extended to the landing position (past 20 units), the following roll control items will move:\u25cfAilerons retract to flush (neutral)\u25cfFlaperons extend.Spoilers will raise slightly to prevent flap interference, then lower. Note that spoiler droop is not indicated on the Flight Controls Synoptic page.Once the airplane detects an on-ground condition, the following roll control items will move:\u25cfAilerons will raise upward\u25cfFlaperons will raise upward\u25cfAll spoilers will raise upward. Note that the hydraulic spoilers will raise more than the electric spoilers.Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ROLL CONTROL INDICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - ROLL CONTROL INDICATION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-18a-110a-a_006-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-18A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "INR System - VOR - Audio \u2013 Operation\nSystems Description Section\n787INR System - VOR - Audio\nOperation\nDescription1.Audio Control PanelThese are the controls on the ACP (Audio Control Panel) for VOR (VHF Omnidirectional Range) audio:\u25cfVOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio selector\u25cfVOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio volume control\u25cfNavigation filter selector.Use the VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio selector to select VOR (VHF Omnidirectional Range) or ADF (Automatic Direction Finder) as the source of audio. When the selector is in the VOR (VHF Omnidirectional Range)L (Left) position, you hear the left VOR (VHF Omnidirectional Range) station audio. When the selector is in the VOR (VHF Omnidirectional Range)R (Right) position, you hear the right VOR (VHF Omnidirectional Range) station audio.Push the VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio volume control to listen to VOR (VHF Omnidirectional Range) or ADF (Automatic Direction Finder) audio. Turn the VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio volume control to control the volume of the VOR (VHF Omnidirectional Range) or ADF (Automatic Direction Finder) audio.The VOR (VHF Omnidirectional Range)/ADF (Automatic Direction Finder) audio control indication comes on when the VOR (VHF Omnidirectional Range) or ADF (Automatic Direction Finder) is a source for the audio.These are the three positions of the navigation filter selector:\u25cfVoice (V)\u25cfBoth (B)\u25cfRange (R).Put the navigation filter selector in the voice (V) position to hear VOR (VHF Omnidirectional Range) voice audio. Put the navigation filter selector in the range (R) position to hear range audio. Put the navigation filter selector in the both (B) position to hear voice and range audio.Figure\u00a01\u00a0\u00a0INR SYSTEM - VOR AUDIO - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - VOR AUDIO - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

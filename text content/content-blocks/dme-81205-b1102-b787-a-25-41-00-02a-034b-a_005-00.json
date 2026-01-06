@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-41-00-02a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "41",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-41-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory \u2013 Component Description\nSystems Description Section\n787Lavatory\nComponent Description\nDescription1.PurposeThe lavatory gives passengers and crew personal hygiene accommodations.2.GeneralThere are inboard lavatories and outboard lavatories. They are very similar, except that an outboard lavatory can have an EDW (Electrically Dimmable Window).These are the interface connections for each inboard lavatory and outboard lavatory:\u25cfWater\u25cfWaste\u25cfPower\u25cfSignal\u25cfOxygen\u25cfConditioned air\u25cfVentilation.The water and waste interface connections go into the lavatory through the floor panel. The other interface connections go into the lavatory through the ceiling panel.Each lavatory is attached to the seat tracks on the floor. It is also attached to the airplane structure with support rods.The lavatory module goes through a PED (Passenger Entry Door) for installation or removal.An outboard lavatory can have an EDW (Electrically Dimmable Window) where the airplane structure permits.3.Physical DescriptionLavatories include these standard features that provide passengers with a fresh and hygienic experience:\u25cfAir freshener holder (not shown)\u25cfAshtray (not shown)\u25cfAssist handle - interior\u25cfAttendant call button\u25cfBi-fold door and lock (not shown)\u25cfClothes hook (not shown)\u25cfCounter top and sink\u25cfEmergency equipment stowage (not shown)\u25cfFacial tissues dispenser\u25cfFaucet\u25cfFire extinguisher (not shown)\u25cfLED (Light Emitting Diode) lighting\u25cfMirror\u25cfPaper towel dispenser\u25cfPersonal air outlet (not shown)\u25cfReturn to seat sign\u25cfSeat handles (not shown)\u25cfSink drain screen (not shown)\u25cfSmoke detector\u25cfSoap bottle holder\u25cfSpeaker\u25cfToilet lid\u25cfToilet paper holder\u25cfToilet seat cover dispenser\u25cfTouchless and touch toilet flush\u25cfWaste compartment.Figure\u00a01\u00a0\u00a0LAVATORY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

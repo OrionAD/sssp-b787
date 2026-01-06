@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-07a-034b-a_011-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-07A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Crew Wireless LAN Unit Module \u2013 Component Description\nSystems Description Section\n787Core Network System - Crew Wireless LAN Unit Module\nComponent Description\nDescription1.General The CWLU (Crew Wireless LAN Unit) module changes digital signals from the EGM (Ethernet Gateway Module) to RF (Radio Frequency) signals. It sends the RF (Radio Frequency) signals to a CWLU (Crew Wireless LAN Unit) antenna. It receives RF (Radio Frequency) signals from the CWLU (Crew Wireless LAN Unit) antenna. The CWLU (Crew Wireless LAN Unit) module changes the RF (Radio Frequency) to digital signals. The digital signals go to the EGM (Ethernet Gateway Module).There are five CWLU (Crew Wireless LAN Unit) modules on the airplane. Each CWLU (Crew Wireless LAN Unit) module connects to a CWLU (Crew Wireless LAN Unit) antenna.The CWLU (Crew Wireless LAN Unit) modules can be loaded with software using the ODLF (Onboard Data Load Function).The CWLU (Crew Wireless LAN Unit) modules and the TWLU (Terminal Wireless LAN Unit) modules are the same. They use program pins and LSAP (Loadable Software Airplane Part)s for different operations.2.Physical DescriptionThe CWLU (Crew Wireless LAN Unit) module has six captive screws.It has one electrical connector and one antenna connector.These are the dimensions of the CWLU (Crew Wireless LAN Unit) module:\u25cf11.5\u00a0in. (29.2\u00a0cm) long\u25cf6.85\u00a0in. (17.4\u00a0cm) wide\u25cf2.5\u00a0in. (6.4\u00a0cm) high.The CWLU (Crew Wireless LAN Unit) module weighs 6\u00a0lb (2.7\u00a0kg).There are no indications on the front panel of the CWLU (Crew Wireless LAN Unit) module.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CREW WIRELESS LAN UNIT MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

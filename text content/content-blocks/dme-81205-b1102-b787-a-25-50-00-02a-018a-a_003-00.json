@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-50-00-02a-018a-a_003-00",
+  "ata": "25",
+  "subAta": "50",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-50-00-02A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Additional Compartments \u2013 Introduction\nSystems Description Section\n787Additional Compartments\nIntroduction\nDescription1.PurposeThe additional compartments accommodate the crew during flight.The cabin crew can operate the In-Flight Entertainment system at the Video Control Station (VCS).2.Abbreviations and Acronyms\u25cfIFE (In-Flight Entertainment)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfOFCR (Overhead Flight Crew Rest)\u25cfVCS (Video Control Station)Figure\u00a01\u00a0\u00a0ADDITIONAL COMPARTMENTS - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADDITIONAL COMPARTMENTS - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-61-00-00a-018a-a_007-00",
+  "ata": "27",
+  "subAta": "61",
+  "system": "Flight Controls",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-61-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Spoiler and Speedbrake Control System \u2013 Introduction\nSystems Description Section\n787Spoiler and Speedbrake Control System\nIntroduction\nDescription1.PurposeThe spoiler and speedbrake control system controls spoiler position to do these functions:\u25cfExtend the spoilers to help the ailerons with roll control of the airplane\u25cfExtend the spoilers as speedbrakes to increase drag and decrease lift\u25cfMove the spoilers down (droop) to help the high lift system.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfCDN (Common Data Network)\u25cfDC (Direct Current)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEMA (Electro-Mechanical Actuator)\u25cfEMCU (Electric Motor Control Unit)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfKTS (Knots)\u25cfLVDT (Linear Variable Differential Transformer)\u25cfPCU (Power Control Unit)\u25cfPFCF (Primary Flight Control Function)\u25cfPSI (Pounds per Square Inch)\u25cfRTO (Rejected Take-Off)\u25cfRVDT (Rotary Variable Differential Transformer)\u25cfSREU (Spoiler Remote Electronics Unit)\u25cfTEU (Trailing Edge Up)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SPOILER AND SPEEDBRAKE CONTROL SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

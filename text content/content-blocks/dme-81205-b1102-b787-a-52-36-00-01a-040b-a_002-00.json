@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-36-00-01a-040b-a_002-00",
+  "ata": "52",
+  "subAta": "36",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-36-00-01A-040B-A_002-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Bulk Cargo Door System \u2013 General System Description\nSystems Description Section\n787Bulk Cargo Door System\nGeneral System Description\nDescription1.PurposeThe BCD (Bulk Cargo Door) gives access to the aft bulk cargo area of the airplane fuselage.2.GeneralThe BCD (Bulk Cargo Door) is on the left side of section 47. It is a plug-type door that has a hinge on the top. The BCD (Bulk Cargo Door) is manually operated (no power assist) to open and close.The BCD (Bulk Cargo Door) opens inward and upward into the bulk cargo compartment. The door opening is 40\u00a0in. (102\u00a0cm) wide and 46\u00a0in. (117\u00a0cm) high.Figure\u00a01\u00a0\u00a0BULK CARGO DOOR SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BULK CARGO DOOR SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

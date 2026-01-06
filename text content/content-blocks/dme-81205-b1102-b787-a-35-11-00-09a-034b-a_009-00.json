@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-09a-034b-a_009-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-09A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Crew Oxygen Pressure Sensor \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Crew Oxygen Pressure Sensor\nComponent Description\nDescription1.PurposeThe crew oxygen pressure sensor gives indication of pressure in the crew oxygen system distribution lines.2.GeneralThe pressure sensor is on the crew oxygen pressure manifold. No pressure in the lines shows that the system is depleted or that the crew oxygen cylinder valve is closed. The sensor has continuity when the manifold pressure is more than 50 PSIG (Pounds per Square Inch Gauge). When pressure is less than 36 PSIG (Pounds per Square Inch Gauge) in the manifold, the sensor has an open circuit. An RDC (Remote Data Concentrator) senses the open circuit. The HA (Hosted Application) uses this data to find the status of the crew oxygen system. An open circuit shows 0 PSI (Pounds per Square Inch) on the EICAS (Engine Indication and Crew Alerting System) crew oxygen pressure display. and an applicable message shows.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN PRESSURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - CREW OXYGEN PRESSURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

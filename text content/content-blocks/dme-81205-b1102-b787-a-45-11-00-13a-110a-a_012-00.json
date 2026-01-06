@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-13a-110a-a_012-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-13A-110A-A_012-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Electronic Flight Bag Menu Display \u2013 Operation\nSystems Description Section\n787CMCF - Electronic Flight Bag Menu Display\nOperation\nDescription1.Start CMCF on the Electronic Flight Bag DisplayAt airplane power-up, the EFB (Electronic Flight Bag) main menu shows on the EFB (Electronic Flight Bag)DU (Display Unit) with airline-configured items. Select the LSK (Line Select Key) 8L or the touchscreen area for SYSTEM PAGE at the bottom left of the EFB (Electronic Flight Bag)DU (Display Unit) main menu to show the SYSTEM PAGE menu. You can also use the CCD (Cursor Control Device) to select the touchscreen area of the EFB (Electronic Flight Bag)DU (Display Unit). Select the LSK (Line Select Key) 7R or the touchscreen area for AIRPLANE MAINTENANCE to show the AIRPLANE MAINTENANCE menu.The AIRPLANE MAINTENANCE menu has these selections:\u25cfCMCF (Central Maintenance Computing Function)\u25cfODLF (Onboard Data Load Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfOSM (Onboard Storage Management)\u25cfCNMF (Core Network Maintenance Function).Select CMCF (Central Maintenance Computing Function) on the AIRPLANE MAINTENANCE menu to start a CMCF (Central Maintenance Computing Function) session on the EFB (Electronic Flight Bag)DU (Display Unit). The CMCF (Central Maintenance Computing Function) menu on the EFB (Electronic Flight Bag)DU (Display Unit) has these selections:\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS\u25cfHELP\u25cfREPORT.2.Stop CMCF on the Electronic Flight Bag DisplayTo stop a CMCF (Central Maintenance Computing Function) session on the EFB (Electronic Flight Bag)DU (Display Unit), the bottom of the DU (Display Unit) has an EXIT button. Use one of these to activate the EXIT button:\u25cfLSK (Line Select Key) 8L\u25cfTouchscreen area for EXIT.You can also stop the CMCF (Central Maintenance Computing Function) session on the EFB (Electronic Flight Bag)DU (Display Unit) when you select EXIT MAINTENANCE on a CMCF (Central Maintenance Computing Function) drop-down menu.Figure\u00a01\u00a0\u00a0CMCF - ELECTRONIC FLIGHT BAG MENU DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - ELECTRONIC FLIGHT BAG MENU DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

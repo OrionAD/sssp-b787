@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-10a-110a-a_005-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-10A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Forward Cargo Air Conditioning System \u2013 Operation\nSystems Description Section\n787Forward Cargo Air Conditioning System\nOperation\nDescription1.GeneralThe FCAC (Forward Cargo Air Conditioning) system uses a vapor cycle refrigeration system to give cooling to the forward cargo compartment for protection of animals or perishables in the forward cargo compartment. The system operates on the ground and in the air. The FCAC (Forward Cargo Air Conditioning) and the forward cargo heating systems operate as one system for the control of the temperature in the forward cargo compartment. The FCAC (Forward Cargo Air Conditioning) system also removes up to 70 percent of the moisture from the air in the forward cargo compartment. The CCS (Common Core System) controls the FCAC (Forward Cargo Air Conditioning) system, which includes the temperature and flow of its cooling fluid used to decrease its internal operation temperatures. The CCS (Common Core System) uses sensors and manual controls from the flight compartment to help calculate control data for the FCAC (Forward Cargo Air Conditioning) system.2.P5 CARGO TEMP PanelThere is a CARGO TEMP control panel on the P5 panel for manual control of part of the FCAC (Forward Cargo Air Conditioning) operation. A FWD CARGO A/C switch turns on the FCAC (Forward Cargo Air Conditioning) system and sets the cargo compartment temperature from 40\u00b0F (4\u00b0C) to 80\u00b0F (27\u00b0C). A two-position FWD CARGO FLOW switch sets the airflow rate to LOW (perishables cargo) or HIGH (animal cargo). During HIGH flow, these operations occur:\u25cfAir supply for the equipment cooling system increases.\u25cfAir for recirculation back to the cargo compartment decreases.\u25cfAir conditioning pack airflow increases.3.Head-Down DisplayThe HDD (Head-Down Display) has an air synoptic display that shows the operation of the air conditioning system, including the FCAC (Forward Cargo Air Conditioning) system. This appears by selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). There is an EICAS (Engine Indication and Crew Alerting System) status message when defective conditions occur. There are no other alert messages for the FCAC (Forward Cargo Air Conditioning) system. Maintenance pages show operational and functional data for the FCAC (Forward Cargo Air Conditioning) system.Figure\u00a01\u00a0\u00a0FORWARD CARGO AIR CONDITIONING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO AIR CONDITIONING SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0FORWARD CARGO AIR CONDITIONING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO AIR CONDITIONING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

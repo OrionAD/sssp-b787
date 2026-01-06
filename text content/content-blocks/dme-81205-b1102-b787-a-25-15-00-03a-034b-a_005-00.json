@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-15-00-03a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "15",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-15-00-03A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Console and Lining - Forward Console \u2013 Component Description\nSystems Description Section\n787Flight Compartment Console and Lining - Forward Console\nComponent Description\nDescription1.PurposeThe flight deck forward consoles have work areas and hold equipment necessary for airplane operation.2.LocationThe flight deck forward consoles are on the left and right side of the flight compartment next to the flight controls.3.Physical DescriptionThe forward consoles can have this equipment installed:\u25cfAccess panel\u25cfAshtray\u25cfCup holder\u25cfEFBDU (Electronic Flight Bag Display Unit)\u25cfFlashlight\u25cfForward panel brightness and heater control module\u25cfHand MIC (Microphone)\u25cfMap pocket\u25cfNose wheel steering tiller\u25cfPaper clip\u25cfPED (Portable Electronic Device) power outlet (not shown)\u25cfPED (Portable Electronic Device) cover plate with clipboard (not shown)\u25cfWork table support.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - FORWARD CONSOLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - FORWARD CONSOLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-17a-110a-a_011-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-17A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Core Network System - Core Network Maintenance Application \u2013 Operation\nSystems Description Section\n787Core Network System - Core Network Maintenance Application\nOperation\nDescription1.Core Network Maintenance FunctionThe CNMF (Core Network Maintenance Function) is the primary application for doing system maintenance on the core network cabinet. You get access to it by clicking the Core Network Maintenance icon on the UMD (Universal Maintenance Device) or by selecting CNMF on the AIRPLANE MAINTENANCE page of the EFB (Electronic Flight Bag).Do not use the CNMF (Core Network Maintenance Function) for maintenance on the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module).The CNMF (Core Network Maintenance Function) application has these functions:\u25cfRemove core network system software from the MSD (Mass Storage Device) in the CSM (Controller Server Module)FSM (File Server Module)\u25cfInstall core network system software\u25cfCheck core network system software\u25cfDownload the configuration report for the MSD (Mass Storage Device) on the CSM (Controller Server Module)FSM (File Server Module) to a UMD (Universal Maintenance Device)\u25cfDownload logs from the CSM (Controller Server Module)FSM (File Server Module) to a UMD (Universal Maintenance Device)\u25cfGenerate a new key and certificate signing request.The core network software is on these modules:\u25cfNIM (Network Interface Module)\u25cfEGM (Ethernet Gateway Module)\u25cfCSM (Controller Server Module)FSM (File Server Module)\u25cfCIS/MS (Crew Information System/Maintenance System)FSM (File Server Module)s.2.Onboard Data Load FunctionThe usual procedure is to use the ODLF (Onboard Data Load Function) to load data on the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module)s. You can use the ODLF (Onboard Data Load Function) to load data to the primary (FSM (File Server Module) 1) and backup (FSM (File Server Module) 2) CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module)s.Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - CORE NETWORK MAINTENANCE APPLICATION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CORE NETWORK MAINTENANCE APPLICATION - OPERATIONFigure\u00a02\u00a0\u00a0CORE NETWORK SYSTEM - CIS/MS FSM SOFTWARE LOADING - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - CIS/MS FSM SOFTWARE LOADING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

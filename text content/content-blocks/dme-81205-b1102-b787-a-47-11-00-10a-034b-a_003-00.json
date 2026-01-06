@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-11-00-10a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "11",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-11-00-10A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen Generation System - Nitrogen Generation Pack Ducting \u2013 Component Description\nSystems Description Section\n787Nitrogen Generation System - Nitrogen Generation Pack Ducting\nComponent Description\nDescription1.PurposeThe nitrogen generation pack ducting is part of the NGS (Nitrogen Generation System) pack assembly. The NGS (Nitrogen Generation System) uses ducts and flexible hoses to direct air to all areas of the pack. These are the ducts and hoses in the NGS (Nitrogen Generation System):\u25cfRam outlet muffler duct\u25cfCompressor outlet duct\u25cfMotor cooling exhaust outlet duct\u25cfIntercooler inlet duct\u25cfBearing/rotor and stator cooling duct\u25cfSecond stage compression inlet duct\u25cfIntercooler outlet duct\u25cfHX (Heat Exchanger) motor cooling outlet duct\u25cfMain HX (Heat Exchanger) outlet duct\u25cfASM (Air Separation Module) filter inlet A duct\u25cfCabin SOV (Shutoff Valve) outlet duct\u25cfFirst stage compressor duct\u25cfO2 (Oxygen) outlet duct\u25cfSecond stage compression outlet duct\u25cfMain HX (Heat Exchanger) inlet duct\u25cfRam to stator cooling inlet duct\u25cfStator cooling inlet duct\u25cfBulkhead duct\u25cfNEA (Nitrogen Enriched Air) supply duct\u25cfFlow control valve NEA (Nitrogen Enriched Air) outlet hose\u25cfEjector supply hose\u25cfFlow control valve ejector inlet hose.2.GeneralSome duct sections are replaced with the pack assembly. Other duct sections must be removed before the pack is removed. You replace some sections of ducting with the pack assembly. You remove the other sections before the pack is removed.The NGS (Nitrogen Generation System) pack has two types of ducting:\u25cfLow pressure and low temperature composite \u2013 used where the temperature is less than 150\u00b0F (66\u00b0C) and the pressure is less than 15 PSIG (Pounds per Square Inch Gauge)\u25cfModerate pressure and temperature aluminum \u2013 used where the temperature is less than 425\u00b0F (218\u00b0C) and the pressure is less than 62 PSIG (Pounds per Square Inch Gauge).These ducts are composite:\u25cfCabin SOV (Shutoff Valve) outlet\u25cfFirst stage compressor\u25cfRam to stator cooling inlet ducts.These ducts are aluminum:\u25cfRam outlet muffler\u25cfCompressor outlet\u25cfMotor cooling exhaust outlet\u25cfIntercooler inlet\u25cfBearing/rotor and stator cooling\u25cfSecond stage compression inlet\u25cfIntercooler outlet\u25cfHX (Heat Exchanger) motor cooling outlet\u25cfMain HX (Heat Exchanger) outlet\u25cfASM (Air Separation Module) filter inlet A\u25cfO2 (Oxygen) outlet\u25cfSecond stage compression outlet\u25cfMain HX (Heat Exchanger) inlet\u25cfRam to stator cooling inlet\u25cfStator cooling inlet\u25cfBulkhead\u25cfNEA (Nitrogen Enriched Air) supply.The NGS (Nitrogen Generation System) pack uses two types of hoses that are used where the temperature is less than 425\u00b0F (218\u00b0C) and the pressure is less than 62 PSIG (Pounds per Square Inch Gauge):\u25cfFlareless corrosion-resistant steel hoses\u25cfFlareless Nomex hoses.The NEA (Nitrogen Enriched Air) drain valve, which is connected to the NEA (Nitrogen Enriched Air) supply line, uses a nonconducting steel hose to provide isolation and protection against potential lightning currents transmitted into the NGS (Nitrogen Generation System) pack and distribution systems.These hoses are Nomex:\u25cfFlow control valve NEA (Nitrogen Enriched Air) outlet hose\u25cfFlow control valve ejector inlet hose\u25cfEjector supply hose.Figure\u00a01\u00a0\u00a0NITROGEN GENERATION SYSTEM - NITROGEN GENERATION PACT DUCTING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN GENERATION SYSTEM - NITROGEN GENERATION PACT DUCTING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

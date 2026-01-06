@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-00a-055c-a_008-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Ground Servicing System \u2013 Component Location\nSystems Description Section\n787Ground Servicing System\nComponent Location\nDescription1.Ground Servicing StationThe ground servicing station and its components are in the aft bulkhead on the right MWW (Main Wheel Well):\u25cfReservoir manual fill hand pump\u25cfReservoir fill filter module\u25cfReservoir (fill filter module) filter element\u25cfReservoir fill selector valve\u25cfReservoir fill remote quantity indicator\u25cfReservoir fill LP (Low-Pressure) check valves.Figure\u00a01\u00a0\u00a0GROUND SERVICING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND SERVICING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

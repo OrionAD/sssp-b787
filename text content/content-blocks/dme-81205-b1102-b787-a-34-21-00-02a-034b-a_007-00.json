@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-02a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ERS - Inertial Reference Unit \u2013 Component Description\nSystems Description Section\n787ERS - Inertial Reference Unit\nComponent Description\nDescription1.GeneralThe IRU (Inertial Reference Unit) is a self-contained, ring laser gyro based, Schuler-tuned platform, strapdown IRU (Inertial Reference Unit). The IRU (Inertial Reference Unit) uses these components to measure the body accelerations and body angular rates:\u25cfThree orthogonally mounted, high-accuracy, linear quartz accelerometers\u25cfThree orthogonally mounted, high-accuracy, angular rate ring laser gyros.The internal Schuler tuning corrects for the curvature of the Earth.The IRU (Inertial Reference Unit) supports self-contained long-range navigation.The IRU (Inertial Reference Unit) receives position data from an FMF (Flight Management Function) or an INR (Integrated Navigation Radio) to initialize the navigation solution during the alignment procedure of the unit.The IRU (Inertial Reference Unit) receives this data:\u25cfAir data from the ADRF (Air Data Reference Function)\u25cfGNSS (Global Navigation Satellite System) satellite measurement data from the INR (Integrated Navigation Radio)s.The IRU (Inertial Reference Unit) uses this data in the navigation mode to compute continuously an autonomous, unaided inertial reference navigation solution and an optimal, hybrid inertial reference-GNSS (Global Navigation Satellite System) navigation solution.The IRU (Inertial Reference Unit) has no front panel controls or indications.These are the IRU (Inertial Reference Unit) physical characteristics:\u25cfLength: 6.43\u00a0in. (163.3\u00a0mm)\u25cfWidth: 6.52\u00a0in. (165.6\u00a0mm)\u25cfHeight: 6.28\u00a0in. (159.5\u00a0mm)\u25cfWeight: 9.3\u00a0lb (4.22\u00a0kg).The IRU (Inertial Reference Unit)s make this inertial position data:\u25cfBody rates and accelerations\u25cfInertial altitude, vertical speed, vertical acceleration\u25cfLatitude and longitude\u25cfGround speed, N-S velocity, E-W velocity\u25cfWind speed\u25cfHybrid latitude and longitude\u25cfHybrid vertical velocity and altitude\u25cfHybrid true heading, track angle, and flight path angle.The IRU (Inertial Reference Unit)s are passively cooled.Figure\u00a01\u00a0\u00a0ERS - INERTIAL REFERENCE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - INERTIAL REFERENCE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

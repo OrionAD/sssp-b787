@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-05a-110a-a_009-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-05A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - Cabin Attendant Panel Main Menu \u2013 Operation\nSystems Description Section\n787CSS - Cabin Attendant Panel Main Menu\nOperation\nDescription1.Cabin Controls \u2013 Main MenuThe main menu for the cabin controls of the CSS (Cabin Services System) has three selections:\u25cfCabin controls\u25cfCabin maintenance\u25cfCabin applications.2.Cabin ControlsThese are some of the functions that the cabin controls menu lets the cabin crew control:\u25cfCabin tests\u25cfCabin dataload\u25cfCabin configuration status\u25cfCabin fault reports\u25cfConfiguration database reports\u25cfCabin reports to the CIS/MS (Crew Information System/Maintenance System).This menu is not available in these conditions:\u25cfThe CSSC (Cabin Services System Controller) is not in operation.\u25cfThe master CAP (Cabin Attendant Panel) is not in control.This menu is not available on the UMD (Universal Maintenance Device).3.Cabin MaintenanceThese are some of the functions that the cabin maintenance menu lets maintenance personnel control:\u25cfSystem and LRU (Line Replaceable Unit) tests\u25cfI/O (Input/Output) monitor results\u25cfSDM (Speaker Drive Module) volume adjustment\u25cfShop faults\u25cfSoftware installation\u25cfRegistry setup\u25cfConfiguration check\u25cfFDE (Flight Deck Effect) faults.This function is not available when the CSSC (Cabin Services System Controller) is not in operation.4.Cabin ApplicationsCabin applications is not a CSS (Cabin Services System) function. The Boeing CNAS (Core Network Applications System) group manages the cabin applications. Cabin Log Book is an example of this type of application.Figure\u00a01\u00a0\u00a0CSS - CABIN ATTENDANT PANEL MAIN MENU - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CABIN ATTENDANT PANEL MAIN MENU - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

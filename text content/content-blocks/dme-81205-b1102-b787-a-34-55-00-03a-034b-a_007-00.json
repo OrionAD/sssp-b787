@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-03a-034b-a_007-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "DME System - DME Antenna \u2013 Component Description\nSystems Description Section\n787DME System - DME Antenna\nComponent Description\nDescription1.PurposeThe DME (Distance Measuring Equipment) antenna is a vertically polarized, passive, monopole antenna that creates an omni-directional pattern in the horizontal plane.The pattern is carefully designed to provide virtually identical gain in all azimuth directions. This makes sure of equal reception from all DME (Distance Measuring Equipment) stations.There are separate antennas for the left and right DME (Distance Measuring Equipment) interrogators.It operates in the L-band frequency range.It does these functions:\u25cfTransmits DME (Distance Measuring Equipment) interrogation signals to the ground station\u25cfReceives DME (Distance Measuring Equipment) reply signals from the ground station.The antennas use standard C-type quick-disconnect connectors for the coax cable.Figure\u00a01\u00a0\u00a0DME SYSTEM - DME ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DME SYSTEM - DME ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

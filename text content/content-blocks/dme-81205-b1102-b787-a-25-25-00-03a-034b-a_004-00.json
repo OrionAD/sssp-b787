@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-25-00-03a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "25",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-25-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Seats - Passenger Seat Track Cover \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Seats - Passenger Seat Track Cover\nComponent Description\nDescription1.PurposePassenger seat track covers connect the IFE (In-Flight Entertainment) wiring between passenger seats. The wiring includes data wiring and power wiring.2.GeneralPassenger seat track covers have connectors at each end. The covers that connect data between seats have different connectors than the covers that connect power between seats.There are different lengths of passenger seat track covers for the different distances between passenger seats.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT TRACK COVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT SEATS - PASSENGER SEAT TRACK COVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

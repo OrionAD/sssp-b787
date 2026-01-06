@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-23a-110a-a_008-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-23A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Tests Abort and No Abort Dialog Boxes \u2013 Operation\nSystems Description Section\n787CMCF - Ground Tests Abort and No Abort Dialog Boxes\nOperation\nDescription1.Ground Tests Menu Abort Dialog BoxThe ground tests Menu Abort dialog box will show during these conditions:\u25cfWhen you make a selection other than HELP from the main menu bar\u25cfWhen you push the NEW TEST button when a test is in operation.The Menu Abort dialog box shows this data:\u25cfDialog box title\u25cfMessage text\u25cfButtons.These are the buttons on the menu abort dialog box:\u25cfYES\u25cfGO BACK.This message shows: \u201cDo you wish to stop this test?\u201dPush the YES button to cause these conditions:\u25cfStop the test\u25cfRemove the menu abort dialog box\u25cfCMCF (Central Maintenance Computing Function) does the procedure that caused the Menu Abort dialog box to show\u25cfShow the main menu bar selection or the NEW TEST button.Push the GO BACK button to remove the Menu Abort dialog box. The test does not stop.2.Ground Tests No Test Abort Dialog BoxThe ground tests No Test Abort dialog box will show when you cannot stop the test that is in operation and during these conditions:\u25cfWhen you make a selection from the main menu bar\u25cfWhen you push the NEW TEST button when a test is in operation.The No Test Abort dialog box shows this data:\u25cfDialog box title\u25cfMessage text\u25cfGO BACK button\u25cfThe message \u201cThis test cannot be stopped.\u201dPush the GO BACK button to remove the No Test Abort dialog box. The test does not stop.Figure\u00a01\u00a0\u00a0CMCF - GROUND TESTS ABORT AND NO ABORT DIALOG BOXES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - GROUND TESTS ABORT AND NO ABORT DIALOG BOXES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

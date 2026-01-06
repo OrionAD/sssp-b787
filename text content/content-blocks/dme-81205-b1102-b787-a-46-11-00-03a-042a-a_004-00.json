@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-03a-042a-a_004-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-03A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "EFB - EFB Display Unit \u2013 Description of Function\nSystems Description Section\n787EFB - EFB Display Unit\nDescription of Function\nDescription1.Display Unit Interface ControlThe DU (Display Unit) does these functions:\u25cfUses the video data from the EU (Electronic Unit)\u25cfUses interface data from the bezel buttons, external keyboard, and the touch screen\u25cfSelects source video from the EU (Electronic Unit) or opposite DU (Display Unit)\u25cfSends displayed video to the opposite DU (Display Unit)\u25cfUses the brightness control signal\u25cfOperates an internal BITE (Built-In-Test Equipment)\u25cfMakes a test pattern for the display when you start a manual BITE (Built-In-Test Equipment).2.Display Unit Micro ControllerThe micro controller has these interfaces:\u25cfEU (Electronic Unit)\u25cfThe opposite DU (Display Unit)\u25cfThe internal components in the DU (Display Unit).These are the inputs to the internal components:\u25cfExternal and internal brightness controls\u25cfExternal keyboard\u25cfTouch screen\u25cfTemperature sensors\u25cfDisplay ON/OFF switch for control of the backlight of the DU (Display Unit).3.Display Unit Inverter ControlThe DU (Display Unit) inverter gives backlight control. The inverter makes controlled bursts of pulses to operate the DU (Display Unit) backlight. It gets display backlight switch inputs from the micro controller.Figure\u00a01\u00a0\u00a0EFB - EFB DISPLAY UNIT - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - EFB DISPLAY UNIT - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

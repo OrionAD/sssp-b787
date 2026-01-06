@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-22-00-11a-034b-a_005-00",
+  "ata": "24",
+  "subAta": "22",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-22-00-11A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "AC Generation and Bus Control - Auxiliary Power Breaker \u2013 Component Description\nSystems Description Section\n787AC Generation and Bus Control - Auxiliary Power Breaker\nComponent Description\nDescription1.PurposeThe APB (Auxiliary Power Breaker)s connect the ASG (APU Starter Generator)s to the L (Left) and R (Right) 235V (Volts)AC (Alternating Current) tie buses.2.GeneralAGCU (APU Generator Control Unit)s control the APB (Auxiliary Power Breaker)s.Figure\u00a01\u00a0\u00a0AC Generation and Bus Control - Auxiliary Power Breaker - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AC Generation and Bus Control - Auxiliary Power Breaker - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

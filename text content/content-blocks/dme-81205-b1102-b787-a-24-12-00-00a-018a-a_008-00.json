@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-12-00-00a-018a-a_008-00",
+  "ata": "24",
+  "subAta": "12",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-12-00-00A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "APU Starting \u2013 Introduction\nSystems Description Section\n787APU Starting\nIntroduction\nDescription1.PurposeThe Auxiliary Power Unit (APU) Starter Generator (ASG) is a secondary source of electrical power when the airplane is on the ground or during flight. There are two ASGs. They make 235 V (Volts) Alternating Current (AC), 360 to 440 Hz (Hertz) power.The ASG normally supplies 225 Kilovolt Amperes (KVA). In overload conditions, it can supply 280 KVA for a maximum of 5 minutes or 394 KVA for a maximum of 5 seconds. The APU can support dual ASG operation up to approximately 25,000 feet and one ASG above 27,000 feet.2.LocationThe ASG attaches to the Accessory Gear Box (AGB) of the APU. The ASG has keyhole slots in the mounting flange. You do not remove the fasteners to remove or replace the generator.There is a seal plate between the ASG and the gearbox. The seal plate prevents oil leakage at the mounting flange.3.Physical DescriptionThese are the properties of the ASG:\u25cfDry weight: 123\u00a0lb (56\u00a0kg) \u25cfLength: 16.0\u00a0in. (40.6\u00a0cm) \u25cfDiameter: 13.3\u00a0in. (33.8\u00a0cm).The ASG is an oil-cooled, 3-phase, brushless generator. It has these components:\u25cfAn exciter\u25cfA main generator\u25cfA Permanent Magnetic Generator (PMG).When the APU is running, the APU oil system supplies oil to the ASG for lubrication and cooling.The ASG has a terminal block and two electrical connectors. The terminal block connects the power feeder cables to the ASG. The other connectors are for the control and monitoring of the ASG.4.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAES (APU Engine Start)\u25cfAGB (Accessory Gear Box)\u25cfAGCU (APU Generator Control Unit)\u25cfAPB (Auxiliary Power Breaker)\u25cfAPU (Auxiliary Power Unit)\u25cfAPUC (Auxiliary Power Unit Controller)\u25cfASG (APU Starter Generator)\u25cfBPCU (Bus Power Control Unit)\u25cfCDN (Common Data Network)\u25cfCMSC (Common Motor Start Controller)\u25cfCRN (Current Return Network)\u25cfCT (Current Transformer)\u25cfDC (Direct Current)\u25cfGCT (Generator Current Transformer)\u25cfGEC (Generator Excitation Contactor)\u25cfGNR (Generator Neutral Relay)\u25cfHz (Hertz)\u25cfKVA (Kilovolt Amperes)\u25cfPMG (Permanent Magnetic Generator)\u25cfSC (Start Contactor)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0APU STARTING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU STARTING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

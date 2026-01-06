@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-31a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-31A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Map Mode Fault Indications \u2013 Operation\nSystems Description Section\n787Primary Display System - Map Mode Fault Indications\nOperation\nDescription1.MAP Mode Fault IndicationsThese are the fault flags and messages that show on the captain or first officer map displays:\u25cfARPT MAP flag \u2013 shows when ND (Navigation Display) airport map fails\u25cfDMEL or DMER flag \u2013 shows when left or right DME (Distance Measuring Equipment) fails\u25cfHDG flag \u2013 shows when heading fails (airline selectable option)\u25cfTRK flag \u2013 shows when the track function fails (airline selectable option)\u25cfMAP flag \u2013 shows when the map function fails\u25cfRANGE DISAGREE \u2013 shows when any combination of WXR (Weather Radar), TERR, and MAP ranges disagrees\u25cfTCAS flag \u2013 shows when TCAS (Traffic Alert and Collision Avoidance System) fails\u25cfTERR flag \u2013 shows when the terrain function fails\u25cfVORL or VORR flag \u2013 shows when the left or right VOR (VHF Omnidirectional Range) fails\u25cfVSD flag \u2013 shows when the VSD (Vertical Situation Display) function fails\u25cfVSD RWY DATA flag \u2013 shows when the VSD (Vertical Situation Display) runway data fails\u25cfVSD TERR flag \u2013 shows when the VSD (Vertical Situation Display) terrain function fails\u25cfVSD VTK flag \u2013 shows when the VSD (Vertical Situation Display)VTK (Vertical Track) function fails\u25cfWXR flag \u2013 shows when the WXR (Weather Radar) fails.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE FAULT INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE FAULT INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

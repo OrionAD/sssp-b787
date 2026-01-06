@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-55-00-00a-018a-a_010-00",
+  "ata": "34",
+  "subAta": "55",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-55-00-00A-018A-A_010-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Distance Measuring Equipment System \u2013 Introduction\nSystems Description Section\n787Distance Measuring Equipment System\nIntroduction\nDescription1.PurposeThe Distance Measuring Equipment (DME) system supplies slant range (line of sight) distance between the airplane and the selected ground station.This distance data shows on the flight compartment displays. The Flight Management Function (FMF) uses DME data to calculate airplane position.2.Abbreviations and Acronyms\u25cfACP (Audio Control Panel)\u25cfADF (Automatic Direction Finder)\u25cfAGU (Audio Gateway Unit)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfBITE (Built-In-Test Equipment)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDU (Control Display Unit)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDME (Distance Measuring Equipment)\u25cfE/E (Electrical/Electronic)\u25cfECB (Electronic Circuit Breaker)\u25cfEFIS (Electronic Flight Instrument System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfFCE (Flight Control Electronics)\u25cfFM (Frequency Modulation)\u25cfFMC (Flight Management Computer)\u25cfFMF (Flight Management Function)\u25cfGLS (GNSS Landing System)\u25cfHUD (Head-Up Display)\u25cfICAO (International Civil Aviation Organization)\u25cfILS (Instrument Landing System)\u25cfLRU (Line Replaceable Unit)\u25cfMCP (Mode Control Panel)\u25cfMFD (multifunction display)\u25cfNCD (No Computed Data)\u25cfND (Navigation Display)\u25cfPFD (Primary Flight Display)\u25cfRF (Radio Frequency)\u25cfRT (Receiver-Transmitter)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSDI (Source Destination Identifier)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfTCP (Tuning Control Panel)\u25cfVHF (Very High Frequency)\u25cfVOR (VHF Omnidirectional Range).Figure\u00a01\u00a0\u00a0DISTANCE MEASURING EQUIPMENT SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DISTANCE MEASURING EQUIPMENT SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

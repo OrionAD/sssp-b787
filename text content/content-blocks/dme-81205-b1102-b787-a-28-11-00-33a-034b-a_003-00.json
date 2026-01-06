@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-33a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-33A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Access Panel \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Access Panel\nComponent Description\nDescription1.GeneralThe fuel tank access panels are composite material or titanium.All the access panels inboard of the engine strut are high impact type. The high impact panels are titanium.The high impact panels are not interchangeable from the 787-8 to the 787-9 or 787-10. The high impact panels are interchangeable between the 787-9 and 787-10.Entry to all main fuel tanks is through the lower wing skin access panels. Entry to the dry bay is from inside the center tank at rib 9.Access to the main part of the center tank is through one access panel on the aft spar, in the right wheel well. Access to the portion of the center tank that is outboard of the fuselage is through lower wing access panels.Access to the surge tank is through lower wing access panels. There are three surge tank access panels on each wing.The five most outboard access panels are structure access panels.2.Wing Dry Bay Access PanelWing dry bay access is from the inboard side of rib 9. Go through the lower wing access panels in the center tank to get to the dry bay access panel.3.Wing Section Access PanelsThe wing center section is the area between the side-of-body ribs. This access panel is on the rear spar in the right wheel well.Access to the wing section of the center fuel tank is through 10 panels in the lower wing surfaces. The first five inboard panels in each wing provide access to the center tank.These are impact-resistant access panels.Spanwise beams in the center wing section have baffle doors. To get access to each bay, you must remove the baffle door for that bay.Figure\u00a01\u00a0\u00a0FUEL TANKS - ACCESS PANEL - COMPONENT DESCRIPTION - 1\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - ACCESS PANEL - COMPONENT DESCRIPTION - 1Figure\u00a02\u00a0\u00a0FUEL TANKS - ACCESS PANEL - COMPONENT DESCRIPTION - 2\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - ACCESS PANEL - COMPONENT DESCRIPTION - 2LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

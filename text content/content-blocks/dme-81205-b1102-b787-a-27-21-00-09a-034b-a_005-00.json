@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-09a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-09A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Pedal Position Transducer \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Pedal Position Transducer\nComponent Description\nDescription1.PurposeThe rudder pedal position transducer measures rudder pedal position.2.GeneralThere is a rudder pedal position transducer on the lower housing assembly of each rudder pedal assembly.Each transducer has three RVDT (Rotary Variable Differential Transformer)s.The three RVDT (Rotary Variable Differential Transformer)s send signals to the ACE (Actuator Control Electronics) in the FCE (Flight Control Electronics) cabinet.Individual RVDT (Rotary Variable Differential Transformer)s cannot be removed and replaced individually. If faulty, the entire canister must be removed.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL POSITION TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL POSITION TRANSDUCER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL POSITION TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL POSITION TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

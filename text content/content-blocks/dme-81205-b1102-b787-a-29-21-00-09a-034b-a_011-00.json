@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-09a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-09A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RAT System - Ram Air Turbine Stow Control Panel \u2013 Component Description\nSystems Description Section\n787RAT System - Ram Air Turbine Stow Control Panel\nComponent Description\nDescription1.PurposeThe RAT (Ram Air Turbine) stow control panel has a switch that lets you retract the RAT (Ram Air Turbine).2.PurposeAccess to the panel is through the panel cover. The retract switch has a guard.Figure\u00a01\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE STOW CONTROL PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAT SYSTEM - RAM AIR TURBINE STOW CONTROL PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-08a-034b-a_011-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-08A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Heat Exchanger \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Heat Exchanger\nComponent Description\nDescription1.PurposeThe four HX (Heat Exchanger)s in the fuel tanks use the fuel to remove heat from the hydraulic fluid.2.Physical DescriptionThe HX (Heat Exchanger) uses aluminum finned tubes to transfer heat from the hydraulic fluid to the fuel. Fuel in the left and right main tanks decreases the hydraulic fluid temperature.3.Functional DescriptionThe left and right systems each contain a single fluid-to-fuel HX (Heat Exchanger) between the CD (Case Drain) filter module and the return filter module. The center system has two fluid-to-fuel HX (Heat Exchanger)s that are connected between the CD (Case Drain) filter module and the return filter module. Two HX (Heat Exchanger)s in the center system provide a controlled amount of heat to each of the two fuel tanks, rather than all heat into one fuel tank. Using an HX (Heat Exchanger) promotes longer fluid service life by limiting the temperature of the fluid.A minimum of 4869\u00a0lb (2209\u00a0kg) of fuel in both the left and right main tanks is necessary to operate the hydraulic system pumps.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - HEAT EXCHANGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

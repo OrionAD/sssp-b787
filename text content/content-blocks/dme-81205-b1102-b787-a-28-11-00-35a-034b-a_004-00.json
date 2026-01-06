@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-35a-034b-a_004-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-35A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Center Tank Purge Hole Cover \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Center Tank Purge Hole Cover\nComponent Description\nDescription1.GeneralThe center tank purge hole cover is in the wing front spar inboard of each SOB (Side of Body) rib. There are two hole covers. One is on the left side and one is on the right side. The purge holes give an opening for airflow when you purge fuel vapors from the center wing section fuel bays. The hole covers seal the purge hole for normal operations. Panels on the WTBF (Wing-to-Body Fairing) give access to the hole covers.2.Physical Description The hole cover is made of titanium material. It is attached with bolts. The hole cover must be held in its position on removal so that it does not fall into the tank. A rubber seal prevents fuel leaks.Figure\u00a01\u00a0\u00a0FUEL TANKS - CENTER TANK PURGE HOLE COVER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - CENTER TANK PURGE HOLE COVER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

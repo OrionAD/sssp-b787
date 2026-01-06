@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-70-00-03a-055c-a_011-00",
+  "ata": "49",
+  "subAta": "70",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-70-00-03A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Indicating \u2013 Component Location\nSystems Description Section\n787APU Indicating\nComponent Location\nDescription1.APU CompartmentThe APU (Auxiliary Power Unit)EGT (Exhaust Gas Temperature) thermocouples are on the APU (Auxiliary Power Unit) exhaust flange.Figure\u00a01\u00a0\u00a0APU INDICATING - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU INDICATING - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

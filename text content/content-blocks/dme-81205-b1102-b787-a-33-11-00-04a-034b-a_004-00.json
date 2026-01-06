@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-04a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination - Floodlight \u2013 Component Description\nSystems Description Section\n787Flight Compartment Illumination - Floodlight\nComponent Description\nDescription1.PurposeThe floodlights give light to these panels:\u25cfP1 left FWD (Forward) panel\u25cfP2 center FWD (Forward) panel\u25cfP3 right FWD (Forward) panel\u25cfP55 glareshield center panel\u25cfP9 FWD (Forward) aisle stand panel\u25cfP8 aft aisle stand panel.There is one floodlight for each of the FWD (Forward) panels and two floodlights for the glareshield.There is one floodlight assembly to give light for the P9 and P8 aisle stand.2.Physical DescriptionThe floodlights are LED (Light Emitting Diode) assemblies. Control of the floodlights is from the floodlight PCU (Power Control Unit) using CAN (Controller Area Network) bus digital signals.The FWD (Forward) panel and glareshield floodlights are above the FWD (Forward) panels. The aisle stand floodlight assembly is on the aft P5 overhead panel.Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT, PANEL AND GLARESHIELD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT, PANEL AND GLARESHIELD - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT, AISLE STAND - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT, AISLE STAND - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - FLOODLIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-44-00-03a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "44",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-44-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Temperature Sensing - Pack Bay Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Temperature Sensing - Pack Bay Temperature Sensor\nComponent Description\nDescription1.PurposeThe NGS (Nitrogen Generation System) pack bay temperature sensor gives the temperature in the pack area. The sensor gives protection if the pack gets too hot to cause the pack to shut down.2.GeneralDual elements monitor NGS (Nitrogen Generation System) packs for high-temperature conditions. High temperature can cause explosive fire conditions and can damage the surrounding CFRP (Carbon Fiber Reinforced Plastic) structure.The ODS (Overheat Detection System) is used along with the NGS (Nitrogen Generation System) pack bay temperature sensor for protection.The sensor sends temperature data to the NGS (Nitrogen Generation System) function in the CCS (Common Core System). When the temperature is more than 180\u00b0F (82\u00b0C), the NGS (Nitrogen Generation System) shuts down. The NGS (Nitrogen Generation System) automatically shuts down when the ODS (Overheat Detection System) temperature alarm goes off and generates an EICAS (Engine Indication and Crew Alerting System) caution message and status message.The temperature sensor is mounted above the HX (Heat Exchanger), adjacent to the airplane composite structure. The HX (Heat Exchanger) must be removed for the pack bay temperature sensor to be removed and replaced.Figure\u00a01\u00a0\u00a0TEMPERATURE SENSING - PACK BAY TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - PACK BAY TEMPERATURE SENSOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0TEMPERATURE SENSING - PACK BAY TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0TEMPERATURE SENSING - PACK BAY TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

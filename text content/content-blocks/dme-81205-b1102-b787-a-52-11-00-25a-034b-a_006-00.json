@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-25a-034b-a_006-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-25A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Programming System \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Programming System\nComponent Description\nDescription1.PurposeThe rack and pinion programming mechanism controls the orientation of the door during the translating motion in and out of the cutout.2.GeneralThe hinge mechanism controls the motion of the translating door during opening and closing. It consists of:\u25cfHinge arm\u25cfRack and pinion programming mechanism\u25cfLift column mechanism\u25cfHold-open mechanism.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR PROGRAMMING SYSTEM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR PROGRAMMING SYSTEM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

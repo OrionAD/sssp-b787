@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-25a-110a-a_006-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-25A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Map Mode Wide Format \u2013 Operation\nSystems Description Section\n787Primary Display System - Map Mode Wide Format\nOperation\nDescription1.GeneralThe map mode shows the airplane flight plan on a full 360-degree compass rose or an expanded 90-degree compass rose. The same basic data shows in both modes. The wide format uses the full MFD (Multi Function Display). Use the CTR (Center) switch on the EFIS (Electronic Flight Instrument System)/DSP (Display Select Panel) to change between the centered and expanded modes.2.Display DataThese types of data show on the map mode displays:\u25cfSelections for map, plan, and menu options\u25cfFlight plan data\u25cfWaypoint data\u25cfAirplane symbol\u25cfVOR/DME (VHF Omnidirectional Range/Distance Measuring Equipment) data/pointers\u25cfHeading/track data\u25cfGroundspeed/true airspeed data\u25cfWind speed/direction data\u25cfSystem messages such as TCAS (Traffic Alert and Collision Avoidance System), WXR (Weather Radar), and others.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE WIDE FORMAT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAP MODE WIDE FORMAT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

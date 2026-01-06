@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-37a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-37A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Modal Suppression Accelerometer \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Modal Suppression Accelerometer\nComponent Description\nDescription1.PurposeThe MSA (Modal Suppression Accelerometer)s measure the lateral and vertical movement of the fuselage to make ride quality better.2.LocationThere are two MSA (Modal Suppression Accelerometer)s in the bulk cargo compartment.3.GeneralThe MSA (Modal Suppression Accelerometer)s are used to improve ride quality. The MSA (Modal Suppression Accelerometer)s measure airplane acceleration and then transmit that data as electrical signals to the FCE (Flight Control Electronics) cabinets.The aft MSA (Modal Suppression Accelerometer)s measure lateral acceleration.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - MODAL SUPPRESSION ACCELEROMETER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - MODAL SUPPRESSION ACCELEROMETER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

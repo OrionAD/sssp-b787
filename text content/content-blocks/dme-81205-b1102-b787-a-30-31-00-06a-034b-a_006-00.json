@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-31-00-06a-034b-a_006-00",
+  "ata": "30",
+  "subAta": "31",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-31-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pitot-Static Anti-Ice System - P20T20 Probe \u2013 Component Description\nSystems Description Section\n787Pitot-Static Anti-Ice System - P20T20 Probe\nComponent Description\nDescription1.PurposeThe internal electrical heater of the P20T20 probe keeps ice off the probe.2.GeneralThe P20T20 probe has an internal heater element that makes the probe hot to keep ice off it. The heater control is from the CCS (Common Core System).Figure\u00a01\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - P20T20 PROBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC ANTI-ICE SYSTEM - P20T20 PROBE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

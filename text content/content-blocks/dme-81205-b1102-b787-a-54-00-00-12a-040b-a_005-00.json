@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-54-00-00-12a-040b-a_005-00",
+  "ata": "54",
+  "subAta": "00",
+  "system": "Nacelles/Pylons",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-54-00-00-12A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Nacelles/Pylons - Forward and Underwing Fairing Structure \u2013 General System Description\nSystems Description Section\n787Nacelles/Pylons - Forward and Underwing Fairing Structure\nGeneral System Description\nDescription1.GeneralThe forward fairing structure provides an aerodynamic enclosure for the forward section of the pylon. The forward and aft pylon fairings consist of honeycomb panels manufactured from Nomex core with graphite or fiberglass facesheets, attached to aluminum frames.Figure\u00a01\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - FORWARD AND UNDERWING FAIRING STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NACELLES - GENERAL DESCRIPTION - FORWARD AND UNDERWING FAIRING STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-20a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-20A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Fuel Feed Tubes and Shroud \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Fuel Feed Tubes and Shroud\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel feed tubes and shroud let fuel go from the left main fuel tank to the APU (Auxiliary Power Unit). The tubes or shroud also connect to these APU (Auxiliary Power Unit) fuel system components:\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump housing\u25cfAPU (Auxiliary Power Unit)DC (Direct Current) fuel pump\u25cfAPU (Auxiliary Power Unit) fuel shutoff valve\u25cfAPU (Auxiliary Power Unit) check valve\u25cfAPU (Auxiliary Power Unit) thermal relief valve\u25cfAPU (Auxiliary Power Unit) shroud drain valve\u25cfAPU (Auxiliary Power Unit) shroud drain mast.2.GeneralThe APU (Auxiliary Power Unit) fuel feed tubes go from the left main fuel tank through the center tank. Then they go through the cabin below the floor beams. The tubes continue aft, through the aft pressure bulkhead and APU (Auxiliary Power Unit) firewall to the APU (Auxiliary Power Unit).3.Physical DescriptionThe sections of the tube that are in the fuel tanks are rigid aluminum tubing. The sections of the tube that are in the wheel well are CRES (Corrosion Resistant Steel) type tubing. The sections that are in the fuselage are flexible rubber and Kevlar and are in an aluminum shroud. The shroud keeps fuel fumes out of the passenger compartment if the fuel line has a leak. The aftmost section is the APU (Auxiliary Power Unit) fuel hose. It is a Teflon-type material. Refer to the applicable ATA (Air Transport Association) engine fuel system section for more data about the APU (Auxiliary Power Unit) fuel hose.The shroud has a forward and aft drain. The forward drain is the APU (Auxiliary Power Unit) drain valve and it is usually closed. The drain valve is a tell-tale type and it lets the shroud drain and shows if there are leaks. The aft drain is open to external air through the APU (Auxiliary Power Unit) shroud drain mast on the bottom of the fuselage.Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL FEED TUBES AND SHROUD - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL FEED TUBES AND SHROUD - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

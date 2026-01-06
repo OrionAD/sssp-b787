@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-89-00-02a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "89",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-89-00-02A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat Skew Detection System - Inboard Leading Edge Slat Skew Sensor \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat Skew Detection System - Inboard Leading Edge Slat Skew Sensor\nComponent Description\nDescription1.IntroductionFour of the six LE (Leading Edge) slat skew sensors are RVDT (Rotary Variable Differential Transformer). The other two LE (Leading Edge) slat skew sensors are proximity type sensors and are part of the DMA (Detection Mechanism Assembly).2.GeneralThe RVDT (Rotary Variable Differential Transformer) skew sensors are on the inboard and outboard ends of slats 6 and 7, near the auxiliary tracks. Each RVDT (Rotary Variable Differential Transformer) has one channel.These sensors detect skew conditions of the inboard LE (Leading Edge) slats.3.Component LocationEach assembly has an RVDT (Rotary Variable Differential Transformer) sensor operated by a two-piece linkage connected to the slat auxiliary arm.The slat auxiliary arm is near the sector gear at each drive station of slats 6 and 7.4.Component DescriptionEach RVDT (Rotary Variable Differential Transformer) has these components:\u25cfSplined gear shaft\u25cfStator housing and rotor assembly\u25cfElectrical connector.Movement of the slat auxiliary track operates a linkage connected to a crank arm. The crank arm connects to the splined gear shaft. Rotary movement of the crank arm turns the splined gear shaft. The splined gear shaft of the sensor has a reduction gear ratio that connects to the stator housing and rotor assembly.The rotor assembly turns inside the stator housing. The skew linkage assembly bearing housing turns the rotor as the LE (Leading Edge) flap extends or retracts.The sensor inputs go to these FCE (Flight Control Electronics) cabinets:\u25cfSlat 6 (inboard and outboard ends) goes to FCE (Flight Control Electronics) cabinet L\u25cfSlat 7 (inboard and outboard ends) goes to FCE (Flight Control Electronics) cabinet C2.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - INBOARD LEADING EDGE SLAT SKEW SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SKEW DETECTION SYSTEM - INBOARD LEADING EDGE SLAT SKEW SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-08a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-08A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - Brake System Control Unit \u2013 Component Description\nSystems Description Section\n787Electro-Mechanical Brake Control System - Brake System Control Unit\nComponent Description\nDescription1.PurposeThe BSCU (Brake System Control Unit)s do these operations:\u25cfSupply 40V (Volts)DC (Direct Current) power to the MLG (Main Landing Gear)RDC (Remote Data Concentrator)s on the related MLG (Main Landing Gear)\u25cfEnable the EBPSU (Electric Brake Power Supply Unit) to supply \u00b1130V (Volts)DC (Direct Current) power to the EBAC (Electric Brake Actuation Controller)s\u25cfSupply brake actuation data to the EBAC (Electric Brake Actuation Controller)s for the related MLG (Main Landing Gear).2.GeneralAn inboard and outboard channel in each BSCU (Brake System Control Unit) controls the related onside MLG (Main Landing Gear) brakes. There are no direct data connections between the BSCU (Brake System Control Unit) channels. Each BSCU (Brake System Control Unit) channel sends data to the other BSCU (Brake System Control Unit) channels through the CDN (Common Data Network). Each channel sends control data to a related EBAC (Electric Brake Actuation Controller) for operation of a forward/aft wheel brake pair. The BSCU (Brake System Control Unit)s have internal software that you can load. These are the BSCU (Brake System Control Unit) control modes:\u25cfStandby \u2013 active when all other modes are inactive\u25cfNormal braking \u2013 active when brake pedal or autobrake command is greater than 0 percent\u25cfHydroplane/touchdown \u2013 releases brake if wheel speed is 50 KTS (Knots) slower than ground speed\u25cfAntiskid \u2013 reduces braking if the wheel slips\u25cfPark and adjust \u2013 active when the parking brake is set and the thrust lever is idle. Brakes are set to 50 percent\u25cfEngine run park \u2013 active when the parking brake is set and the thrust lever is above idle. Brakes are set to 100 percent\u25cfGear retract \u2013 brakes are set for 20 seconds when gear lever set to UP.\u25cfTaxi brake \u2013 applies only one brake from forward/aft pair when speed is less than 70 KTS (Knots)\u25cfTest mode \u2013 allows EBAC (Electric Brake Actuator Controller)s to establish a set brake running clearance of \u00a01/16\u00a0in. (2\u00a0mm).\u25cfAutobrake mode\u25cfSecondary antiskid modeThe BSCU (Brake System Control Unit)s are used to control the pedal brake control, parking brake, autobrake, hydroplane/touchdown protection, locked wheel protection, brake temperature, and tire pressure indication. The left BSCU (Brake System Control Unit) controls the left inboard and outboard brakes, and the right BSCU (Brake System Control Unit) controls the right inboard and outboard brakes.Each BSCU (Brake System Control Unit) contains two channels \u2013 each channel controlling an inboard or outboard wheel pair. Each BSCU (Brake System Control Unit) channel transmits brake commands to one of the four EBAC (Electric Brake Actuator Controller)s and brake enable commands to the associated EBPSU (Electric Brake Power Supply Unit)s.Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - BRAKE SYSTEM CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - BRAKE SYSTEM CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

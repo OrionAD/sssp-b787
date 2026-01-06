@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-02a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation PECS Liquid Heat Exchanger Barrier Filter \u2013 Component Description\nSystems Description Section\n787Lavatory/Galley Ventilation System - Lavatory/Galley Ventilation PECS Liquid Heat Exchanger Barrier Filter\nComponent Description\nDescription1.PurposeThe LGV (Lavatory/Galley Ventilation)PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger) barrier filter keeps unwanted material out of the lavatory/galley PECS (Power Electronics Cooling System) liquid HX (Heat Exchanger).2.GeneralThe barrier filter is upstream of the HX (Heat Exchanger). The inlet to the filter is the LGV (Lavatory/Galley Ventilation) system duct. The outlet of the filter is the HX (Heat Exchanger).Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION PECS LIQUID HEAT EXCHANGER BARRIER FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - LAVATORY/GALLEY VENTILATION PECS LIQUID HEAT EXCHANGER BARRIER FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

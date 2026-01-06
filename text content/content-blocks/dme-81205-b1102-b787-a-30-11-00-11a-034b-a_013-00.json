@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-11-00-11a-034b-a_013-00",
+  "ata": "30",
+  "subAta": "11",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-11-00-11A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wing Ice Protection System - Wing Ice Protection Controller Unit \u2013 Component Description\nSystems Description Section\n787Wing Ice Protection System - Wing Ice Protection Controller Unit\nComponent Description\nDescription1.PurposeThe WIPCU (Wing Ice Protection Controller Unit) is a card file in the aft EE (Electronic Equipment) bay. The WIPCU (Wing Ice Protection Controller Unit) gives control for the WIPS (Wing Ice Protection System) and gives indications to the DCAF (Display and Crew Alerting Function) and the OHMF (On-Board Health Management Function). The WIPCU (Wing Ice Protection Controller Unit) has a connection to the CAN (Controller Area Network) bus with these RDC (Remote Data Concentrator)s:\u25cf17\u25cf18\u25cf23.2.GeneralThe WIPCU (Wing Ice Protection Controller Unit) uses controller cards to control the power to the six zones of each of the heated slats. The WIPCU (Wing Ice Protection Controller Unit) has a sequence controller card and 24 zone controller cards. Each of the 24 zone controller cards is the same. The control data for the WIPCU (Wing Ice Protection Controller Unit) comes from the CCS (Common Core System). The sequence controller card gives symmetrical ice protection for the airplane LE (Leading Edge) slats. The sequence controller card controls the 24 zone controller cards.Each zone controller card has two channels. These control the power to two heater mat zones in corresponding areas on each wing. If a heater mat fails in one zone, the zone controller turns off the corresponding zone on the opposite wing. This provides symmetrical ice protection to prevent unequal lift on the wings.The WIPCU (Wing Ice Protection Controller Unit) also contains a power supply card. The power supply card conditions and distributes dual 28V (Volts)DC (Direct Current) power to the zone controller cards and sequence controller card for control power only. The power supply card does not give heater power to the heater mats. The dual power is for redundancy. These cards are LRM (Line Replaceable Module)s:\u25cfPower supply card\u25cfSequence controller card\u25cfZone controller cards.Figure\u00a01\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION CONTROLLER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WING ICE PROTECTION SYSTEM - WING ICE PROTECTION CONTROLLER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

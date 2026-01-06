@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-08a-042a-a_005-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-08A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Control \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Control\nDescription of Function\nDescription1.GeneralThe HLF (High Lift Function) has these three modes:\u25cfPrimary\u25cfSecondary\u25cfAlternate.2.Primary ModeIn the primary mode, the flap lever gives an analog input to the ACE (Actuator Control Electronics) modules. The ACE (Actuator Control Electronics)s convert the analog signals to digital signals and send flap lever position data to the FCM (Flight Control Module)s on the intermodule buses. The FCM (Flight Control Module)s send a position command back to the ACE (Actuator Control Electronics)s on the intermodule buses. The ACE (Actuator Control Electronics)s send the position command to the hydraulic components that set the position of TE (Trailing Edge) flaps and LE (Leading Edge) slats.The ACE (Actuator Control Electronics)s control the solenoid valves in the high lift HCM (Hydraulic Control Module). The HCM (Hydraulic Control Module) gives center hydraulic pressure to the PDU (Power Drive Unit)s that operate a torque tube (transmission shaft) and gear box system.Surface panel movement is detected by sensors that input to the EMCU (Electric Motor Control Unit) and SREU (Spoiler Remote Electronics Unit). This signal goes back to the FCE (Flight Control Electronics) cabinets for indication and fault reporting.3.Secondary ModeIn the secondary mode, control from the flap lever through the FCE (Flight Control Electronics) cabinets is the same as in the primary mode. When the speed of the high lift devices decreases sufficiently during hydraulic operation, the HLF (High Lift Function) changes to electrical operation.The ACE (Actuator Control Electronics)s in FCE (Flight Control Electronics) cabinets C2 (center 2) and L (left) send commands to the flap and slat EMCU (Electric Motor Control Unit). The PCM (Power Conditioning Module) in FCE (Flight Control Electronics) cabinets C2 and L supplies 28V (Volts)DC (Direct Current) control power to the EMCU (Electric Motor Control Unit). When commanded, the EMCU (Electric Motor Control Unit) supplies high-voltage 270V (Volts)DC (Direct Current) to the trailing edge flap and leading edge slat PDU (Power Drive Unit) electric motors and supplies 28V (Volts)DC (Direct Current) power to release the brake in the electric motors and permit operation of the flap and slat PDU (Power Drive Unit). The PDU (Power Drive Unit) then drives the flap and slat drive systems to extend or retract the leading edge surfaces and trailing edge flaps.Surface movement is detected the same as the primary mode.4.Alternate ModeIn the alternate mode, controls on the alternate flap panel give analog inputs to the ACE (Actuator Control Electronics)s in FCE (Flight Control Electronics) cabinets C2 and L. The ACE (Actuator Control Electronics)s send the position command directly to the electrical components that set the position of the TE (Trailing Edge) flaps and LE (Leading Edge) slats. Operation of the high lift system is the same as in the secondary mode except for the input from the alternate flap switches.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - CONTROL - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - CONTROL - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-12-00-04a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "12",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-12-00-04A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "PA System - Flight Crew \u2013 Operation\nSystems Description Section\n787PA System - Flight Crew\nOperation\nDescription1.GeneralYou can use one of these to make a PA (Passenger Address) call:\u25cfACP (Audio Control Panel)\u2013 flight deck\u25cfTCP (Tuning Control Panel)\u2013 flight deck\u25cfFDH (Flight Deck Handset)\u2013 flight deck\u25cfCAH (Cabin Attendant Handset)\u2013 cabin.You can use boom microphones, oxygen mask microphones, or hand microphones to make calls.2.ACP CallsYou use the ACP (Audio Control Panel) to make an all-area announcement. You use the CAB MIC switch to make calls with a microphone. To make a PA (Passenger Address) call, do these steps:\u25cfSelect the PA switch.\u25cfSelect the CAB transmitter.\u25cfPush a MIC switch.To do the highest priority PA (Passenger Address) announcement, push and hold the button above the PA switch.3.TCP CallsSelect the CAB key on a TCP (Tuning Control Panel) to see the cabin interphone menu. A speed dial menu shows predefined stations or groups of stations.These messages can show on the screen of the TCP (Tuning Control Panel):\u25cfPA IN USE\u25cfVIDEO IN USE.4.Flight Deck Handset CallsThe FDH (Flight Deck Handset) has an LCD (Liquid Crystal Display) that shows the dial codes. Push the step up/step down switch to go to the PA (Passenger Address) selection. Then use the select switch to start the call. You can also manually enter a dial code. An INVALID ENTRY message shows if an incorrect entry is made. Use the RESET switch to start a new call.Figure\u00a01\u00a0\u00a0PA SYSTEM - FLIGHT CREW - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PA SYSTEM - FLIGHT CREW - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-09a-034b-a_009-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-09A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Start Power Unit \u2013 Component Description\nSystems Description Section\n787Batteries - Start Power Unit\nComponent Description\nDescription1.PurposeThe SPU (Start Power Unit) changes 28V (Volts)DC (Direct Current) power from the APU (Auxiliary Power Unit) battery to 3-phase 115V (Volts)AC (Alternating Current) power.2.GeneralThe SPU (Start Power Unit) supplies power to the R2 ATRU (Auto Transformer Rectifier Unit) for APU (Auxiliary Power Unit) start.Figure\u00a01\u00a0\u00a0BATTERIES - START POWER UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - START POWER UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

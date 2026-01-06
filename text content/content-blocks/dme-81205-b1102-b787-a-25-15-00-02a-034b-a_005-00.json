@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-15-00-02a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "15",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-15-00-02A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Compartment Console and Lining - Observers Console \u2013 Component Description\nSystems Description Section\n787Flight Compartment Console and Lining - Observers Console\nComponent Description\nDescription1.PurposeThe flight deck observers console has a work area and holds equipment necessary for airplane operation.2.LocationThe flight deck observers console is in front of the aft flight deck bulkhead, between the first and second observer seats.3.Physical DescriptionThe observers console can have this equipment installed:\u25cfAshtray\u25cfCup holders\u25cfOxygen box\u25cfPen/pencil holders\u25cfMiscellaneous stowage\u25cfUMD (Universal Maintenance Device) and book stowage\u25cfWork table.There is a RJ-45 Ethernet connection and a power outlet at the bottom of the UMD (Universal Maintenance Device) and book stowage compartment.A UMD (Universal Maintenance Device) can be connected to the airplane through the RJ-45 connection.The power outlet can be used to supply power to a UMD (Universal Maintenance Device) or PED (Portable Electronic Device).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - OBSERVERS CONSOLE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT CONSOLE AND LINING - OBSERVERS CONSOLE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

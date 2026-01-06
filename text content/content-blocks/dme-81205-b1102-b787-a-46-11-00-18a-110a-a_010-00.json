@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-18a-110a-a_010-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-18A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Config Compare Function \u2013 Operation\nSystems Description Section\n787EFB - Config Compare Function\nOperation\nDescription1.GeneralDo this to go to the CONFIG COMPARE page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE.\u25cfSelect CONFIG COMPARE on the EFB MAINTENANCE page.2.CONFIG COMPARE PageThis function compares the LSAP (Loadable Software Airplane Part)s between the two EU (Electronic Unit)s.The two DU (Display Unit)s must be on and in operational mode to enable the CONFIG COMPARE function.When you select CONFIG COMPARE, the DU (Display Unit) will show any of these messages:\u25cfIN PROGRESS \u2013 the EFB (Electronic Flight Bag) is comparing configurations.\u25cfNO MISMATCH \u2013EU (Electronic Unit)-L (Left) and EU (Electronic Unit)-R (Right) have the same configuration.\u25cfSOFTWARE MATCH UNABLE \u2013 the EFB (Electronic Flight Bag) did not complete the procedure.\u25cfCONFIG COMPARE \u2013 the DU (Display Unit) shows the LSAP (Loadable Software Airplane Part)s that are different between the EU (Electronic Unit)s.3.No MismatchThe NO MISMATCH message shows that the installed LSAP (Loadable Software Airplane Part)s are the same for both left and right EU (Electronic Unit)s.Use the MENU LSK (Line Select Key) or BACK button to go back to the EFB MAINTENANCE page.4.Software Match UnableThe SOFTWARE MATCH UNABLE message shows if both DU (Display Unit)s are not on and set to an operational mode or if LOAD MODE is active on one DU (Display Unit).Use the MENU LSK (Line Select Key) or BACK button to go back to the EFB MAINTENANCE page.5.Config Compare ResultsThe CONFIG COMPARE page shows when there is a software mismatch between the left and right EU (Electronic Unit)s. A table with this data shows:\u25cfLSAP (Loadable Software Airplane Part)s with name\u25cfPart number\u25cfThe EU (Electronic Unit) that has the LSAP (Loadable Software Airplane Part).This table shows in alphanumerical order based on the part number.If the result shows LEFT, the LSAP (Loadable Software Airplane Part) is in the left EU (Electronic Unit) but not in the right EU (Electronic Unit). If the result shows RIGHT, the LSAP (Loadable Software Airplane Part) is in the right EU (Electronic Unit) but not in the left EU (Electronic Unit).Use the scroll bar to the right of the table to show long lists.Push PRINT ALL (LSK (Line Select Key) 8R) to send the results table to the printer.Use the MENU LSK (Line Select Key) or BACK button to go back to the EFB MAINTENANCE page.Figure\u00a01\u00a0\u00a0EFB - CONFIG COMPARE FUNCTION - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - CONFIG COMPARE FUNCTION - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

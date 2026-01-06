@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-51a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-51A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Commanded Output - PSM \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Commanded Output - PSM\nOperation\nDescription1.GeneralUse the COMMANDED OUTPUT - PASSENGER SERVICE MODULE (PSM) function to turn the discrete outputs from a specified PSM (Passenger Service Module) on and off.When you start a COMMANDED OUTPUT function, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.The screen has these indications when you select this function during normal system operation:\u25cfThe previously selected numbers show in the Zone, Column, Drop, and Port boxes.\u25cf\u201c0\u201d shows in the 5th Address box.\u25cfUp and down arrows show in the Zone, Column, Drop, and Port boxes.\u25cfThe ON button is white.\u25cfThe OFF button is white.\u25cfThe RESET ALL button is white.The indications are different for this function after you apply power to the local CAP (Cabin Attendant Panel) or to the system. The lowest number possible shows in the Zone, Column, Drop, and Port windows.NOTE:Go to the CONFIGURATION DATABASE REPORTS menu to find the discrete address.These buttons do not operate:\u25cfSAVE\u25cfPRINT.2.OperationTo start the COMMANDED OUTPUT function, do these steps:\u25cfPush the up or down arrows for the Zone, Column, Drop, and Port windows to show the applicable discrete.\u25cfPush the ON button to cause the applicable discrete to come on.\u25cfPush the OFF button to cause the applicable discrete to go off.If you push the up or down arrows for the address and the ON or OFF button is yellow, the ON or OFF button will change to white.When you push the ON button, the ON button will change to yellow. If the ON button is yellow, it does not change.When you push the OFF button, the OFF button will change to yellow. If the OFF button is yellow, it does not change.Push the RESET ALL button to reset the COMMANDED OUTPUT ports. The ON and OFF buttons turn white. If a COMMANDED OUTPUT screen shows on a different CAP (Cabin Attendant Panel), the buttons turn white on those CAP (Cabin Attendant Panel)s.The Warning - Function in Progress pop-up window shows if a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation and you push one of these buttons:\u25cfON\u25cfOFF\u25cfRESET ALL.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - COMMANDED OUTPUT - PSM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - COMMANDED OUTPUT - PSM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

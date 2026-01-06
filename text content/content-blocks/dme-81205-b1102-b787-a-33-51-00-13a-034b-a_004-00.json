@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-13a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-13A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Exit Identifier \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Exit Identifier\nComponent Description\nDescription1.PurposeThe exit identifiers show where the exits are. They give light on each side of the exit. The identifiers are near the floor to help passengers find the exits if the cabin fills with smoke or fumes.2.Physical DescriptionThe exit sign has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the module.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - EXIT IDENTIFIER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - EXIT IDENTIFIER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

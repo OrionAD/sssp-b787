@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-00a-018a-a_009-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-00A-018A-A_009-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Common Motor Start Controller System \u2013 Introduction\nSystems Description Section\n787Common Motor Start Controller System\nIntroduction\nDescription1.GeneralThe Common Motor Start Controller (CMSC) system supplies power for operations that other airplanes use pneumatic bleed air systems for power.It supplies variable frequency, variable voltage Alternating Current (AC) power for these:\u25cfAirplane systems\u25cfMain Engine Start (MES) operation\u25cfAuxiliary Power Unit (APU) start operation.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAES (APU Engine Start)\u25cfAGCU (APU Generator Control Unit)\u25cfAPU (Auxiliary Power Unit)\u25cfASG (APU Starter Generator)\u25cfAUTO (Automatic)\u25cfATRU (Auto Transformer Rectifier Unit)\u25cfATRUC (Autotransformer Rectifier Unit Contactor)\u25cfATU (Autotransformer Unit)\u25cfBPCU (Bus Power Control Unit)\u25cfCAC (Cabin Air Compressor)\u25cfCAN (Controller Area Network)\u25cfCAPT (Captain)\u25cfCC (CAC Contactor)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCMSC (Common Motor Start Controller)\u25cfCNGC (CAC Nitrogen Generation Contactor)\u25cfDC (Direct Current)\u25cfECS (Environmental Control System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfEEC (Engine Electronic Controller)\u25cfEMP (Electric Motor Pump)\u25cfENG (Engine)\u25cfERS (Earth Reference System)\u25cfEXT (External)\u25cfF/O (First Officer)\u25cfFQMS (Fuel Quantity Management System)\u25cfGCU (Generator Control Unit)\u25cfGFI (Ground Fault Interrupter)\u25cfGNR (Generator Neutral Relay)\u25cfHD (Hydraulic Demand)\u25cfHVDC (High Voltage DC)\u25cfHNGC (Hydraulic Nitrogen Generation Contactor)\u25cfHYDIF (Hydraulic Interface Function)\u25cfIGBT (Insulated Gate Bipolar Transistor)\u25cfKVA (Kilovolt Amperes)\u25cfLRU (Line Replaceable Unit)\u25cfMC (Motor Controller)\u25cfMES (Main Engine Start)\u25cfNEA (Nitrogen Enriched Air)\u25cfNGC (Nitrogen Generation Contactor)\u25cfNGS (Nitrogen Generation System)\u25cfOJ (Override/Jettison)\u25cfOJMC (Override/Jettison Pump Motor Controller)\u25cfPCU (Pack Control Unit)\u25cfPECS (Power Electronics Cooling System)\u25cfRAF (Ram Air Fan)\u25cfRDC (Remote Data Concentrator)\u25cfRFC (Ram Fan Contactor)\u25cfRFCL (Ram Fan Contactor Left)\u25cfRFCR (Ram Fan Contactor Right)\u25cfRFMC (Ram Fan Motor Controller)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSC (Start Contactor)\u25cfSPU (Start Power Unit)\u25cfTRU (Transformer Rectifier Unit)\u25cfV (Volts)\u25cfVFSG (Variable Frequency Starter Generator).Figure\u00a01\u00a0\u00a0COMMON MOTOR START CONTROLLER SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON MOTOR START CONTROLLER SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

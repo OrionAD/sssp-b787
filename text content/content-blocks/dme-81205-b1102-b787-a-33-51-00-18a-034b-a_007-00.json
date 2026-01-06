@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-18a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-18A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Flight Deck Emergency Light \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Flight Deck Emergency Light\nComponent Description\nDescription1.PurposeThe emergency lights give light in the flight deck if normal power is lost. The flight deck emergency lights give light to the crew escape door and emergency egress escape reel compartment.2.Physical DescriptionThe emergency lights are in these areas:\u25cfDome lights\u25cfEmergency egress hatch\u25cfEmergency egress escape reel stowage compartment.The CAPT (Captain) aft and F/O (First Officer) forward dome lights are emergency escape lights. If normal power is lost, the WELS (Wireless Emergency Lighting System) gives battery power to show light from the CAPT (Captain) aft and F/O (First Officer) forward dome lights.The CAPT (Captain) aft and F/O (First Officer) forward dome lights have LED (Light Emitting Diode) assemblies that show light using only WELS (Wireless Emergency Lighting System) battery power. These lights are different from the CAPT (Captain) forward and F/O (First Officer) aft dome lights.3.Emergency Egress LightsThe two emergency egress lights are in these locations:\u25cfNear the crew escape door\u25cfOn the top left hand side of the reel stowage box.The two emergency egress lights are the same.The two emergency egress lights show white light. The emergency egress lights use LED (Light Emitting Diode)s. If the LED (Light Emitting Diode)s fail, you must replace the assembly.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - FLIGHT DECK EMERGENCY LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - FLIGHT DECK EMERGENCY LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

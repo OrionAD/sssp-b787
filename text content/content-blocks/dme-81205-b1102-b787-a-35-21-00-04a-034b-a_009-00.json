@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-04a-034b-a_009-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System - Passenger Service Unit Oxygen Controller \u2013 Component Description\nSystems Description Section\n787Passenger Oxygen System - Passenger Service Unit Oxygen Controller\nComponent Description\nDescription1.PurposeThe PSU (Passenger Service Unit) oxygen controller does these functions:\u25cfOpens the PSU (Passenger Service Unit) door to let the oxygen mask deploy\u25cfSupplies power to the cylinder pyrotechnic initiator assembly\u25cfControls the flow rate of the oxygen\u25cfControls the flow and test LED (Light Emitting Diode) on the PSU (Passenger Service Unit).2.GeneralEach PSU (Passenger Service Unit) has an oxygen controller. Normally, there is no electrical power to the oxygen controller.The oxygen controller is powered during these events:\u25cfCabin depressurization (cabin altitude above 15,000\u00a0ft (4572\u00a0m))\u25cfP5 PASS OXY switch activated during flight\u25cfMaintenance tests.When activated, the HA (Hosted Application) sends a command over the CDN (Common Data Network) to the SPDU (Secondary Power Distribution Unit)s and RPDU (Remote Power Distribution Unit)s to apply power to the oxygen controller. The controller uses data from the CDN (Common Data Network) to open the PSU (Passenger Service Unit) door latch and deploy the oxygen masks.The controller uses breath sensors to sense when the first breath occurs. This first breath causes the pyrotechnic initiator device to operate and release oxygen into the distribution manifold. The controller uses solenoid control valves to supply pulses of oxygen at the correct pressure for the cabin altitude when the user inhales in the mask. The quantity of oxygen supplied is a function of the length of the pulse. The pulse is adjusted by the HA (Hosted Application) according to cabin altitude data. If no cabin altitude data is available, the oxygen will default to a pre-programmed pulse duration to deliver oxygen equivalent to 25,000\u00a0ft (7620\u00a0m) cabin altitude. The controller can supply oxygen for one to six masks.The controller sends data to the LED (Light Emitting Diode) indicators to show oxygen flow for each mask. 3.Built-In TestThe controller receives the BIT (Built-In-Test) start data from the CDN (Common Data Network). The test starts on command as a maintenance activity from the CMCF (Central Maintenance Computing Function). The BIT (Built-In-Test) does checks and sends this data to the CCS (Common Core System):\u25cfPart and serial number\u25cfSoftware version\u25cfPower inputs (3)\u25cfDoor latch continuity \u25cfPyrotechnic initiator continuity\u25cfSolenoid valves continuity\u25cfPCB (Printed Circuit Board) and microprocessor internal functionality.The oxygen controller finds if the mask is being used and oxygen flows to the mask. These things happen:\u25cfA breath switch is cycled at least every 10 seconds\u25cfA small positive pressure is sensed at the breath switch within 10 milliseconds after a user takes a breath\u25cfAn LED (Light Emitting Diode) shows that a pulse of oxygen was delivered.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

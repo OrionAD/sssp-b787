@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-04a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-04A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Stabilizer Greenband \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Stabilizer Greenband\nOperation\nDescription1.GeneralThe stabilizer greenband indication shows the range of safe stabilizer positions for a takeoff. The indication shows on the EICAS (Engine Indication and Crew Alerting System). The DCAF (Display and Crew Alerting Function) calculates the correct stabilizer greenband position. The inputs that the DCAF (Display and Crew Alerting Function) uses to calculate the stabilizer greenband are the aircraft gross weight and the CG (Center of Gravity). You enter these inputs in the FMF (Flight Management Function).The indication is a CVG (Continuously Variable Greenband). The dimension and position of the greenband indication changes with the aircraft takeoff load.2.IndicationsThese stabilizer greenband indications show:\u25cfStabilizer trim position\u25cfFMF (Flight Management Function)-calculated stabilizer trim target\u25cfGreenband.The stabilizer trim position shows in increments of 0.25 from 0.25 to 16.75 units. If the stabilizer trim pointer is in the greenband, these indications are green:\u25cfCurrent stabilizer trim position\u25cfBox around the current stabilizer trim position\u25cfStabilizer trim pointer.If the stabilizer trim pointer is not in the greenband, or if all the passenger doors are not closed, these indications are white:\u25cfCurrent stabilizer trim position\u25cfBox around the current stabilizer trim position\u25cfStabilizer trim pointer.The FMF (Flight Management Function)-calculated stabilizer trim target shows as a magenta number. If this data is not available or is not valid, the indication does not show.If stabilizer position data is not valid or if the stabilizer does not operate, an amber box with an X in it shows. An amber pointer shows the last known stabilizer position.The greenband shows the allowable takeoff trim range based on airplane gross weight and CG (Center of Gravity). The greenband can show from 0 to 13.75 units. At power-up, the default greenband shows (4 to 9 units). When you put in a valid CG (Center of Gravity) and weight data and you put in a V1 or you accept a V1, the greenband indication changes from the default display to the calculated greenband. If greenband data is invalid or is not available, the default greenband shows.3.OperationDuring the preflight procedure, you move the stabilizer until the stabilizer trim position is equal to the FMF (Flight Management Function)-calculated trim position. The stabilizer trim pointer must also be in the greenband for a takeoff. If the trim target that the FMF (Flight Management Function) calculates is not in the greenband, the magenta trim target does not show.4.Alert IndicationsAn EICAS (Engine Indication and Crew Alerting System) advisory message shows during these conditions:\u25cfCalculated greenband disagrees with the validation signal from the nose gear pressure transducers\u25cfNose gear pressure transducer data has a failure or is invalid.After takeoff, the stabilizer trim indication does not show in these situations:\u25cf60 seconds after takeoff\u25cfGear up for 10 seconds.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STABILIZER GREENBAND - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - STABILIZER GREENBAND - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

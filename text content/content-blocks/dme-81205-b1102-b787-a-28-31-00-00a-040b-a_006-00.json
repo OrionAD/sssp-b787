@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-00a-040b-a_006-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-00A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System \u2013 General System Description\nSystems Description Section\n787Fuel Jettison System\nGeneral System Description\nDescription1.Components and InterfacesThe fuel jettison system has these components:\u25cfFuel jettison nozzle valves (2)\u25cfFuel jettison isolation valves (2)\u25cfFuel jettison isolation check valves (2).The fuel jettison system interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFQMS (Fuel Quantity Management System) function.The fuel jettison system also interfaces with the defuel/isolation valves in the defueling system.2.System DescriptionOperation of the fuel jettison system is with the FCP (Fuel Control Panel). FCP (Fuel Control Panel) selections control the system for these functions:\u25cfOperate the fuel boost pumps and the OJ (Override/Jettison) pumps\u25cfArm the fuel jettison system\u25cfSet the fuel jettison mode.These selections go to the FQMS (Fuel Quantity Management System) function. The FQMS (Fuel Quantity Management System) function does these fuel jettison functions:\u25cfJettison fuel to a set level\u25cfCalculate the fuel quantity to remain after jettison\u25cfFault detection and annunciation.You also use the FCP (Fuel Control Panel) to operate the fuel jettison nozzle valves, but the FQMS (Fuel Quantity Management System) function does not control the valves. The nozzle valves are controlled directly by the nozzle switches on the FCP (Fuel Control Panel). Only valve position feedback data goes through the FQMS (Fuel Quantity Management System) function.The FQMS (Fuel Quantity Management System) function also prevents these conditions:\u25cfFuel jettison with the airplane on the ground\u25cfFuel jettison to less than a minimum (reserve) value\u25cfFuel imbalance.During the fuel jettison operation, the fuel jettison isolation valve and the defuel/isolation valve open. Then pressurized fuel in the engine fuel feed manifold goes to the refuel/jettison manifold. The fuel in the refuel/jettison manifold then goes to the fuel jettison nozzle valves. When the valves are open, pressurized fuel goes overboard through the fuel jettison tubes and jettison nozzles.The fuel jettison isolation check valves prevent flow back to the OJ (Override/Jettison) pumps.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

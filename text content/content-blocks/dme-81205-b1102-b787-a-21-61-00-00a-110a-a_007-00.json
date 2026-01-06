@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-00a-110a-a_007-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-00A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System \u2013 Operation\nSystems Description Section\n787Zone Temperature Control System\nOperation\nDescription1.GeneralTarget temperature selection for the flight deck is set by the FLT DECK TEMP control switch on the P5 AIR CONDITIONING panel. A master temperature selection for the passenger cabin is set by the CABIN TEMP control switch on the P5 AIR CONDITIONING panel. The master temperature is for the four passenger cabin zones. The temperature in each zone is adjustable in a range above and below the master temperature at the CAP (Cabin Attendant Panel).2.P5 AIR CONDITIONING PanelThe FLT DECK TEMP and CABIN TEMP control switches on the AIR CONDITIONING panel are used to select the temperature in the flight deck and the passenger cabin master temperatures. The temperature selection shows on the AIR synoptic page for the flight deck as a target temperature. The temperature selection for the cabin compartment shows in one location on the top of the AIR synoptic page. This is the master temperature for the passenger zones. The CAP (Cabin Attendant Panel) is used to make temperature selections for each zone around the master temperature. The temperature range for FLT DECK TEMP and CABIN TEMP is 65\u00b0F to 85\u00b0F (18\u00b0C to 29\u00b0C).3.Cabin Attendant PanelThe CABIN TEMPERATURE control page of the CAP (Cabin Attendant Panel) lets you select the temperature in the four passenger zones. The control page shows cabin temperature data in three sections: SELECT AREA, STATUS, and AREA CONTROL.SELECT AREA shows a green highlight to indicate which area is being controlled. Only one area can be controlled at a time.STATUS shows the actual and target temperatures for each passenger area (zone).AREA CONTROL shows the actual temperature of the selected area in degrees F and degrees C. TARGET TEMPERATURE CONTROL soft keys increase and decrease the target temperature. The target temperature shows between the warmer and cooler soft keys. Each cabin zone temperature can be adjusted \u00b15\u00b0F/\u00b13\u00b0C from the master temperature. When no areas are selected, no red temperature reading or target temperature will show.The RESET TO DEFAULT soft key resets the target temperature of the selected zone to the master temperature.4.Head-Down DisplayThe HDD (Head-Down Display) gives an AIR synoptic display that shows the target and actual temperatures in the four passenger zones and the flight deck. The AIR synoptic page shows by selecting the SYS switch on the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel). There are EICAS (Engine Indication and Crew Alerting System) status messages that show for defective conditions in the temperature control system.Maintenance pages show operational and functional data for the air conditioning system and the zone temperature control subsystem. This is the data that shows for the zone temperature control subsystem:\u25cfMaster temperature\u25cfZone temperature\u25cfTarget temperature\u25cfDuct temperature\u25cfHeat (percent trim valve open)\u25cfA1 and B1 temperature control zone in-line heaters ON/OFF conditions.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

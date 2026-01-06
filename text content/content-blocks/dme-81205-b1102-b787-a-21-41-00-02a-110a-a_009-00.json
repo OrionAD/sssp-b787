@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-41-00-02a-110a-a_009-00",
+  "ata": "21",
+  "subAta": "41",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-41-00-02A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Heating System \u2013 Operation\nSystems Description Section\n787Crew Rest Area Heating System\nOperation\nDescription1.GeneralA crew rest gets temperature-controlled air from the zone D supply duct. A supply valve opens to let the air go into the crew rest through its supply system, which has an in-line heater. The heater increases the temperature of the supply air to the crew rest. A temperature sensor is in the crew rest and another is in the supply duct downstream of the heater. The CCS (Common Core System) uses data from the ambient temperature sensor and compares it to the temperature selection data from the crew rest's temperature selector control panel. The CCS (Common Core System) uses this data to calculate control the electrical power to the heater to increase the temperature of the air out of the heater.2.Crew Rest Temperature ControlThe crew rest has a temperature selector control panel on the wall of the entrance enclosure. This panel is used to control the temperature in the crew rest. The temperature can be set between 60\u00b0F (16\u00b0C) and 80\u00b0F (27\u00b0C) by selecting the warmer or cooler arrows on the panel. The selected temperature shows and will momentarily flash after warmer or cooler arrows are pushed. You can change between C (Celsius) and F (Fahrenheit) temperature units. Each push of the C/F button will toggle the selected temperature display between C (Celsius) and F (Fahrenheit) temperature units.Each bunk has an individual airflow outlet to help control individual temperatures in those areas.3.Head-Down DisplayThe HDD (Head-Down Display) maintenance pages show operation and functional data for the air conditioning system and the heating subsystem. This is the overhead crew rest heating subsystem data:\u25cfSupply valve position\u25cfHeater supply temperature\u25cfHeater status\u25cfHeater outlet temperature\u25cfHeater selected temperature\u25cfExhaust valve position.Figure\u00a01\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA HEATING SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

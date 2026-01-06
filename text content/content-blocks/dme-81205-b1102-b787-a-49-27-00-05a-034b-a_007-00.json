@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-05a-034b-a_007-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-05A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - APU Oil Pump De-Prime Valve \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - APU Oil Pump De-Prime Valve\nComponent Description\nDescription1.PurposeWhen the oil is cold, it is very thick. This makes the ASG (APU Starter Generator) work too hard when it turns the APU (Auxiliary Power Unit) for the start. The APU (Auxiliary Power Unit) oil pump de-prime valve opens to keep oil from the oil pump. The oil goes back to the oil pump inlet. The de-prime valve also opens during the APU (Auxiliary Power Unit) shutdown. This helps the oil go back to the sump.2.GeneralAn electrical solenoid operates the APU (Auxiliary Power Unit) de-prime valve. During the APU (Auxiliary Power Unit) start, the solenoid opens the de-prime valve if the temperature of the oil is less than 20\u00b0F (-7\u00b0C). When the de-prime valve opens, oil does not go to the oil pump. Only APU (Auxiliary Power Unit) gearbox air goes to the pump. After the APU (Auxiliary Power Unit) starts, the de-prime valve closes. Then oil can go to the pump. During the APU (Auxiliary Power Unit) shutdown, the valve opens again and only gearbox air goes to the pump. The de-prime valve opens when the APUC (Auxiliary Power Unit Controller) is in the shutdown condition. It stays energized for 80 seconds. For a normal shutdown, the APUC (Auxiliary Power Unit Controller) is in the shutdown condition after the cooldown period. For a protective shutdown, there is no cooldown. Thus, the de-prime valve opens immediately. This helps the oil go back to the sump. This decreases the drag on the ASG (APU Starter Generator) for the subsequent start.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PUMP DE-PRIME VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - APU OIL PUMP DE-PRIME VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

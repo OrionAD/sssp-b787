@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-01a-018a-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-01A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Fuselage \u2013 Introduction\nSystems Description Section\n787Fuselage\nIntroduction\nDescription1.GeneralThe fuselage structure provides a pressure boundary for the cabin and provides a means to carry payload.The 787 fuselage consists of an upper lobe and a lower lobe separated by the passenger floor. The upper radius is 113\u00a0in. (287\u00a0cm) and the lower radius is 110\u00a0in. (279\u00a0cm).The fuselage between body STA (Station) 132.5 and STA (Station) 2195 is fabricated from CFRP (Carbon Fiber Reinforced Plastic) skins and co-cured longitudinal stringers as well as CFRP (Carbon Fiber Reinforced Plastic) frames, bulkheads, and floor beams. Local reinforcements are provided around cutouts for doors, window, nose, and MLG (Main Landing Gear) wheel well and various other locations for cutouts and local load introduction.The loads due to internal pressure are applied to the fuselage between the bulkheads at STA (Station) 132.5 and 1878.Figure\u00a01\u00a0\u00a0FUSELAGE - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

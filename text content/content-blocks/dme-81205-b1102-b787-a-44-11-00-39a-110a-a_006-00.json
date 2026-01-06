@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-39a-110a-a_006-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-39A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - CSSC - Discretes \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Tests - Engineering Test - Input/Output Monitor - CSSC - Discretes\nOperation\nDescription1.GeneralThe ENGINEERING TESTS - INPUT/OUTPUT MONITOR - CSS CONTROLLER (CSSC) - DISCRETES function shows the condition of discrete data from the CSSC (Cabin Services System Controller).The screen has two columns. The DESCRIPTION column is a list of the input and output ports. The STATE column shows the condition of the port.The Warning - Function in Progress pop-up window shows if you start the INPUT/OUTPUT MONITOR function and a different CAP (Cabin Attendant Panel) has the LAMPS TEST function in operation.The function starts in the RUN mode.2.Run ModeThese are the indications when the RUN mode starts:\u25cf\u201c0\u201d shows in the Zone, Column, Drop, Port, and 5th Address boxes.\u25cfThe data updates.\u25cfThe FREEZE button operates.\u25cfThe status indicator is green.These buttons do not operate during the RUN mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.Push the FREEZE button to start the FREEZE mode.3.Freeze ModeThese are the indications when the FREEZE mode starts:\u25cf\u201c0\u201d shows in the Zone, Column, Drop, Port, and 5th Address boxes.\u25cfThe data does not change.\u25cfThe FREEZE button does not operate.\u25cfThe status indicator is gray.These buttons operate during the FREEZE mode:\u25cfSAVE\u25cfPRINT\u25cfRUN.4.Scroll OperationThe up and down scroll arrows operate in the two modes.The list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfIf the list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfIf the list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - CSSC - DISCRETES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TESTS - ENGINEERING TEST - INPUT /OUTPUT MONITOR - CSSC - DISCRETES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

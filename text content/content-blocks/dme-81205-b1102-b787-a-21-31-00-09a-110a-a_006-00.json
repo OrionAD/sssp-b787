@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-09a-110a-a_006-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-09A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System - Maintenance Page \u2013 Operation\nSystems Description Section\n787Cabin Pressure Control System - Maintenance Page\nOperation\nDescription1.GeneralThe cabin pressurization maintenance page shows operational and functional data for cabin pressurization. The page shows related airplane and flight data. Operational and functional data shows for the two channels of each VCU (Valve Control Unit). At the top of the page, the mode of control for cabin pressurization shows either AUTO or MAN. At the bottom of the display page, the OFV (Outflow Valve) position and total pack flow show.The OFV (Outflow Valve) position display is in percentage of open units.The cabin pressurization maintenance page BACKUP OFV POSN is the current manual position (shows also in AUTO mode).The cabin pressurization maintenance page also shows the RSU (Remote Sensor Unit) pressure data (PC REMOTE).Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - MAINTENANCE PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - MAINTENANCE PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

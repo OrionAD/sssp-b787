@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-05a-034b-a_011-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-05A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Thrust Management System - Auto Throttle Disconnect Switch \u2013 Component Description\nSystems Description Section\n787Thrust Management System - Auto Throttle Disconnect Switch\nComponent Description\nDescription1.PurposeUse the A/T (Auto throttle) disconnect switches to cause the A/T (Auto throttle) to disconnect. There are two A/T (Auto throttle) disconnect switches.The first push of an A/T (Auto throttle) disconnect switch causes these conditions:\u25cfA/T (Auto throttle) disconnects A/T (Auto throttle)\u25cfCaution alert.A second push of an A/T (Auto throttle) disconnect switch cancels the alert.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - AUTO THROTTLE DISCONNECT SWITCH\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - AUTO THROTTLE DISCONNECT SWITCHLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

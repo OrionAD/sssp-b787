@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-31-00-05a-034b-a_013-00",
+  "ata": "31",
+  "subAta": "31",
+  "system": "Indicating & Recording",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-31-00-05A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Recorder System - Underwater Locator Beacon \u2013 Component Description\nSystems Description Section\n787Flight Recorder System - Underwater Locator Beacon\nComponent Description\nDescription1.PurposeThe ULB (Underwater Locator Beacon) sends out acoustic pulses to help people find the airplane if it crashes in the water. The water activates the ULB (Underwater Locator Beacon) and causes it to start to transmit.The ULB (Underwater Locator Beacon) gets power from a 9.6V (Volts) battery. If the battery is not used, its expected service life is 6 years.There is a ULB (Underwater Locator Beacon) on each FR (Flight Recorder).2.GeneralThe ULB (Underwater Locator Beacon) does these functions:\u25cfOperates to a depth of 20,000\u00a0ft (6\u00a0km)\u25cfHas a detection range of 12,000\u00a0ft (3.7\u00a0km).\u25cfOperates for 30 days under water.\u25cfSends out a 37.5 kHz (kilohertz) signal at a rate of 1 pulse per second.Figure\u00a01\u00a0\u00a0FLIGHT RECORDER SYSTEM - UNDERWATER LOCATOR BEACON - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT RECORDER SYSTEM - UNDERWATER LOCATOR BEACON - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

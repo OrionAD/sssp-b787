@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-21-00-00a-110a-a_008-00",
+  "ata": "29",
+  "subAta": "21",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-21-00-00A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Ram Air Turbine System \u2013 Operation\nSystems Description Section\n787Ram Air Turbine System\nOperation\nDescription1.GeneralThe RAT (Ram Air Turbine) has a two-bladed propeller that turns a lower gearbox and driveshaft. An upper gearbox drives the electrical generator and a hydraulic pump when the RAT (Ram Air Turbine) extends into the airstream. Extension of the RAT (Ram Air Turbine) can be automatic or manual.2.Controls and IndicationsThese RAT (Ram Air Turbine) controls and related indications are on the HYDRAULIC control panel on the P5 panel:\u25cfRAM AIR TURBINE switch \u2013 momentary guarded switch that manually releases the RAT (Ram Air Turbine)\u25cfRAM AIR TURBINE PRESS (pressure) indication \u2013 comes on when the RAT (Ram Air Turbine) is supplying hydraulic pressure (more than 2,000 PSIG (Pounds per Square Inch Gauge))\u25cfRAM AIR TURBINE UNLKD (unlocked) indication \u2013 comes on when the RAT (Ram Air Turbine) is not up and locked.Figure\u00a01\u00a0\u00a0RAM AIR TURBINE SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RAM AIR TURBINE SYSTEM - OPERATIONFigure\u00a02\u00a0\u00a0RAM AIR TURBINE SYSTEM - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RAM AIR TURBINE SYSTEM - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

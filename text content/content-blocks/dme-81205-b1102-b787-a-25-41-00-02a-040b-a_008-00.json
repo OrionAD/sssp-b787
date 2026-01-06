@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-41-00-02a-040b-a_008-00",
+  "ata": "25",
+  "subAta": "41",
+  "system": "Equipment & Furnishings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-41-00-02A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Lavatory \u2013 General System Description\nSystems Description Section\n787Lavatory\nGeneral System Description\nDescription1.GeneralThere are different lavatory configurations in the passenger cabin. Lavatories can be at fixed locations or at different locations in the inboard and outboard adaptable zones.There are four types of lavatories:\u25cfStandard lavatory\u25cfPremium lavatory: larger than standard lavatory and has more functions for first class and business class passengers\u25cfWheelchair-accessible lavatory: lets passengers with reduced mobility move a wheelchair into the lavatory and close the door\u25cfSpace saving lavatory: small lavatory that gives more cabin space for seats or other monuments.2.InterfacesThese are typical lavatory interfaces:\u25cfElectrical power system\u25cfLights and speakers\u25cfOxygen system\u25cfSmoke detector and fire extinguisher\u25cfVentilation system\u25cfWater and waste system.The water and waste interface connections go into the lavatory through the floor panel. The other interface connections go into the lavatory through the ceiling panel.3.System DescriptionLavatories receive 115V (Volts)AC (Alternating Current) (right or left AC (Alternating Current) bus) and 28V (Volts)DC (Direct Current) (right or left DC (Direct Current) bus) from different RPDU (Remote Power Distribution Unit)s. Typically, lavatories on the right side of the passenger cabin connect to the right AC (Alternating Current) and DC (Direct Current) buses, and lavatories on the left side connect to the left AC (Alternating Current) and DC (Direct Current) buses.There are inboard lavatories and outboard lavatories. The door of each lavatory can be unlocked from the passenger compartment side.Each lavatory is attached to the seat tracks on the floor. It is also attached to the airplane structure with support rods. The lavatory module goes through a PED (Passenger Entry Door) for installation or removal.Figure\u00a01\u00a0\u00a0LAVATORY - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-10-00-24a-018a-a_013-00",
+  "ata": "38",
+  "subAta": "10",
+  "system": "Water/Waste",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-10-00-24A-018A-A_013-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Potable Water System \u2013 Introduction\nSystems Description Section\n787Potable Water System\nIntroduction\nDescription1.PurposeThe potable water system supplies water to different areas:\u25cfFlight deck humidifier \u25cfOverhead crew rest humidifier\u25cfLavatory sinks and toilets\u25cfGalleys.2.Abbreviations and Acronyms\u25cfATA (Air Transport Association)\u25cfAAPS (Ambient Absolute Pressure Sensor)\u25cfCAP (Cabin Attendant Panel)\u25cfCSS (Cabin Services System)\u25cfCFRP (Carbon Fiber Reinforced Plastic)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCTRL (Control)\u25cfCAN (Controller Area Network)\u25cfECU (Electronic Control Unit)\u25cfFCA (Flush Control Assembly)\u25cfFCU (Flush Control Unit)\u25cfFWD (Forward)\u25cfGWDU (Galley Waste Disposal Unit)\u25cfGPM (Gallons Per Minute)\u25cfGWIV (Gray Water Interface Valve)\u25cfGBST (Ground Based Software Tool)\u25cfGSE (Ground Support Equipment)\u25cfHAPS (Hydrostatic Absolute Pressure Sensor)\u25cfLED (Light Emitting Diode)\u25cfLRU (Line Replaceable Unit)\u25cfLSAP (Loadable Software Airplane Part)\u25cfMSQI (Mode Select Quantity Indicator)\u25cfMOV (Motor Operated Valve)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSEL (Select)\u25cfSOV (Shutoff Valve)\u25cfSTA (Station)\u25cfUV (Ultraviolet)\u25cfVLV (Valve).Figure\u00a01\u00a0\u00a0POTABLE WATER SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POTABLE WATER SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

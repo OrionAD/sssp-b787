@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-29-00-03a-034b-a_007-00",
+  "ata": "21",
+  "subAta": "29",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-29-00-03A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Rest Area Air Distribution System - OFAR Exhaust Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Crew Rest Area Air Distribution System - OFAR Exhaust Shutoff Valve\nComponent Description\nDescription1.PurposeThe OFAR (Overhead Flight Attendant Rest) exhaust SOV (Shutoff Valve) opens to remove smoke from the OFAR (Overhead Flight Attendant Rest).2.GeneralThe OFAR (Overhead Flight Attendant Rest) exhaust SOV (Shutoff Valve) opens to connect the crew rest air supply duct to the LGV (Lavatory/Galley Ventilation) duct. This condition lets the LGV (Lavatory/Galley Ventilation) fan pull smoke and air from the OFAR (Overhead Flight Attendant Rest) to the area near the aft outflow valve and out of the airplane. The closed position is the normal condition for the SOV (Shutoff Valve). When the smoke detector senses smoke in the OFAR (Overhead Flight Attendant Rest), the CCS (Common Core System) sends control data to the exhaust SOV (Shutoff Valve) to open. At the same time, the CCS (Common Core System) sends control data to the air supply SOV (Shutoff Valve) to close.Figure\u00a01\u00a0\u00a0CREW REST AREA AIR DISTRIBUTION SYSTEM - OFAR EXHAUST SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW REST AREA AIR DISTRIBUTION SYSTEM - OFAR EXHAUST SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

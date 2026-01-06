@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-23-00-00a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "23",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-23-00-00A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Cabin Conditioned Air Distribution - Cabin Air Supply Ducts \u2013 Component Description\nSystems Description Section\n787Passenger Cabin Conditioned Air Distribution - Cabin Air Supply Ducts\nComponent Description\nDescription1.GeneralIn the cabin area, the system moves conditioned air to the passenger cabin from the ducts in the lower lobe area.The system has these components in the cabin area:\u25cf Risers\u25cfOverhead cabin air supply distribution ducts\u25cfCabin air supply distribution outlets.2.RiserThere are risers for each passenger cabin temperature control zone. The risers connect the conditioned air ducts in the lower lobe area to conditioned air ducts above the passenger cabin ceiling. To decrease noise, each riser has round ducts that have insulation over them. The risers are identified by the zone that they give air to.These are the risers:\u25cfZone A, on the left\u25cfZone B, on the right\u25cfZone C, on the right\u25cfZone D, on the left.3.Overhead Cabin Air Supply Distribution DuctsThe overhead distribution ducts connect the risers to the conditioned air outlet ducts. The ducts have different sizes and shapes. Insulation on the ducts decrease noise and the collection of water on the outside of the ducts.The ducts interface with these systems:\u25cfUpper recirculation system\u25cfOFCR (Overhead Flight Crew Rest)\u25cfOFAR (Overhead Flight Attendant Rest)\u25cfGalley.4.Cabin Air Supply Distribution OutletsThere are four air outlet ducts for each passenger cabin temperature control zone. Each zone has one duct above and one duct below the overhead stowage bins. The air outlet ducts control the flow of conditioned air into the passenger cabin zones.Figure\u00a01\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - CABIN AIR SUPPLY DUCTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER CABIN CONDITIONED AIR DISTRIBUTION - CABIN AIR SUPPLY DUCTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

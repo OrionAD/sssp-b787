@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-07a-034b-a_009-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-07A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Pump Filter \u2013 Component Description\nSystems Description Section\n787FCAC System - Pump Filter\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning) pump filter cleans the CRU (Cargo Refrigeration Unit) condenser cooling fluid when it leaves the pump and flows through the cooling system.2.GeneralThe FCAC (Forward Cargo Air Conditioning) pump filter is part of the FCAC (Forward Cargo Air Conditioning) pump package.Figure\u00a01\u00a0\u00a0FCAC SYSTEM - PUMP FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - PUMP FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-00a-055c-a_002-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-00A-055C-A_002-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System \u2013 Component Location\nSystems Description Section\n787Crown Dehumidification System\nComponent Location\nDescription1.Mid Passenger Crown AreaThese components are in the mid passenger crown area:\u25cfForward zonal dryer\u25cfForward zonal dryer air filter\u25cfForward zonal dryer controller\u25cfForward zonal electric heater\u25cfForward zonal electric fan.2.Aft Passenger Crown AreaThese components are in the aft passenger crown area:\u25cfAft zonal dryer\u25cfAft zonal dryer air filter\u25cfAft zonal dryer controller\u25cfAft zonal electric heater\u25cfAft zonal electric fan.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

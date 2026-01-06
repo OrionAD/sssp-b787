@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-41-00-03a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "41",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-41-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FQIS - Fuel Height Sensor \u2013 Component Description\nSystems Description Section\n787FQIS - Fuel Height Sensor\nComponent Description\nDescription1.PurposeThe FHS (Fuel Height Sensor)s determine the height of the fuel in each fuel tank. The FQDC (Fuel Quantity Data Concentrator)s give an excitation signal to the FHS (Fuel Height Sensor)s and receive the signal from the FHS (Fuel Height Sensor)s to determine fuel weight.2.Physical DescriptionThere are 14 FHS (Fuel Height Sensor)s in each wing tank and 9 in the center tank.The FHS (Fuel Height Sensor)s are two-tube, AC (Alternating Current) capacitance fuel sensors. The capacitance measured at the tank units is related to fuel height.The capacitive elements are tubes, with the air space replaced by the measured fuel. The plates of the capacitor are the ID (Inside Diameter) of the outer tube and the OD (Outside Diameter) of the inner tube.The FQDC (Fuel Quantity Data Concentrator) gives an excitation signal to the outer tube. This is the low impedance (LO-Z) signal. The FQDC (Fuel Quantity Data Concentrator) receives the signal from the inner tube. This is the high impedance (HI-Z) signal.The FHS (Fuel Height Sensor)s have different wiring from each unit from the LO-Z and HI-Z connections to the FQDC (Fuel Quantity Data Concentrator).Figure\u00a01\u00a0\u00a0FQIS - FUEL HEIGHT SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FQIS - FUEL HEIGHT SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

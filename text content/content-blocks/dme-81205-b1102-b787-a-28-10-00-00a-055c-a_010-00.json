@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-10-00-00a-055c-a_010-00",
+  "ata": "28",
+  "subAta": "10",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-10-00-00A-055C-A_010-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Fuel Storage \u2013 Component Location\nSystems Description Section\n787Fuel Storage\nComponent Location\nDescription1.WingThese fuel tank components are in the two wing main tanks and the center fuel tank:\u25cfMain tank access panels\u25cfCenter tank purge hole covers\u25cfCenter tank access panels\u25cfSurge tank access panels\u25cfWing dry bay access panels\u25cfFuel sump drain valves\u25cfBaffle rib check valves.The fuel vent system components are in the wing main tanks and the center fuel tank:\u25cfFuel vent tubes, fittings, and couplings\u25cfFuel vent float valves\u25cfFuel vent drain valves\u25cfSurge tank pressure relief valves\u25cfSurge tank drain check valves\u25cfWing dry bay flame arrestor\u25cfSurge tank vent flame arrestors\u25cfFuel vent crossflow check valves.2.Right WingThe fuel vent crossflow check valves are in the right wing at rib 32.3.Bottom FuselageThe center tank purge hole covers are on either side of the forward spar between the side-of-body ribs.Figure\u00a01\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATIONFigure\u00a03\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL STORAGE - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

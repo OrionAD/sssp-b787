@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-40a-110a-a_013-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-40A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Special Functions Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Special Functions Dialog Box\nOperation\nDescription1.GeneralThe SPECIAL FUNCTIONS selection gives access to airplane systems that have unusual maintenance functions.Many ATA (Air Transport Association) systems and LRU (Line Replaceable Unit)s have special conditions that cause more dialog boxes to show before the function starts. The types of dialog boxes include these:\u25cfPrecondition\u25cfInhibit\u25cfInterference\u25cfInteractive\u25cfMenu abort.When you complete all conditions, the special function display shows status and instructions for the special function.2.SPECIAL FUNCTIONS Dialog BoxThe SPECIAL FUNCTIONS dialog box has these features:\u25cfTitle\u25cfSELECT ATA SYSTEM list box\u25cfSELECT FUNCTION list box\u25cfButtons.3.SELECT ATA List BoxThe SELECT ATA list box shows the airplane systems in ATA (Air Transport Association) sequence. Select an ATA (Air Transport Association) system for the functions for that ATA (Air Transport Association) to become available.4.SELECT FUNCTION List BoxThe SELECT FUNCTION list box has all the LRU (Line Replaceable Unit)s in the ATA (Air Transport Association) that have a special function available.5.ButtonsThe CONTINUE button is available when you select an LRU (Line Replaceable Unit) with a special function.Push the CONTINUE button to show the precondition dialog box above the ground test selection dialog box for the selected special function.Push the HELP button to show the Help dialog box for the SPECIAL FUNCTIONS dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Select GO BACK to close the SPECIAL FUNCTIONS dialog box and to go back to the previous display.Figure\u00a01\u00a0\u00a0CMCF - SPECIAL FUNCTIONS DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - SPECIAL FUNCTIONS DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

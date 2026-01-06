@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-02a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Inlet Deflector Door Actuator \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Inlet Deflector Door Actuator\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) inlet deflector door actuator moves the deflector door to the deployed or to the retracted position.2.GeneralThe deflector door actuator has a mechanical connection to the deflector door. The actuator arm moves the door to one of three positions:\u25cfDeployed\u25cfPre-position (50 percent deployed)\u25cfRetracted.Control of the actuator is from the PCU (Pack Control Unit). The PCU (Pack Control Unit) uses data from the CCS (Common Core System) to calculate control of the actuator.If the actuator has a loss of power or a control signal failure, the actuator will stay in the last commanded position. If the door fails in the full open position, flight loads on the door will cause the actuator to back drive to a retracted position.A fixed link lets the actuator be locked in a full extended or retracted position.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CAC INLET DEFLECTOR DOOR ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CAC INLET DEFLECTOR DOOR ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

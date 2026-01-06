@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-18-00-00a-042a-a_006-00",
+  "ata": "29",
+  "subAta": "18",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-18-00-00A-042A-A_006-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Ground Servicing System \u2013 Description of Function\nSystems Description Section\n787Ground Servicing System\nDescription of Function\nDescription1.GeneralThe hydraulic ground servicing system components are located in the aft bulkhead on the right main gear wheel well. The ground servicing station is used to service all three hydraulic systems at one location.2.Functional DescriptionA four-position reservoir fill selector valve selects one of the hydraulic systems for servicing. A lever on the valve controls the selector valve position. A reservoir fill LP (Low-Pressure) check valve connects the selector valve to the return side of the selected hydraulic system.You set the selector valve to the OFF position after servicing.A switch on the reservoir fill selector valve sends a discrete signal in relation to the selected hydraulic system to a RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the data to the HYDIF (Hydraulic Interface Function) through the CDN (Common Data Network). The HYDIF (Hydraulic Interface Function) sends the data back to the RDC (Remote Data Concentrator) and sends the data to the reservoir fill remote quantity indicator to show the reservoir fluid quantity. An analog pointer on the indicator shows the reservoir quantity. The indicator shows the reservoir quantity from 0.00 to 1.20.The airplane must have electrical power connected so that the CCR (Common Computing Resource) cabinets have power to permit HYDIF (Hydraulic Interface Function) operations. This is needed to use the quantity indicator.A pressure fill connection can receive pressurized hydraulic fluid from a ground service cart. The connection has a cover when it is not in use.The reservoir fill manual pump lets you fill the hydraulic systems manually. You use the pump handle to operate the manual pump. The manual pump suction hose connects on one end to the manual pump. The other end of the hose goes in the hydraulic fluid container. When the hose is not in use, you put the suction end in a protective cover.The reservoir fill filter module removes contamination from the hydraulic fluid before the fluid goes into the hydraulic systems.LINE 15, 22 PRE B787-81205-SB290032-00;\nFigure\u00a01\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)LINE 15, 22 POST-001~POST-999 B787-81205-SB290032-00;\nFigure\u00a02\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - MAIN HYDRAULIC SYSTEMS (29-10)LINE 15, 22;LINE 15, 22 PRE B787-81205-SB290032-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB290032-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-10-00-00a-018a-a_006-00",
+  "ata": "26",
+  "subAta": "10",
+  "system": "Fire Protection",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-10-00-00A-018A-A_006-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Detection \u2013 Introduction\nSystems Description Section\n787Detection\nIntroduction\nDescription1.PurposeThe fire detection system monitors various areas and systems to detect smoke, overheat, or fire conditions and give alert indications to the flight crew.Figure\u00a01\u00a0\u00a0DETECTION - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DETECTION - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

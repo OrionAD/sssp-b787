@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-37a-110a-a_008-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-37A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - Engage Inhibit/Removal \u2013 Operation\nSystems Description Section\n787AFDS - Engage Inhibit/Removal\nOperation\nDescription1.GeneralThe conditions shown here apply to faults in the AFDS (Autopilot Flight Director System) and PFCF (Primary Flight Control Function). The tables show the sensor components that cause the AFF (Autoflight Function) to disengage during these conditions:\u25cfEngaged\u25cfInhibit engagement if it is not engaged during cruise or autoland conditions2.Engage InhibitIf the engage inhibit signal is true, the AFF (Autoflight Function) cannot engage. If you try to engage the AFF (Autoflight Function), the AFDS (Autopilot Flight Director System) sends a disengage warning to the caution and warning system.Conditions that cause an engage inhibit signal also supply AFDS (Autopilot Flight Director System) status and warning messages.3.Engage RemovalIf the engage removal signal is true, the AFDS (Autopilot Flight Director System) does these:\u25cfRemoves the engage requests to the PFCF (Primary Flight Control Function)\u25cfDisengages all backdrive actuators\u25cfSends a disengage warning to caution and warning system.Conditions that cause an engage removal also cause AFDS (Autopilot Flight Director System) status or warning messages.Figure\u00a01\u00a0\u00a0AFDS - ENGAGE INHIBIT/REMOVAL - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - ENGAGE INHIBIT/REMOVAL - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

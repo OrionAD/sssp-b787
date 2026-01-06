@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-00a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-00A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires - Nose Wheel Spin Brake \u2013 Component Description\nSystems Description Section\n787Wheels, Brakes, and Tires - Nose Wheel Spin Brake\nComponent Description\nDescription1.PurposeThe nose wheel spin brakes stop movement of the nose wheels when the NLG (Nose Landing Gear) retracts into the wheel well.Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - NOSE WHEEL SPIN BRAKE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - NOSE WHEEL SPIN BRAKE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

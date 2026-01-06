@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-19a-110a-a_006-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-19A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Ground Tests Precondition Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Ground Tests Precondition Dialog Box\nOperation\nDescription1.Test TitleThe test title shows the test name from the selection you make on the ground test selection dialog box.2.Test DescriptionThe test description tells you about the test.3.Precondition ListThe precondition list gives procedures for you to do before you start the test.4.ButtonsPush the CONTINUE button to cause these conditions to occur:\u25cfClose the ground test selection dialog box, if it is open\u25cfClose the precondition dialog box \u25cfThe test display to show.Push the REPORT DATA button to show the report dialog box.Figure\u00a01\u00a0\u00a0CMCF - GROUND TESTS PRECONDITION DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - GROUND TESTS PRECONDITION DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

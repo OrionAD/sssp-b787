@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-07a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System - Galley Ventilation Filter \u2013 Component Description\nSystems Description Section\n787Lavatory/Galley Ventilation System - Galley Ventilation Filter\nComponent Description\nDescription1.GeneralThere are two galley ventilation filters above the forward galley location, three at the middle galley locations, and four at the aft galley location.Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - GALLEY VENTILATION FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - GALLEY VENTILATION FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

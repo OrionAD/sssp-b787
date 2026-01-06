@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-04a-034b-a_011-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "HF Communication System - HF Communication Antenna \u2013 Component Description\nSystems Description Section\n787HF Communication System - HF Communication Antenna\nComponent Description\nDescription1.PurposeThe HF (High Frequency) antenna transmits and receives RF (Radio Frequency) signals in the HF (High Frequency) range.The HF (High Frequency) antenna is part of the leading edge of the vertical stabilizer. It has a fiberglass-aluminum bonded leading edge surface. A fluoroelastomeric anti-static coating helps prevent wind erosion and decreases static noise.Figure\u00a01\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - HF COMMUNICATION ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

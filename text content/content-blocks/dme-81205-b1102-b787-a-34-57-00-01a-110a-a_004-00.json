@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-57-00-01a-110a-a_004-00",
+  "ata": "34",
+  "subAta": "57",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-57-00-01A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ADF System - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787ADF System - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.TestDuring a LRU (Line Replaceable Unit) replacement test from the CMCF (Central Maintenance Computing Function) ground tests, the antenna control removes power to the antenna amplifiers of the ADF (Automatic Direction Finder) antenna so that no RF (Radio Frequency) signals go to the receiver circuits. A test RF (Radio Frequency) replaces the antenna RF (Radio Frequency) input and the receiver sends the signal through its internal circuits. Test results show on the PFD (Primary Flight Display) mini-map.2.Built-in-Test EquipmentThe ADF (Automatic Direction Finder) receiver has BITE (Built-In-Test Equipment). The BITE (Built-In-Test Equipment) can find and show faults that can occur in the LRU (Line Replaceable Unit)s. The BITE (Built-In-Test Equipment) has these characteristics:\u25cfOperates continuously during flight\u25cfAutomatically tests for intermittent and steady state failures\u25cfDetects intermittent and steady state failures\u25cfRecords intermittent and steady state failures.These faults are grouped by flight legs.The ADF (Automatic Direction Finder) receiver transmits fault information to the CMCF (Central Maintenance Computing Function).Internal failures, which are flight critical, cause the ADF (Automatic Direction Finder) receiver to output fail warning data to cause an ADF (Automatic Direction Finder) flag.The ADF (Automatic Direction Finder) receiver stores a log of all faults it finds in a NVM (Non Volatile Memory).Figure\u00a01\u00a0\u00a0ADF SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADF SYSTEM - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-37-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "37",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-37-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Lights \u2013 Component Location\nSystems Description Section\n787Cargo Compartment Lights\nComponent Location\nDescription1.GeneralThese are the types of cargo compartment lights:\u25cfInterior cargo compartment lights\u25cfExterior cargo compartment lights\u25cfCargo loading lights.2.Interior LightsThere are interior cargo compartment lights in the ceilings of these compartments:\u25cfThe FWD (Forward) cargo compartment (12)\u25cfThe aft cargo compartment (10)\u25cfThe bulk cargo compartment (3).There is one interior cargo compartment light on the aft sill of the bulk cargo compartment door opening.There are light switches for control in these locations:\u25cfThe cargo door control panel\u25cfThe cargo door sill area.3.Exterior LightsThese cargo lights are on the right side of the fuselage:\u25cfExterior FWD (Forward) cargo compartment light\u25cfExterior aft cargo compartment light.There is a light switch for control in the cargo door control panel.These cargo lights are on the left side of the fuselage:\u25cfFWD (Forward) exterior bulk cargo compartment light\u25cfAft exterior bulk cargo compartment light.There is a light switch for control in the cargo door sill area.4.Cargo Loading LightsThe cargo loading lights are on these:\u25cfThe FWD (Forward) cargo door\u25cfThe aft cargo door.The FWD (Forward) and aft cargo loading lights are on the inside of the door. When the door is open, light shows on the loading area in front of the cargo compartment.There is a switch on the cargo door control panel. The switch controls the exterior lights.There is a switch on the FWD (Forward) wall of the bulk cargo door area. The switch controls the interior lights.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

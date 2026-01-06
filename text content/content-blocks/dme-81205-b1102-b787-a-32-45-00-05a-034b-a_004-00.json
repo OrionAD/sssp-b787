@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-45-00-05a-034b-a_004-00",
+  "ata": "32",
+  "subAta": "45",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-45-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Wheels, Brakes, and Tires - Nose Landing Gear Wheel and Tire Assembly \u2013 Component Description\nSystems Description Section\n787Wheels, Brakes, and Tires - Nose Landing Gear Wheel and Tire Assembly\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) wheel and tire assembly turns to let the airplane move on the ground.2.GeneralThe NLG (Nose Landing Gear) wheel has an inboard half and an outboard half that attach together with bolts. Each wheel has an inboard and an outboard bearing.These parts are on the NLG (Nose Landing Gear) wheel and tire assembly:\u25cfTire inflation valve\u25cfOverpressure relief valve\u25cfTire pressure sensor.3.Tire Inflation ValveThe tire inflation valve holds pressure in the tire and permits servicing.4.Overpressure Relief ValveThe overpressure relief valve is provided to prevent wheel failure and/or tire burst that may result from too much pressure in the wheel and tire assembly.5.Tire Pressure SensorA wireless tire pressure sensor is installed in each NLG (Nose Landing Gear) wheel. An ARDC (Axle Remote Data Concentrator) is installed on the end of each axle. The ARDC (Axle Remote Data Concentrator) transmits an interrogator signal to the pressure sensor. The tire pressure sensor uses the interrogator signal to transmit data back to the ARDC (Axle Remote Data Concentrator).The ARDC (Axle Remote Data Concentrator) provides the wireless power to the tire pressure sensor by inductive coupling. The ARDC (Axle Remote Data Concentrator) transmits an interrogation signal that consists of a low-power RF (Radio Frequency) signal that induces a voltage in the coil within the tire pressure sensor.A passive temperature sensor is in the tire pressure sensor. The ARDC (Axle Remote Data Concentrator) uses the temperature information to correct the tire pressure for the ambient temperature changes.Note: 787-8 nose wheel tires are not interchangeable with 787-9 airplanes.Figure\u00a01\u00a0\u00a0WHEELS, BRAKES, AND TIRES - NOSE LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS, BRAKES, AND TIRES - NOSE LANDING GEAR WHEEL AND TIRE ASSEMBLY - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0WHEELS AND BRAKE SYSTEM - FUNCTIONAL DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0WHEELS AND BRAKE SYSTEM - FUNCTIONAL DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

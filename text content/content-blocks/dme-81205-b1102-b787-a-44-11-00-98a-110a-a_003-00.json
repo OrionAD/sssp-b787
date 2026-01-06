@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-98a-110a-a_003-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-98A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Controls \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Controls\nOperation\nDescription1.Cabin Temperature DisplayThe CABIN TEMPERATURE control page of the CAP (Cabin Attendant Panel) lets you select the temperature in the four passenger zones. The control page shows the target and actual temperatures. Control symbols show on the display to make zone and target temperature selections.The CAP (Cabin Attendant Panel) can control temperature to 5F (3C) more than or less than the master temperature set on the P5 AIR CONDITIONING panel.2.Cabin Occupant DisplayThe CAP (Cabin Attendant Panel) has controls for the entry of the number of people in the cabin (passengers and cabin crew). This helps to decrease the necessary levels of conditioned air from the air conditioning system and its electrical load on the airplane.The data link system can automatically enter the occupant count.Airflow is 0.55\u00a0lb (0.25\u00a0kg)/minute per person.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN CONTROLS - CABIN TEMPERATURE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN CONTROLS - CABIN TEMPERATURE - OPERATIONFigure\u00a02\u00a0\u00a0CSS - CAP - CABIN CONTROLS - CABIN OCCUPANTS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN CONTROLS - CABIN OCCUPANTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

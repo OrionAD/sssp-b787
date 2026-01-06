@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-14-00-05a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "14",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-14-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NGS Air Conditioning - Overboard Exhaust Port \u2013 Component Description\nSystems Description Section\n787NGS Air Conditioning - Overboard Exhaust Port\nComponent Description\nDescription1.IntroductionThe NGS (Nitrogen Generation System) ram air overboard exhaust lets this air leave the airplane:\u25cfHX (Heat Exchanger) exhaust\u25cfMDC (Motor Driven Compressor) motor cooling exhaust\u25cfOEA (Oxygen Enriched Air) exhaust.The exhaust outlet is an elliptical-shaped opening in a lower right wing-to-body fairing panel.2.GeneralThe ram air overboard exhaust outlet connects to the ram exhaust muffler flange with fasteners.3.DescriptionThe overboard exhaust is a rectangular-shaped metal plate. The plate attaches to the wing-to-body fairing panel with fasteners.The overboard exhaust port connects to the ram exhaust muffler flange with fasteners. A gasket is on the mating surface between the muffler and the exhaust port.The plate protects the composite fairing panel from high heat damage.NOTE:A placard is stenciled on the fairing panel, near the overboard exhaust port. The placard warns of high temperature heat.4.OperationWhen NGS (Nitrogen Generation System) is on, hot air comes out of the HX (Heat Exchanger) and motor cooling overboard exhaust port.Warm OEA (Oxygen Enriched Air) comes out of the ASM (Air Separation Module) overboard exhaust port.Figure\u00a01\u00a0\u00a0NGS AIR CONDITIONING - OVERBOARD EXHAUST PORT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - OVERBOARD EXHAUST PORT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

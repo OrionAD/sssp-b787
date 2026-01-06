@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-00-00-00a-040b-a_010-00",
+  "ata": "29",
+  "subAta": "00",
+  "system": "Hydraulic Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-00-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Hydraulic Power \u2013 General System Description\nSystems Description Section\n787Hydraulic Power\nGeneral System Description\nDescription1.GeneralThe hydraulic power system has these subsystems:\u25cfMain hydraulic systems\u25cfRAT (Ram Air Turbine) system\u25cfHydraulic indicating system\u25cfGround servicing system.Three hydraulic systems supply pressurized hydraulic fluid to power these airplane systems:\u25cfFlight controls\u25cfLanding gear actuation\u25cfNWS (Nose Wheel Steering)\u25cfHigh lift devices\u25cfT/R (Thrust Reverser)s.2.Main Hydraulic SystemsThe three hydraulic systems are controlled by the hydraulic control panel on the P5 panel and the HYDIF (Hydraulic Interface Function) hosted in the CCR (Common Computing Resource) cabinets. Each hydraulic system has a reservoir and two or more pumps. Each of the hydraulic systems supplies 5,000 PSI (Pounds per Square Inch) (4,940 PSI (Pounds per Square Inch)\u00b1250 PSI (Pounds per Square Inch)) of hydraulic pressure to the user systems.3.Ram Air Turbine SystemThe RAT (Ram Air Turbine) supplies an alternate source of hydraulic power to operate the primary flight controls. The RAT (Ram Air Turbine) also supplies backup electrical power.4.Hydraulic Indicating SystemThe hydraulic indicating system shows hydraulic system indications in the flight compartment. Indications show on the EICAS (Engine Indication and Crew Alerting System), synoptic, maintenance, and status pages. The hydraulic control panel has fault indicators. The HYDIF (Hydraulic Interface Function) receives input from the system sensors. The HYDIF (Hydraulic Interface Function) sends indication data to the CCR (Common Computing Resource) and the hydraulic control panel.5.Ground Servicing SystemA ground service station lets all three hydraulic reservoirs be serviced from one location.Figure\u00a01\u00a0\u00a0HYDRAULIC POWER - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC POWER - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - HYDRAULIC POWER (29-00)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - HYDRAULIC POWER (29-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

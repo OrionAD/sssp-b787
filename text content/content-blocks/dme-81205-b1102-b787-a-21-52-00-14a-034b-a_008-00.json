@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-14a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-14A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Compact Mixer \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Compact Mixer\nComponent Description\nDescription1.PurposeThe compact mixer mixes air from the lower recirculation fan with conditioned air from the air conditioning pack.2.GeneralEach air conditioning pack uses a compact mixer. The compact mixer is forward of the ACM (Air Cycle Machine). The compact mixer receives air from these three sources:\u25cfThe associated lower recirculation system\u25cfAir conditioning pack (ACM (Air Cycle Machine) or ABV (Air Cycle Machine Bypass Valve))\u25cfTrim air from the associated flight deck zone trim valve.There are two outlets of the compact mixer. One outlet is a mixture of recirculation air and pack air for the passenger compartment distribution system. The other outlet is a mix of pack air and flight deck trim air. This is for the flight deck distribution system.There is no external control for the compact mixer.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPACT MIXER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPACT MIXER - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPACT MIXER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - COMPACT MIXER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

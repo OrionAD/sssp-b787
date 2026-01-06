@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-17-00-01a-042a-a_003-00",
+  "ata": "26",
+  "subAta": "17",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-17-00-01A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Wheel Well Fire Detection System \u2013 Description of Function\nSystems Description Section\n787Wheel Well Fire Detection System\nDescription of Function\nDescription1.GeneralThe WWFDS (Wheel Well Fire Detection System) control function is a hosted application in the CCR (Common Computing Resource) cabinets that monitors the six dual-element fire detectors that are in each MLG (Main Landing Gear) wheel well.2.Functional DescriptionThe WWFDS (Wheel Well Fire Detection System) control function monitors the MLG (Main Landing Gear) temperature sensors and sends signals to the DCAF (Display and Crew Alerting Function) if there is a failure or if the sensors detect a fire or overheat condition.There are six dual-element fire detectors in each MLG (Main Landing Gear) wheel well. A minimum of two elements above the same axle must sense the fire/overheat condition.\u25cfThe two elements can be on the same sensor or on different sensors above the same wheel axle. If a fire condition is detected, the WWFDS (Wheel Well Fire Detection System) control function activates the wheel well fire or overheat indications.\u25cfThe flight crew checklist calls for the landing gear to be extended. This action attempts to cool the wheel well or extinguish the fire.After takeoff or during the initial climb, the WWFDS (Wheel Well Fire Detection System) control function sends a command to the flight control electronics cabinet to set a small opening in spoilers number 6 and 9 when the temperature in the wheel well is more than 140\u00b0F (60\u00b0C). The small openings in the spoilers pull air from a small gap in the left and right MLG (Main Landing Gear) body doors through the MLG (Main Landing Gear) wheel wells and cool the components.If the WWFDS (Wheel Well Fire Detection System) senses a fire condition, these are the flight deck indications:\u25cfAural fire bell sounds\u25cfMaster warning lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.If the WWFDS (Wheel Well Fire Detection System) senses an overheat condition, these are the flight deck indications:\u25cfAural caution message sounds\u25cfMaster caution lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows.An advisory message shows on the EICAS (Engine Indication and Crew Alerting System) display if there is a failure or loss of the left or right WWFDS (Wheel Well Fire Detection System) and the FIRE/OVHT test switch is pushed.If the wheel well temperature is more than 375\u00b0F (191\u00b0C) or if the temperature is more than 275\u00b0F (135\u00b0C) and the detected rise in temperature is more than 2\u00b0F per second, the WWFDS (Wheel Well Fire Detection System) control function activates a fire condition.If the wheel well temperature is more than 220\u00b0F (104\u00b0C) for 1 minute during the first 20 minutes of flight or more than 190\u00b0F (88\u00b0C) during the second 20 minutes of flight, the WWFDS (Wheel Well Fire Detection System) control function activates an overheat condition.The WWFDS (Wheel Well Fire Detection System) control function will send the signal to the flight control electronics cabinet to set a small opening in spoilers number 6 and 9 when the temperature in the wheel well is more than 140\u00b0F (60\u00b0C). The small openings in the spoilers pull air from a small gap in the left and right MLG (Main Landing Gear) body doors. The air flows through the MLG (Main Landing Gear) wheel wells and cools the components.Figure\u00a01\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WHEEL WELL FIRE DETECTION SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

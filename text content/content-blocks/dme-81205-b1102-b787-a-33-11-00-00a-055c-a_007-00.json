@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-11-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "11",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-11-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Flight Compartment Illumination \u2013 Component Location\nSystems Description Section\n787Flight Compartment Illumination\nComponent Location\nDescription1.ControlsThese panels have controls for the flight compartment illumination system:\u25cfHEATERS panel on P13\u25cfHEATERS panel on P14\u25cfCAPT (Captain) glareshield panel (P7)\u25cfF/O (First Officer) glareshield panel (P7)\u25cfPassenger signs (PASS SIGNS) panel on P5\u25cfANTI-ICE panel on P5\u25cfOBS AUDIO (OBS (Observer) audio) panel on P8\u25cfAISLE STAND PNL/FLOOD panel on P8.These controls are on the HEATERS panels on P13 and P14:\u25cfWORK TABLE\u25cfForward PNL/FLOOD\u25cfCHART.The MAP light control is on these panels:\u25cfCAPT (Captain) glareshield (P7)\u25cfF/O (First Officer) glareshield (P7).These controls are on the passenger signs (PASS SIGNS) panel on P5:\u25cfOVHD PANEL (OVHD (Overhead) panel)\u25cfGLARESHIELD PNL/FLOOD\u25cfDOME\u25cfSTORM\u25cfMASTER BRIGHT (brightness).The IND LTS TEST (MD&T (Master Dim And Test)) control is on the ANTI-ICE panel on P5.These controls are on the aft aisle stand (P8):\u25cfFLOOR LIGHTS\u25cfOBS AUDIO\u25cfAISLE STAND PNL/FLOOD.2.Power Control UnitsThe Miscellaneous Light PCU (Power Control Unit) is in the CAPT (Captain) side of the forward pedestal.The right CAN (Controller Area Network)PCU (Power Control Unit) is in the F/O (First Officer) side of the forward pedestal.The CAN (Controller Area Network) overhead PCU (Power Control Unit) is in the aft right corner of the overhead panel (P5).Figure\u00a01\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT COMPARTMENT ILLUMINATION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

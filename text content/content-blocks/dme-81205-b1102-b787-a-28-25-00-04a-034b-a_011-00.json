@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-04a-034b-a_011-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Fuel Shutoff Valve Actuator \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Fuel Shutoff Valve Actuator\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) fuel SOV (Shutoff Valve) actuator moves the APU (Auxiliary Power Unit) fuel SOV (Shutoff Valve).2.GeneralThe actuator attaches to the SOV (Shutoff Valve) with an adapter. The actuator turns the SOV (Shutoff Valve) through the adapter, which turns the driveshaft.The actuator gets open and close signals from the APUC (Auxiliary Power Unit Controller). The valve actuator can also get a close signal from the APU (Auxiliary Power Unit) fire switches on the P40 and P5 panels.3.Physical DescriptionThe actuator is a 28V (Volts)DC (Direct Current) motor, on the rear spar in the left MLG (Main Landing Gear) wheel well. You can replace the actuator without defueling the fuel tank.The actuator moves 90 degrees from open to close. Switches in the actuator give open and close position data. The actuator attaches to the actuator adapter with a V-band clamp. Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU FUEL SHUTOFF VALVE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

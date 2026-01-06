@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-19a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-19A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft EE Cooling Supply Flow/Temperature Sensor \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft EE Cooling Supply Flow/Temperature Sensor\nComponent Description\nDescription1.PurposeThe aft EE (Electronic Equipment) cooling supply F/T (Flow/Temperature) sensor senses if there is airflow and measures the air temperature in the EE (Electronic Equipment) cooling system duct.2.GeneralThere are two F/T (Flow/Temperature) sensors in the aft EE (Electronic Equipment) cooling supply system. They are at two locations on the supply duct with their sense element in the airstream. The sensors get a 30-second BIT (Built-In-Test) when each flight completes. This makes sure that the sensors can measure the zero flow condition.To measure airflow, the sensor uses an electronic bridge. One leg of the bridge has a temperature-sensitive device in it. The sensor measures flow rate by the quantity of heat it must add by electrical current to cause the temperature-sensitive device to balance the bridge. The data of the quantity of necessary electrical current goes to the CCS (Common Core System) as data for it to refer to a software flow curve to calculate the flow rate.On the ground, an EICAS (Engine Indication and Crew Alerting System) advisory message will show and the ground crew call horn operates if the aft EE (Electronic Equipment) cooling flow/temp sensors detect high temps or low flow for more than 6 minutes.Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SUPPLY FLOW/TEMPERATURE SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SUPPLY FLOW/TEMPERATURE SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

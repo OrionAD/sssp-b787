@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-00-00-03a-110a-a_007-00",
+  "ata": "32",
+  "subAta": "00",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-00-00-03A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Landing Gear - Doors \u2013 Operation\nSystems Description Section\n787Landing Gear - Doors\nOperation\nDescription1.P56 SwitchesThe P56 panel (aft of the right MWW (Main Wheel Well) on the bottom fuselage) has these momentary switches for operation of MLG (Main Landing Gear) and NLG (Nose Landing Gear) doors on the ground:\u25cfARM DOORS switch\u25cfALL DOORS OPEN/MLG DOORS CLOSE switch (center position off).The ARM DOORS switch arms operation of the ALL DOORS OPEN/MLG DOORS CLOSE switch. The ALL DOORS OPEN position releases the MLG (Main Landing Gear) body doors and the NLG (Nose Landing Gear) forward doors to fall open. The MLG DOORS CLOSE position closes the MLG (Main Landing Gear) body doors if center hydraulic pressure is on.2.P40 SwitchesThe P40 panel (aft side of the NLG (Nose Landing Gear) shock strut) has these momentary NLG DOORS switches to close the NLG (Nose Landing Gear) forward doors on the ground:\u25cfARM switch\u25cfCLOSE switch.The ARM switch arms operation of the CLOSE switch. The CLOSE switch closes the NLG (Nose Landing Gear) forward doors if center hydraulic pressure is on.3.Stow/Safe Handle on the Door Safety Valve ModulesThe right MLG (Main Landing Gear) door safety valve module is in the P56 panel. The left MLG (Main Landing Gear) door safety valve module is in the P57 panel (aft of the left MWW (Main Wheel Well) on the bottom fuselage). The NLG (Nose Landing Gear) door safety valve module is in the NLG (Nose Landing Gear) wheel well on the left aft bulkhead. Each of these modules has a STOW/SAFE handle. When the handle is in the SAFE position, hydraulic pressure cannot close the related landing gear doors. This safeties the doors for ground maintenance in the wheel wells. When the handle is in the STOW position, the landing gear doors can operate normally.4.Unsafe LightsUnsafe lights in the nose and the two MLG (Main Landing Gear) wheel wells show that the landing gear doors can close if hydraulic power is on. The light goes off when the related door safety valve module handle is in the SAFE position. The P40, P56, and P57 panels each have a momentary UNSAFE LIGHT PRESS TO TEST switch for the light in the related wheel well.5.EICAS DisplayThe landing gear indication shows above the flaps indication on the right side of the EICAS (Engine Indication and Crew Alerting System) display. The normal indication shows gear operation with one box for up, down, or transit conditions. Landing gear door operation on the ground causes an indication of three boxes to show, one for each gear. A white box shows for no landing gear data.6.Landing Gear SynopticThe landing gear synoptic shows door indications for each landing gear. Normal indications show the doors closed or not closed. A white box shows for no landing gear door data.Figure\u00a01\u00a0\u00a0LANDING GEAR - DOORS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR - DOORS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

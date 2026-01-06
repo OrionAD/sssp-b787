@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-21-00-03a-040b-a_008-00",
+  "ata": "23",
+  "subAta": "21",
+  "system": "Communications",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-21-00-03A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Selective Calling (SELCAL) System \u2013 General System Description\nSystems Description Section\n787Selective Calling (SELCAL) System\nGeneral System Description\nDescription1.GeneralThe SELCAL (Selective Calling) system uses a coded transmission with a specific code assigned to an airplane. Before the ground station makes a call on HF (High Frequency) or VHF (Very High Frequency) to an airplane, it transmits this code. An HF (High Frequency) or VHF (Very High Frequency) transceiver receives this code as an audio signal. It sends it to the AGU (Audio Gateway Unit), where it is decoded. When an AGU (Audio Gateway Unit) receives the code assigned to the airplane, it sends alert signals to the flight compartment that there is a radio call.2.Components and InterfacesThere are no components in the SELCAL (Selective Calling) system. The software in the four AGU (Audio Gateway Unit)s does the SELCAL (Selective Calling) system function. The communication radios connect to three of theAGU (Audio Gateway Unit)s.The AGU (Audio Gateway Unit)s have these interfaces:\u25cfLeft VHF (Very High Frequency) radio\u25cfCenter VHF (Very High Frequency) radio\u25cfRight VHF (Very High Frequency) radio\u25cfLeft HF (High Frequency) radio\u25cfRight HF (High Frequency) radio\u25cfACP (Audio Control Panel)s (3)\u25cfCDN (Common Data Network).The AGU (Audio Gateway Unit)s receive the airplane identification code that is stored in the DCAF (Display and Crew Alerting Function) in the CCR (Common Computing Resource) cabinet. The AGU (Audio Gateway Unit)s monitor the received audio from the communication radios. When the code is received that matches the airplane identifier, the AGU (Audio Gateway Unit) sends a signal to the DCAF (Display and Crew Alerting Function).The DCAF (Display and Crew Alerting Function) makes the applicable EICAS (Engine Indication and Crew Alerting System) message. The DCAF (Display and Crew Alerting Function) compares all flight deck alerts and prioritizes any active alerts. The DCAF (Display and Crew Alerting Function) sends an alert message to the ACP (Audio Control Panel)s.The ACP (Audio Control Panel)s show a CALL light. The CALL light is on the MIC select switch of the radio system that received the SELCAL (Selective Calling) system code. The ACP (Audio Control Panel)s make a single chime.Figure\u00a01\u00a0\u00a0SYNOPTIC - SELECTIVE CALLING (SELCAL) SYSTEM (23-21)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SELECTIVE CALLING (SELCAL) SYSTEM (23-21)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

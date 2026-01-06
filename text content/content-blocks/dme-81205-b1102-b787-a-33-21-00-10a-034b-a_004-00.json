@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-10a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-10A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Attendant Switch Panel \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Attendant Switch Panel\nComponent Description\nDescription1.PurposeThe ASP (Attendant Switch Panel) in the passenger compartment gives control and indications for these systems and components:\u25cfEmergency evacuation system\u25cfAttendant work lights\u25cfPAS (Passenger Address System)\u25cfCIS (Cabin Interphone System)\u25cfEmergency lights.2.Physical DescriptionThe ASP (Attendant Switch Panel)s are standard-sized panels. The panels have switches and indicators for the attendants.There are two kinds of ASP (Attendant Switch Panel):\u25cfStandard\u25cfMaster.3.Standard ASPA standard ASP (Attendant Switch Panel) is above the handset on the outboard side of most attendant seat headrests.A standard ASP (Attendant Switch Panel) has these features:\u25cfOne or two work light switches\u25cfAn EVAC COMMAND switch\u25cfAn EVAC indication light\u25cfAn evacuation HORN SHUT OFF switch.4.Master ASPThe master ASP (Attendant Switch Panel) is on the aisle side of the attendant seat headrests at door 1L or 2L.The master ASP (Attendant Switch Panel) has these features:\u25cfAn EMER LIGHTS switch\u25cfAn EMER LIGHTS TEST switch\u25cfAn ALL DOORS AUTO/MANUAL indication light\u25cfA GROUND SERVICE switch\u25cfA GROUND SERVICE ON indication light.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - ATTENDANT SWITCH PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - ATTENDANT SWITCH PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

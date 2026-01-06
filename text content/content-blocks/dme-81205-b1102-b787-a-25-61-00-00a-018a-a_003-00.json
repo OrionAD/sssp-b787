@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-61-00-00a-018a-a_003-00",
+  "ata": "25",
+  "subAta": "61",
+  "system": "Equipment & Furnishings",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-61-00-00A-018A-A_003-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Escape Devices \u2013 Introduction\nSystems Description Section\n787Escape Devices\nIntroduction\nDescription1.PurposeThe members of the flight crew use the escape devices to get out of the airplane when they cannot use the normal emergency procedures.2.GeneralThere are four escape devices in the flight deck. They are attached to the ceiling.Figure\u00a01\u00a0\u00a0ESCAPE DEVICES - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ESCAPE DEVICES - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

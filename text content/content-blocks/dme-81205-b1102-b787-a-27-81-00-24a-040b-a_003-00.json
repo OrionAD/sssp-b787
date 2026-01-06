@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-24a-040b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-24A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System \u2013 General System Description\nSystems Description Section\n787Leading Edge Slat System\nGeneral System Description\nDescription1.IntroductionThere are 12 LE (Leading Edge) slats. There is one inboard slat and five outboard slats on each wing.The LE (Leading Edge) slats are a single-slot type, with one panel each. The slats operate through a torque drive system. The torque drive system (torque tubes) gets power from a slat PDU (Power Drive Unit). The slat PDU (Power Drive Unit) has both a hydraulic motor and an electric motor.The LE (Leading Edge) slats are used to change the wing camber for increased lift during takeoff and landing.Because the LE (Leading Edge) slats are part of the HLF (High Lift Function), they have three modes of operation: primary, secondary, and alternate.2.Control \u2013 General DescriptionThese are the LE (Leading Edge) devices on each wing: \u25cfInboard LE (Leading Edge) slat \u25cfOutboard LE (Leading Edge) slats (5) \u25cfKrueger flap. Movement of the LE (Leading Edge) slats is as follows:\u25cfIn primary mode, all the LE (Leading Edge) slats have three positions: up, middle, and full.\u25cfIn secondary mode, all the LE (Leading Edge) slats have two positions: up and full.\u25cfIn alternate mode, all the LE (Leading Edge) slats have two positions: up and middle.In every mode, the Krueger flaps have two positions: up and full.Primary and secondary control of the LE (Leading Edge) slats and Krueger flaps is from the TE (Trailing Edge) flap control lever in the flight deck.Alternate control of the LE (Leading Edge) slats and Krueger flaps comes from the alternate flap (ALTN FLAPS) control module, which has an ARM switch and a control switch. These are the same switches that are used by the TE (Trailing Edge) flaps system. The lever and ALTN FLAPS switches send control signals to the FCE (Flight Control Electronics) cabinets.The power drive system for the slats is similar to the power drive system for the TE (Trailing Edge) flaps:\u25cfA PDU (Power Drive Unit) (the LE (Leading Edge) slat PDU (Power Drive Unit)) turns torque tubes, gearboxes, and rotary actuators to retract and extend the slats.\u25cfThe flap/slat HCM (Hydraulic Control Module) controls the hydraulic fluid to the PDU (Power Drive Unit) hydraulic motor.\u25cfAn EMCU (Electric Motor Control Unit) (the LE (Leading Edge) slat EMCU (Electric Motor Control Unit)) controls the PDU (Power Drive Unit) electric motor.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

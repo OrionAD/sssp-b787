@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-21a-034b-a_009-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-21A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Cargo Maintenance Display Unit \u2013 Component Description\nSystems Description Section\n787CHS - Cargo Maintenance Display Unit\nComponent Description\nDescription1.PurposeThe CMDU (Cargo Maintenance Display Unit) does internal diagnostics and controls the power of the PDU (Power Drive Unit)s. Software calculates which PDU (Power Drive Unit)s operate. The CMDU (Cargo Maintenance Display Unit) also has a display for indications of conditions and operation of the CHS (Cargo Handling System).2.GeneralThere is a CMDU (Cargo Maintenance Display Unit) in each cargo compartment door cutout.The CMDU (Cargo Maintenance Display Unit) can show operational and maintenance data. In the maintenance mode, the PDU (Power Drive Unit) information shows location and type data.The CMDU (Cargo Maintenance Display Unit) uses an interfaces with the CCS (Common Core System) to know the cargo door-open condition to calculate control of the CHS (Cargo Handling System). The CMDU (Cargo Maintenance Display Unit) senses selections at the MCP (Main Control Panel) to control the power of the PDU (Power Drive Unit)s. The CMDU (Cargo Maintenance Display Unit) uses data from the optical sensors in the PDU (Power Drive Unit)s to help calculate control of the PDU (Power Drive Unit)s. This data is used to calculate control of the 28V (Volts)DC (Direct Current) power to the external joystick and the drive data to the PDU (Power Drive Unit)s. The CMDU (Cargo Maintenance Display Unit) display uses special symbols for indication of these PDU (Power Drive Unit) conditions:\u25cfLocked out\u25cfFailed\u25cfCovered (with direction indication)\u25cfNot covered (with direction indication)\u25cfCargo bay selection\u25cfPDU (Power Drive Unit) row side selection.A PDU (Power Drive Unit) is in a covered condition when it has ULD (Unit Loading Devices) (containers) or pallets above it. The PDU (Power Drive Unit) has an optical device that senses this condition. The sensor knows the difference between having a container or pallet over it and having a shoe of a load crew member over it.The CMDU (Cargo Maintenance Display Unit) has a three-position Cargo Drive toggle switch to control PDU (Power Drive Unit)s in the cargo compartment in the forward and aft directions.Figure\u00a01\u00a0\u00a0CHS - CARGO MAINTENANCE DISPLAY UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - CARGO MAINTENANCE DISPLAY UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-08-00-01a-055c-a_007-00",
+  "ata": "32",
+  "subAta": "08",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-08-00-01A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Proximity Sensing System \u2013 Component Location\nSystems Description Section\n787Proximity Sensing System\nComponent Location\nDescription1.Left Main Wheel WellThere are two PSDC (Proximity Sensing Data Concentrator)s (number 2 and number 3) in the left MWW (Main Wheel Well) on the forward keel beam.2.Right Main Wheel WellThere are two PSDC (Proximity Sensing Data Concentrator)s (number 4 and number 5) in the right MWW (Main Wheel Well) on the aft keel beam.3.CabinThere is one PSDC (Proximity Sensing Data Concentrator) (number 1) in the forward cabin above the ceiling and one PSDC (Proximity Sensing Data Concentrator) (number 6) in the aft cabin above the ceiling.Figure\u00a01\u00a0\u00a0PROXIMITY SENSING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PROXIMITY SENSING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

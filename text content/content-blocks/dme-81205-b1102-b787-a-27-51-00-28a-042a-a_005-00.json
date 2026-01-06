@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-28a-042a-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-28A-042A-A_005-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System \u2013 Description of Function\nSystems Description Section\n787Trailing Edge Flap System\nDescription of Function\nDescription1.GeneralThe TE (Trailing Edge) flaps extend to increase the lift of the wing.The TE (Trailing Edge) flaps operate during these conditions:\u25cfTakeoff and landing to increase the lift of the wing\u25cfCruise for better aerodynamic performance.2.System DescriptionThe flap lever controls the TE (Trailing Edge) flaps and LE (Leading Edge) slats in the high lift primary and secondary modes. Flap lever position sensors send analog inputs the FCE (Flight Control Electronics) cabinets for operation of solenoid valves in the flap/slat HCM (Hydraulic Control Module). The HCM (Hydraulic Control Module) controls hydraulic pressure from the center hydraulic system for operation of the hydraulic motor in the flap and slat PDU (Power Drive Unit)s. If electric operation of the TE (Trailing Edge) flaps is necessary, the FCE (Flight Control Electronics) use the flap EMCU (Electric Motor Control Unit) to operate the electric motor in the flap PDU (Power Drive Unit). The PDU (Power Drive Unit) turns torque tubes (transmission shafts) that operate the GRA (Geared Rotary Actuator)s along the TE (Trailing Edge) of the wing. The torque tubes consist of shafts with bolted-on couplings. The GRA (Geared Rotary Actuator)s turn the inboard and outboard flap drive mechanisms by using the flap drive mechanism drive arms and linkages that move the TE (Trailing Edge) flaps. Flap quill shafts connect to angle and offset gearboxes and then connect sections of torque tubes that are not in a straight line. Diaphragm couplings and universal joints are also at torque tube connections. Supports hold the torque tube connections at structural points.A VCTU (Variable Camber Trim Unit) between the inboard and outboard TE (Trailing Edge) flaps on each wing lets the inboard and outboard TE (Trailing Edge) flaps operate independently during cruise. The FCE (Flight Control Electronics) automatically operate the VCTU (Variable Camber Trim Unit)s to adjust the inboard and outboard flaps to decrease drag for better cruise performance.The ARM and control switches on the alternate flaps (ALTN FLAPS) panel give TE (Trailing Edge) flap and LE (Leading Edge) slat control in the HLF (High Lift Function) alternate mode. The alternate mode is active when the alternate flaps ARM switch is in the armed position. The alternate flaps control switch then controls extension or retraction through discrete signals to the FCE (Flight Control Electronics) cabinets. The FCE (Flight Control Electronics)s control TE (Trailing Edge) flap operation through the TE (Trailing Edge) flap EMCU (Electric Motor Control Unit). There is a TE (Trailing Edge) flap limit of 20 units in the high lift alternate mode.Flap droop and fillet panels are on the upper portion of the wing and help with the contour and shape of the wing. They move aft when the flaps extend and move forward when the flaps move forward.A flap door assembly is on the lower portion of the wing. It is pushed open as the flap extends. When the flap returns to the normal fully retracted position, a gas spring returns the door to the closed position.Six flap support fairings cover the flap mechanisms on the lower portion of the wings for aerodynamic purposes.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

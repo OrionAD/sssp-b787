@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-05a-042a-a_010-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-05A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "AFDS - Mode Control Panel \u2013 Description of Function\nSystems Description Section\n787AFDS - Mode Control Panel\nDescription of Function\nDescription1.GeneralThe MCP (Mode Control Panel) has two isolated lanes: lane A and lane B. Each lane has these components:\u25cfARINC (Aeronautical Radio Incorporated) 429 transmitter\u25cfARINC (Aeronautical Radio Incorporated) 429 receiver\u25cfMicroprocessor\u25cfPower supply\u25cfPanel control logic\u25cfLighting control\u25cfDisplay drivers\u25cfDiscrete I/O (Input/Output)\u25cfKnob accumulators.The microprocessors are the same part. These microprocessors control the functions of the MCP (Mode Control Panel) and supply the same input to the FCM (Flight Control Module).The two processor lanes connect all the inputs to the three FCM (Flight Control Module)s through the ARINC (Aeronautical Radio Incorporated) 429 buses. Each ARINC (Aeronautical Radio Incorporated) 429 bus supplies data to the FCM (Flight Control Module)s from the ACE (Actuator Control Electronics), and to the opposite channel for monitoring.One lane of the MCP (Mode Control Panel) is the master for the function of data synchronization to the other lane. The master lane determines which of the three A/P (Autopilot)s is the mode master. If the operation of the master lane in the MCP (Mode Control Panel) stops, the other lane automatically becomes the master. The slave lane changes to the master when you disengage and re-engage the A/P (Autopilot). The previously selected mode master AFF (Autoflight Function) is the master. A disengage of the mode master AFF (Autoflight Function) that is due to an AFF (Autoflight Function) failure causes the MCP (Mode Control Panel) to attempt to select another FCM (Flight Control Module) as mode master. The selection order is Left-Center-Right, and then back to Left. The operation of the AFF (Autoflight Function) is the same with the A/P (Autopilot) off and the FD (Flight Director) on.When the A/P (Autopilot) engages, it engages all available channels of the FCE (Flight Control Electronics)A/P (Autopilot).The power supply gives the applicable power for the operation of the MCP (Mode Control Panel).The panel control logic connects the two channels.The lighting control gives the power for the panel lighting.The display drivers get display data from the microprocessor. The display drivers send the display control data to the displays.The discrete I/O (Input/Output) sends the switch position data to the microprocessor.The knob accumulators send the knob position data to the microprocessor.Figure\u00a01\u00a0\u00a0AFDS - MODE CONTROL PANEL - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - MODE CONTROL PANEL - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

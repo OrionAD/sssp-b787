@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-08a-034b-a_004-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-08A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Service Panel Fill/Drain Fitting \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Service Panel Fill/Drain Fitting\nComponent Description\nDescription1.PurposeThe service panel fill/drain fitting lets the ground service water hose connect to the fill system of the potable water system. The connection also gives a place to connect a drain line.2.GeneralThe fill/drain fitting is a mechanical interface for attachment of the ground service water hose.Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - SERVICE PANEL FILL/DRAIN FITTING - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - SERVICE PANEL FILL/DRAIN FITTING - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

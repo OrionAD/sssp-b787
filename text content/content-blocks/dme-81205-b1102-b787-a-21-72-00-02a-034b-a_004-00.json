@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-72-00-02a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "72",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-72-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crown Dehumidification System - Forward and Aft Zonal Dryers Air Filter \u2013 Component Description\nSystems Description Section\n787Crown Dehumidification System - Forward and Aft Zonal Dryers Air Filter\nComponent Description\nDescription1.PurposeThe air filter of the zonal dryer keeps unwanted materials from the zonal dryer internal devices.2.GeneralEach zonal dryer has an air filter through which air comes into the zonal dryer from the crown area. The inlet of the filter pulls in the free, moist air from the crown area. The outlet of the filter is the internal duct system to the inlet of the zonal dryer fan. The air filter removes unwanted materials in the air when the air goes through the filter.The filter attaches to the zonal dryer by two fasteners.The replacement rate for the filter is 6,000 hours.Figure\u00a01\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS AIR FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CROWN DEHUMIDIFICATION SYSTEM - FORWARD AND AFT ZONAL DRYERS AIR FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

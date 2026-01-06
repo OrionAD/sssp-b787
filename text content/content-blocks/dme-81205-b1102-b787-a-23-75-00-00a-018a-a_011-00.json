@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-018a-a_011-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-018A-A_011-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 Introduction\nSystems Description Section\n787Video Surveillance System\nIntroduction\nDescription1.GeneralThe VSS (Video Surveillance System) lets you visually monitor the area adjacent to the flight compartment entryway.2.Abbreviations and Acronyms\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfDU (Display Unit)\u25cfECB (Electronic Circuit Breaker)\u25cfEFB (Electronic Flight Bag)\u25cfEU (Electronics Unit)\u25cfIDN (Isolated Data Network)\u25cfIR (Infrared)\u25cfKG (Kilograms)\u25cfLB (Pound)\u25cfLED (Light Emitting Diode)\u25cfMM (Millimeter)\u25cfNIM (Network Interface Module)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSCIU (Surveillance Camera Interface Unit)\u25cfVSS (Video Surveillance System)Figure\u00a01\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

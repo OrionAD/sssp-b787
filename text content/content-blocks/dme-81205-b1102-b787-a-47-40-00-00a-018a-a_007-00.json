@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-40-00-00a-018a-a_007-00",
+  "ata": "47",
+  "subAta": "40",
+  "system": "Nitrogen Generation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-40-00-00A-018A-A_007-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "NGS Indicating \u2013 Introduction\nSystems Description Section\n787NGS Indicating\nIntroduction\nDescription1.PurposeThe Nitrogen Generation System (NGS) indicating system monitors these system parameters for the displays and system control:\u25cfAirflow\u25cfTemperature\u25cfAir pressure\u25cfNitrogen Enriched Air (NEA) oxygen concentration.2.Abbreviations and Acronyms\u25cfASM (Air Separation Module)\u25cfAHM (Airplane Health Monitoring)\u25cfCACTCS (Cabin Air Conditioning and Temperature Control System)\u25cfCFRP (Carbon Fiber Reinforced Plastic)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCMSC (Common Motor Start Controller)\u25cfDC (Direct Current)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDCAS (Display Crew Alerting System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfECS (Environmental Control System)\u25cfHDD (Head-Down Display)\u25cfHX (Heat Exchanger)\u25cfMCDF (Maintenance Control Display Function)\u25cfMM (Maintenance Messages)\u25cfMDC (Motor Driven Compressor)\u25cfNEA (Nitrogen Enriched Air)\u25cfNGS (Nitrogen Generation System)\u25cfODS (Overheat Detection System)\u25cfO2 (Oxygen)\u25cfPPM (Pounds per minute)\u25cfPSIA (Pounds Per Square Inch Ambient)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRTD (Resistance Temperature Device)\u25cfV (Volts)Figure\u00a01\u00a0\u00a0NGS INDICATING - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS INDICATING - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

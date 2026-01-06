@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-71-00-00a-040b-a_010-00",
+  "ata": "52",
+  "subAta": "71",
+  "system": "Doors",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-71-00-00A-040B-A_010-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Door Warning System \u2013 General System Description\nSystems Description Section\n787Door Warning System\nGeneral System Description\nDescription1.GeneralThese doors have sensors that supply position data:\u25cfPED (Passenger Entry Door)s\u25cfForward, aft, and bulk cargo doors\u25cfFAD (Forward Access Door)\u25cfFEEAD (Forward Electronic Equipment Access Door)\u25cfAEEAD (Aft Electronic Equipment Access Door)\u25cfFlight deck overhead (crew escape) door.2.Components and InterfacesThese are the components of the door warning system:\u25cfPED (Passenger Entry Door) closed and latched proximity sensor\u25cfPED (Passenger Entry Door) locked sensor\u25cfPED (Passenger Entry Door) flight lock engaged proximity sensor\u25cfPED (Passenger Entry Door) flight lock disengaged proximity sensor\u25cfPED (Passenger Entry Door) handle open sensor\u25cfPED (Passenger Entry Door) girt bar engaged sensor\u25cfPED (Passenger Entry Door) mode select sensor\u25cfForward cargo door closed indication proximity sensor\u25cfForward cargo door latched indication proximity sensor\u25cfForward cargo door locked indication proximity sensor\u25cfAft cargo door closed indication proximity sensor\u25cfAft cargo door latched indication proximity sensor\u25cfAft cargo door locked indication proximity sensor\u25cfBulk cargo door closed and latched indication proximity sensor\u25cfFAD (Forward Access Door) closed and latched indication proximity sensor\u25cfFEEAD (Forward Electronic Equipment Access Door) closed and latched indication proximity sensor\u25cfAEEAD (Aft Electronic Equipment Access Door) closed and latched indication proximity sensor\u25cfFlight deck overhead crew escape door closed and latched indication proximity sensor.The door warning system has interfaces with the proximity sensing software in these systems and components:\u25cfCCS (Common Core System)\u25cfEPAS (Emergency Power Assist System)\u25cfPSDC (Proximity Sensing Data Concentrator)s.3.System DescriptionThe proximity sensors and indication proximity sensors supply door position data through related RDC (Remote Data Concentrator)s and PSDC (Proximity Sensing Data Concentrator)s to the proximity sensing software partitions in the CCS (Common Core System). Door indications are available on the DOOR synoptic page of the MFD (Multi Function Display).Figure\u00a01\u00a0\u00a0DOOR WARNING SYSTEM (52-71)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DOOR WARNING SYSTEM (52-71)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-03a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-03A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Extend MLG Door Release Actuator \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Extend MLG Door Release Actuator\nComponent Description\nDescription1.GeneralEach MLG (Main Landing Gear) door uplock assembly (hook) has two actuators \u2013 one for normal extension and retraction and the other for alternate gear extension.The alternate gear extension actuator uses hydraulic pressure to release the MLG (Main Landing Gear) door uplock hook.There are two MLG (Main Landing Gear) door uplock alternate release actuators, one for each MWW (Main Wheel Well).The alternate release actuators are on the outboard forward bulkhead in each MWW (Main Wheel Well).The alternate release actuators are on the side of each MLG (Main Landing Gear) door uplock assembly.2.DescriptionEach MLG (Main Landing Gear) door uplock alternate release actuator has these components:\u25cfActuator cylinder body\u25cfActuator piston with rod end\u25cfDoor unlock hydraulic port\u25cfGear unlock port.The alternate release actuator piston moves in one direction with alternate extend hydraulic pressure. During door closing, the piston moves in the other direction with the mechanical force of the MLG (Main Landing Gear) door roller moving into the hook.3.Functional DescriptionWhen an MLG (Main Landing Gear) door is closed and locked, the alternate release actuator piston retracts into the cylinder body. With either landing gear alternate extension, or doors open on the ground activated, hydraulic pressurized fluid goes into the door unlock hydraulic port. This pressure goes to the head side of the actuator piston.As the pressure from the alternate extend power pack pushes the piston out, the rod end connected to the door uplock assembly releases the uplock. As the piston nears full travel in the actuator cylinder body, the alternate extend hydraulic pressure goes out of the gear unlock port. This hydraulic pressure goes to the MLG (Main Landing Gear) uplock alternate release actuator on the MLG (Main Landing Gear) uplock assembly.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND MLG DOOR RELEASE ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE EXTEND MLG DOOR RELEASE ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

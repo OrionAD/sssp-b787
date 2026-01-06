@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-31-00-00a-040b-a_008-00",
+  "ata": "33",
+  "subAta": "31",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-31-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Service Lights \u2013 General System Description\nSystems Description Section\n787Service Lights\nGeneral System Description\nDescription1.GeneralThe service lights give light for maintenance and servicing. Each service area has one or more lights.Each service area has one or more switches to control the lights. The RCP (Refuel Control Panel) has different lights to give light for fueling. The RCP (Refuel Control Panel) lights turn on when the RCP (Refuel Control Panel) door is opened.2. Components and InterfacesThe service lights in all areas except the RCP (Refuel Control Panel) are the same. The control switches in all areas except the RCP (Refuel Control Panel) are the same.The service lights have these interfaces:\u25cfON/OFF switch(es)\u25cfRDC (Remote Data Concentrator)s\u25cfRPDU (Remote Power Distribution Unit)s.The service compartment lights have an interface with the CCS (Common Core System) through the CDN (Common Data Network) for the exterior lighting function.The ON/OFF signal goes through an RDC (Remote Data Concentrator) to the CDN (Common Data Network). The signal goes to the exterior lighting function in the CCR (Common Computing Resource) cabinets. The exterior lighting function sends the applicable signal to a RPDU (Remote Power Distribution Unit). An ECB (Electronic Circuit Breaker) in the RPDU (Remote Power Distribution Unit) sends power to the light.The lights get power from the virtual ground handling bus.3.System DescriptionThere are switches to control the lights in the service areas. They are adjacent to the entry areas.The signal flow for the lights in all the areas is almost the same. The ON/OFF signal goes through an RDC (Remote Data Concentrator) to a switch in the CDN (Common Data Network). Then the signal goes to an RPDU (Remote Power Distribution Unit). An ECB (Electronic Circuit Breaker) in the RPDU (Remote Power Distribution Unit) sends power to the light.4.Refuel Control Panel LightsThe RCP (Refuel Control Panel) lights give light for fueling operations.The RCP (Refuel Control Panel) door activates a sensor that sends a signal through the CDN (Common Data Network). The CDN (Common Data Network) sends a signal to turn on the lights.Figure\u00a01\u00a0\u00a0SERVICE LIGHTS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE LIGHTS - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0SYNOPTIC - SERVICE LIGHTS (33-31)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - SERVICE LIGHTS (33-31)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

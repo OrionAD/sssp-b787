@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-14a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-14A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Variable Diffuser Actuator \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Variable Diffuser Actuator\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor)VDA (Variable Diffuser Actuator) decreases surge effects and controls CAC (Cabin Air Compressor) efficiency.2.GeneralThe VDA (Variable Diffuser Actuator) is an electric actuator that moves 19 diffuser vanes within the CAC (Cabin Air Compressor). The diffuser vanes change the airflow though the CAC (Cabin Air Compressor). An override handle allows for manual control of the valve by pushing in and rotating. A visual position indicator is on the external housing of the actuator.The PCU (Pack Control Unit) controls the VDA (Variable Diffuser Actuator).Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR VARIABLE DIFFUSER ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR VARIABLE DIFFUSER ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

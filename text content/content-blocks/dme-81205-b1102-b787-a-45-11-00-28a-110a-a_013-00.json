@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-28a-110a-a_013-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-28A-110A-A_013-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Fault History - ATA Dialog Box \u2013 Operation\nSystems Description Section\n787CMCF - Fault History - ATA Dialog Box\nOperation\nDescription1.GeneralThe MM (Maintenance Message)s that occur during a storable flight phase of the last 100 flight legs show in FAULT HISTORY. The CMCF (Central Maintenance Computing Function) applies flight phase screening to determine if the MM (Maintenance Message) was generated during a storable flight phase. The MM (Maintenance Message)s that show have one of these properties:\u25cfActive\u25cfNot active\u25cfLatched.The MM (Maintenance Message)s can correlate to one or more of these:\u25cfFDE (Flight Deck Effect)\u25cfMO (Maintenance Memo)\u25cfSMT (Scheduled Maintenance Task).The correlated FDE (Flight Deck Effect)s have one of these properties:\u25cfActive\u25cfNot active\u25cfLatched.An active FDE (Flight Deck Effect) is an FDE (Flight Deck Effect) that shows in the flight deck.An FDE (Flight Deck Effect) is not active if it does not show on the flight deck.A latched FDE (Flight Deck Effect) can be only a status message or an SMT (Scheduled Maintenance Task).A fault that caused a status message can have an effect on dispatch and can be intermittent or can be found only in some conditions. The airplane system or the PDS (Primary Display System) latches some status messages to make sure that you can see them when the airplane is on the ground. You must do something to remove a latched FDE (Flight Deck Effect).The FAULT HISTORY - ATA dialog box shows a list of fault histories by ATA (Air Transport Association) system.This is the format of the FAULT HISTORY - ATA dialog box:\u25cfDialog box title\u25cfNumber of items\u25cfList box\u25cfCONTINUE button\u25cfSELECT FDE BY LEG button\u25cfHELP button\u25cfGO BACK button.The dialog box title is FAULT HISTORY \u2013 ATA.The list box shows the ATA (Air Transport Association) systems that have MM (Maintenance Message)s in the fault history. Select an ATA (Air Transport Association) system and then push the CONTINUE button to show the MM (Maintenance Message) summary groups for that ATA (Air Transport Association) system on the fault history summary display.Push the SELECT FDE BY LEG button to show the leg selection dialog box. The leg selection dialog box shows the CMCF (Central Maintenance Computing Function) legs that have MM (Maintenance Message)s in the fault history.Push the HELP button to show the Help dialog box for the FAULT HISTORY - ATA dialog box. Help text for the dialog box must be in the CMCF (Central Maintenance Computing Function)AMI (Airline Modifiable Information) for HELP to show.Push the GO BACK button to close the FAULT HISTORY dialog box and go back to the previous display.Figure\u00a01\u00a0\u00a0CMCF - FAULT HISTORY - ATA DIALOG BOX - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - FAULT HISTORY - ATA DIALOG BOX - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

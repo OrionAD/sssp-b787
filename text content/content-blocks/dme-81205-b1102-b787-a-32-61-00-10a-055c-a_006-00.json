@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-10a-055c-a_006-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-10A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System \u2013 Component Location\nSystems Description Section\n787Landing Gear Position Indicating and Warning System\nComponent Location\nDescription1.Main Landing GearEach MLG (Main Landing Gear) has these landing gear position indicating and warning system components:\u25cfMLG (Main Landing Gear) side brace down indication proximity sensors (2)\u25cfMLG (Main Landing Gear) drag brace down indication proximity sensors (2).2.Main Wheel WellsThese landing gear position indicating and warning system components are in each MWW (Main Wheel Well):\u25cfMLG (Main Landing Gear) uplocked indication proximity sensor (two each MLG (Main Landing Gear) uplock assembly)\u25cfMain gear door closed indication sensor (two each MLG (Main Landing Gear) door uplock assembly)\u25cfMain gear door closed microswitch (one each aft MLG (Main Landing Gear) body door stop support).3.Nose Landing GearThere are two NLG (Nose Landing Gear) locked indication proximity sensors on the NLG (Nose Landing Gear) drag strut lock link.4.Nose Wheel WellThese landing gear position indicating and warning system components are in the NWW (Nose Wheel Well):\u25cfNLG (Nose Landing Gear) down indication proximity sensor (one each side at the drag strut trunnions)\u25cfNose gear door closed indication sensor (two at the bottom edge of the forward bulkhead at each forward door)\u25cfNose gear door closed microswitch (one at the bottom edge of the forward bulkhead at the right forward door).Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-11-00-15a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "11",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-11-00-15A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Storage and Distribution - Potable Water Flow Orifice \u2013 Component Description\nSystems Description Section\n787Storage and Distribution - Potable Water Flow Orifice\nComponent Description\nDescription1.PurposeThe potable water flow orifice lets water circulate in the potable water system.2.GeneralThe potable water flow orifice restricts the flow of water from the pump and back to the tank for circulation. During normal operation, the orifice increases the pressure in the potable water system by restricting the flow from the pump. The orifice has a flow rate of 1 GPM (Gallons Per Minute).Figure\u00a01\u00a0\u00a0STORAGE AND DISTRIBUTION - POTABLE WATER FLOW ORIFICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STORAGE AND DISTRIBUTION - POTABLE WATER FLOW ORIFICE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

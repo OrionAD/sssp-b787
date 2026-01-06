@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-09a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Torque Tube \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Torque Tube\nComponent Description\nDescription1.PurposeThe LE (Leading Edge) slat torque tubes transmit torque from the LE (Leading Edge) slat PDU (Power Drive Unit) through gearboxes to the LE (Leading Edge) slat GRA (Geared Rotary Actuator)s. Slat supports hold torque tube connections at structural points.2.GeneralThe LE (Leading Edge) slat torque tube segments are made of CFRP (Carbon Fiber Reinforced Plastic).There are different lengths of torque tubes in the slat drive system. The torque tubes connect to gearboxes and GRA (Geared Rotary Actuator)s through diaphragm couplings or universal joints.The cross body torque tube transmits torque to the right wing inboard slat torque tubes. The inboard torque tubes transmit torque to the left and right wing inboard slat and Krueger flap GRA (Geared Rotary Actuator)s. The outboard torque tubes transmit torque to the left and right wing outboard slat GRA (Geared Rotary Actuator)s.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT TORQUE TUBE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-03a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Fuel Vent Float Valve \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Fuel Vent Float Valve\nComponent Description\nDescription1.GeneralThe fuel vent float valve lets the fuel tanks vent when fuel is below the float level. There is one valve in each fuel tank.2.Physical DescriptionThe center tank float valve is different than the main wing tank float valves. The center tank float valve is cylindrical. The main tank float valves are rectangular.The fuel vent float valve is attached to vent tubes in the fuel tank. The vent tube lets the fuel tanks vent to the surge tank.Fuel in the tank causes the valve to close. This keeps fuel out of the vent system. When fuel is below the float level, the valve moves down. When the float is down, the valve is open and the tank vents through an opening in the vent tube.Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT FLOAT VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT FLOAT VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-31-00-04a-034b-a_008-00",
+  "ata": "34",
+  "subAta": "31",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-31-00-04A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "INR System - ILS Localizer Antenna \u2013 Component Description\nSystems Description Section\n787INR System - ILS Localizer Antenna\nComponent Description\nDescription1.GeneralThe ILS (Instrument Landing System) localizer antenna is a dual-element antenna.Each element receives localizer signals and sends them to the INR (Integrated Navigation Radio)s.One element of the antenna sends the localizer signals to the left INR (Integrated Navigation Radio). The other element sends the localizer signals to the right INR (Integrated Navigation Radio).The INR (Integrated Navigation Radio)s use the localizer signals to find the lateral deviation of the airplane position from the centerline of the runway.If the VOR (VHF Omnidirectional Range) antenna does not operate, the INR (Integrated Navigation Radio) uses the VDB (VHF Data Broadcast) from the ILS (Instrument Landing System) localizer antenna. This occurs during a GLS (GNSS Landing System) approach. 2.DescriptionThese are the dimensions and weight of the localizer antenna:\u25cfLength (maximum): 14.3\u00a0in. (36.32\u00a0cm)\u25cfWidth (maximum): 14\u00a0in. (35.56\u00a0cm)\u25cfHeight (maximum): 3.12\u00a0in. (7.92\u00a0cm)\u25cfWeight (maximum): 2.2\u00a0lb (998\u00a0g).The localizer antenna has these components:\u25cfAn antenna array\u25cfA support and mounting plate\u25cfTwo type C connectors in the base.Figure\u00a01\u00a0\u00a0INR SYSTEM - ILS LOCALIZER ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - ILS LOCALIZER ANTENNA - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0INR SYSTEM - ILS LOCALIZER ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0INR SYSTEM - ILS LOCALIZER ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

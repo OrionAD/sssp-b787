@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-03a-042a-a_009-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-03A-042A-A_009-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Core Network System - Ethernet Gateway Module \u2013 Description of Function\nSystems Description Section\n787Core Network System - Ethernet Gateway Module\nDescription of Function\nDescription1.GeneralThe EGM (Ethernet Gateway Module) is the routing control device for the ODN (Open Data Network). The ODN (Open Data Network) router is part of the EGM (Ethernet Gateway Module).The EGM (Ethernet Gateway Module) has a COTS (Commercial off the Shelf) switch card. The software in the COTS (Commercial off the Shelf) switch card has these functions:\u25cfDo initial IP (Internet Protocol) routing\u25cfAdd new or custom routing\u25cfDo control and management policies.The EGM (Ethernet Gateway Module) uses an Ethernet protocol to supply network connections on wires. The connections have different levels of security. The EGM (Ethernet Gateway Module) gives access control between the ODN (Open Data Network) networks.The EGM (Ethernet Gateway Module) connects to the captain EFB (Electronic Flight Bag) for data load operations.2.Open Data Network SecurityThe ODN (Open Data Network) is a network that connects to wireless devices and the IFE (In-Flight Entertainment) system. The EGM (Ethernet Gateway Module) cannot identify the networks or network devices that connect to the ODN (Open Data Network) by the source IP (Internet Protocol) address. The EGM (Ethernet Gateway Module) lets the applicable networks or network devices connect to the ODN (Open Data Network). They are less trusted than those that connect on the IDN (Isolated Data Network).Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - DESCRIPTION OF FUNCTION - BLOCK DIAGRAM\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - DESCRIPTION OF FUNCTION - BLOCK DIAGRAMFigure\u00a02\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET GATEWAY MODULE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

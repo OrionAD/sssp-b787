@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-31-00-11a-034b-a_005-00",
+  "ata": "25",
+  "subAta": "31",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-31-00-11A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Galley Systems - Bar Unit \u2013 Component Description\nSystems Description Section\n787Galley Systems - Bar Unit\nComponent Description\nDescription1.PurposeThe cabin crew uses the bar unit for food and beverage service in the passenger cabin.2.GeneralBar units are in adaptable zones. They can be full height or counter height.Figure\u00a01\u00a0\u00a0GALLEY SYSTEMS - BAR UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY SYSTEMS - BAR UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

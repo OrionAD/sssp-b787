@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-22-00-03a-034b-a_006-00",
+  "ata": "47",
+  "subAta": "22",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-22-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Backflow Prevention - Anti-Crossflow Check Valve \u2013 Component Description\nSystems Description Section\n787Backflow Prevention - Anti-Crossflow Check Valve\nComponent Description\nDescription1.IntroductionThe NGS (Nitrogen Generation System)NEA (Nitrogen Enriched Air) distribution system uses fuel system crossflow check valves.The valves prevent crossflow ventilation of the center tank from ambient air that enters from the left surge tank.2.GeneralThere are two crossflow check valves in the right main fuel tank. The crossflow check valves are in-line, at the end of the center tank vent tubes.The crossflow check valves are in the outboard end of the right wing.For the 787-9/-10 models, the check valves have these characteristics:\u25cfAre in the right surge tank\u25cfAre at the top of the surge tank\u25cfAre in the two hat section stringers/vent channels for the center fuel tank\u25cfAre the flapper type, spring-loaded to the closed position.For the 787-8 model, the check valves have these characteristics:\u25cfAre in the right main fuel tank\u25cfAre at the wing rib/bulkhead that separates the right main fuel tank from the right surge tank\u25cfConnect the two center tank vent tubes to the right surge tank\u25cfAre the poppet type, spring-loaded to the closed position.3.Functional DescriptionThe crossflow check valves are closed with normal vent pressures.The purpose of the closed check valves is to prevent dilution of the concentration of NEA (Nitrogen Enriched Air) in the center fuel tank.This dilution of the NEA (Nitrogen Enriched Air) can come from a crossflow ventilation of the center tank with ambient air.The crossflow ventilation can occur with the flow of ambient air from the left surge tank, through the center fuel tank, and out to the right surge tank. The crossflow ventilation could occur with a flow in the opposite direction.Normal vent head pressures alone are not enough to open the crossflow check valves. A head pressure created by the overflow of fuel during refueling in the center tank can open the check valves. This lets the fuel overflow go from the center tank to both of the surge tanks.NOTE:More information on the crossflow check valves is in the airplane fuel system, Chapter 28, Fuel.Figure\u00a01\u00a0\u00a0BACKFLOW PREVENTION - ANTI-CROSSFLOW CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BACKFLOW PREVENTION - ANTI-CROSSFLOW CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

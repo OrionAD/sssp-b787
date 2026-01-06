@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-51-00-05a-034b-a_009-00",
+  "ata": "23",
+  "subAta": "51",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-51-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Flight Interphone System - Control Wheel MIC/INT Switches \u2013 Component Description\nSystems Description Section\n787Flight Interphone System - Control Wheel MIC/INT Switches\nComponent Description\nDescription1.Control Wheel Microphone/Interphone SwitchThe control wheel MIC/INT (Microphone/Interphone) switch has these three positions:\u25cfMIC (Microphone)\u25cfOff\u25cfINT (Interphone).Push the top of the switch to go to the MIC (Microphone) position. This lets the oxygen mask or boom microphone transmit audio on the transmitter selected on the ACP (Audio Control Panel). The MIC (Microphone) position is spring-loaded to center.The center position is the off position.Push the bottom of the switch to go to the INT position. This lets the oxygen mask or boom microphone transmit audio on the flight interphone system. The MIC (Microphone) position is a latched position.Figure\u00a01\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - CONTROL WHEEL MIC/INT SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - CONTROL WHEEL MIC/INT SWITCHES - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - CONTROL WHEEL MIC/INT SWITCHES - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0FLIGHT INTERPHONE SYSTEM - CONTROL WHEEL MIC/INT SWITCHES - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

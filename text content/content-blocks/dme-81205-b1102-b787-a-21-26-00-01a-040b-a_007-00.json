@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-01a-040b-a_007-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-01A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System \u2013 General System Description\nSystems Description Section\n787Lavatory/Galley Ventilation System\nGeneral System Description\nDescription1.GeneralThe LGV (Lavatory/Galley Ventilation) system moves air from many different areas for these functions:\u25cfVentilation of related areas\u25cfDecreasing the temperature of the cooling fluid of the PECS (Power Electronics Cooling System)\u25cfMoving compartment air around temperature sensors for precise temperature measurement\u25cfMoving air for overboard exhaust.2.System DescriptionThe LGV (Lavatory/Galley Ventilation) system uses one of two fans to move air. The LGV (Lavatory/Galley Ventilation) system has some type of interface with these areas and systems:\u25cfMain distribution system\u25cfOverhead crew rest\u25cfTemperature control system\u25cfAVS (Alternate Ventilation System)\u25cfGalleys and lavatories\u25cfFlight deck\u25cfPassenger compartment\u25cfBulk cargo compartment (area of the aft outflow valve)\u25cfHeating system\u25cfPECS (Power Electronics Cooling System). The ducts used by the LGV (Lavatory/Galley Ventilation) system connect to these components and systems:\u25cfTemperature sensors (small plenums)\u25cfPECS (Power Electronics Cooling System) (filter and HX (Heat Exchanger))\u25cfSmoke removal device and duct\u25cfGalleys and lavatories\u25cfPassenger cabin (relief spuds and crown temperature sensor)\u25cfFlight deck (zone air temperature sensor)\u25cfBulk cargo compartment (LGV (Lavatory/Galley Ventilation) system location and zone air temperature sensor).There are mufflers in different locations in the duct system. These decrease the noise level of the LGV (Lavatory/Galley Ventilation) system.The LGV (Lavatory/Galley Ventilation) system has an interface with the CCR (Common Computing Resource) for control and display.Figure\u00a01\u00a0\u00a0SYNOPTIC - LAVATORY/GALLEY VENTILATION SYSTEM (21-26)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - LAVATORY/GALLEY VENTILATION SYSTEM (21-26)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

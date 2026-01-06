@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-44-00-00a-018a-a_005-00",
+  "ata": "21",
+  "subAta": "44",
+  "system": "Air Conditioning",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-44-00-00A-018A-A_005-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Aft and Bulk Cargo Compartment Heating System \u2013 Introduction\nSystems Description Section\n787Aft and Bulk Cargo Compartment Heating System\nIntroduction\nDescription1.PurposeThe aft and bulk cargo compartment heating systems prevent low cargo compartment air temperatures.2.Abbreviations and Acronyms\u25cfAVS (Alternate Ventilation System)\u25cfCCS (Common Core System)\u25cfEE (Electronic Equipment)\u25cfFOD (Foreign Object Damage)\u25cfLGV (Lavatory/Galley Ventilation)\u25cfOAT (Outside Air Temperature)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSOV (Shutoff Valve).Figure\u00a01\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFT AND BULK CARGO COMPARTMENT HEATING SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

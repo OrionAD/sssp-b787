@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-31a-042a-a_003-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-31A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Vacuum Blower - System \u2013 Description of Function\nSystems Description Section\n787Vacuum Waste System - Vacuum Blower - System\nDescription of Function\nDescription1.PurposeA vacuum blower operates to make a differential pressure for a waste tank when the airplane is on the ground or at low altitude.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER - SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - VACUUM BLOWER - SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

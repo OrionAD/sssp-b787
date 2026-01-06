@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-94-00-00a-040b-a_008-00",
+  "ata": "49",
+  "subAta": "94",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-94-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Oil Indicating System \u2013 General System Description\nSystems Description Section\n787APU Oil Indicating System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) oil indicating system has these components:\u25cfAPU (Auxiliary Power Unit) oil level sensor\u25cfAPU (Auxiliary Power Unit) oil level sight glass\u25cfAPU (Auxiliary Power Unit) oil temperature sensor.The APU (Auxiliary Power Unit) oil indicating system has these interfaces:\u25cfGearbox sump\u25cfAPUC (Auxiliary Power Unit Controller).2.System DescriptionThe oil level sensor is in the gearbox oil sump. The APUC (Auxiliary Power Unit Controller) uses it to sense the level of the oil.The oil level sight glass shows the oil level. It is on the left forward side of the gearbox housing. A gravity fill port is adjacent to the sight glass. You can fill the oil after you open the APU (Auxiliary Power Unit) compartment door.The oil temperature sensor is on the bottom of the gearbox housing and is downstream of the oil cooler. The APUC (Auxiliary Power Unit Controller) uses it to sense the temperature of the oil.Figure\u00a01\u00a0\u00a0APU OIL INDICATING SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU OIL INDICATING SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

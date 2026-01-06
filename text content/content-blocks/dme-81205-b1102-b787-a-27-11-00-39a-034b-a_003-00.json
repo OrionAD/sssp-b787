@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-39a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-39A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Wheel Position Transducers \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Wheel Position Transducers\nComponent Description\nDescription1.PurposeThe wheel position transducers measure control wheel position.2.GeneralThe roll control system has two transducer clusters that have four RVDT (Rotary Variable Differential Transducer)s each. The clusters are LRU (Line Replaceable Unit)s. They are on the forward side of each control column torque tube assembly.Three of the RVDT (Rotary Variable Differential Transducer)s in each cluster connect to the FCE (Flight Control Electronics) cabinets for control of the ailerons, flaperons, and spoilers. The ACE (Actuator Control Electronics) modules receive the RVDT (Rotary Variable Differential Transducer) signals and transmit them to the FCM (Flight Control Module)s.In PFCF (Primary Flight Control Function) normal and secondary modes, the FCM (Flight Control Module)s use a mid-value selection process to determine which of the six control signals to use to compute control surface commands.In PFCF (Primary Flight Control Function) direct mode, the ACE (Actuator Control Electronics)s compute the roll commands.The fourth RVDT (Rotary Variable Differential Transducer) in the left cluster goes to the EMCU (Electric Motor Control Unit) for spoiler panel 4, and the fourth RVDT (Rotary Variable Differential Transducer) in the right cluster goes to the EMCU (Electric Motor Control Unit) for spoiler panel 11. The RVDT (Rotary Variable Differential Transducer) signals directly control the EMCU (Electric Motor Control Unit) for spoilers 4 and 11.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL POSITION TRANSDUCERS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - WHEEL POSITION TRANSDUCERS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

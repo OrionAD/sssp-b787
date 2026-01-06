@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-09a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-09A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Maintenance Pages \u2013 Operation\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Maintenance Pages\nOperation\nDescription1.GeneralThe EICAS (Engine Indication and Crew Alerting System) shows the fire warning message and any advisory messages. The status page shows the status messages sent by the CFPS (Cargo Fire Protection System) control function.The fire warning message is red and is accompanied by the master warning lights and the fire bell.2.IndicationsAn alarm signal from two detectors in the same cargo compartment is necessary. The alarm signal can be a combination of smoke and temperature sensors. A cargo fire warning then goes from the CFPS (Cargo Fire Protection System) control function. For the aft cargo compartment, the alarm signal can come from a mixture of detectors in the aft or bulk cargo compartments.These are the flight deck indications for a cargo fire warning:\u25cfFWD or AFT cargo fire switch light (red)\u25cfMaster warning lights (red)\u25cfEICAS (Engine Indication and Crew Alerting System) warning message FIRE CARGO FWD or FIRE CARGO AFT\u25cfFire bell aural warning.The master warning lights and fire bell are inhibited for fire warnings during a segment of the takeoff. When the inhibit stops, the master warning lights and fire bell operate if the fire condition continues.An advisory message shows when both HRD (High Rate Discharge) bottles have low pressure (which shows a bottle discharge). Another advisory shows if the CFPS (Cargo Fire Protection System) control function loses communication with all smoke detectors in either the forward or aft cargo compartment.The cargo fire protection maintenance pages show data such as the following:\u25cfPage 1 \u2013 Detection\u25cfPage 2 \u2013 Suppression\u25cfPage 3 \u2013 General.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - MAINTENANCE PAGES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - MAINTENANCE PAGES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

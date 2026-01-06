@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-71-00-02a-034b-a_015-00",
+  "ata": "24",
+  "subAta": "71",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-71-00-02A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "RPDS - Remote Power Distribution Unit \u2013 Component Description\nSystems Description Section\n787RPDS - Remote Power Distribution Unit\nComponent Description\nDescription1.GeneralThere are 17 RPDU (Remote Power Distribution Unit)s in the airplane. The RPDU (Remote Power Distribution Unit)s supply 115V (Volts)AC (Alternating Current) and 28V (Volts)DC (Direct Current) power to airplane loads of less than 10 AMP (Ampere).Each RPDU (Remote Power Distribution Unit) has these components:\u25cfChassis\u25cfMicroprocessor modules\u25cfPower modules.Each RPDU (Remote Power Distribution Unit) has two microprocessor modules and six power module slots. The modules are LRM (Line Replaceable Module)s and are software loadable.These are the two types of RPDU (Remote Power Distribution Unit)s:\u25cfGateway\u25cfStandard.The four gateway RPDU (Remote Power Distribution Unit)s have microprocessor modules that can communicate with the CDN (Common Data Network) and the other standard RPDU (Remote Power Distribution Unit)s.The 13 standard RPDU (Remote Power Distribution Unit)s have microprocessor modules that can communicate with the gateway RPDU (Remote Power Distribution Unit) microprocessor modules.These are the two types of power modules:\u25cfAC12\u25cfDC19.NOTE:The number of power modules can be different. The RPDU (Remote Power Distribution Unit) has the number of power modules necessary to supply the loads.2.Physical CharacteristicsThese are the properties of the RPDU (Remote Power Distribution Unit):\u25cfWeight: 9.2\u00a0lb (4.2\u00a0kg) (approximate)\u25cfLength: 12.1\u00a0in. (30.7\u00a0cm)\u25cfWidth: 13.8\u00a0in. (35.1\u00a0cm)\u25cfHeight: 7.8\u00a0in. (19.8\u00a0cm).The RPDU (Remote Power Distribution Unit) has a front cover with a hinge. The cover has four captive screws.Figure\u00a01\u00a0\u00a0RPDS - REMOTE POWER DISTRIBUTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RPDS - REMOTE POWER DISTRIBUTION UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0RPDS - REMOTE POWER DISTRIBUTION UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0RPDS - REMOTE POWER DISTRIBUTION UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

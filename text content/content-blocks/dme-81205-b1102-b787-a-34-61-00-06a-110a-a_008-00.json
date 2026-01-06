@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-61-00-06a-110a-a_008-00",
+  "ata": "34",
+  "subAta": "61",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-61-00-06A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Flight Management Function - CDU POS Init Page \u2013 Operation\nSystems Description Section\n787Flight Management Function - CDU POS Init Page\nOperation\nDescription1.GeneralYou use the POS INIT (position initialization) page to do these:\u25cfEnter or see position or heading data\u25cfSee FMF (Flight Management Function)UTC (Universal Time Coordinated).2.Page AccessWhen the airplane is on the ground and SET INERTIAL POS data is not entered, select the INIT REF mode key on the CDU (Control Display Unit) to show the POS INIT page. You can also get access to the POS INIT page from these CDU (Control Display Unit) pages:\u25cfIDENT\u25cfINIT/REF INDEX\u25cfPOS REF 2/4\u25cfPOS REF 4/4.3.Page InformationThis data shows on the POS INIT page:\u25cfLine 4L (Left)\u2013 shows UTC (Universal Time Coordinated)\u25cfLine 1R (Right)\u2013 shows last FMS (Flight Management System) calculated position\u25cfLine 4R (Right)R \u2013 shows GPS (Global Positioning System) position. GPS (Global Positioning System) position is the same as GNSS (Global Navigation Satellite System) position.4.Page OperationA line 2L (Left) (REF AIRPORT) valid entry is a 4-character ICAO (International Civil Aviation Organization) airport identifier. When you make a valid entry in this field, the airport latitude and longitude show in line 2R (Right). This line goes blank at takeoff.Dashes show on line 3L (Left) (GATE) when you enter a valid airport in line 2L (Left). You can then enter a valid gate number. When you make a valid entry in this field, the gate latitude and longitude show in line 3R (Right). This line goes blank at takeoff.Line 5L (Left) (SET HDG) is normally blank. If an IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) is in reversionary attitude mode and the airplane is in the air, SET HDG (set heading) shows. Valid entry is any heading between 000 and 360 degrees. The entered value shows for 2 seconds, and then dashes show again.Dashes show on line 5R (Right) (SET INERTIAL POS) if any IRU (Inertial Reference Unit) or AHRU (Attitude and Heading Reference Unit) is in the align mode. If GPS (Global Positioning System) position is available, position entry is optional. If GPS (Global Positioning System) position is not available, box prompts show and position entry data is necessary. You can enter any position data that shows on the POS INIT page into the SET INERTIAL POS line. Use the scratchpad to transfer the position data to line 5R (Right). Line 5R (Right) goes blank when all IRU (Inertial Reference Unit)s and AHRU (Attitude and Heading Reference Unit)s enter the NAV mode.Figure\u00a01\u00a0\u00a0FMF SYSTEM - OPERATION - CDU POS INIT PAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FMF SYSTEM - OPERATION - CDU POS INIT PAGELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

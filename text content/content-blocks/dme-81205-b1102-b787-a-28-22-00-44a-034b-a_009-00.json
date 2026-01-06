@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-44a-034b-a_009-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-44A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Fuel Boost Pump \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Fuel Boost Pump\nComponent Description\nDescription1.PurposeThe main tank fuel boost pumps supply main tank fuel to the engines and APU (Auxiliary Power Unit). The output from the pump goes to the engine fuel feed manifold. From there, it goes to the fuel shutoff valve for the engines or APU (Auxiliary Power Unit). The fuel boost pumps can also supply fuel to the R/J (Refuel/Jettison) manifold during jettison and defuel operations.2.GeneralEach main tank has a forward and an aft fuel boost pump. The fuel boost pumps are on the rear spar. The aft pump is at rib 9 and the forward pump is at rib 12.A fuel boost pump can supply one engine, or two pumps in the same main tank can supply two engines. The opposite engine is supplied through the crossfeed valve.The fuel boost pump is a centrifugal motor-impeller. The pump is installed horizontally in a housing in the main fuel tank. It is not necessary to defuel the tank to remove and install the fuel boost pump. A guillotine valve in the housing prevents fuel leakage when the pump is removed.The fuel boost pump motor operates on variable frequency power of 369 to 800 Hz (Hertz) at 235V (Volts)AC (Alternating Current). The ELCU (Electrical Load Control Unit)s give overcurrent and ground fault interruption protection for the fuel boost pumps.The fuel boost pumps are controlled by:\u25cfSwitch inputs from the P5 FCP (Fuel Control Panel)\u25cfFQMS (Fuel Quantity Management System) function in the CCS (Common Core System). The FQMS (Fuel Quantity Management System) function gives a shutoff function when pump pressure is low. This prevents dry operation for a long time when the airplane is on the ground.3.Physical DescriptionThe fuel boost pump motor-impeller has these parts:\u25cfMain pump impeller\u25cfReprime pump impeller\u25cfInduction motor\u25cfThermistor\u25cfPressure switch\u25cfElectrical power connector.The fuel boost pump has a main pump impeller and a reprime pump impeller. A 3-phase induction motor operates the pump elements. The main pump element is a centrifugal impeller. It is on one end of the shaft and rotor assembly. A paddle-type reprime impeller is on the other end of the shaft.The impeller assembly collects the fuel from the pump inlet and increases the fuel pressure. The fuel then flows to the pump outlet.The reprime impeller removes gas bubbles in the fuel. A mixture of fuel and fumes flows through the reprime pump to the vapor discharge port. It then goes back to the fuel tank through a fuel reservoir in the pump housing assembly. If suction in the main pump impeller decreases, fuel from the reservoir flows back into the reprime pump. This returns suction to the pump.A thermistor gives the temperature of the boost pump. A pressure switch on the motor housing monitors fuel boost pump pressure. An electrical power connector is adjacent to the pressure switch.There is a boost pump pressure relief valve downstream of the pump. It opens if the pump supplies too much pressure. The unwanted fuel goes back to the tank. Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL BOOST PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - FUEL BOOST PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

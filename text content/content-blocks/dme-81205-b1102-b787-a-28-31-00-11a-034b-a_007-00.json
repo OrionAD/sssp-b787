@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-31-00-11a-034b-a_007-00",
+  "ata": "28",
+  "subAta": "31",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-31-00-11A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Jettison System - Fuel Jettison Isolation Valve Body and Driveshaft \u2013 Component Description\nSystems Description Section\n787Fuel Jettison System - Fuel Jettison Isolation Valve Body and Driveshaft\nComponent Description\nDescription1.PurposeThe fuel jettison isolation valve lets the OJ (Override/Jettison) pumps put fuel into the R/J (Refuel/Jettison) manifold.2.GeneralThere are two fuel jettison isolation valves in the center tank. The valves connect the engine fuel feed manifold to the R/J (Refuel/Jettison) manifold. One valve is on the left engine fuel feed manifold from the left OJ (Override/Jettison) pump. The other valve is on the right engine fuel feed manifold from the right OJ (Override/Jettison) pump. A fuel jettison isolation valve actuator moves the fuel jettison isolation valve. The actuator attaches to the rear spar with a fuel jettison isolation valve adapter. The actuators and adapters are on the rear spar of the center fuel tank, in the MLG (Main Landing Gear) wheel well.The FQMS (Fuel Quantity Management System) function in the CCS (Common Core System) controls the valves. The FQMS (Fuel Quantity Management System) function gets control inputs from the FCP (Fuel Control Panel).3. Physical DescriptionThe jettison isolation valve is a motor-operated ball valve with these components:\u25cfValve body\u25cfDriveshaft.The valve body is aluminum alloy. The driveshaft connects the jettison isolation valve assembly to the valve actuator and adapter. There is a universal joint at the end of the driveshaft that connects to the valve. There is also a universal joint at the other end of the driveshaft. This end of the driveshaft connects to an aluminum mounting plate in the fuel tank. The mounting plate has studs that go through the rear spar. The adapter is on the external face of the spar, at the mounting studs.The driveshaft is usually connected to the valve body. But, if you remove an installation pin, you can easily disconnect the driveshaft from the valve body.Figure\u00a01\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL JETTISON SYSTEM - FUEL JETTISON ISOLATION VALVE BODY AND DRIVESHAFT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-10-00-00a-055c-a_006-00",
+  "ata": "32",
+  "subAta": "10",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-10-00-00A-055C-A_006-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Main Gear and Doors \u2013 Component Location\nSystems Description Section\n787Main Gear and Doors\nComponent Location\nDescription1.Left and Right Main Landing GearThese main gear and doors components are part of each MLG (Main Landing Gear) assembly:\u25cfShock strut\u25cfSide brace assembly\u25cfDrag brace assembly\u25cfGear truck assembly\u25cfBrake rod (four on each truck)\u25cfTorsion link (two on each shock strut)\u25cfShock strut seals\u25cfAxle (two on each truck)\u25cfTow fitting (two on each truck)\u25cfWheel sleeve (four on each truck).The MLG (Main Landing Gear) shock strut doors are main gear and doors components that attach to each MLG (Main Landing Gear) assembly.2.Bottom of Left and Right WingsThese main gear and doors components attach with a hinge on the bottom of each wing and connect by a linkage to each related MLG (Main Landing Gear) assembly:\u25cfDrag brace door\u25cfTrunnion door.3.Bottom Fuselage Between Left and Right Main Wheel WellsThe MLG (Main Landing Gear) body doors are main gear and doors components that attach with hinges on the inboard edge of each MWW (Main Wheel Well).Figure\u00a01\u00a0\u00a0MAIN GEAR AND DOORS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN GEAR AND DOORS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

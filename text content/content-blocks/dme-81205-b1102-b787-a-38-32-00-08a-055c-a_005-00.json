@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-08a-055c-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-08A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System \u2013 Component Location\nSystems Description Section\n787Vacuum Waste System\nComponent Location\nDescription1.Bulk Cargo Compartment AreaThese waste water system components are below the floor in the bulk cargo compartment area:\u25cfWaste drain ball valves (2)\u25cfVacuum blowers (2)\u25cfVacuum check valves (2)\u25cfWaste tanks (2)\u25cfWaste tank liquid separators (2)\u25cfWaste tank rinse nozzles (2)\u25cfWaste tank inlet and diverters (2)\u25cfWaste tank point level sensor (2)\u25cfWaste tank continuous level sensors (2).2.Lower Fuselage ExteriorThese waste water system components are on the lower fuselage exterior service panel:\u25cfWaste service panel drain valve\u25cfWaste tank rinse fitting assembly.3.Passenger CabinThese waste water system components are in the passenger cabin lavatories and galleys:\u25cfLavatory GWIV (Gray Water Interface Valve)\u25cfGalley GWIV (Gray Water Interface Valve)\u25cfGalley clog removal valve\u25cfVacuum toilet assembly\u25cfToilet rinse valves\u25cfToilet flush switches.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

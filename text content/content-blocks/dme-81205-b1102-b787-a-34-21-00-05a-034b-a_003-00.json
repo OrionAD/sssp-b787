@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-05a-034b-a_003-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ERS - Control \u2013 Component Description\nSystems Description Section\n787ERS - Control\nComponent Description\nDescription1.GeneralThe PFC (Primary Flight Control)/IRS (Inertial Reference System) control panel is the primary interface with the ERS (Earth Reference System).The control panel has these controls and indicators for the ERS (Earth Reference System):\u25cfTwo IRS (Inertial Reference System) knobs\u25cfOne ON BAT indicator.2.IRS KnobsThe IRS (Inertial Reference System) knobs control these ERS (Earth Reference System) units:\u25cfIRU (Inertial Reference Unit)\u25cfAHRU (Attitude and Heading Reference Unit).The left switch controls the left IRU (Inertial Reference Unit) and left AHRU (Attitude and Heading Reference Unit). The right switch controls the IRU (Inertial Reference Unit) and right AHRU (Attitude and Heading Reference Unit).The ON position causes the applicable IRU (Inertial Reference Unit) and AHRU (Attitude and Heading Reference Unit) to power-up and will start the align mode for the applicable IRU (Inertial Reference Unit) and AHRU (Attitude and Heading Reference Unit).When you move a knob from the ON position to the OFF position, the applicable IRU (Inertial Reference Unit) and AHRU (Attitude and Heading Reference Unit) does a power-down after a 1-second delay.3.ON BAT IndicatorIf one or more of the ERS (Earth Reference System) devices is operating on secondary battery power, the ON BAT light on the PFC (Primary Flight Control)/IRS (Inertial Reference System) control panel comes on.Figure\u00a01\u00a0\u00a0ERS - PFC/IRS CONTROL PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - PFC/IRS CONTROL PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

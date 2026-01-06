@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-15-00-01a-034b-a_012-00",
+  "ata": "24",
+  "subAta": "15",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-15-00-01A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CMSC System - Common Motor Start Controller \u2013 Component Description\nSystems Description Section\n787CMSC System - Common Motor Start Controller\nComponent Description\nDescription1.GeneralThe CMSC (Common Motor Start Controller) changes +/-270V (Volts)DC (Direct Current) power to variable frequency, variable voltage AC (Alternating Current) power.The PECS (Power Electronics Cooling System) normally cools the CMSC (Common Motor Start Controller)s.The CMSC (Common Motor Start Controller)s operate in these modes:\u25cfMES (Main Engine Start)\u25cfAES (APU Engine Start)\u25cfEMP (Electric Motor Pump)\u25cfCAC (Cabin Air Compressor)\u25cfRAF (Ram Air Fan)\u25cfNGS (Nitrogen Generation System).The CMSC (Common Motor Start Controller)s are rated at 105 KW (Kilowatt) (150 KW (Kilowatt) overload for 3 minutes).These are the CMSC (Common Motor Start Controller) outputs:\u25cf3-phase AC (Alternating Current) power\u25cf0 to 235 V (Volts)\u25cf0 to 1400 Hz (Hertz).2.Physical DescriptionThese are the properties of the CMSC (Common Motor Start Controller):\u25cfDry weight: approximately 115.0\u00a0lb (52.2\u00a0kg)\u25cfLength: 17.0\u00a0in. (43.2\u00a0cm)\u25cfWidth: 19.0\u00a0in. (48.3\u00a0cm)\u25cfHeight: 10.0\u00a0in. (25.4\u00a0cm).Figure\u00a01\u00a0\u00a0CMSC SYSTEM - COMMON MOTOR START CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMSC SYSTEM - COMMON MOTOR START CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

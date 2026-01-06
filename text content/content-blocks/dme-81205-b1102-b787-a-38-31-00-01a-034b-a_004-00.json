@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-31-00-01a-034b-a_004-00",
+  "ata": "38",
+  "subAta": "31",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-31-00-01A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Gray Water/Drain System - Lavatory Gray Water Interface Valve \u2013 Component Description\nSystems Description Section\n787Gray Water/Drain System - Lavatory Gray Water Interface Valve\nComponent Description\nDescription1.PurposeThe lavatory GWIV (Gray Water Interface Valve) holds water from the sink drain for release to the gray water drain system when the quantity is sufficient.2.GeneralThese are the components of the lavatory GWIV (Gray Water Interface Valve):\u25cfReservoir\u25cfDrain valve\u25cfSolenoid valve\u25cfCheck valve\u25cfVent\u25cfPressure switch\u25cfElectrical connector.The reservoir collects sink drain water until the pressure is sufficient for the drain valve to release the drain water to the waste tank through the gray water drain line. The reservoir capacity is 24 ounces. A pressure switch normally opens the GWIV (Gray Water Interface Valve) when the reservoir is filled to 20 ounces. Pressure in a tube at the side of the valve sends a signal to the CCS (Common Core System). The drain water pressure data goes to the CCS (Common Core System) for control of the GWIV (Gray Water Interface Valve) and the vacuum blower. The control of the lavatory GWIV (Gray Water Interface Valve) comes from the CCS (Common Core System) to the solenoid to open the drain valve.When pressure in the tube is 3 inches of water pressure, the valve opens. The valve closes when pressure decreases to 1 inch of water pressure. The opened drain valve lets the vacuum of the waste system move the unwanted water into the gray water drain to the waste tank.Figure\u00a01\u00a0\u00a0GRAY WATER/DRAIN SYSTEM - LAVATORY GRAY WATER INTERFACE VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GRAY WATER/DRAIN SYSTEM - LAVATORY GRAY WATER INTERFACE VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

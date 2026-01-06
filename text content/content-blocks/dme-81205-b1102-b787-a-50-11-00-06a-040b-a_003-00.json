@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-06a-040b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-06A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment \u2013 General System Description\nSystems Description Section\n787Lower Cargo Compartment\nGeneral System Description\nDescription1.GeneralCargo compartment furnishings are in all three cargo compartments. Different materials are used in the linings, panels, and other devices of the cargo compartment furnishings. Many of the linings and panels have burn-through time limits for the Class C fire protection. Some panels are flexible to give access to other systems installed behind, above, or below them. Some panels have emergency functions. Other panels have cargo handling functions only.2.ComponentsThese are the components of the cargo compartment furnishings:\u25cfCeiling liners\u25cfEndwall liners\u25cfVertical sidewall liners\u25cfAccess panel liners\u25cfSloping sidewall liners\u25cfCheek panels\u25cfSCU (Supplemental Cooling Unit) enclosure panels\u25cfFloor panels\u25cfDecompression panels\u25cfDecompression vents.There are cargo handling devices on the floors of the forward and aft cargo compartments.3.System DescriptionThese devices are used to give Class C fire protection and to give a closed area for temperature control:\u25cfCeiling liners\u25cfEndwall liners\u25cfSidewall liners\u25cfCheek panels.There are sealing devices for the liners and panels in the cargo compartments for the Class C fire protection. In some locations, access to systems behind the liners is by removing snap connections that hold the liners to the airplane structure. In other locations, access is by removing screws that hold an access panel in place. There are decompression panels that open when the pressure difference between the cargo compartment and the passenger compartment is too large.The forward and aft cargo compartments have walkways that use the floor panels. The walkways let the cargo handlers move in the cargo compartments. The bulk cargo compartment has floor liners.The decompression panels and decompression vents protect the airplane structure from sudden pressure differentials.Figure\u00a01\u00a0\u00a0SYNOPTIC - BULK CARGO COMPARTMENT (50-11)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - BULK CARGO COMPARTMENT (50-11)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

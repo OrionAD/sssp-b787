@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-02a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Forward Access Door \u2013 Component Description\nSystems Description Section\n787Service and Miscellaneous Doors - Forward Access Door\nComponent Description\nDescription1.PurposeThe FAD (Forward Access Door) gives access to the forward EE (Electronic Equipment) bay forward of the nose wheel well.2.GeneralThe FAD (Forward Access Door) is a plug-type door that opens into the EE (Electronic Equipment) bay. It turns on a hinge mechanism that connects to the fuselage structure at the aft edge of the door. The door has two handles, one interior and one exterior. Either handle operates the latch mechanism.The latch mechanism has two latch pins on the forward edge of the door. A door latched sensor is on the left latch pin fitting. The left latch pin is the latch sensor target.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ACCESS DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - FORWARD ACCESS DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

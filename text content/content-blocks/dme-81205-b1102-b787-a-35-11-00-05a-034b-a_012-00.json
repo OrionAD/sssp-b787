@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-05a-034b-a_012-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-05A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Overboard Discharge Indicator Disc \u2013 Component Description\nSystems Description Section\n787Crew Oxygen System - Overboard Discharge Indicator Disc\nComponent Description\nDescription1.PurposeThe overboard discharge indicator disc gives visual indication of normal crew oxygen cylinder condition.2.GeneralAn overboard discharge indicator disc on the external surface of the airplane fuselage shows that there is a normal crew oxygen cylinder condition.The crew oxygen cylinder assembly includes a frangible disc to relieve cylinder pressure if the cylinder overheats or overfills. When the frangible disc in the crew oxygen cylinder breaks because of over-pressure conditions, the oxygen goes to the overboard discharge indicator disc.The overboard discharge indicator disc ruptures at 20 to 80 PSI (Pounds per Square Inch). This rupture causes the disc to fall out and oxygen to vent overboard. The stainless steel structure behind the disc shows that a non-normal condition has occurred.The disc is on the right side of the nose wheel well on the airplane fuselage. Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - OVERBOARD DISCHARGE INDICATOR DISC - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - OVERBOARD DISCHARGE INDICATOR DISC - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0CREW OXYGEN SYSTEM - OVERBOARD DISCHARGE INDICATOR DISC - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - OVERBOARD DISCHARGE INDICATOR DISC - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

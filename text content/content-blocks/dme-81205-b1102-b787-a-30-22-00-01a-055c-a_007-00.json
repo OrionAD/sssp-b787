@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-22-00-01a-055c-a_007-00",
+  "ata": "30",
+  "subAta": "22",
+  "system": "Ice & Rain Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-22-00-01A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cabin Air Compressor Inlet Ice Protection \u2013 Component Location\nSystems Description Section\n787Cabin Air Compressor Inlet Ice Protection\nComponent Location\nDescription1.Mid-Lower FuselageThe CIPS (CAC Inlet Ice Protection System) heaters are in the left and right CAC (Cabin Air Compressor) inlet leading edge lip assemblies.Figure\u00a01\u00a0\u00a0CABIN AIR COMPRESSOR INLET ICE PROTECTION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN AIR COMPRESSOR INLET ICE PROTECTION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

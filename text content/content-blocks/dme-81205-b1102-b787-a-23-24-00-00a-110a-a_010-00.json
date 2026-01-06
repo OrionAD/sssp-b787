@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-24-00-00a-110a-a_010-00",
+  "ata": "23",
+  "subAta": "24",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-24-00-00A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Emergency Locator Transmitter System \u2013 Operation\nSystems Description Section\n787Emergency Locator Transmitter System\nOperation\nDescription1.GeneralThe ELT (Emergency Locator Transmitter) transmits emergency signals. The transmission of the signals is manual or automatic. The system is normally ARMED and operates automatically.2.Normal OperationDuring normal operation, the ELT (Emergency Locator Transmitter) control panel switch and the ELT (Emergency Locator Transmitter) transmitter front panel switch are in the ARM position. While in this condition, the ELT (Emergency Locator Transmitter) does not transmit unless the ELT (Emergency Locator Transmitter) senses a sudden deceleration. The EICAS (Engine Indication and Crew Alerting System) message and the ELT (Emergency Locator Transmitter) front panel light do not show.If a sudden deceleration occurs, the ELT (Emergency Locator Transmitter) transmits. During transmission or a test, the EICAS (Engine Indication and Crew Alerting System) message ELT (Emergency Locator Transmitter) ON shows. 3.P5 ELT Control PanelThe control panel for the ELT (Emergency Locator Transmitter) has a three-position switch with a guard. These are the switch positions:\u25cfRESET\u25cfARMED\u25cfON.The RESET position turns off the ELT (Emergency Locator Transmitter) transmitter.The switch is in the ARMED position for normal operation. The system automatically transmits when it senses a sudden deceleration. This is the position of the switch when the guard is down.The ON position causes the transmitter to transmit an emergency signal.LINE 15, 22 PRE B787-81205-SB230027-00;\n4.ELT Front Panel SwitchThe ELT (Emergency Locator Transmitter) front panel has a three-position switch. These are the switch positions:\u25cfOFF\u25cfTX\u25cfARM.The OFF position turns off the ELT (Emergency Locator Transmitter) transmitter. When you move the switch from OFF to ARM, it causes a short self-test of the ELT (Emergency Locator Transmitter) and a brief transmission.The TX position causes the transmitter to transmit an emergency signal regardless of any other switch position.The switch is in the ARMED position for normal operation. The system automatically transmits when it senses a sudden deceleration. The switch on the control panel must also be in the ARMED position.LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;\n5.ELT Front Panel SwitchThe ELT (Emergency Locator Transmitter) front panel has a two-position switch. These are the switch positions:\u25cfOFF\u25cfARM.The OFF position turns off the ELT (Emergency Locator Transmitter) transmitter. When you move the switch from OFF to ARM, it causes a short self-test of the ELT (Emergency Locator Transmitter) and a brief transmission.The switch is in the ARMED position for normal operation. The system automatically transmits when it senses a sudden deceleration. The switch on the control panel must also be in the ARMED position.LINE 15, 22;\nFigure\u00a01\u00a0\u00a0ELT SYSTEM - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELT SYSTEM - OPERATIONLINE 15, 22;LINE 15, 22 POST-001~POST-999 B787-81205-SB230027-00;LINE 15, 22 PRE B787-81205-SB230027-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

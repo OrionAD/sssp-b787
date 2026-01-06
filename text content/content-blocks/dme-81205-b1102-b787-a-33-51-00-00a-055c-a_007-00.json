@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-00a-055c-a_007-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-00A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Emergency Lights \u2013 Component Location\nSystems Description Section\n787Emergency Lights\nComponent Location\nDescription1.GeneralThere are emergency lights in these locations:\u25cfPassenger compartment\u25cfFlight deck\u25cfEscape slides.These WELS (Wireless Emergency Lighting System) components are in the passenger compartment:\u25cfExit identifiers\u25cfExit marking signs\u25cfExit locator signs\u25cfGeneral Illumination lights\u25cfWCU (WELS Control Unit)\u25cfWBU (WELS Battery Unit)\u25cfWAU (WELS Antenna Unit).\u00a0There are exit identifier signs adjacent to each PED (Passenger Entry Door). They are on the forward and aft side of each door.There are exit marking signs above each PED (Passenger Entry Door). The exit marking signs show light on the emergency door placards.There are exit locator signs in the aisles adjacent to each PED (Passenger Entry Door).There are general illumination lights that supply light to all areas of the cabin. General illumination lights are mounted on exit locator signs and above the PED (Passenger Entry Door)s to show light on escape paths.There are seat-mounted proximity lights that give light to the main aisles. There are proximity lights mounted to the galley and closet structures near escape paths.The WCU (WELS Control Unit)s have a removable battery. Some WCU (WELS Control Unit)s have external antennas to increase wireless range.These emergency lights are in the flight deck:\u25cfCaptain aft dome light\u25cfFirst officer forward dome light.The emergency lighting components in each escape slide are part of the slide assembly.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

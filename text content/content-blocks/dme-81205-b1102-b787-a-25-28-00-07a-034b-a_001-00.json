@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-07a-034b-a_001-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-07A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Attendant Module \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Attendant Module\nComponent Description\nDescription1.Purpose The AMOD (Attendant Module) is a place to stow equipment.2.LocationThe AMOD (Attendant Module)s are in the flight attendant station. They are mounted to monuments such as galleys, partitions, class dividers, and lavatories above the attendant seats.3.Physical DescriptionThe AMOD (Attendant Module) have door hinges. The door hinges have a latch that opens the door for access to the inner storage.4.Description of Function The AMOD (Attendant Module) can accommodate these items:\u25cfCAP (Cabin Attendant Panel)\u25cfEmergency equipment\u25cfIFE (In-Flight Entertainment) connectivity switch\u25cfMiscellaneous stowage\u25cfOverhead video monitor\u25cfVCS (Video Control Station).Figure\u00a01\u00a0\u00a0Stowage Compartments - Attendant Module - Component Description\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Stowage Compartments - Attendant Module - Component DescriptionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

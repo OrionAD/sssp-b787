@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-00a-018a-a_008-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-00A-018A-A_008-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Earth Reference System \u2013 Introduction\nSystems Description Section\n787Earth Reference System\nIntroduction\nDescription1.PurposeThe Earth Reference System (ERS) is the primary sensor system that gives these parameters:\u25cfAttitude\u25cfHeading\u25cfAngular rates\u25cfLinear accelerations\u25cfPresent position\u25cfVelocity\u25cfTrack.These systems and functions use the ERS sensor data:\u25cfIntegrated Flight Controls System (IFCS)\u25cfPrimary Flight Display (PDS)\u25cfNavigation functions.2.Abbreviations and Acronyms\u25cfARINC (Aeronautical Radio Incorporated)\u25cfACE (Actuator Control Electronics)\u25cfADRF (Air Data Reference Function)\u25cfADRS (Air Data Reference System)\u25cfAFF (Autoflight Function)\u25cfAPM (Airplane Personality Module)\u25cfAIM (Align In Motion)\u25cfANP (Actual Navigation Performance)\u25cfAR (Automatic Realignment)\u25cfAHRU (Attitude and Heading Reference Unit)\u25cfBITE (Built-In-Test Equipment)\u25cfCAPT (Captain)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDU (Control Display Unit)\u25cfDCA (Display and Crew Alerting)\u25cfDCAF (Display and Crew Alerting Function)\u25cfECB (Electronic Circuit Breaker)\u25cfEE (Electronic Equipment)\u25cfERS (Earth Reference System)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfF/O (First Officer)\u25cfFCE (Flight Control Electronics)\u25cfFCM (Flight Control Module)\u25cfFMF (Flight Management Function)\u25cfFPA (Flight Path Angle)\u25cfGBAS (Ground Based Augmentation System)\u25cfGND (Ground)\u25cfGNSS (Global Navigation Satellite System)\u25cfGP (General Purpose)\u25cfGPS (Global Positioning System)\u25cfHBB (Hot Battery Bus)\u25cfHDD (Head-Down Display)\u25cfHFOM (Horizontal Figure of Merit)\u25cfHIL (Horizontal Integrity Limit)\u25cfHLF (High Lift Function)\u25cfHUD (Head-Up Display)\u25cfIFCS (Integrated Flight Controls System)\u25cfINR (Integrated Navigation Radio)\u25cfINST (Instrument)\u25cfIR (Inertial Reference)\u25cfIRS (Inertial Reference System)\u25cfIRU (Inertial Reference Unit)\u25cfMAG (Magnetic)\u25cfND (Navigation Display)\u25cfNPS (Navigation Performance Scales)\u25cfODLF (Onboard Data Load Function)\u25cfPDS (Primary Display System)\u25cfPFC (Primary Flight Control)\u25cfPFCF (Primary Flight Control Function)\u25cfPFD (Primary Flight Display)\u25cfPOS INIT (Position Initialization)\u25cfPR (Pseudo Range)\u25cfRDC (Remote Data Concentrator)\u25cfRNP (Required Navigation Performance)\u25cfRPDU (Remote Power Distribution Unit)\u25cfSDI (Source Destination Identifier)\u25cfTCB (Thermal Circuit Breaker)\u25cfVDB (VHF Data Broadcast)\u25cfVFOM (Vertical Figure Of Merit)\u25cfVOR (VHF Omnidirectional Range).Figure\u00a01\u00a0\u00a0EARTH REFERENCE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EARTH REFERENCE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

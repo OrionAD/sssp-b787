@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-01a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System - APU Fuel/Oil Heat Exchanger \u2013 Component Description\nSystems Description Section\n787APU Engine Fuel System - APU Fuel/Oil Heat Exchanger\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit)FOHE (Fuel/Oil Heat Exchanger) uses heat from the lubrication system oil to prevent ice in the fuel.2.GeneralHot oil from the APU (Auxiliary Power Unit) gearbox goes through the FOHE (Fuel/Oil Heat Exchanger) when the APU (Auxiliary Power Unit) operates. The oil goes through the FOHE (Fuel/Oil Heat Exchanger) after the oil pressure increases to 30 PSI (Pounds per Square Inch). Fuel from the airplane goes through the FOHE (Fuel/Oil Heat Exchanger) from the APU (Auxiliary Power Unit) fuel hose. The APU (Auxiliary Power Unit) fuel hose is connected to the bottom of the FOHE (Fuel/Oil Heat Exchanger). Fuel does not always go through the FOHE (Fuel/Oil Heat Exchanger). The FOHE (Fuel/Oil Heat Exchanger) has a temperature-sensing valve. It opens to let fuel bypass the FOHE (Fuel/Oil Heat Exchanger) if the fuel is sufficiently warm. The fuel goes through the FOHE (Fuel/Oil Heat Exchanger) when the fuel temperature is less than 45\u00b0F (7\u00b0C). When the fuel temperature increases to more than 75\u00b0F (24\u00b0C), it bypasses the core of the FOHE (Fuel/Oil Heat Exchanger).After the fuel goes through or around the FOHE (Fuel/Oil Heat Exchanger), it goes into the APU (Auxiliary Power Unit) fuel module. The fuel module monitors the temperature of the fuel for temperatures that are too hot or too cold. If the fuel temperature is more than 200\u00b0F (93\u00b0C) for more than 2 minutes, an EICAS (Engine Indication and Crew Alerting System) message shows. In the attended mode, the applicable caution message shows on the EICAS (Engine Indication and Crew Alerting System) display. In the unattended mode, the APU (Auxiliary Power Unit) does an automatic shutdown and the applicable advisory message shows on the EICAS (Engine Indication and Crew Alerting System) display. If the fuel temperature is less than 28\u00b0F (-2\u00b0C), the applicable status message shows on the EICAS (Engine Indication and Crew Alerting System) display.The FOHE (Fuel/Oil Heat Exchanger) is on the right side of the APU (Auxiliary Power Unit) engine and is upstream of the fuel module.Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL/OIL HEAT EXCHANGER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - APU FUEL/OIL HEAT EXCHANGER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

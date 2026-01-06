@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-31-00-02a-034b-a_012-00",
+  "ata": "35",
+  "subAta": "31",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-31-00-02A-034B-A_012-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Portable Oxygen System - Portable Oxygen Cylinder \u2013 Component Description\nSystems Description Section\n787Portable Oxygen System - Portable Oxygen Cylinder\nComponent Description\nDescription1.GeneralThe portable oxygen cylinder is made of composite material. It has these parts:\u25cfCylinder\u25cfRegulator\u25cfPressure gauge\u25cfOxygen supply hose and mask.2.CylinderThe cylinder size is for one person to keep blood oxygen saturation equivalent to existing 4 LPM-STPD constant-flow equipment for 180 minutes. The cylinder assembly is an aluminum-lined carbon fiber wrapped cylinder. The cylinder is a standard 11 cubic foot cylinder, green no. 14187 in accordance with FED-STD-595. The cylinder is charged to 1,850 PSIG (Pounds per Square Inch Gauge) with aviator grade oxygen. The cylinder meets the specifications of DOT-SP 10945.3.Pressure GaugeThe pressure gauge shows the cylinder charge level at all times.4.RegulatorThe regulator decreases the cylinder pressure to a usable level and controls flow of oxygen from the cylinder to the mask. 5.Oxygen Supply Hose and MaskThe mask is for one person. The mask has an oral-nasal face piece. It is stored in a pouch attached to the cylinder. The mask is put on in a similar manner to the masks in current use. The major components of the mask are the passenger mask assembly hose fitting and the supply tube. The passenger mask assembly has these components:\u25cfInhalation valve\u25cfExhalation valve\u25cfStrap.Figure\u00a01\u00a0\u00a0PORTABLE OXYGEN SYSTEM - PORTABLE OXYGEN CYLINDER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PORTABLE OXYGEN SYSTEM - PORTABLE OXYGEN CYLINDER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

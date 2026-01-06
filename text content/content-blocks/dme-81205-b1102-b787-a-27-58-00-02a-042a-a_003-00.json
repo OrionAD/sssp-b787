@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-58-00-02a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "58",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-58-00-02A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap Position Indication \u2013 Description of Function\nSystems Description Section\n787Trailing Edge Flap Position Indication\nDescription of Function\nDescription1.IntroductionThe TE (Trailing Edge) flaps on each wing have two position sensor modules:\u25cfThe inboard position sensors are on the VCTU (Variable Camber Trim Unit).\u25cfThe outboard position sensors are outboard of flap drive units 1 and 8.2.Primary ModeThe TE (Trailing Edge) flap position indication shows on the EICAS (Engine Indication and Crew Alerting System) display when the flaps are not fully retracted. When the flaps or slats extend, one white tape fills the display from the top down. A command bar and detent number show the flap lever position. When you move the flap lever, the flap lever detent number and command bar show. While the flaps and slats are moving, the command bar and detent number are magenta. When the flaps and slats are at the commanded position, the command bar and detent number are green. The primary mode indication is removed 10 seconds after the flaps and slats fully retract.3.Secondary ModeThe TE (Trailing Edge) flap position indication shows on the EICAS (Engine Indication and Crew Alerting System) display when the flaps are not fully retracted. In the secondary mode, the trailing edge flap position indication is different from primary mode. When the flaps or slats extend, two white tapes show for the slats and two white tapes for the flaps. The slat tapes fill the display from the bottom upward and the flap tapes fill the display from the top downward. A command bar and detent number show the flap lever position. When you move the flap lever, the flap lever detent number and command bar show. While the flaps and slats are moving, the command bar and detent number are magenta. When the flaps and slats are at the commanded position, the command bar and detent number are green. The secondary mode indication is removed 10 seconds after the flaps and slats fully retract.4.Alternate ModeThe HLF (High Lift Function) alternate mode indication is similar to the four tape HLF (High Lift Function) Secondary Mode indication. There are no command bars on the HLF (High Lift Function) alternate indication. In order to show the flap positions, tick marks show on the outboard sides of both the leading and trailing edge tape indications. The flap indications have tick marks at positions UP, 5, 15, 20, and 30. Position numbers 5 and 20 are next to the tick marks. The slat position indications have tick marks at UP, Middle, and Full Extend.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP POSITION INDICATION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

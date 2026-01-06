@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-27a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-27A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Section 48 Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Section 48 Structure\nGeneral System Description\nDescription1.GeneralSection 48 structure spans from STA (Station) 1878 to STA (Station) 2252. The section 48 skin stringer structure supports empennage loads with BMS (Boeing Material Specification) 8-276 tape fiber placed skins and co-cured tape and fabric stringers. Due to the taper of the entire section, there are many stringer runouts within section 48.The aft pressure bulkhead forms the aft end of the fuselage pressurized section. The bulkhead includes web areas and tear straps. The dome web and tear straps are resin-infused carbon fabric.Section 48 frames are aluminum and CFRP (Carbon Fiber Reinforced Plastic) frames. The CFRP (Carbon Fiber Reinforced Plastic) frames are above and below the cutout for the horizontal stabilizer.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 48 STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - SECTION 48 STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

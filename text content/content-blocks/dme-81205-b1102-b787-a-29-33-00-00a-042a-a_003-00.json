@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-33-00-00a-042a-a_003-00",
+  "ata": "29",
+  "subAta": "33",
+  "system": "Hydraulic Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-33-00-00A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Hydraulic Fluid Quantity Indicating System \u2013 Description of Function\nSystems Description Section\n787Hydraulic Fluid Quantity Indicating System\nDescription of Function\nDescription1.GeneralA LVDT (Linear Variable Differential Transformer) on each reservoir monitors the position of the internal piston as an indication of reservoir quantity. The LVDT (Linear Variable Differential Transformer) receives excitation from and supplies analog data to a RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) changes the analog data to digital and puts it on the CDN (Common Data Network) for an input to the HYDIF (Hydraulic Interface Function).2.DescriptionThe reservoir full and refill quantities show only when the system is operating correctly. If the reading is invalid, the quantity will not show. The system knows if the reservoir is full or needs to be refilled regardless of the configuration of the airplane hydraulic actuators.Quantity data shows in units (0.00 to 1.20). If the reservoir quantity is not normal, these are the indications:\u25cfOF (white) shows an overfill condition (\u22651.20 units)\u25cfRF (white) shows a refill condition (\u22640.75 units)\u25cfLO (amber) shows a low condition (\u22640.40 units).Reservoir quantity indication uses a reference temperature of 80\u00b0F (27\u00b0C) to calculate thermal compensation. This decreases incorrect RF and OF hydraulic quantity messages because of thermal expansion and contraction of the system fluid. This calculation is made in the HYDIF (Hydraulic Interface Function).Figure\u00a01\u00a0\u00a0HYDRAULIC FLUID QUANTITY INDICATING SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC FLUID QUANTITY INDICATING SYSTEM - DESCRIPTION OF FUNCTIONFigure\u00a02\u00a0\u00a0HYDRAULIC FLUID QUANTITY INDICATING SYSTEM - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC FLUID QUANTITY INDICATING SYSTEM - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

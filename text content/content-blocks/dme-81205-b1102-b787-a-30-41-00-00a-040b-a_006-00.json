@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-41-00-00a-040b-a_006-00",
+  "ata": "30",
+  "subAta": "41",
+  "system": "Ice & Rain Protection",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-41-00-00A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Window Heat System \u2013 General System Description\nSystems Description Section\n787Window Heat System\nGeneral System Description\nDescription1.GeneralThe window heat system uses electrical heat to prevent ice and fog on window surfaces.Window heat control is from the CCS (Common Core System) through power panels. 2.Components and InterfacesThese are components of the windows ice and rain protection system:\u25cfWindow heat/emergency lights power module\u25cfWHPU (Window Heat Protection Unit)s (2)The window heaters and temperature sensors are parts of each window. There are interfaces with the CCS (Common Core System) for control and indications.3.System DescriptionThe window heat system uses electrical heaters in each of the four windows of the flight deck. The heaters in the left and right windshields prevent ice on those windows. Other heaters in the four windows prevent fog off them. There are backup heaters for the windshields. Window heat control comes from the CCS (Common Core System) software. SPDU (Secondary Power Distribution Unit) circuit cards supply electrical power to the heaters in the windows. The CCS (Common Core System) uses switch position from the window heat control switches and temperature data from the window temperature sensors to control electrical power to the window heaters.The electrical power from the SPDU (Secondary Power Distribution Unit)s goes through the WHPU (Window Heat Protection Unit). The WHPU (Window Heat Protection Unit)s give protection to the windows for electrical current and power problems.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDOW HEAT SYSTEM (30-41)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WINDOW HEAT SYSTEM (30-41)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-09-00-20a-110a-a_006-00",
+  "ata": "24",
+  "subAta": "09",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-09-00-20A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Power Distribution System - CBIC - Access \u2013 Operation\nSystems Description Section\n787Power Distribution System - CBIC - Access\nOperation\nDescription1.GeneralTo access the CBIC (Circuit Breaker Indication and Control) system, use a MFD (Multi Function Display) or a UMD (Universal Maintenance Device).Access to the CBIC (Circuit Breaker Indication and Control) from the MFD (Multi Function Display) is available in the air or on the ground.Access to the CBIC (Circuit Breaker Indication and Control) from the UMD (Universal Maintenance Device) is available on the ground.To show the CBIC (Circuit Breaker Indication and Control) on an MFD (Multi Function Display), do this procedure:\u25cfSelect SYS\u25cfSelect CB.To show the CBIC (Circuit Breaker Indication and Control) on a UMD (Universal Maintenance Device), do this procedure:\u25cfSelect the MCDF (Maintenance Control Display Function) icon on the desktop\u25cfSelect AIRPLANE FUNCTIONS on the MCDF (Maintenance Control Display Function) toolbar\u25cfSelect CB - Circuit Breaker Indication and Control on the Airplane Functions Menu.A maximum of four sessions of the CBIC (Circuit Breaker Indication and Control) can be active at one time.Figure\u00a01\u00a0\u00a0POWER DISTRIBUTION SYSTEM - CBIC - ACCESS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER DISTRIBUTION SYSTEM - CBIC - ACCESS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

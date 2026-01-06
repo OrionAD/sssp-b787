@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-61-00-00a-040b-a_003-00",
+  "ata": "21",
+  "subAta": "61",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-61-00-00A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Zone Temperature Control System \u2013 General System Description\nSystems Description Section\n787Zone Temperature Control System\nGeneral System Description\nDescription1.GeneralThe zone temperature control system is the primary way to control the temperatures in the four passenger cabin zones and the flight deck. It mixes hot trim air with the cool conditioned air in the duct system to each area. This isolates temperature selection and control for each area.2.System DescriptionFlight compartment temperature and passenger compartment master temperature selections are done at the AIR CONDITIONING panel on the P5 panel. Adjustment to the temperatures of the four passenger zones from the master temperature is done by selecting temperatures for each zone at the CAP (Cabin Attendant Panel). The adjustment range on the CAP (Cabin Attendant Panel) is \u00b15\u00b0F (\u00b13\u00b0C) from the temperature set on P5.Hot air from the CAC (Cabin Air Compressor)s flows through the TAPRV (Trim Air Pressure Regulator Valve) and trim valves in each pack. The hot air out of the trim valves mixes with cool conditioned air from the plenum manifold (mix manifold) for temperature control in the related passenger zones. It is necessary to supply air of a different temperature to each passenger zone to control the air temperature in that zone to its selected temperature. To calculate the different air temperatures, it is first necessary to calculate which zone area must receive the coldest air. The PCU (Pack Control Unit) then controls the pack outlet temperature necessary for that zone. Then the PCU (Pack Control Unit) causes the trim air system to add the necessary hot air to the supply air of each of the other zones to make the air temperature go up to the level set for them.The TAPRV (Trim Air Pressure Regulator Valve)s control the pressure of the hot air to the trim valves to make sure that the trim air pushes into the cool distribution air from the plenum manifold. The trim valves open as necessary to send the correct quantity of hot air through the duct system to connections with the distribution system ducts for the related area. Temperature sensors monitor the temperature in the passenger cabin zones and flight deck. Other temperature sensors monitor temperatures in the distribution ducts downstream of the trim air connections. The PCU (Pack Control Unit)s use the temperature data from the temperature sensors to calculate control of the trim valves.Figure\u00a01\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ZONE TEMPERATURE CONTROL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

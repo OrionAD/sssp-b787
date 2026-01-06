@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-00a-040b-a_009-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Emergency Lights \u2013 General System Description\nSystems Description Section\n787Emergency Lights\nGeneral System Description\nDescription1.Components and InterfacesThe WELS (Wireless Emergency Lighting System) has these components:\u25cfExit identifiers\u25cfExit locator signs\u25cfExit marking signs\u25cfGeneral illumination lights\u25cfSeat-mounted floor proximity lights\u25cfWall-mounted floor proximity lights\u25cfWCU (WELS Control Unit)\u25cfWBU (WELS Battery Unit)\u25cfWAU (WELS Antenna Unit).The WELS (Wireless Emergency Lighting System) has interfaces with these components:\u25cfEMER LIGHTS switch on the P5 overhead panel\u25cfM-ASP (Master Attendant Switch Panel)\u25cfRDC (Remote Data Concentrator)\u25cfRPDU (Remote Power Distribution Unit).The WELS (Wireless Emergency Lighting System) has an interface with the CDN (Common Data Network) and CCR (Common Computing Resource) cabinets for the emergency lighting function.2.System DescriptionYou use switches on P5 or the ASP (Attendant Switch Panel)s to control the emergency lights.The WCU (WELS Control Unit)s get control signals for the emergency lights. The emergency lighting system gets power from batteries in each WCU (WELS Control Unit). RPDU (Remote Power Distribution Unit)s in the airplane electrical system keep the batteries charged. A fully charged battery gives a minimum of 10 minutes of operation.All the emergency lights come on during any of these conditions:\u25cfThe EMER LIGHTS switch on P5 is in the ON position.\u25cfThe EMER LIGHTS switch on the ASP (Attendant Switch Panel) is in the ON position.\u25cfThe EMER LIGHTS switch on P5 is in the ARMED position and there is no main bus 115V (Volts)AC (Alternating Current) power.\u25cfA test is done from the M-ASP (Master Attendant Switch Panel).A hard-wired control signal goes from the control panels to all the WCU (WELS Control Unit)s. Each WCU (WELS Control Unit) controls a set of emergency lights.Figure\u00a01\u00a0\u00a0SYNOPTIC - EXTERIOR PASSENGER DOOR VIEWING LIGHTS (33-49)/EMERGENCY LIGHTS (33-51)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - EXTERIOR PASSENGER DOOR VIEWING LIGHTS (33-49)/EMERGENCY LIGHTS (33-51)Figure\u00a02\u00a0\u00a0EMERGENCY LIGHTS - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

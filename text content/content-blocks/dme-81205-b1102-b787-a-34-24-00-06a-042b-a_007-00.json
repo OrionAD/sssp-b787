@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-24-00-06a-042b-a_007-00",
+  "ata": "34",
+  "subAta": "24",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "inspection",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-24-00-06A-042B-A_007-00.HTM",
+    "taskCode": "042B"
+  },
+  "content": {
+    "rawText": "Integrated Standby Flight Display System \u2013 Description of Interface\nSystems Description Section\n787Integrated Standby Flight Display System\nDescription of Interface\nDescription1.GeneralThe ISFD (Integrated Standby Flight Display) has these interfaces:\u25cfFCM (Flight Control Module)\u2013 C1\u25cfPCM (Power Conditioning Module)\u2013 C1\u25cfLeft INR (Integrated Navigation Radio)\u25cfCenter pitot ADM (Air Data Module)\u25cfCenter static ADM (Air Data Module)\u25cfRDC (Remote Data Concentrator) 11\u25cfRDC (Remote Data Concentrator) 12.2.Flight Control ElectronicsThe ISFD (Integrated Standby Flight Display) gets this data from the FCM (Flight Control Module) in the C1 FCE (Flight Control Electronics) cabinet:\u25cfHeading\u25cfGround speed\u25cfBrightness control.The FCM (Flight Control Module) gets heading and ground speed from the ERS (Earth Reference System).The FCM (Flight Control Module) gets brightness control from the flight deck lighting function. The flight deck lighting function is in the CCR (Common Computing Resource) cabinets.The PCM (Power Conditioning Module) in the C1 FCE (Flight Control Electronics) sends 28V (Volts)DC (Direct Current) power to the ISFD (Integrated Standby Flight Display).3.Integrated Navigation RadioThe left INR (Integrated Navigation Radio) sends LOC (Localizer) and G/S (Glideslope) deviation data to the ISFD (Integrated Standby Flight Display) on an ARINC (Aeronautical Radio Incorporated) 429 data bus.4.Air Data ModulesThe center pitot ADM (Air Data Module) gets pitot pressure from the center pitot probe. The center pitot ADM (Air Data Module) changes the pressure to a digital signal. The center pitot ADM (Air Data Module) sends the data to the ISFD (Integrated Standby Flight Display) on an ARINC (Aeronautical Radio Incorporated) 429 data bus.The center static ADM (Air Data Module) gets static pressure from the center static ports. The center static ADM (Air Data Module) changes the pressure to a digital signal. The center static ADM (Air Data Module) sends the data to the ISFD (Integrated Standby Flight Display) on an ARINC (Aeronautical Radio Incorporated) 429 data bus.5.Remote Data ConcentratorThe ISFD (Integrated Standby Flight Display) sends inertial data on an HS (High Speed)ARINC (Aeronautical Radio Incorporated) 429 data bus to RDC (Remote Data Concentrator) 11.The ISFD (Integrated Standby Flight Display) sends air data and fault data on an LS (Low Speed)ARINC (Aeronautical Radio Incorporated) 429 data bus to RDC (Remote Data Concentrator) 12.Figure\u00a01\u00a0\u00a0INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM - DESCRIPTION OF INTERFACE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED STANDBY FLIGHT DISPLAY SYSTEM - DESCRIPTION OF INTERFACELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

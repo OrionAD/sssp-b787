@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-35-00-00a-034b-a_005-00",
+  "ata": "32",
+  "subAta": "35",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-35-00-00A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Alternate Extension System - Alternate Gear Switch \u2013 Component Description\nSystems Description Section\n787Landing Gear Alternate Extension System - Alternate Gear Switch\nComponent Description\nDescription1.GeneralA landing gear alternate extension switch is on the P2 panel in the flight deck. The switch is to the right of the landing gear control lever.2.DescriptionThe landing gear alternate extension switch is labeled ALTN GEAR. There are two positions for the switch: NORM and DOWN. The switch is a momentary-type in the DOWN position.The ALTN GEAR switch is a guarded switch. The switch is spring-loaded to the NORM position. The guard in the down position keeps the ALTN GEAR switch in the NORM position.3.OperationFor alternate extension of the landing gear, lift and move the guard downward. Move the spring-loaded switch to the DOWN position.In the DOWN position, 28V (Volts)DC (Direct Current)HBB (Hot Battery Bus) power operates the landing gear alternate extension system components. In the DOWN position, HBB (Hot Battery Bus) power also sends alternate extend command messages to the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering)HA (Hosted Application)software.Release the switch and the spring moves the switch back to the NORM position. In the NORM position, HBB (Hot Battery Bus) power does not go to the alternate extension system components. The power does not send alternate extend command messages to the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering)HA (Hosted Application) software.You use the alternate extension system to open all landing gear doors on the ground for maintenance. The main battery (HBB (Hot Battery Bus)) is required to open the landing gear doors on the ground.With the ALTN GEAR switch in the NORM position, you use the ARM DOORS and ALL DOORS OPEN switches on the P56 panel.On the ground, you can use the ALTN GEAR switch in the DOWN position to open all landing gear doors.NOTE:More information is later in the landing gear alternate extension system for operation of the ALTN GEAR switch and the ALL DOORS OPEN switch.Figure\u00a01\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE GEAR SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR ALTERNATE EXTENSION SYSTEM - ALTERNATE GEAR SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

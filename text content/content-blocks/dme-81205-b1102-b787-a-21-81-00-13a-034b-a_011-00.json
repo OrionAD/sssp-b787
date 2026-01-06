@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-13a-034b-a_011-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-13A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - PECS Liquid Pump Filter \u2013 Component Description\nSystems Description Section\n787Power Electronics Cooling System - PECS Liquid Pump Filter\nComponent Description\nDescription1.PurposeThe PECS (Power Electronics Cooling System) liquid pump filter cleans the cooling fluid that goes into the liquid circulation system.2.GeneralThe PECS (Power Electronics Cooling System) liquid pump filter is at the outlet of the pump package. The inlet of the filter is the outlet of the two pumps. The outlet of the filter is the fluid supply line quick-disconnect. It has a sensor that measures when the filter becomes resistant to fluid flow and replacement is necessary. The sensor sends blockage data to the CCS (Common Core System) through the pump MC (Motor Controller).Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID PUMP FILTER (NON-AIR-COOLED PUMP) - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - PECS LIQUID PUMP FILTER (NON-AIR-COOLED PUMP) - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

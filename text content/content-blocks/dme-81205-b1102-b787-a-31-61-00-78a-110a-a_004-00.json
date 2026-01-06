@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-78a-110a-a_004-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-78A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Maintenance Pages Real Time \u2013 Operation\nSystems Description Section\n787Primary Display System - Maintenance Pages Real Time\nOperation\nDescription1.GeneralREAL shows real-time data and system information for the selected ATA (Air Transport Association). Select DISPLAY to see the data.The data format for each system can be different.The current date and time shows in the lower right corner.These are the selections that show on the bottom of the display:\u25cfSEND \u2013 downlinks the maintenance page that shows\u25cfPRINT \u2013 sends the data to the flight deck printer\u25cfRECORD \u2013 lets you take a manual snapshot of the selected ATA (Air Transport Association) data\u25cfNEXT PAGE and PREV (previous) PAGE \u2013 shows if there is more than one page of maintenance data\u25cfPREV MENU \u2013 goes back to the previous menu page.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGES REAL TIME - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - MAINTENANCE PAGES REAL TIME - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

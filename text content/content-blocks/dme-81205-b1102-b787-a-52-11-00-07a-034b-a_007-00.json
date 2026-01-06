@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-07a-034b-a_007-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-07A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Passenger Entry Door Vent Flap \u2013 Component Description\nSystems Description Section\n787PED System - Passenger Entry Door Vent Flap\nComponent Description\nDescription1.PurposeThe PED (Passenger Entry Door) vent flap:\u25cfPrevents airplane pressure application if the PED (Passenger Entry Door) is not locked\u25cfPrevents the operation of the PED (Passenger Entry Door) if the pressure is too high for safe operation\u25cfReleases the remaining pressure to prevent damage when you unlatch the PED (Passenger Entry Door).2.GeneralThe vent flap mechanism includes a flap connected to the latch and lock mechanism assembly with a vent flap command rod. During PED (Passenger Entry Door) operation, the latch and lock mechanism assembly drives the vent flap command rod that opens or closes the vent flap.Figure\u00a01\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR VENT FLAP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - PASSENGER ENTRY DOOR VENT FLAP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-85a-110a-a_009-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-85A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Universal Maintenance Device Access \u2013 Operation\nSystems Description Section\n787Primary Display System - Universal Maintenance Device Access\nOperation\nDescription1.GeneralYou can show some PDS (Primary Display System) pages on the UMD (Universal Maintenance Device). The pages include these:\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfSystem synoptics (such as FUEL, AIR)\u25cfMaintenance data pages and maintenance control pages.2.OperationTo show PDS (Primary Display System) pages on the UMD (Universal Maintenance Device), do these steps:\u25cfConnect the UMD (Universal Maintenance Device) to the airplane with a wired or wireless full connection\u25cfClick the MCDF icon \u2013 the MCDF (Maintenance Control Display Function) toolbar shows\u25cfSelect AIRPLANE FUNCTION \u2013 the Airplane Functions menu shows\u25cfOn the Airplane Functions menu, select CBIC, SYS, or MAINT PGS.If the GND TEST switch is in the NORM position, the CBIC (Circuit Breaker Indication and Control) selection shows as Indication Only. To control the CBIC (Circuit Breaker Indication and Control) function, set the GND TEST switch to the ENABLE position.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - UNIVERSAL MAINTENANCE DEVICE ACCESS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - UNIVERSAL MAINTENANCE DEVICE ACCESS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

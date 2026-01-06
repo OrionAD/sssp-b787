@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-00-00-00a-040b-a_008-00",
+  "ata": "49",
+  "subAta": "00",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-00-00-00A-040B-A_008-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Airborne Auxiliary Power \u2013 General System Description\nSystems Description Section\n787Airborne Auxiliary Power\nGeneral System Description\nDescription1.GeneralThe APU (Auxiliary Power Unit) has a gas turbine engine. The engine operates at a constant corrected shaft speed to make a generator frequency range of 380 Hz (Hertz) to 440 Hz (Hertz). The temperature of the external air sets the correct speed. A gearbox on the front of the APU (Auxiliary Power Unit) supplies mechanical power to APU (Auxiliary Power Unit) accessories.2.SubsystemsThe APS (Auxiliary Power System) has these subsystems:\u25cfAPU (Auxiliary Power Unit) power plant (49-10)\u25cfAPU (Auxiliary Power Unit) engine (49-21)\u25cfAPU (Auxiliary Power Unit) and generator lubrication system (49-27)\u25cfAPU (Auxiliary Power Unit) engine fuel system (49-31)\u25cfAPU (Auxiliary Power Unit) ignition system (49-41)\u25cfAPU (Auxiliary Power Unit) control system (49-61)\u25cfAPU (Auxiliary Power Unit) indicating system (49-70)\u25cfAPU (Auxiliary Power Unit) exhaust gas temperature indicating system (49-71)\u25cfAPU (Auxiliary Power Unit) exhaust system (49-81)\u25cfAPU (Auxiliary Power Unit) oil indicating system (49-94).Figure\u00a01\u00a0\u00a0AIRBORNE AUXILIARY POWER - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRBORNE AUXILIARY POWER - GENERAL SYSTEM DESCRIPTIONFigure\u00a02\u00a0\u00a0APU - GENERAL (49-00)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0APU - GENERAL (49-00)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-45-00-02a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "45",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-45-00-02A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Logo Light System - Logo Lights \u2013 Component Description\nSystems Description Section\n787Logo Light System - Logo Lights\nComponent Description\nDescription1.PurposeThe logo lights illuminate the customer logo on the vertical stabilizer.2.Physical DescriptionThe logo lights have these physical properties:\u25cfWidth: 9.84\u00a0in. (24.99\u00a0cm)\u25cfHeight: 6.62\u00a0in. (16.81\u00a0cm)\u25cfWeight (maximum): 6.33\u00a0lb (2.87\u00a0kg).The logo lights have these components:\u25cfHID (High Intensity Discharge) lamp capsule\u25cfHousing assembly (not shown)\u25cfIgnition unit (not shown)\u25cfIsolation ring (not shown)\u25cfLens (not shown)\u25cfPower supply (not shown)\u25cfRetainer\u25cfReflector.You must change the ignition unit and power supply as part of the housing assembly.\u00a0Figure\u00a01\u00a0\u00a0LOGO LIGHT SYSTEM - LOGO LIGHTS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOGO LIGHT SYSTEM - LOGO LIGHTS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

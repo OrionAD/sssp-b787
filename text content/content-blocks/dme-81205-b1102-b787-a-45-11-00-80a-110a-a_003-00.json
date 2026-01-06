@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-80a-110a-a_003-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-80A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Universal Maintenance Device Menu Display \u2013 Operation\nSystems Description Section\n787CMCF - Universal Maintenance Device Menu Display\nOperation\nDescription1.Universal Maintenance Device DisplayWhen you apply power to the UMD (Universal Maintenance Device) and log in, the display shows the desktop. The icons on the desktop of the UMD (Universal Maintenance Device) show which applications are available.When you select the icon for the MCDF (Maintenance Control Display Function), a MCDF (Maintenance Control Display Function) taskbar at the top of the display shows with these selections and indications when it is connected to the airplane:\u25cfCurrent MCDF (Maintenance Control Display Function) application version\u25cfAIRPLANE FUNCTIONS button\u25cfUser identification (ID) of UMD (Universal Maintenance Device)\u25cfTail ID of airplane\u25cfMCDF (Maintenance Control Display Function) title\u25cfGND (Ground) test switch position indication\u25cfConnection type established with airplane indication\u25cfHelp selection\u25cfPrint screen selection\u25cfExit MCDF (Maintenance Control Display Function) selection\u25cfActivity monitor arrows\u25cfSUPPORT FUNCTIONS button selection.2.Airplane FunctionsWhen you select the AIRPLANE FUNCTIONS button on the MCDF (Maintenance Control Display Function), the UMD (Universal Maintenance Device) shows an Airplane Functions menu window with these links:\u25cfCMCF (Central Maintenance Computing Function)\u25cfODLF (Onboard Data Load Function)\u25cfACMF (Airplane Condition Monitoring Function)\u25cfOSM (Onboard Storage Management)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfDisplay systems, system synoptics (SYS)\u25cfDisplay systems, maintenance pages (MAINT PGS)\u25cfCSS (Cabin Services System).3.Start CMCF on the Universal Maintenance DeviceYou select the CMCF (Central Maintenance Computing Function) link on the Airplane Functions menu to start a CMCF (Central Maintenance Computing Function) session on the UMD (Universal Maintenance Device). The Airplane Functions menu window changes to a CMCF (Central Maintenance Computing Function) window.The CMCF (Central Maintenance Computing Function) menu on the UMD (Universal Maintenance Device) has these selections:\u25cfLINE MAINTENANCE\u25cfEXTENDED MAINTENANCE\u25cfOTHER FUNCTIONS\u25cfHELP\u25cfREPORT.4.Stop CMCF on the Universal Maintenance DeviceTo stop a CMCF (Central Maintenance Computing Function) session on the UMD (Universal Maintenance Device), select one of these:\u25cfRed X in the upper right corner of the CMCF (Central Maintenance Computing Function) window\u25cfEXIT MAINTENANCE on a CMCF (Central Maintenance Computing Function) drop-down menu.You can also stop the CMCF (Central Maintenance Computing Function) session when you stop the MCDF (Maintenance Control Display Function). To stop the MCDF (Maintenance Control Display Function) on the UMD (Universal Maintenance Device), select one of these:\u25cfExit MCDF (Maintenance Control Display Function) on the MCDF (Maintenance Control Display Function) taskbar\u25cfRed X in the upper right corner of the MCDF (Maintenance Control Display Function) taskbar.Figure\u00a01\u00a0\u00a0CMCF - UNIVERSAL MAINTENANCE DEVICE MENU DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - UNIVERSAL MAINTENANCE DEVICE MENU DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

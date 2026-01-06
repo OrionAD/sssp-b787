@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-72a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-72A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Alternate Extension Isolation Valve \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Alternate Extension Isolation Valve\nComponent Description\nDescription1.GeneralIsolation valves are used to preserve some user functions if there is a leak. These are the three isolation valves in the center hydraulic system:\u25cfNLGIV (Nose Landing Gear Isolation Valve)\u25cfRSIV (Reserve Steering Isolation Valve)\u25cfAEIV (Alternate Extension Isolation Valve).2.Alternate Extension Isolation ValveThe AEIV (Alternate Extension Isolation Valve) closes to isolate hydraulic fluid to be used for alternate gear extension if there is a leak in the center hydraulic system. The AEIV (Alternate Extension Isolation Valve) is normally open and has internal solenoids that can each operate the valve to the closed position. When the AEIV (Alternate Extension Isolation Valve) operates, it isolates the alternate extension system from the center hydraulic system reservoir and vents the oversized tube to the atmosphere. If the leak is in the alternate extension system, fluid is retained between the valve and the reservoir for system use.3.LocationThe valve is in the left wheel well.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - ALTERNATE EXTENSION ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ALTERNATE EXTENSION ISOLATION VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - ALTERNATE EXTENSION ISOLATION VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - ALTERNATE EXTENSION ISOLATION VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

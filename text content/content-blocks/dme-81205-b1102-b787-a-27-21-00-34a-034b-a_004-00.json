@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-34a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-34A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Gust Suppression Pressure Transducer \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Gust Suppression Pressure Transducer\nComponent Description\nDescription1.PurposeThe gust suppression pressure transducers measure the air pressure from each side of the vertical stabilizer.2.GeneralThere are two gust suppression pressure transducers in the vertical stabilizer. The transducers do these functions:\u25cfMeasure the air pressure on the sides of the vertical stabilizer\u25cfChange air pressure data to digital data\u25cfSend the data to the FCE (Flight Control Electronics).Each transducer connects to two ports.One port is on each side of the vertical stabilizer.The PFCF (Primary Flight Control Function) uses the transducer data in the rudder command calculations.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT DESCRIPTION - GUST SUPPRESSION PRESSURE TRANSDUCER\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - COMPONENT DESCRIPTION - GUST SUPPRESSION PRESSURE TRANSDUCERLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-43-00-04a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "43",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-43-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Compartment Heating System - Forward Cargo Heat Exhaust Shutoff Valve \u2013 Component Description\nSystems Description Section\n787Forward Cargo Compartment Heating System - Forward Cargo Heat Exhaust Shutoff Valve\nComponent Description\nDescription1.PurposeThe forward cargo heat exhaust SOV (Shutoff Valve) opens to let the air from the forward cargo heat exhaust fan go overboard through the forward OFV (Outflow Valve).2.GeneralThe inlet of the SOV (Shutoff Valve) is the duct connection from the outlet of the exhaust fan. The outlet of the SOV (Shutoff Valve) is the duct that goes to the connection of the duct from the forward EE (Electronic Equipment) cooling exhaust overboard exhaust valve. From the connection of these ducts, an exhaust duct goes to the area of the forward OFV (Outflow Valve). The CCS (Common Core System) uses this data to control the valve:\u25cfEquipment cooling air flow\u25cfExhaust fan condition.The valve is open when the forward cargo heat exhaust fan is on.Figure\u00a01\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT EXHAUST SHUTOFF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FORWARD CARGO COMPARTMENT HEATING SYSTEM - FORWARD CARGO HEAT EXHAUST SHUTOFF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

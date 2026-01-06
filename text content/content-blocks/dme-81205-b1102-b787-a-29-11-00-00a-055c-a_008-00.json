@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-00a-055c-a_008-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-00A-055C-A_008-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Hydraulic System \u2013 Component Location\nSystems Description Section\n787Hydraulic System\nComponent Location\nDescription1.Engine Strut Location The left and right hydraulic systems each have these components in the engine strut area:\u25cfReservoir\u25cfEMP (Electric Motor Pump)\u25cfPressure filter module\u25cfCD (Case Drain) filter module\u25cfReturn filter module\u25cfEDP (Engine Driven Pump) supply shutoff valve\u25cfAccumulator\u25cfAccumulator charging manifold.2.Center Hydraulic Bay LocationThe center hydraulic system has these components in the left aft wing-to-body area:\u25cfReservoir\u25cfEMP (Electric Motor Pump)s (2)\u25cfPressure filter module\u25cfCD (Case Drain) filter module\u25cfAccumulator.3.NLG Wheel Well LocationThe center hydraulic system has these components in the NWW (Nose Wheel Well):\u25cfNLG (Nose Landing Gear) accumulator\u25cfAccumulator charging manifold.4.Right Wheel Well LocationThe center hydraulic system has these components in the right MWW (Main Wheel Well):\u25cfHigh lift priority valve\u25cfGround service station.5.Left Wheel Well LocationThe center hydraulic system has these components in the left MWW (Main Wheel Well):\u25cfReserve steering isolation valve\u25cfCenter hydraulic system return filter module\u25cfMLG (Main Landing Gear) priority valve\u25cfAlternate extend isolation valve\u25cfNLG (Nose Landing Gear) isolation valve\u25cfCenter accumulator charging manifold.The hydraulic system heat exchangers are in the left and right fuel tanks.6.Engine Driven PumpThe left and right hydraulic system EDP (Engine Driven Pump)s are on the engine.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATIONFigure\u00a02\u00a0\u00a0CENTER SYSTEM HYDRAULIC BAY\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CENTER SYSTEM HYDRAULIC BAYFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATIONFigure\u00a04\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATIONFigure\u00a05\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATIONFigure\u00a06\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a06\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

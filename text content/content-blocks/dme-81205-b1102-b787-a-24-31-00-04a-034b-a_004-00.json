@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-31-00-04a-034b-a_004-00",
+  "ata": "24",
+  "subAta": "31",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-31-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Batteries - Battery Diode Module \u2013 Component Description\nSystems Description Section\n787Batteries - Battery Diode Module\nComponent Description\nDescription1.GeneralThe BDM (Battery Diode Module) causes the main battery charger unit to charge the main battery.The BDM (Battery Diode Module) has these components:\u25cfA power diode\u25cfHeat sink\u25cfOne 75 AMP (Ampere) circuit breaker.The L0001 terminal is the battery input. The L0002 terminal is the input from the BCU (Battery Charger Unit). The L0003 is the output to the MBR (Main Battery Relay).Figure\u00a01\u00a0\u00a0BATTERIES - BATTERY DIODE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BATTERIES - BATTERY DIODE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

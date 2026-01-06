@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-32-00-24a-034b-a_005-00",
+  "ata": "38",
+  "subAta": "32",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-32-00-24A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Vacuum Waste System - Waste Tank Rinse Fitting Assembly \u2013 Component Description\nSystems Description Section\n787Vacuum Waste System - Waste Tank Rinse Fitting Assembly\nComponent Description\nDescription1.PurposeThe waste tank rinse fitting assembly supplies two places for connection of the rinse fluid lines to the two waste tanks.2.GeneralEach waste tank has a waste tank rinse fitting assembly. Each rinse fitting assembly connects a rinse line to a waste tank. The rinse line connects to three inlets of the waste tank. There is a heated rinse nipple for the ground servicing rinse hose connection to the rinse fitting assembly.Figure\u00a01\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK RINSE FITTING ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VACUUM WASTE SYSTEM - WASTE TANK RINSE FITTING ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-05a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Direct Area Light \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Direct Area Light\nComponent Description\nDescription1.PurposeThe direct area light gives light to the passenger entry areas at door 2.2.Physical DescriptionThere are two direct area lights in these areas:\u25cfDoor 2L\u25cfDoor 2R.The direct area light is a LED (Light Emitting Diode). The direct area light gives white light. The light has a swivel part for beam adjustment.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - DIRECT AREA LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - DIRECT AREA LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-29-00-00a-040b-a_013-00",
+  "ata": "33",
+  "subAta": "29",
+  "system": "Lights",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-29-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Attendant and Crew Rest Lights \u2013 General System Description\nSystems Description Section\n787Attendant and Crew Rest Lights\nGeneral System Description\nDescription1.GeneralThe attendant and crew rest lights system does these functions for the OFAR (Overhead Flight Attendant Rest) and OFCR (Overhead Flight Crew Rest):\u25cfGive normal lighting\u25cfGive backup lighting\u25cfShow data.2. Components and InterfacesThe attendant and crew rest lights system has these components in the OFAR (Overhead Flight Attendant Rest) and OFCR (Overhead Flight Crew Rest):\u25cfBackup area lights\u25cfArea lights\u25cfArea light switch panels\u25cfExit signs\u25cfLavatory-occupied signs\u25cfReading lights\u25cfStair lights\u25cfNight lights.The OFAR (Overhead Flight Attendant Rest) and OFCR (Overhead Flight Crew Rest) area lights have an interface with the CSS (Cabin Services System).3.System DescriptionYou use the area light switch panel to control the area and reading lights. The switches connect to a RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends data on the CDN (Common Data Network) to the CSSC (Cabin Services System Controller). The CSSC (Cabin Services System Controller) software sends data to the PSM (Passenger Service Module) to give power to the lights.The backup lights come on with the WELS (Wireless Emergency Lighting System) when there is a loss of usual power.The stair lights, night lights, and exit sign come on when power is available.Control of the lavatory-occupied sign is automatic. The sign shows when the lavatories near the rest area are not available.Figure\u00a01\u00a0\u00a0SYNOPTIC - CREW REST LIGHTS (33-29)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - CREW REST LIGHTS (33-29)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

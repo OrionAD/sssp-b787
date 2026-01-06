@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-82a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-82A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - Head-Up Display Combiner \u2013 Operation\nSystems Description Section\n787Primary Display System - Head-Up Display Combiner\nOperation\nDescription1.HUD Combiner Control and IndicationThe HUD (Head-Up Display) combiner has these positions:\u25cfStowed\u25cfDeployed\u25cfBreakaway.In the stowed position, the HUD (Head-Up Display) combiner is folded up into the overhead. To move the HUD (Head-Up Display) combiner from the stowed position to the deployed position, release the locking lever. Then push the combiner assembly down and forward toward the window until it gets to a physical stop. The combiner should be aligned and ready for use. If the combiner is not aligned, a ALIGN HUD message shows on the combiner. Adjust the combiner until the message goes away.The HUD (Head-Up Display) combiner goes to the breakaway position during sudden decelerations. The combiner goes forward toward the window and locks. This prevents the combiner from coming back toward the pilot's head. To release the combiner from the breakaway position, move the combiner forward to release pressure on the latch and operate the latch.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY COMBINER - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - HEAD-UP DISPLAY COMBINER - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

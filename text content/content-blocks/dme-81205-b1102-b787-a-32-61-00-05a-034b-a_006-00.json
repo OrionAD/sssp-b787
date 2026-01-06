@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-61-00-05a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "61",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-61-00-05A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Position Indicating and Warning System - Main Gear Door Closed Indication Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Position Indicating and Warning System - Main Gear Door Closed Indication Proximity Sensor\nComponent Description\nDescription1.PurposeThe main gear door closed indication proximity sensors sense when the related MLG (Main Landing Gear) body door is closed for flight deck indications.2.GeneralThere are two main gear door closed indication proximity sensors on each MLG (Main Landing Gear) door uplock mechanism. Targets on the MLG (Main Landing Gear) door uplock mechanism move to a sensor near position when the uplock hook moves to the MLG (Main Landing Gear) body door closed position.3.Physical DescriptionThe main gear door closed indication proximity sensors are round sensors.Figure\u00a01\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MAIN GEAR DOOR CLOSED INDICATION PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR POSITION INDICATING AND WARNING SYSTEM - MAIN GEAR DOOR CLOSED INDICATION PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

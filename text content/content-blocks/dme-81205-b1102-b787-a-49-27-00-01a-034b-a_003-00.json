@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-01a-034b-a_003-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System - Cold Start Relief Valve \u2013 Component Description\nSystems Description Section\n787APU and Generator Lubrication System - Cold Start Relief Valve\nComponent Description\nDescription1.GeneralIf the oil pressure is too high because the oil is cold, the cold start relief valve opens and lets oil go back to the inlet side of the supply pump.The cold start relief valve is internal to the gearbox. It is not a LRU (Line Replaceable Unit).It opens at 180\u00a0psid (1241\u00a0kPa).Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - COLD START RELIEF VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - COLD START RELIEF VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

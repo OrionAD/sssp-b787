@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-31-00-33a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "31",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-31-00-33A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Elevator Control System - Column Breakout Mechanism \u2013 Component Description\nSystems Description Section\n787Elevator Control System - Column Breakout Mechanism\nComponent Description\nDescription1.PurposeThe column breakout mechanism makes it possible to control the elevators if a jam occurs in the control column, column torque tubes, or elevator feel and centering mechanism.2.GeneralThe captain and first officer control columns are connected to each other with a bus shaft. The bus shaft includes a breakout mechanism that allows one control column to be used for airplane pitch control if the other control column becomes jammed.3.Functional Description \u2013 Non-BreakoutThe control column bus shaft has two torque tubes. Each torque tube has a crank on the outboard end that is connected to one elevator feel and centering mechanism with a control rod. The two torque tubes are connected to each other by an override cam and a roller mechanism. The cam is on the right torque tube. The cam follower roller is on the left torque tube. Two springs keep the roller pressed against the cam. Torque is sent from one section of the torque tube to the other section through the cam, roller, and springs.During normal operation, the two torque tubes move together by the override mechanism.4.Functional Description \u2013 BreakoutIf a jam occurs in the control column mechanism on either pilot\u2019s side, the override mechanism essentially functions as a resistive device rather than a driving device; it tries to hold the control column at the jam position. If sufficient force is applied to the non-jammed control column, the override mechanism breaks out of its detent and allows the non-jammed column to move while the other column does not.A lanyard is used on each bus shaft control rod to prevent a disconnected or failed rod from coming into contact with airplane structure or other components.Figure\u00a01\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN BREAKOUT MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN BREAKOUT MECHANISM - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN BREAKOUT MECHANISM - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELEVATOR CONTROL SYSTEM - COLUMN BREAKOUT MECHANISM - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

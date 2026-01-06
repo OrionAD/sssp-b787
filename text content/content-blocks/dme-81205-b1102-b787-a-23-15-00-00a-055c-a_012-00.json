@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-15-00-00a-055c-a_012-00",
+  "ata": "23",
+  "subAta": "15",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-15-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Satellite Communications (SATCOM) System \u2013 Component Location\nSystems Description Section\n787Satellite Communications (SATCOM) System\nComponent Location\nDescription1.Aft EE BayThe SDU (Satellite Data Unit) is on the E3 rack. The E3 rack is in the aft EE (Electronic Equipment) bay.2.HGA and DLNAThe satellite HGA (High Gain Antenna) is on top of the fuselage.The DLNA (Diplexer Low Noise Amplifier) module is in the crown area.Figure\u00a01\u00a0\u00a0SATCOM SYSTEM - COMPONENT LOCATION - AFT EE BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - COMPONENT LOCATION - AFT EE BAYFigure\u00a02\u00a0\u00a0SATCOM SYSTEM - COMPONENT LOCATION - HGA and DLNA\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SATCOM SYSTEM - COMPONENT LOCATION - HGA and DLNALINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-21-00-13a-034b-a_003-00",
+  "ata": "33",
+  "subAta": "21",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-21-00-13A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Compartment Illumination - Smart Sign \u2013 Component Description\nSystems Description Section\n787Passenger Compartment Illumination - Smart Sign\nComponent Description\nDescription1.PurposeThe smart sign gives this information to the passengers and attendants:\u25cfAirline programmable display\u25cfFASTEN SEAT BELTS.2.Physical DescriptionThe smart signs are on the forward and aft end caps of the center stowage bins. The location and quantity can change based on cabin configuration.The smart signs have two independent displays:\u25cfLCD (Liquid Crystal Display) display\u25cfInformation sign.The top LCD (Liquid Crystal Display) display shows programmable information.The bottom information sign is a fixed LED (Light Emitting Diode) backlit graphic. The information sign shows FASTEN SEAT BELTS.The smart sign is an LCD (Liquid Crystal Display) display. If the LCD (Liquid Crystal Display) display fails, you must replace the smart sign assembly.Figure\u00a01\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - SMART SIGN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER COMPARTMENT ILLUMINATION - SMART SIGN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-11a-110a-a_014-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-11A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Common Core System - CCS Maintenance Pages \u2013 Operation\nSystems Description Section\n787Common Core System - CCS Maintenance Pages\nOperation\nDescription1.GeneralThe left and right CCS (Common Core System) left and right CCR (Common Computing Resource) pages show the status of the components in the CCR (Common Computing Resource) cabinets.2.AccessDo this to show the maintenance pages:\u25cfSelect SYS on one of the two EFIS/DSP (Electronic Flight Instrument System/Display Select Panel)s\u25cfSelect SYS on one of the two MFK (Multi-Function Keypad)s\u25cfUse the CCD (Cursor Control Device) to select MAINT and then MAINT DATA PGS.Use the NEXT or PREV PAGE to navigate through the CCS (Common Core System) maintenance pages3.CCS Left/Right PagesPage 2 shows the left CCR (Common Computing Resource) cabinet component status and page 3 shows the right CCR (Common Computing Resource) cabinet component status.The status of these components shows:\u25cfGPM (General Processor Module)s\u25cfPCM (Power Conditioning Module)s\u25cfACS (ARINC 664 Network Cabinet Switch)s\u25cfFOX (Fiber Optic Translator) modules.\u25cfGPM (General Processor Module)CDN (Common Data Network) terminals.The AUX COOLING data field shows the status of the CCR (Common Computing Resource) cabinet fan and valve assemblies.The MASTER data field is not used at this time.Figure\u00a01\u00a0\u00a0COMMON CORE SYSTEM - CCS MAINTENANCE PAGES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0COMMON CORE SYSTEM - CCS MAINTENANCE PAGES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

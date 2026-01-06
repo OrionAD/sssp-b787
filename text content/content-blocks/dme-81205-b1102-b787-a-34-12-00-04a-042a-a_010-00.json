@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-04a-042a-a_010-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-04A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "ADS - Angle Of Attack Sensor \u2013 Description of Function\nSystems Description Section\n787ADS - Angle Of Attack Sensor\nDescription of Function\nDescription1.DescriptionThe AOA (Angle of Attack) function makes high-integrity, high-availability AOA (Angle of Attack) data. These airplane systems use the data:\u25cfPFCF (Primary Flight Control Function)\u25cfAFF (Autoflight Function)\u25cfOther systems.The AOA (Angle of Attack) function uses these signals to make a voted output:\u25cfTwo dual AOA (Angle of Attack) sensors\u25cfSynthetic AOA (Angle of Attack).The AOA (Angle of Attack) function uses inputs from these functions and systems:\u25cfADRF (Air Data Reference Function)\u25cfLGI (Landing Gear Indication)\u2013 gear position\u25cfEarth reference fault management function\u25cfPFCF (Primary Flight Control Function)\u2013SPDBRK (Speedbrake) and STAB (Stabilizer)POS (Position)\u25cfHLF (High Lift Function)\u2013 flap position.The FCE (Flight Control Electronics) applications do these basic AOA (Angle of Attack) functions:\u25cfMake analog signals\u25cfChange the AOA (Angle of Attack) sensor signals to AOA (Angle of Attack)\u25cfMonitor the AOA (Angle of Attack) sensor signals.The FCE (Flight Control Electronics) applications correct the vane signals for local flow effects. The FCE (Flight Control Electronics) applications use vane-to-body corrections.It is necessary to have the three AOA (Angle of Attack) signals for the FCE (Flight Control Electronics) to make a voted output. The FCE (Flight Control Electronics)s use inertial AOA (Angle of Attack) with an aerodynamic AOA (Angle of Attack) to make a synthetic AOA (Angle of Attack). The synthetic AOA (Angle of Attack) is the third AOA (Angle of Attack) signal. The FCE (Flight Control Electronics) use dynamic pressure, the airplane weight estimate, and normal acceleration to make the aerodynamic AOA (Angle of Attack) estimate.The ADRF (Air Data Reference Function) makes the control signals to the PDS (Power Distribution System) for the AOA (Angle of Attack) sensor case and vane heaters. The PDS (Power Distribution System) sends data to the three ADRF (Air Data Reference Function)s. The ADRF (Air Data Reference Function)s monitor the data for the condition of the heaters and the heater control components. The ADRF (Air Data Reference Function) sends the conditions of the heater circuits. The FCE (Flight Control Electronics) function that calculates the AOA (Angle of Attack) uses the condition of the AOA (Angle of Attack) sensors to select the correct inputs.Figure\u00a01\u00a0\u00a0ADS - ANGLE OF ATTACK SENSOR - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ADS - ANGLE OF ATTACK SENSOR - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-13a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-13A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Outboard Slat Main Track \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Outboard Slat Main Track\nComponent Description\nDescription1.IntroductionThe outboard LE (Leading Edge) slats are numbered 1 through 5 (left wing) and 8 through 12 (right wing).The slats move on tracks as they extend and retract.The main tracks transfer the force from the torque drive system to the LE (Leading Edge) slats.2.GeneralEach slat is extended and retracted by two GRA (Geared Rotary Actuator)s.The main tracks cause the slats to deflect in a downward movement as they extend. Because of its size, the LE (Leading Edge) slat has multiple tracks.Each outboard slat has two main tracks. The exceptions are slats 1 and 12, which have three tracks. (The middle track is used only for additional support.)The outboard slats have no auxiliary tracks.3.Main TracksThe main tracks have sector gears. Each sector gear meshes with a pinion gear. Each pinion gear is driven by a GRA (Geared Rotary Actuator). As a pinion gear turns, linear movement caused by the sector gear in the track extends or retracts the slat.Each LE (Leading Edge) slat main track has two stops: an up stop and a down stop. In normal LE (Leading Edge) slat operation, the torque drive system stops the slats in one of three positions: \u25cfUp\u25cfMiddle\u25cfFull.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - OUTBOARD SLAT MAIN TRACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - OUTBOARD SLAT MAIN TRACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

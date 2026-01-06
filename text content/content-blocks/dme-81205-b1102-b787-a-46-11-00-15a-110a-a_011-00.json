@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-15a-110a-a_011-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-15A-110A-A_011-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Fault Log Page \u2013 Operation\nSystems Description Section\n787EFB - Fault Log Page\nOperation\nDescription1.GeneralDo this to go to the FAULT LOG page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect FAULT LOG on the EFB MAINTENANCE page.You can print the FAULT LOG page. If the fault log has more than one page, you can use the PGUP and PGDN bezel keys to see other pages. The first 30 characters show on the FAULT LOG page. A printed copy can show a maximum of 72 characters.2.Print PagePush the PRINT PAGE button (LSK (Line Select Key) 8R) to print the FAULT LOG page on the flight compartment printer.3.Page Up and Page DownYou can use the PGUP and PGDN bezel keys to see other pages on the FAULT LOG page. The first 30 characters show on the FAULT LOG page. A printed copy can show a maximum of 72 characters.4.Clearing the Fault LogThe items that show on the FAULT LOG page are in a file. The name of the file is fault.log. When the fault log exceeds 10 pages, a new logged fault/event will replace the oldest fault/event.Push the CLEAR FAULT LOG button (LSK (Line Select Key) 8L) to clear and back up the content of the FAULT LOG page.After you push the CLEAR FAULT LOG button, you confirm or cancel the action. The cleared faults are added to the existing content of the fault.log.archive file. Both the fault.log and fault.log.archive files are available for download.Figure\u00a01\u00a0\u00a0EFB - FAULT LOG PAGE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - FAULT LOG PAGE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

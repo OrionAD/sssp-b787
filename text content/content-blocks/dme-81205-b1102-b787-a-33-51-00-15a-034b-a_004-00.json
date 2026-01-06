@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-15a-034b-a_004-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-15A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Lights - Floor Proximity Light \u2013 Component Description\nSystems Description Section\n787Emergency Lights - Floor Proximity Light\nComponent Description\nDescription1.PurposeThe floor proximity light gives light to the floor to help passengers find the escape pathway. The lights are near the floor. They can be seen if the cabin fills with smoke or fumes.2.Physical DescriptionThe light on the seats has spring clips that hold the light assembly in place. The light on other surfaces has screws that hold the light assembly in place. The lens has tabs to hold it in the assembly.The floor proximity light has a lens and a LED (Light Emitting Diode) module. If the light fails, you must replace the module.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - FLOOR PROXIMITY LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - FLOOR PROXIMITY LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

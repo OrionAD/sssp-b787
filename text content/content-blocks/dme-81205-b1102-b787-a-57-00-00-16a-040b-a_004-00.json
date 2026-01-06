@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-57-00-00-16a-040b-a_004-00",
+  "ata": "57",
+  "subAta": "00",
+  "system": "Wings",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-57-00-00-16A-040B-A_004-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Wings - Aileron Structure \u2013 General System Description\nSystems Description Section\n787Wings - Aileron Structure\nGeneral System Description\nDescription1.GeneralThe main box structure is made from discrete carbon fiber reinforced plastic (CFRP) parts. The skin, air load ribs, and spar details are separately cured with a resin injection process and then fastened together to form a wedge. The metallic hinge fittings and swing links are separately fabricated and shear tied to the front spar and respective back up carbon rib, the metallic actuator dagger fittings are separately fabricated and fastened into the box.Figure\u00a01\u00a0\u00a0WINGS - GENERAL DESCRIPTION - AILERON STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WINGS - GENERAL DESCRIPTION - AILERON STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

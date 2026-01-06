@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-16a-034b-a_007-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-16A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit Electric Motor \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Power Drive Unit Electric Motor\nComponent Description\nDescription1.IntroductionThe TE (Trailing Edge) flap PDU (Power Drive Unit) electric motor is a DC (Direct Current) brushless motor that moves the flaps in the HLF (High Lift Function) secondary and alternate modes. There is one electric motor on the TE (Trailing Edge) flap PDU (Power Drive Unit).2.DescriptionThe electric motor is on the PDU (Power Drive Unit) gearbox and is controlled by the EMCU (Electric Motor Control Unit). When the EMCU (Electric Motor Control Unit) sends a command to the motor, a resolver provides feedback as part of the control loop between these two components.The electric motor contains a power-off brake that has two functions:\u25cfPrevent torque from being transmitted to the electric motor when the system is in HLF (High Lift Function) primary mode\u25cfHold the PDU (Power Drive Unit) gear train and the electric motor output shaft stationary when the drive system motion is not commanded.The L (Left)ACE (Actuator Control Electronics) module commands the LE (Leading Edge)EMCU (Electric Motor Control Unit) to remove power from the trailing edge electric motor power-off brake, which applies the brake, locking the electric motor output shaft to the casing of the differential gearbox. This lets the hydraulic motor turn the drive line. The power-off brake is also used to stop the system if there is a secondary mode asymmetry, skew, or uncommanded motion.The flaps move by the same electric motor in the HLF (High Lift Function) secondary and alternate mode. They move at one seventh the speed of the primary mode.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT ELECTRIC MOTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP POWER DRIVE UNIT ELECTRIC MOTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-03a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-03A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Overhead Stowage Box \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Overhead Stowage Box\nComponent Description\nDescription1.PurposeThe overhead stowage box is a place above the aft galley for storage of necessary equipment.2.GeneralThe overhead stowage box has these components:\u25cfActuator/snubber (2)\u25cfSnubber (2)\u25cfHinge (2)\u25cfLatch (2)\u25cfBox.An actuator/snubber is attached to a hinge assembly at each end of the stowage box. The actuator/snubbers decrease the rate at which the stowage box opens and closes. The actuator/snubbers use a compressed spring to help lift the stowage box to the closed position.A snubber is attached to each end of the stowage box. These snubbers help to decrease the rate at which the stowage box opens.A hinge on each end of the stowage box connects to an actuator/snubber. The hinges let the stowage box open and close. Each hinge comes against a support bracket when the stowage box is open.There is a latch on each end of the stowage box. The latches hold the box closed. You use the latch handle in the middle of the latch assembly to release the latches.Figure\u00a01\u00a0\u00a0STOWAGE COMPARTMENTS - OVERHEAD STOWAGE BOX - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STOWAGE COMPARTMENTS - OVERHEAD STOWAGE BOX - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

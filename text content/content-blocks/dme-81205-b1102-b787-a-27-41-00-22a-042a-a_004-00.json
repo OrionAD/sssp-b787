@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-41-00-22a-042a-a_004-00",
+  "ata": "27",
+  "subAta": "41",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-41-00-22A-042A-A_004-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Horizontal Stabilizer Control System - Direct and Alternate Control \u2013 Description of Function\nSystems Description Section\n787Horizontal Stabilizer Control System - Direct and Alternate Control\nDescription of Function\nDescription1.GeneralInput signals from the alternate pitch trim switches control the horizontal stabilizer directly through the EMCU (Electric Motor Control Unit) at high speed.2.Stabilizer CutoutTwo stabilizer cutout switches, L2 and R2, are on the control stand adjacent to the alternate pitch trim switches. The cutout switches are two-position guarded switches. A switch guard keeps each switch in the NORM position to prevent accidental operation of the switch. When the switch guard is up, you can move the switch to the CUTOUT position. In the CUTOUT position, the switch commands EMCU (Electric Motor Control Unit) L2 or R2 to stop its horizontal stabilizer electric motor and apply the brake.3.Functional DescriptionIn the PFCF (Primary Flight Control Function) direct mode, the input signals from the pitch trim switches go directly from the ACE (Actuator Control Electronics) module to the stabilizer. They do not receive calculations from the FCM (Flight Control Module).Feedback from the stabilizer goes through the FCM (Flight Control Module) to the CCR (Common Computing Resource) cabinets.Alternate pitch trim switches go directly to the EMCU (Electric Motor Control Unit)s when the airplane is on the ground.Upon loss of electronics signaling or when commanded by the FCE (Flight Control Electronics) cabinets, the HSTA (Horizontal Stabilizer Trim Actuator)EMCU (Electric Motor Control Unit)s respond directly to valid commands from the alternate pitch trim switches by commanding the HSTA (Horizontal Stabilizer Trim Actuator) at high rate in the direction indicated by the switches.The ACE (Actuator Control Electronics) receives feedback from the HSTA (Horizontal Stabilizer Trim Actuator) components and sends this data to the CCR (Common Computing Resource) cabinets through the FCM (Flight Control Module)s on the CDN (Common Data Network) buses.Figure\u00a01\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - DIRECT AND ALTERNATE CONTROL - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HORIZONTAL STABILIZER CONTROL SYSTEM - DIRECT AND ALTERNATE CONTROL - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

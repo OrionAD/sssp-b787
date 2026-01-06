@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-05a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-05A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Drag Brace Assembly \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Drag Brace Assembly\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) drag brace assembly transmits forward and aft landing gear forces to the airplane structure during airplane movement on the ground.2.GeneralThe MLG (Main Landing Gear) drag brace assembly has these parts:\u25cfUpper drag brace\u25cfLower drag brace\u25cfLock links (2).Each MLG (Main Landing Gear) is held in the extended position by folding side and drag braces and locked down by overcenter lock links. Each lock link unlocks by a downlock actuator, is held in the overcenter locked position by two redundant springs, and does not require hydraulic pressure to stay locked.Downlock pins go in each lock link to safety the MLG (Main Landing Gear) on the ground.3.Physical DescriptionLINE 15, 22 POST-001~POST-999 B787-81205-SB320017-00;\nThe upper and lower drag braces are titanium.LINE 15, 22 PRE B787-81205-SB320017-00;\nThe upper and lower drag braces are composite material.LINE 15, 22;\nFigure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG DRAG BRACE ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG DRAG BRACE ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;LINE 15, 22 PRE B787-81205-SB320017-00;LINE 15, 22 POST-001~POST-999 B787-81205-SB320017-00;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

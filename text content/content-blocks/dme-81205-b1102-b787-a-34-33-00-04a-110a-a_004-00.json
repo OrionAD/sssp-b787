@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-04a-110a-a_004-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-04A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "LRRA System - Displays \u2013 Operation\nSystems Description Section\n787LRRA System - Displays\nOperation\nDescription1.GeneralThis LRRA (Low Range Radio Altimeter) data shows on the PFD (Primary Flight Display) and the HUD (Head-Up Display):\u25cfRA (Radio Altitude)\u25cfRadio minimums.2.Primary Flight DisplayRA (Radio Altitude) shows as a digital number below the attitude display. When the airplane descends through 2,500 feet RA (Radio Altitude), a white box shows for 10 seconds around the RA (Radio Altitude) display.Radio minimums data shows near the bottom of the altitude tape.These indications occur when the airplane descends through the radio minimums:\u25cfThe RA (Radio Altitude) indication changes from white to amber\u25cfThe letters RADIO and the radio minimums value change from green to amber\u25cfThe radio minimums value blinks three times.If the RA (Radio Altitude) signals are too weak or if the RA (Radio Altitude) is more than 2,500 feet, RA (Radio Altitude) data does not show.3.Head-Up DisplayRA (Radio Altitude) shows as a digital number below the attitude display.A box shows for 10 seconds around the RA (Radio Altitude) display when the airplane descends through 2500 feet RA (Radio Altitude).Radio minimums data shows near the bottom of the altitude tape. When the airplane descends through the radio minimums, the radio minimums value blinks three times.4.Rising RunwayThe rising runway is an airline-selectable option. It shows below 2,500 feet RA (Radio Altitude) when the localizer pointer is in view. As the airplane descends below 200 feet RA (Radio Altitude), the indication moves up toward the airplane symbol.5.FlagsThese are the LRRA (Low Range Radio Altimeter) flags that show on the PFD (Primary Flight Display) and HUD (Head-Up Display) if both systems fail:\u25cfRA (Radio Altitude).If a single system fails, these autoflight status annunciation labels show on the PFD (Primary Flight Display) and HUD (Head-Up Display):\u25cfNO AUTOLANDThese system faults and associated EICAS (Engine Indication and Crew Alerting System) advisory messages also show if both LRRA (Low Range Radio Altimeter) systems fail:\u25cfTAWS (Terrain Awareness Warning System)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfAuto speedbrake.Figure\u00a01\u00a0\u00a0LRRA SYSTEM - PFD - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LRRA SYSTEM - PFD - OPERATIONFigure\u00a02\u00a0\u00a0LRRA SYSTEM - HUD - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0LRRA SYSTEM - HUD - OPERATIONFigure\u00a03\u00a0\u00a0LRRA SYSTEM - PFD - FLAGS - OPERATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0LRRA SYSTEM - PFD - FLAGS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

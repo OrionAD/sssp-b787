@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-34a-040b-a_005-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-34A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Core Network System - OBEDS \u2013 General System Description\nSystems Description Section\n787Core Network System - OBEDS\nGeneral System Description\nDescription1.GeneralOBEDS (Onboard Boeing Electronic Distribution of Software) is a software application in the airplane core network cabinet that crates or uncrates software packages and manages communication functions with ground-based BEDS (Boeing Electronic Distribution of Software) server(s). Most software packages contain LSAP (Loadable Software Airplane Part)s. OBEDS (Onboard Boeing Electronic Distribution of Software) stores the LSAP (Loadable Software Airplane Part)s in a software vault on the core network cabinet.2.Components and InterfacesOBEDS (Onboard Boeing Electronic Distribution of Software) has no components. It is on the CIS/MS (Crew Information System/Maintenance System)FSM (File Server Module) in the core network cabinet.OBEDS (Onboard Boeing Electronic Distribution of Software) has interfaces with these software applications of the core network cabinet:\u25cfOSM (Onboard Storage Management)\u25cfODLF (Onboard Data Load Function)\u25cfMTF (Maintenance Terminal Function)\u25cfFTS (File Transfer System).OBEDS (Onboard Boeing Electronic Distribution of Software) has interfaces with these external software applications:\u25cfThe UMD (Universal Maintenance Device)SMT (Software Maintenance Tool)\u25cfThe SMT (Software Maintenance Tool)TWLU (Terminal Wireless LAN Unit) system.3.System DescriptionAll BEDS (Boeing Electronic Distribution of Software) data transfers to and from the airplane are done using crates that contain these:\u25cfSoftware part and associated signature\u25cfXML-based crate manifest file\u25cfSupporting files.These are bound together in ZIP format or ARINC (Aeronautical Radio Incorporated) 827.These are some of the primary functions of OBEDS (Onboard Boeing Electronic Distribution of Software):\u25cfManagement of air-ground communications with BEDS (Boeing Electronic Distribution of Software)\u25cfAuthenticate and uncrate BEDS (Boeing Electronic Distribution of Software) software crates\u25cfAuthenticate LSAP (Loadable Software Airplane Part)s\u25cfStore LSAP (Loadable Software Airplane Part)s on the CIS/MS (Crew Information System/Maintenance System)\u25cfAuthenticate LSAP (Loadable Software Airplane Part)s digital signature just before ODLF (Onboard Data Load Function) data transfer\u25cfCrate and sign aircraft data for downlink.Figure\u00a01\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ELECTRONIC FLIGHT BAG (46-11)/CORE NETWORK (46-12)Figure\u00a02\u00a0\u00a0CORE NETWORK SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

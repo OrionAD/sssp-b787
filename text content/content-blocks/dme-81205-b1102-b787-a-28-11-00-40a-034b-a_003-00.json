@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-11-00-40a-034b-a_003-00",
+  "ata": "28",
+  "subAta": "11",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-11-00-40A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Tanks - Baffle Rib Check Valve \u2013 Component Description\nSystems Description Section\n787Fuel Tanks - Baffle Rib Check Valve\nComponent Description\nDescription1.PurposeRibs 11 and 21 that are in the left and right main fuel tanks are baffle ribs. These ribs contain check valves. The check valves let fuel flow inboard to the boost pump inlets. The check valves do not allow fuel to move outboard. Rib 11 has 11 check valves. Rib 21 has eight check valves. 2.Physical DescriptionThe baffle rib check valves are flapper-type valves with a hinge at the top.Figure\u00a01\u00a0\u00a0FUEL TANKS - BAFFLE RIB CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL TANKS - BAFFLE RIB CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

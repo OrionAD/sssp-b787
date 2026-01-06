@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-11-00-27a-110a-a_009-00",
+  "ata": "45",
+  "subAta": "11",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-11-00-27A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CMCF - Existing Faults Display \u2013 Operation\nSystems Description Section\n787CMCF - Existing Faults Display\nOperation\nDescription1.Header InformationThe header information shows below the main menu bar on the right side and shows this data for the two formats:\u25cfTail identification\u25cfTime and date from the CMCF (Central Maintenance Computing Function)\u25cfCMCF (Central Maintenance Computing Function) source field.2.Instructions FieldThe Instructions field shows this message for the two formats: \u201cSelect text of Maintenance Message, then select the MAINTENANCE MSG DATA button to get more data.\u201d3.Number of ItemsThe number of items shows for the two formats. The number of items shows above the fault summary field on the right side.4.Fault Summary Field TitleThe fault summary field title shows above the fault summary field on the left side for the two formats.The fault summary field border highlights during these conditions:\u25cfThe cursor is in the fault summary field\u25cfThere is one or more summary group in the field.5.Sort by ATA FormatIn the Sort by ATA format, the fault summary title shows the ATA (Air Transport Association) system number and name.In the Sort by ATA format, the number in parentheses shows the total number of MM (Maintenance Message) summary groups.In the Sort by ATA format, the display shows these:\u25cfMM summary groups\u25cfMAINTENANCE MSG DATA button\u25cfSORT BY FDE button\u25cfSELECT NEW ATA button.Each MM (Maintenance Message) summary group shows this data:\u25cfMM number\u25cfMM activity\u25cfMM description.The MM (Maintenance Message) summary groups show in the time sequence that they occurred. The MM (Maintenance Message) that occurred last shows at the top of the MM (Maintenance Message) summary group.Push the MAINTENANCE MSG DATA button to show one MM (Maintenance Message) display for the highlighted MM (Maintenance Message).Push the SORT BY FDE button to show the existing FDE (Flight Deck Effect) and non-FDE (Flight Deck Effect) summary groups.Push the SELECT NEW ATA button to show the existing faults dialog box.6.Sort by FDE FormatIn the Sort by FDE format, the fault summary title shows \u201cMaintenance Message Active or Latched.\u201dIn the Sort by FDE format, the number in the parentheses shows the total number of FDE (Flight Deck Effect) summary groups.In the Sort by FDE format, the display shows these:\u25cfFDE and non-FDE summary groups\u25cfMAINTENANCE MSG DATA button\u25cfSELECT BY ATA button.An FDE (Flight Deck Effect) summary group shows this data:\u25cfFDE EICAS message and level\u25cfFDE activity\u25cfFault code for the FDE (Flight Deck Effect)\u25cfOne or more MM (Maintenance Message) summary groups.A non-FDE (Flight Deck Effect) summary group shows the currently active and latched non-correlated MM (Maintenance Message) summary groups.FDE (Flight Deck Effect)s and their correlated MM (Maintenance Message) summary groups show in the time sequence that they occurred. The FDE (Flight Deck Effect) that occurred last shows at the top of the FDE (Flight Deck Effect) summary group. The non-FDE (Flight Deck Effect) summary groups show at the bottom of the list.The MM (Maintenance Message)s correlated with MO (Maintenance Memo)s and SMT (Scheduled Maintenance Task)s show after FDE (Flight Deck Effect)s.Push the SELECT BY ATA button to show the existing faults dialog box.Figure\u00a01\u00a0\u00a0CMCF - EXISTING FAULTS DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CMCF - EXISTING FAULTS DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

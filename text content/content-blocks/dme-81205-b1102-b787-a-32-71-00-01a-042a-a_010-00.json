@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-71-00-01a-042a-a_010-00",
+  "ata": "32",
+  "subAta": "71",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-71-00-01A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Tail Strike Protection System \u2013 Description of Function\nSystems Description Section\n787Tail Strike Protection System\nDescription of Function\nDescription1.Tail StrikeThe tail strike module is in the shape of a blade and has two internal wire loops near the bottom edge. RDC (Remote Data Concentrator)s 17 and 18 connect 10V (Volts)DC (Direct Current) power to one end of a wire loop. Each RDC (Remote Data Concentrator) monitors the other end of the loop for wire continuity. The RDC (Remote Data Concentrator)s change the analog continuity to digital data and put the data on the CDN (Common Data Network). The DCAF (Display and Crew Alerting Function) in the CCS (Common Core System) uses this data to set logic for flight deck messages.The wires break for each of these conditions:\u25cfGrinding wear of approximately 0.2\u00a0in. (5.1\u00a0mm)\u25cfVertical force between 150\u00a0lbf (667\u00a0N) and 800\u00a0lbf (3559\u00a0N).Damage to the tail strike module because of ground contact with the aft body forward of the aft pressure bulkhead causes the internal wires to break. When an RDC (Remote Data Concentrator) finds a continuity break in a wire loop, a related tail strike status message appears on EICAS (Engine Indication and Crew Alerting System). When the RDC (Remote Data Concentrator)s find continuity breaks in each wire loop, a tail strike caution message also appears on EICAS (Engine Indication and Crew Alerting System).Figure\u00a01\u00a0\u00a0SYNOPTIC - PROXIMITY SENSING SYSTEM (32-08) - AIR/GROUND SYSTEM (32-09) - LG POSITION INDICATING AND WARNING SYSTEM (32-61) - TAIL STRIKE PROTECTION SYSTEM (32-71)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - PROXIMITY SENSING SYSTEM (32-08) - AIR/GROUND SYSTEM (32-09) - LG POSITION INDICATING AND WARNING SYSTEM (32-61) - TAIL STRIKE PROTECTION SYSTEM (32-71)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

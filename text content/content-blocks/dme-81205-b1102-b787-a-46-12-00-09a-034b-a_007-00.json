@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-12-00-09a-034b-a_007-00",
+  "ata": "46",
+  "subAta": "12",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-12-00-09A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Core Network System - Ethernet Port Jack \u2013 Component Description\nSystems Description Section\n787Core Network System - Ethernet Port Jack\nComponent Description\nDescription1.GeneralThere are three Ethernet ports. They are for a wired connection of the UMD (Universal Maintenance Device). The ports connect to the IDN (Isolated Data Network).Figure\u00a01\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET PORT JACK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CORE NETWORK SYSTEM - ETHERNET PORT JACK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-53-00-00-20a-040b-a_005-00",
+  "ata": "53",
+  "subAta": "00",
+  "system": "Fuselage",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-53-00-00-20A-040B-A_005-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Fuselage - Floor Beam Structure \u2013 General System Description\nSystems Description Section\n787Fuselage - Floor Beam Structure\nGeneral System Description\nDescription1.GeneralThe floor beams span between the circumferential frames to provide vertical support to the main cabin seat tracks. Additional support to the beams is by stanchions outboard of the lower cargo compartment.The beams are made of CFRP (Carbon Fiber Reinforced Plastic) I-sections made of BMS (Boeing Material Specification) 8-276 tape.A mechanically fastened joint with titanium splice fittings attaches the floor beams to the fuselage frames.The upper chord is stabilized by seat tracks and the lower chord is stabilized at the stanchion and by stabilization straps.The stanchions are extruded 7136 aluminum flanged tube sections, pinned at the upper and lower attachments.Figure\u00a01\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FLOOR BEAM STRUCTURE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUSELAGE - GENERAL DESCRIPTION - FLOOR BEAM STRUCTURELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

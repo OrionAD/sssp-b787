@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-60-00-00a-040b-a_011-00",
+  "ata": "21",
+  "subAta": "60",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-60-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Temperature Control \u2013 General System Description\nSystems Description Section\n787Temperature Control\nGeneral System Description\nDescription1.GeneralThe temperature control system gives control of the temperatures in the four passenger cabin zones and the flight deck. Temperature control is divided into two subsystems, the zone temperature control system and the zone trim system.The zone temperature control system is the primary procedure for control of the temperatures in the four passenger cabin zones and the flight deck. This procedure mixes hot trim air with the cool conditioned air in the duct system to each area. This isolates temperature selection and control for each area.The zone trim system controls the air pressure for the zone temperature control system.2.System DescriptionFlight compartment temperature and passenger compartment master temperature selections occur at the AIR CONDITIONING panel at the P5 panel. Adjustment to the temperatures of the four passenger zones from the master temperature is possible. This adjustment is by selecting target temperatures for each of the four zones at the CAP (Cabin Attendant Panel).Hot air used to mix with cool conditioned air for temperature control comes from the CAC (Cabin Air Compressor)s. This air goes through the trim air pressure regulators and then to the trim valves. The trim air pressure regulator valves control the pressure of the hot air to the trim air valves. The trim valves open to send the correct quantity of hot air to the mix areas of the distribution system ducts of the related area. Temperature sensors monitor the air temperature in the passenger cabin zones and flight deck. Other temperature sensors monitor temperatures in the distribution ducts downstream of the trim air connections. The PCU (Pack Control Unit) uses the temperature sensors data to calculate control of the temperature of the trim air.Figure\u00a01\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ALTERNATE VENTILATION/TEMPERATURE CONTROL 787-8 (21-21/61)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

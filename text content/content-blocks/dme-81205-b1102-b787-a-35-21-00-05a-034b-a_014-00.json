@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-05a-034b-a_014-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-05A-034B-A_014-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System - Passenger Service Unit Oxygen Mask \u2013 Component Description\nSystems Description Section\n787Passenger Oxygen System - Passenger Service Unit Oxygen Mask\nComponent Description\nDescription1.PurposeThe PSU (Passenger Service Unit) oxygen mask makes sure that the oxygen goes to the nose and mouth of the user.2.GeneralThe oxygen mask is the interface with the oxygen supply system for the user. The mask is similar to oxygen masks used on other Boeing airplanes. Because oxygen is supplied on demand, there is no need for a reservoir bag. A correct fit of the oxygen mask to the face makes sure that the inhalation pressure sensor sends data to the oxygen controller to release oxygen in pulses. The mask has a one-way inhalation poppet valve to let ambient cabin air go into the mask after the pulse of oxygen. Because an exhalation valve is part of the mask, it is not necessary to remove the mask for the user to exhale.There is one oxygen mask for each cabin attendant seat.There are two oxygen masks in each lavatory PSU (Passenger Service Unit).There are two to six oxygen masks for each seat group PSU (Passenger Service Unit) (depending on seat configuration).There is one mask for each OFCR (Overhead Flight Crew Rest) bunk and seat location.There is one mask for each OFAR (Overhead Flight Attendant Rest) bunk location.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN MASK - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN MASK - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

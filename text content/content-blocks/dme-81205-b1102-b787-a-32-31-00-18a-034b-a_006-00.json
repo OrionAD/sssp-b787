@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-18a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-18A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - MLG Down Control Proximity Sensor \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - MLG Down Control Proximity Sensor\nComponent Description\nDescription1.PurposeEach MLG (Main Landing Gear) down control proximity sensor gives an output for these conditions:\u25cfMLG (Main Landing Gear) down\u25cfMLG (Main Landing Gear) not down.2.GeneralTwo MLG (Main Landing Gear) down control proximity sensors are part of the same sensor assembly on each MLG (Main Landing Gear). A linkage in each assembly connects the aft MLG (Main Landing Gear) trunnion to a target in the assembly. The target moves to a sensor near position when the MLG (Main Landing Gear) is approximately 11 degrees from the full down position.The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function uses this data to start the close sequence of the MLG (Main Landing Gear) body door after gear extension.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG DOWN CONTROL PROXIMITY SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG DOWN CONTROL PROXIMITY SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

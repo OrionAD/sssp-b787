@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-52-00-00a-042a-a_008-00",
+  "ata": "24",
+  "subAta": "52",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-52-00-00A-042A-A_008-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "230VAC Power Distribution \u2013 Description of Function\nSystems Description Section\n787230VAC Power Distribution\nDescription of Function\nDescription1.GeneralThe P100 and P200 power distribution panels each have two ELCU (Electrical Load Control Unit)s and ELCC (Electrical Load Control Contactor)s. These are the ELCU (Electrical Load Control Unit)s and ELCC (Electrical Load Control Contactor)s:\u25cfL1\u25cfL2\u25cfR1\u25cfR2.There are two ELCC (Electrical Load Control Contactor)s in the P150 auxiliary power panel that connect 235V (Volts)AC (Alternating Current) power to the WIPS (Wing Ice Protection System).These are the active ELCC (Electrical Load Control Contactor)s in the P100 power panel:\u25cfAft left boost pump\u25cfSlat EMCU (Electric Motor Control Unit)\u25cfMiscellaneous equipment cooling fan\u25cfAft 1 equipment cooling supply fan\u25cfL1 liquid cooling pump\u25cfForward 1 equipment cooling supply fan\u25cfLavatory galley fan 1\u25cfUpper recirculation fan\u25cfICS (Integrated Cooling System) compressor SCU (Supplemental Cooling Unit) 1\u25cfICS (Integrated Cooling System) compressor SCU (Supplemental Cooling Unit) 3\u25cfICS (Integrated Cooling System) pump 1\u25cfCargo refrigeration unit compressor 1\u25cfCargo refrigeration unit liquid pump\u25cfFCAC (Forward Cargo Air Conditioning) boost fan\u25cfGATU (Galley Autotransformer Unit)\u25cfLeft horizontal stabilizer EMCU (Electric Motor Control Unit)\u25cfSpoiler 10 electric actuator\u25cfAft right boost pump\u25cfL1 WIPS (Wing Ice Protection System)\u25cfLeft vacuum blower\u25cfAft equipment cooling exhaust fan\u25cfLeft lower recirculation fan\u25cfL2 liquid cooling pump.These are the active ELCC (Electrical Load Control Contactor)s in the P200 power panel:\u25cfLavatory galley fan 2\u25cfForward equipment exhaust cooling fan\u25cfForward equipment cooling fan 2\u25cfAft equipment cooling supply fan 2\u25cfR1 liquid cooling pump\u25cfFlap EMCU (Electric Motor Control Unit)\u25cfForward right boost pump\u25cfR2 liquid cooling pump\u25cfCargo refrigeration unit compressor 2\u25cfICS (Integrated Cooling System) pump 2\u25cfICS (Integrated Cooling System) compressor SCU (Supplemental Cooling Unit) 2\u25cfICS (Integrated Cooling System) compressor SCU (Supplemental Cooling Unit) 4\u25cfForward cargo heat exhaust fan\u25cfRight lower recirculation fan\u25cfRight vacuum blower\u25cfR1 WIPS (Wing Ice Protection System)\u25cfForward left boost pump\u25cfSpoiler 4 electric actuator\u25cfSpoiler 11 electric actuator\u25cfRight horizontal stabilizer EMCU (Electric Motor Control Unit).Figure\u00a01\u00a0\u00a0230VAC POWER DISTRIBUTION - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0230VAC POWER DISTRIBUTION - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

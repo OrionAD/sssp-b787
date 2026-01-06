@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-04a-034b-a_004-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-04A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Water Extractor \u2013 Component Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Water Extractor\nComponent Description\nDescription1.PurposeThe water extractor removes water from the pack air and sends it out of the pack.2.GeneralThe water extractor is between the outlet of the condenser and the connection of the inlets of the LLV (Low Limit Valve) and the ACM (Air Cycle Machine) first stage turbine (T1). The water extractor gets water and pack air from the condenser through a swirl vane. The swirl vane causes the air and water to spin, forcing the liquid water to move outward centrifugally, making the air dry as it passes through the water extractor. An inner guide directs the liquid water to the baffles. The baffles cause the water velocity to decrease. The liquid water falls to the bottom of the water extractor by gravity where it is removed through the water line. The supply air pressure pushes the water out through the water line to the spray nozzle in the ram air duct.There is no external control of the water extractor.Figure\u00a01\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - WATER EXTRACTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK COOLING AND PACK TEMPERATURE CONTROL SYSTEM - WATER EXTRACTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-20-00-36a-034b-a_003-00",
+  "ata": "21",
+  "subAta": "20",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-20-00-36A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Air Conditioning Distribution - Air Distribution Duct Flow Control Orifice \u2013 Component Description\nSystems Description Section\n787Air Conditioning Distribution - Air Distribution Duct Flow Control Orifice\nComponent Description\nDescription1.GeneralOrifices at duct branches give air flow balance for correct distribution of air quantity and correct flow rate.Orifices control the quantity of air that moves from a supply duct to a branch duct.Figure\u00a01\u00a0\u00a0AIR CONDITIONING DISTRIBUTION - AIR DISTRIBUTION DUCT FLOW CONTROL ORIFICE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR CONDITIONING DISTRIBUTION - AIR DISTRIBUTION DUCT FLOW CONTROL ORIFICE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

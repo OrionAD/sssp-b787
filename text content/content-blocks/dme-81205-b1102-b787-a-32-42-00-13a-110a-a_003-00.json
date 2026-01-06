@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-42-00-13a-110a-a_003-00",
+  "ata": "32",
+  "subAta": "42",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-42-00-13A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Electro-Mechanical Brake Control System - CMCF Ground Tests \u2013 Operation\nSystems Description Section\n787Electro-Mechanical Brake Control System - CMCF Ground Tests\nOperation\nDescription1.GeneralThese are the system tests for the wheels and brake system:\u25cf32 Brake Control System \u2013 SYSTEM TEST\u25cf32 Electric Brake Actuation Control System \u2013 LRU replacement test\u25cf32 brake control system \u2013 system test\u25cf32 brake control system \u2013 LRU replacement test (not shown).Figure\u00a01\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - CMCF GROUND TESTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - CMCF GROUND TESTS - OPERATIONFigure\u00a02\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - CMCF GROUND TESTS - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRO-MECHANICAL BRAKE CONTROL SYSTEM - CMCF GROUND TESTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

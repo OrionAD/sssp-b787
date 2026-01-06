@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-38-33-00-01a-034b-a_009-00",
+  "ata": "38",
+  "subAta": "33",
+  "system": "Water/Waste",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-38-33-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Waste Tank Quantity Indication System - Waste Tank Point Level Sensor \u2013 Component Description\nSystems Description Section\n787Waste Tank Quantity Indication System - Waste Tank Point Level Sensor\nComponent Description\nDescription1.PurposeThe waste tank point level sensor senses when the waste tank is full.2.GeneralThe point level sensor is an ultrasonic device. When liquid is between the points, the sensor detects the liquid. The sensor sends a tank full signal through the CDN (Common Data Network) to the water/waste control function in the CCR (Common Computing Resource) cabinets. The water/waste control function uses the data from the point level sensor to disable the galley waste disposal units, toilets, and related vacuum blower. This prevents additional waste from going to a full tank. The water/waste control function also sends a signal to the CSSC (Cabin Services System Controller) to show the tank full indication on the CAP (Cabin Attendant Panel).The sensor is at the geometric center of the waste tank. This lets it operate correctly at any airplane attitude.Program pins determine if the sensor is in the left of the right waste tank.The right sensor gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 42. The left sensor gets 28V (Volts)DC (Direct Current) power from RPDU (Remote Power Distribution Unit) 41.Figure\u00a01\u00a0\u00a0WASTE TANK QUANTITY INDICATION SYSTEM - WASTE TANK POINT LEVEL SENSOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0WASTE TANK QUANTITY INDICATION SYSTEM - WASTE TANK POINT LEVEL SENSOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

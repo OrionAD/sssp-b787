@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-04a-034b-a_005-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Standby Power System - Backup Bus Isolation Relay \u2013 Component Description\nSystems Description Section\n787Standby Power System - Backup Bus Isolation Relay\nComponent Description\nDescription1.PurposeThe BB (Backup Bus) isolation relay opens to isolate the RAT (Ram Air Turbine) generator output from the R (Right) 2 235V (Volts)AC (Alternating Current) bus.2.GeneralThe BPCU (Bus Power Control Unit)s open the BB (Backup Bus) isolation relay when the RAT (Ram Air Turbine) generator supplies power to the BB (Backup Bus).Figure\u00a01\u00a0\u00a0STANDBY POWER - BACKUP BUS ISOLATION RELAY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - BACKUP BUS ISOLATION RELAY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

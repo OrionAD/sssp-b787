@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-43-00-01a-040b-a_013-00",
+  "ata": "44",
+  "subAta": "43",
+  "system": "Cabin Systems",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-43-00-01A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Ground Crew Call System \u2013 General System Description\nSystems Description Section\n787Ground Crew Call System\nGeneral System Description\nDescription1.Components and InterfacesThe ground crew call horn is the only component in the ground crew call system.The ground crew call system has these interfaces:\u25cfCCS (Common Core System) through an RDC (Remote Data Concentrator).\u25cfCSSC (Cabin Services System Controller)\u25cfP300 power distribution panel.The ground crew call system has an interface with these functions in the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfEE (Electronic Equipment) cooling function\u25cfPFPS (Propulsion Fire Protection System) function.2.System DescriptionThe ground crew call horn operates on the ground by 28V (Volts)DC (Direct Current) power that connects through relays and an SPDU (Secondary Power Distribution Unit) in the P300. CCS (Common Core System) functions cause horn operation with electrical power on the airplane through the SPDU (Secondary Power Distribution Unit) for these conditions:\u25cfGround crew call from the flight deck \u2013 3 seconds\u25cfEquipment cooling failure \u2013 continuous\u25cfAPU (Auxiliary Power Unit) fire \u2013 1-Hz (Hertz) intervals.If electrical power is off, and the ERS (Earth Reference System) is on, relays connect hot battery 28V (Volts)DC (Direct Current) power to operate the horn.A ground crew call from the flight deck starts with one of these selections:\u25cfGND CREW on the TCP (Tuning Control Panel) cabin interphone menu\u25cfGND CREW on the FDH (Flight Deck Handset) menu.The CSSC (Cabin Services System Controller) then causes operation of the ground crew call horn.The ground crew uses the FLIGHT DECK CALL switch on the P40 panel to make a call to the flight deck. This causes these flight deck indications:\u25cfFLT CALL light on the ACP (Audio Control Panel)\u25cfChime\u25cfEICAS (Engine Indication and Crew Alerting System) message.The ground crew and the flight crew typically speak to each other through the flight interphone.Figure\u00a01\u00a0\u00a0GROUND CREW CALL SYSTEM (44-43)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GROUND CREW CALL SYSTEM (44-43)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

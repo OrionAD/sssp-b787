@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-11-00-09a-034b-a_003-00",
+  "ata": "50",
+  "subAta": "11",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-11-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Lower Cargo Compartment - Cargo Compartment Decompression Panel \u2013 Component Description\nSystems Description Section\n787Lower Cargo Compartment - Cargo Compartment Decompression Panel\nComponent Description\nDescription1.PurposeThe cargo compartment decompression panels give differential pressure relief to protect from structural failure when there is a sudden, large difference in pressure between the cabin and cargo compartments. This pressure relief protects the airplane structure.2.GeneralThe cargo compartments have decompression panels in the ceiling, sidewalls, and endwalls that release and vent airflow in or out to protect the airframe when there is a rapid decompression. The decompression panels are made of fiberglass or composite honeycomb. The panels can be identified by installed protective cages or marked \u201cDecompression Panel \u2013 Ensure Panel is in Closed Position \u2013 Do Not Apply Cargo Liner Tape to Panel.\u201d The panels are not sealed with tape or other devices.The ceiling decompression vent panels are in the forward and aft cargo compartments, inboard of the cargo doors. The vents are a rigid honeycomb panel. They have latches that release when there is a downward decompression pressure force. Each compartment has three vents.The sidewall decompression panels are in the left and right vertical sidewalls of the forward and aft cargo compartments. The vents are made of fiberglass cargo liner material. They have a panel that pulls free from its fasteners and opens to let air go between the cargo compartment and cheek areas. The vents also have a heavy perforated liner (grille) that gives protection from abuse loading and accidental release of the decompression panel.Figure\u00a01\u00a0\u00a0LOWER CARGO COMPARTMENT - CARGO COMPARTMENT DECOMPRESSION PANEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOWER CARGO COMPARTMENT - CARGO COMPARTMENT DECOMPRESSION PANEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

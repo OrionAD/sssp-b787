@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-03a-055c-a_007-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-03A-055C-A_007-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System \u2013 Component Location\nSystems Description Section\n787Cabin Pressure Control System\nComponent Location\nDescription1.Forward EE BayThese pressurization control components are in the forward EE (Electronic Equipment) bay:\u25cfVCU (Valve Control Unit)\u25cfRSU (Remote Sensor Unit)\u2013 right tunnel) \u25cfOFV (Outflow Valve) (left sidewall, below floor level).2.Forward Cargo CompartmentThe forward OFV (Outflow Valve) is below the left forward cargo compartment.3.Aft EE BayThe aft RSU (Remote Sensor Unit) is in the aft EE (Electronic Equipment) bay.4.Bulk Cargo CompartmentThese pressurization control components are in the area of the bulk cargo compartment:\u25cfAft VCU (Valve Control Unit) (E12 rack)\u25cfAft OFV (Outflow Valve) (bulk cargo compartment, below floor, right sidewall).Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD ELECTRONIC EQUIPMENT BAY\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD ELECTRONIC EQUIPMENT BAYFigure\u00a02\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD CARGO COMPARTMENT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - FORWARD CARGO COMPARTMENTFigure\u00a03\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM-COMPONENT LOCATION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM-COMPONENT LOCATIONFigure\u00a04\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENT\u25cf\u00a0Figure\u00a04\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENTFigure\u00a05\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENT\u25cf\u00a0Figure\u00a05\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - COMPONENT LOCATION - BULK CARGO COMPARTMENTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

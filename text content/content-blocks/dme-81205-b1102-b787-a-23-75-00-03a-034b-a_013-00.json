@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-03a-034b-a_013-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-03A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Video Surveillance System - Surveillance Camera Interface Unit \u2013 Component Description\nSystems Description Section\n787Video Surveillance System - Surveillance Camera Interface Unit\nComponent Description\nDescription1.GeneralThe SCIU (Surveillance Camera Interface Unit) receives analog video signals from the flight deck entry cameras. The SCIU (Surveillance Camera Interface Unit) changes the video signals to digital data and sends the data to the EFB (Electronic Flight Bag) system.The SCIU (Surveillance Camera Interface Unit) gets 115V (Volts)AC (Alternating Current) power and sends 12V (Volts)DC (Direct Current) power to the flight deck entry cameras.2.Physical DescriptionThese are the SCIU (Surveillance Camera Interface Unit) dimensions:\u25cfLength: 12.25\u00a0in. (311.15\u00a0mm)\u25cfWidth: 11.8\u00a0in. (299.72\u00a0mm)\u25cfHeight: 2.5\u00a0in. (63.5\u00a0mm).The SCIU (Surveillance Camera Interface Unit) weighs 13\u00a0lb (5.9\u00a0kg).The SCIU (Surveillance Camera Interface Unit) has these four jacks:\u25cfJ1 (power input)\u25cfJ2 (Ethernet port)\u25cfJ2 (camera power output, camera video input)\u25cfJ4 (not used).Figure\u00a01\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - SURVEILLANCE CAMERA INTERFACE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - SURVEILLANCE CAMERA INTERFACE UNIT - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - SURVEILLANCE CAMERA INTERFACE UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - SURVEILLANCE CAMERA INTERFACE UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

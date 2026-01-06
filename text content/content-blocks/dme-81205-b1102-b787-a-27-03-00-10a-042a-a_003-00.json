@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-10a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-10A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Alternate Mode \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Alternate Mode\nDescription of Function\nDescription1.GeneralThe HLF (High Lift Function) alternate mode is used only when there is a flap lever failure or a loss of all four FCM (Flight Control Module)s.2.Description of FunctionIn the HLF (High Lift Function) alternate mode, control is from the alternate flap/slat arm and control switches. The alternate flap arm switch has four sets of discrete contacts: two for FCE (Flight Control Electronics) cabinet L (left) and two for FCE (Flight Control Electronics) cabinet C2 (center 2). The ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet L sends control commands to the slat EMCU (Electric Motor Control Unit). The ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet C2 sends control commands to the flap EMCU (Electric Motor Control Unit). The EMCU (Electric Motor Control Unit) operates the flap and slat electric motors on the PDU (Power Drive Unit). These are the same electric motors that operate in the HLF (High Lift Function) secondary mode. The PDU (Power Drive Unit) turns the torque tubes (transmission shafts) that move the flaps and slats at the same speed as the electric operation of the HLF (High Lift Function) secondary mode.The alternate modes inhibit the FCM (Flight Control Module) from controlling high lift devices.During the HLF (High Lift Function) alternate mode, the flap and slat operation is sequenced but only during retraction. Flap extension is limited to a maximum of 20 units.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - ALTERNATE MODE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - ALTERNATE MODE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

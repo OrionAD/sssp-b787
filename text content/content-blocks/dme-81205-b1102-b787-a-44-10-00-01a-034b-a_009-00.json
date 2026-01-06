@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-10-00-01a-034b-a_009-00",
+  "ata": "44",
+  "subAta": "10",
+  "system": "Cabin Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-10-00-01A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Core Systems - Cabin Service System Controller \u2013 Component Description\nSystems Description Section\n787Cabin Core Systems - Cabin Service System Controller\nComponent Description\nDescription1.PurposeThe CSSC (Cabin Services System Controller) controls data for these cabin system functions:\u25cfCabin service\u25cfPA (Passenger Address)\u25cfPassenger service\u25cfCabin interphone\u25cfDownload CDB (Configuration Database)\u25cfHM (Health Management)\u25cfDatabase logic function.For the cabin service data, the CSSC (Cabin Services System Controller) interfaces with these systems:\u25cfIFE (In-Flight Entertainment) system\u25cfCCS (Common Core System) through the CDN (Common Data Network)\u25cfCIS (Crew Information System) through the IDN (Isolated Data Network).2.GeneralThe CSSC (Cabin Services System Controller) has a database that identifies the airplane cabin configuration. The CSSC (Cabin Services System Controller) uses the database to load the CZU (Cabin Zone Unit)s with the zone configuration. A difference database is necessary when cabin configuration changes occur.The CDB (Configuration Database) controls data addressing for these:\u25cfSeating and zones\u25cfCabin lights\u25cfInformation signs.The CSSC (Cabin Services System Controller) and subsystems contain an HMD (Health Management Database). Each LRU (Line Replaceable Unit) performs a self-test when powered up, and periodically. The test results go to the HMD (Health Management Database) in the CSSC (Cabin Services System Controller). If a subsystem LRU (Line Replaceable Unit) has a fault, it reports the fault number to the CSSC (Cabin Services System Controller).The CSSC (Cabin Services System Controller) stores the fault report with this flight information:\u25cfFlight leg\u25cfFlight phase\u25cfDate and time\u25cfAirplane identification\u25cfFlight number\u25cfDeparture and destination airports.Each LRU (Line Replaceable Unit) has NVM (Non Volatile Memory) to keep fault data. The CSSC (Cabin Services System Controller) also does these functions:\u25cfStores and updates the CDB (Configuration Database)\u25cfManages the database to control each function\u25cfIdentifies which audio source is selected for PA (Passenger Address)\u25cfIdentifies which headset is selected for interphone\u25cfWeb server and firewall for external system.The CSSC (Cabin Services System Controller) sends the cabin service data to the CZU (Cabin Zone Unit). The cabin service data goes from one CZU (Cabin Zone Unit) to the next CZU (Cabin Zone Unit). The last CZU (Cabin Zone Unit) sends the cabin service data back to the CSSC (Cabin Services System Controller).3.Physical DescriptionThe CSSC (Cabin Services System Controller) is on a rack in the forward EE (Electronic Equipment) bay that provides air cooling.These are the physical properties of the CSSC (Cabin Services System Controller):\u25cfHeight: 7.87\u00a0in. (199.90\u00a0mm)\u25cfWidth: 5.04\u00a0in. (128.02\u00a0mm)\u25cfLength: 12.52\u00a0in. (318.01\u00a0mm)\u25cfWeight: 6.48\u00a0lb (2.94\u00a0kg) (maximum).These are the connectors on the CSSC (Cabin Services System Controller):\u25cfJ1: Radial\u25cfJ2: Standard stereo audio jack\u25cfJ3: Standard stereo audio jack.4.IndicationsThe CSSC (Cabin Services System Controller) has these indications on its front panel:\u25cfOrange LED (Light Emitting Diode)\u2013LAN (Local Area Network) monitor\u25cfGreen LED (Light Emitting Diode)\u2013 power monitor.Figure\u00a01\u00a0\u00a0CABIN CORE SYSTEMS - CABIN SERVICE SYSTEM CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN CORE SYSTEMS - CABIN SERVICE SYSTEM CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

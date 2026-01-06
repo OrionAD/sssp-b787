@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-33-00-00a-042a-a_013-00",
+  "ata": "34",
+  "subAta": "33",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-33-00-00A-042A-A_013-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Low Range Radio Altimeter System \u2013 Description of Function\nSystems Description Section\n787Low Range Radio Altimeter System\nDescription of Function\nDescription1.GeneralThe RA (Radio Altimeter) altitude shows on the PFD (Primary Flight Display) and HUD (Head-Up Display). You use the EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) or the alternate EFIS (Electronic Flight Instrument System) page on an MFD (Multi Function Display) to control the radio minimums settings. The RA (Radio Altitude) altitude shows for altitudes between \u201320 and 2,500 feet. You use this data during approach and landing.2.Flight Control Electronics InterfacesThe left LRRA (Low Range Radio Altimeter) transceiver sends RA (Radio Altitude) data to the left FCE (Flight Control Electronics) and the C1 FCE (Flight Control Electronics) on data output bus 1. It gets 28 V (Volts)DC (Direct Current) power from the C1 FCE (Flight Control Electronics).The right LRRA (Low Range Radio Altimeter) transceiver sends RA (Radio Altitude) data to the right FCE (Flight Control Electronics) and the C2 FCE (Flight Control Electronics) on data output bus 1. It gets 28 V (Volts)DC (Direct Current) power from the FCE (Flight Control Electronics) C2.3.Remote Data Concentrator InterfacesThe LRRA (Low Range Radio Altimeter) system sends the system health status through the RDC (Remote Data Concentrator) to the CMCF (Central Maintenance Computing Function).The LRRA (Low Range Radio Altimeter) transceivers send the secondary ARINC (Aeronautical Radio Incorporated) 429 data output through the RDC (Remote Data Concentrator)s to these components and functions:\u25cfPDS (Primary Display System)\u2013PFD (Primary Flight Display) and HUD (Head-Up Display)RA (Radio Altitude) display.\u25cfPFCF (Primary Flight Control Function) Autodrag function \u2013 to improve descent path control and deceleration capability at normal landing flaps settings of 25 and 30 and also deploy symmetrical ailerons and outboard spoilers as TRA (Thrust Resolver Angle) moves from 41 degrees to 36 degrees.\u25cfTAWS (Terrain Awareness Warning System)\u2013 calculate threat of terrain or obstacle collision\u25cfTMF (Thrust Management Function)\u2013A/T (Auto Throttle) automatic retard during autoland and manual landing\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u2013TA (Traffic Advisory) and RA (Resolution Advisory) inhibit\u25cfWXR (Weather Radar) system \u2013 self-test when descending through 2,300 feet AGL (Above Ground Level) and PWS (Predictive Windshear System) alerts.Figure\u00a01\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM \u2013 DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LOW RANGE RADIO ALTIMETER SYSTEM \u2013 DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

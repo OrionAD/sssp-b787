@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-00a-040b-a_011-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Standby Power \u2013 General System Description\nSystems Description Section\n787Standby Power\nGeneral System Description\nDescription1.GeneralThe standby power system operates when the normal electrical power sources do not supply power to the instrument buses.The generator on the RAT (Ram Air Turbine) is the normal source of standby power. The RAT (Ram Air Turbine) is deployed manually or automatically.The RAT (Ram Air Turbine) generator supplies the 3-phase 235V (Volts)AC (Alternating Current) power. It has a maximum capacity of 10 KVA (Kilovolt Amperes). It does not have a time limit.The RGCU (RAT Generator Control Unit) monitors and controls the output of the RAT (Ram Air Turbine) generator. The main battery supplies power to the two instrument buses while the RAT (Ram Air Turbine) deploys.The RAT (Ram Air Turbine) automatically deploys in flight during these conditions:\u25cfThe two engines stop\u25cfLoss of power to the instrument buses\u25cfLoss of all three hydraulic systems.Push the RAT (Ram Air Turbine) switch to cause the RAT (Ram Air Turbine) to deploy. The switch is on the P5 hydraulic panel.A spring-loaded actuator deploys the RAT (Ram Air Turbine) into the airflow. The RAT (Ram Air Turbine) generator supplies electrical power in less than 10 seconds.The RAT (Ram Air Turbine) generator supplies power to the backup bus through the RCB (RAT Control Breaker).The BPCU (Bus Power Control Unit) operate these relays during backup power operations:\u25cfBB (Backup Bus)ISLN (Isolation) relay opens to isolate the R2 235V (Volts)AC (Alternating Current) bus\u25cfC1 TRU (Transformer Rectifier Unit) relay closes to supply the backup bus power to the C1 TRU (Transformer Rectifier Unit)\u25cfC1 TRU (Transformer Rectifier Unit) isolation relay opens to isolate the left TRU (Transformer Rectifier Unit) from the backup bus.In this condition, the BB (Backup Bus) supplies power to these components:\u25cfBackup ATU (Autotransformer Unit)\u25cfC1 TRU (Transformer Rectifier Unit)\u25cfC2 TRU (Transformer Rectifier Unit).The backup ATU (Autotransformer Unit) changes the phase A and phase C of the 235V (Volts)AC (Alternating Current) power to 115V (Volts)AC (Alternating Current) power. The 115V (Volts)VAC (Alternating Current Volts) power goes to the center pitot heat.The C1 TRU (Transformer Rectifier Unit) supplies power to the captain instrument bus.The C2 TRU (Transformer Rectifier Unit) supplies power to the first officer instrument bus.Figure\u00a01\u00a0\u00a0STANDBY POWER - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

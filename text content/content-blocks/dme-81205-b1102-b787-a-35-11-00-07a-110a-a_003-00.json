@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-11-00-07a-110a-a_003-00",
+  "ata": "35",
+  "subAta": "11",
+  "system": "Oxygen",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-11-00-07A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Crew Oxygen System - Display \u2013 Operation\nSystems Description Section\n787Crew Oxygen System - Display\nOperation\nDescription1.GeneralThese indications show on the stowage box when oxygen is flowing:\u25cfYellow cross flow indicator\u25cfOXY ON flag.Crew oxygen system pressure shows on the status (STAT) page.There will be an EICAS (Engine Indication and Crew Alerting System) advisory message when system pressure is low.Figure\u00a01\u00a0\u00a0CREW OXYGEN SYSTEM - DISPLAY - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CREW OXYGEN SYSTEM - DISPLAY - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

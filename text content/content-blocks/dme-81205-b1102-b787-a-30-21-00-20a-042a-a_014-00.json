@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-20a-042a-a_014-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-20A-042A-A_014-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice \u2013 Description of Function\nSystems Description Section\n787Engine Anti-Ice\nDescription of Function\nDescription1.GeneralThe EAI (Engine Anti-Ice) system uses hot air to increase the temperature of the engine cowl inlet area. This prevents ice on the leading edge of the engine. The EAI (Engine Anti-Ice) system is available continuously as an anti-ice system. The CCS (Common Core System) uses data from the PIDS (Primary Ice Detection System) and the flight deck control panel to calculate EAI (Engine Anti-Ice) control data. There is an EAI (Engine Anti-Ice) system on each engine. The EAI (Engine Anti-Icing) system uses air from a bleed air port on the engine compressor.2.PowerThe MEDC (Main Engine Data Concentrator) uses data from the CCS (Common Core System) and from the two pressure sensors to calculate control of the EAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve). 3.Anti-Ice Operation \u2013 Normal OperationDuring EAI (Engine Anti-Ice) operation, hot air at the correct pressure continuously goes to the inner part of the engine cowl. This occurs when the related ANTI-ICE switch is in the ON position or when the switch is in the AUTO position and the CCS (Common Core System) gets ice conditions data from the PIDS (Primary Ice Detection System).Hot bleed air goes to the CAC (Controller Air Cooler) as muscle air for the controller. The CAC (Controller Air Cooler) uses fan air to decrease the temperature of the muscle air and send it through a flow limit venturi device and filter to the controller. The MEDC (Main Engine Data Concentrator) sends electrical control data to the controller torque motor to cause more or less of the cool muscle air go to the control inlet of the PRSOV (Pressure Regulating and Shutoff Valve). Hot bleed air through a different duct goes to the supply inlet of the PRSOV (Pressure Regulating and Shutoff Valve). When the controller causes the PRSOV (Pressure Regulating and Shutoff Valve) to open, the hot supply air goes through the valve to the pneumatically controlled PRV (Pressure Regulating Valve). The normally open PRV (Pressure Regulating Valve) lets the supply air flow go through it to the engine cowl. The air goes through the swirl vane structure in the cowl and makes the cowl surface hot to prevent ice on the cowl. 4.Non-Normal OperationWhen the PRSOV (Pressure Regulating and Shutoff Valve) fails in the open position, the pressure sensor sends display data to the CCS (Common Core System) and the PRV (Pressure Regulating Valve) closes. The closed PRV (Pressure Regulating Valve) decreases the pressure and quantity of air to the engine cowl and protects the engine cowl.Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - ENGINE ANTI-ICE (RR) (30-21)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - ENGINE ANTI-ICE (RR) (30-21)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

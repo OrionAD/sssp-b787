@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-05a-110a-a_007-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-05A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "High Lift Function - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787High Lift Function - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralThe LRU (Line Replaceable Unit) replacement tests make sure that any LRU (Line Replaceable Unit)s that are part of the HLF (High Lift Function) are connected and operating correctly. The tests make sure that the LRU (Line Replaceable Unit)s communicate with the required components in the FCE (Flight Control Electronics) cabinets.LRU (Line Replaceable Unit) replacement tests (electronic rigging) are done after the replacement of all flight control items, which includes high lift.2.HLF LRU Replacement TestsThese are the LRU (Line Replaceable Unit) replacement tests that show on the menu:\u25cfAlternate flap switch\u25cfFlap lever module\u25cfFlap position and skew sensors, Major Rig and Minor Rig\u25cfSlat position and skew sensors, Major Rig and Minor Rig.3.LRU Replacement Test SelectionTo do an LRU (Line Replaceable Unit) replacement test, select GROUND TESTS from the LINE MAINTENANCE menu. Select 27 High Lift System from the Select ATA System menu. From the Select Test Type menu, select LRU (Line Replaceable Unit) Replacement Test. From the Select LRU (Line Replaceable Unit) Replacement Test menu, select the applicable LRU (Line Replaceable Unit) replacement test.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

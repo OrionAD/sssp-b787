@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-14a-034b-a_007-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-14A-034B-A_007-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights - Triple Power Supply \u2013 Component Description\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights - Triple Power Supply\nComponent Description\nDescription1.PurposeThe triple power supply gives power to the wing landing lights and the runway turnoff light.2.Physical DescriptionThe triple power supply has three channels. One channel gives power to the first wing landing light, one channel gives power to the second wing landing light, and one channel gives power to the runway turnoff light.The triple power supply is in the inboard wing leading edge area.Figure\u00a01\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - TRIPLE POWER SUPPLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - TRIPLE POWER SUPPLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

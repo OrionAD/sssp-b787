@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-16-00-00a-055c-a_003-00",
+  "ata": "26",
+  "subAta": "16",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-16-00-00A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Smoke Detection \u2013 Component Location\nSystems Description Section\n787Cargo Compartment Smoke Detection\nComponent Location\nDescription1.Flight DeckThese components of the cargo compartment smoke detection system are in the flight deck:\u25cfCARGO FIRE ARM switches\u25cfDISCH switch\u25cfMaster caution/warning lights\u25cfEICAS (Engine Indication and Crew Alerting System) display\u25cfMFD (Multi Function Display)s\u25cfComm/warning speaker.2.Forward Cargo CompartmentCargo smoke detectors are in the forward cargo compartment ceiling.There are 14 cargo smoke detectors in the forward cargo area.3.Aft Cargo CompartmentCargo smoke detectors are in the aft cargo compartment ceiling.There are six cargo smoke detectors in the aft cargo area.4.Bulk Cargo CompartmentCargo smoke detectors are in the bulk cargo compartment ceiling.There are two cargo smoke detectors in the bulk cargo area.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-10a-040b-a_006-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-10A-040B-A_006-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Forward Cargo Air Conditioning System \u2013 General System Description\nSystems Description Section\n787Forward Cargo Air Conditioning System\nGeneral System Description\nDescription1.GeneralThe FCAC (Forward Cargo Air Conditioning) system operates with the forward cargo heat system. It supplies temperature control of 40\u00b0F (4\u00b0C) to 80\u00b0F (27\u00b0C) in the forward cargo compartment to protect animal and perishable cargo.2.System DescriptionThe FCAC (Forward Cargo Air Conditioning) system uses two processes:\u25cfVapor-cycle refrigeration\u25cfFluid coolant.A vapor-cycle refrigeration process occurs in the CRU (Cargo Refrigeration Unit) to cool the cargo compartment supply air that goes through it.The FCAC (Forward Cargo Air Conditioning) boost fan pulls supply air from the forward EE (Electronic Equipment) cooling exhaust and barrier filter below the forward cargo compartment floor. It sends this air through the FCAC (Forward Cargo Air Conditioning)CRU (Cargo Refrigeration Unit) and an in-line heater. The CCS (Common Core System) controls the CRU (Cargo Refrigeration Unit) and heater to decrease or increase the temperature of the air. The air then goes out through the cargo air distribution system outlets to control the temperature in the cargo compartment. The CRU (Cargo Refrigeration Unit) also decreases the relative humidity of the air that flows through it by as much as 70%.The FCAC (Forward Cargo Air Conditioning) has a fluid coolant subsystem that uses a PGW (Propylene Glycol and Water) coolant to remove heat from the CRU (Cargo Refrigeration Unit) and its MC (Motor Controller)s. The cooling fluid flows through a HX (Heat Exchanger) in the ram air HX (Heat Exchanger)s in the pack bays to decrease the temperature of the fluid.Figure\u00a01\u00a0\u00a0SYNOPTIC - FORWARD CARGO AIR CONDITIONING (FCAC) SYSTEM (21-54)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - FORWARD CARGO AIR CONDITIONING (FCAC) SYSTEM (21-54)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

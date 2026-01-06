@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-29-11-00-04a-034b-a_010-00",
+  "ata": "29",
+  "subAta": "11",
+  "system": "Hydraulic Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-29-11-00-04A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Hydraulic System - Return Filter Module Differential Pressure Indicator \u2013 Component Description\nSystems Description Section\n787Hydraulic System - Return Filter Module Differential Pressure Indicator\nComponent Description\nDescription1.PurposeThe red differential pressure indicator (button) extends to show a clogged filter.2.GeneralEach of the three return filter modules has differential pressure indicators that show a clogged filter condition.Figure\u00a01\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - CENTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - CENTER - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - LEFT/RIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0HYDRAULIC SYSTEM - RETURN FILTER MODULE DIFFERENTIAL PRESSURE INDICATOR - LEFT/RIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

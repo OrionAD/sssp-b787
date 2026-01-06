@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-25-00-07a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "25",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-25-00-07A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Fuel Feed System - APU Shroud Drain Valve \u2013 Component Description\nSystems Description Section\n787APU Fuel Feed System - APU Shroud Drain Valve\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) shroud drain valve lets fuel go out of the APU (Auxiliary Power Unit) fuel line shroud. 2.GeneralThe APU (Auxiliary Power Unit) drain valve is a push-to-open valve. This valve is almost the same as the sump drain valves.The valve is on the bottom of the WTBF (Wing-to-Body Fairing) in the right wheel well. The valve is at the end of a section of drain tubing. The tubing connects the shroud to the drain valve. Figure\u00a01\u00a0\u00a0APU FUEL FEED SYSTEM - APU SHROUD DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU FUEL FEED SYSTEM - APU SHROUD DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

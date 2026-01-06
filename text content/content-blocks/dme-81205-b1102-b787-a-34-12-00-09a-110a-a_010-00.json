@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-12-00-09a-110a-a_010-00",
+  "ata": "34",
+  "subAta": "12",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-12-00-09A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Air Data System - Displays - Priorities \u2013 Operation\nSystems Description Section\n787Air Data System - Displays - Priorities\nOperation\nDescription1.Purpose The instrument source selector switches let you select the source of ATT (Attitude) and air data that shows on the applicable PFD (Primary Flight Display) and HUD (Head-Up Display). It is part of the PDS (Primary Display System).2.Display PriorityWhen the CAPT (Captain) air data/ATT (Attitude) source select switch is in the AUTO (Automatic) position, the display uses the sources in this sequence:\u25cfVoted airspeed from L (Left)FCE (Flight Control Electronics), voted ALT (Altitude) from L (Left)FCE (Flight Control Electronics)\u25cfVoted airspeed from C1 FCE (Flight Control Electronics), voted ALT (Altitude) from C1 FCE (Flight Control Electronics)\u25cfVoted airspeed from R (Right)FCE (Flight Control Electronics), voted ALT (Altitude) from R (Right)FCE (Flight Control Electronics)\u25cfContinue with the same priority as the switch in the ALTN (Alternate) position. When the CAPT (Captain) air data/ATT (Attitude) source select switch is in the ALTN (Alternate) position, the display uses the sources in this sequence:\u25cfSynthetic airspeed from L (Left)FCE (Flight Control Electronics), GPS (Global Positioning System)ALT (Altitude) from L (Left)INR (Integrated Navigation Radio)\u25cfSynthetic airspeed from C1 FCE (Flight Control Electronics), GPS (Global Positioning System)ALT (Altitude) from R (Right)INR (Integrated Navigation Radio)\u25cfSynthetic airspeed from R (Right)FCE (Flight Control Electronics), ALT (Altitude) from ISFD (Integrated Standby Flight Display)\u25cfCAS (Computed Airspeed) from ISFD (Integrated Standby Flight Display).When the F/O (First Officer) air data/ATT (Attitude) source select switch is in the ALTN (Alternate) position, the display uses the sources in this sequence:\u25cfSynthetic airspeed from R (Right)FCE (Flight Control Electronics), GPS (Global Positioning System)ALT (Altitude) from R (Right)INR (Integrated Navigation Radio)\u25cfSynthetic airspeed from C1 FCE (Flight Control Electronics), GPS (Global Positioning System)ALT (Altitude) from L (Left)INR (Integrated Navigation Radio)\u25cfSynthetic airspeed from L (Left)FCE (Flight Control Electronics), ALT (Altitude) from ISFD (Integrated Standby Flight Display)\u25cfCAS (Computed Airspeed) from ISFD (Integrated Standby Flight Display). When the F/O (First Officer) air data/ATT (Attitude) source select switch is in the AUTO (Automatic) position, the display uses the sources in this sequence:\u25cfVoted airspeed from R (Right)FCE (Flight Control Electronics), voted ALT (Altitude) from R (Right)FCE (Flight Control Electronics)\u25cfVoted airspeed from C1 FCE (Flight Control Electronics), voted ALT (Altitude) from C1 FCE (Flight Control Electronics)\u25cfVoted airspeed from L (Left)FCE (Flight Control Electronics), voted ALT (Altitude) from L (Left)FCE (Flight Control Electronics)\u25cfContinue with the same priority as the switch in the ALTN (Alternate) position.Figure\u00a01\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PRIORITIES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIR DATA SYSTEM - DISPLAYS - PRIORITIES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

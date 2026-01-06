@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-04a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Recirculation System - Upper Recirculation HEPA Filter \u2013 Component Description\nSystems Description Section\n787Recirculation System - Upper Recirculation HEPA Filter\nComponent Description\nDescription1.PurposeThe upper recirculation HEPA (High Efficiency Particulate Air) filter removes small particles of material from the air that flows back to the passenger cabin.2.GeneralThe recirculation fan pulls air from the crown area through a HEPA (High Efficiency Particulate Air) filter to remove very small particles at the bacteria and microorganism level. HEPA (High Efficiency Particulate Air) filters are made of a fine mesh that is highly effective at removing particulates such as viruses, bacteria, and fungi from recirculated air.The outlet air from the filter goes to the fan inlet.Figure\u00a01\u00a0\u00a0RECIRCULATION SYSTEM - UPPER RECIRCULATION HEPA FILTER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RECIRCULATION SYSTEM - UPPER RECIRCULATION HEPA FILTER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

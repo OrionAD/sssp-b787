@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-21-00-00a-055c-a_013-00",
+  "ata": "34",
+  "subAta": "21",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-21-00-00A-055C-A_013-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Earth Reference System \u2013 Component Location\nSystems Description Section\n787Earth Reference System\nComponent Location\nDescription1.Flight CompartmentThese are the IRS (Inertial Reference System) switches and indications that are on the PFC (Primary Flight Control)/IRS (Inertial Reference System) control panel:\u25cfSystem ON/OFF\u25cfON BAT indicator.The ERS (Earth Reference System) indications show on these displays:\u25cfND (Navigation Display)\u2013HDD (Head-Down Display)\u25cfPFD (Primary Flight Display)\u2013HDD (Head-Down Display), HUD (Head-Up Display)\u25cfCDU (Control Display Unit) on the MFD (Multi Function Display)\u2013HDD (Head-Down Display).2.Aft EE BayThese ERS (Earth Reference System) components are in the aft EE (Electronic Equipment) bay: \u25cfIRU (Inertial Reference Unit)s\u25cfAHRU (Attitude and Heading Reference Unit)s\u25cfAPM (Airplane Personality Module).These components are below and inboard of the P100 main power panel, behind a cover:\u25cfLeft IRU (Inertial Reference Unit)\u25cfLeft AHRU (Attitude and Heading Reference Unit)\u25cfLeft IRU (Inertial Reference Unit)APM (Airplane Personality Module)\u25cfLeft AHRU (Attitude and Heading Reference Unit)APM (Airplane Personality Module).These components are below and inboard of the P200 main power panel, behind a cover:\u25cfRight IRU (Inertial Reference Unit)\u25cfRight AHRU (Attitude and Heading Reference Unit)\u25cfRight IRU (Inertial Reference Unit)APM (Airplane Personality Module)\u25cfRight AHRU (Attitude and Heading Reference Unit)APM (Airplane Personality Module).Figure\u00a01\u00a0\u00a0ERS - COMPONENT LOCATION - FLIGHT COMPARTMENT\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - COMPONENT LOCATION - FLIGHT COMPARTMENTFigure\u00a02\u00a0\u00a0ERS - COMPONENT LOCATION - AFT EE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ERS - COMPONENT LOCATION - AFT EELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

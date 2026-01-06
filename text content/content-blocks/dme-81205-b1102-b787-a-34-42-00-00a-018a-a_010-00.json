@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-00a-018a-a_010-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-00A-018A-A_010-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Integrated Surveillance System \u2013 Introduction\nSystems Description Section\n787Integrated Surveillance System\nIntroduction\nDescription1.PurposeThe Integrated Surveillance System (ISS) gives data about possible flight dangers to the airplane. It also makes the interface with the Air Traffic Control (ATC) system.2.Abbreviations and Acronyms\u25cfANT (Antenna)\u25cfACP (Audio Control Panel)\u25cfADRF (Air Data Reference Function)\u25cfADS (Automatic Dependent Surveillance)-B\u25cfAGU (Audio Gateway Unit)\u25cfATC (Air Traffic Control)\u25cfATCP (Alerting and Transponder Control Panel)\u25cfCAPT (Captain)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfCTRL (Control)\u25cfCCR (Common Computing Resource)\u25cfCCS (Common Core System)\u25cfCDN (Common Data Network)\u25cfCDU (Control Display Unit)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCOMM (Communication)\u25cfDCAF (Display and Crew Alerting Function)\u25cfDME (Distance Measuring Equipment)\u25cfEFIS/DSP (Electronic Flight Instrument System/Display Select Panel)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfERS (Earth Reference System)\u25cfFCE (Flight Control Electronics)\u25cfFWD (Forward)\u25cfG/S (Glideslope)\u25cfGNSS (Global Navigation Satellite System)\u25cfGPS (Global Positioning System)\u25cfGPWS (Ground Proximity Warning System)\u25cfHDD (Head-Down Display)\u25cfHUD (Head-Up Display)\u25cfILS (Instrument Landing System)\u25cfINR (Integrated Navigation Radio)\u25cfISS (Integrated Surveillance System)\u25cfISSPU (Integrated Surveillance System Processor Unit)\u25cfL (Left)\u25cfLED (Light Emitting Diode)\u25cfLRRA (Low Range Radio Altimeter)\u25cfLRU (Line Replaceable Unit)\u25cfLSK (Line Select Key)\u25cfMFK (Multi-Function Keypad)\u25cfPNL (Panel)\u25cfPFD (Primary Flight Display)\u25cfPMR (Precision Multi-mode Radar)\u25cfR (Right)\u25cfRA (Resolution Advisory)\u25cfRDC (Remote Data Concentrator)\u25cfRF (Radio Frequency)\u25cfRPDU (Remote Power Distribution Unit)\u25cfRTM (Receiver/Transmitter Module)\u25cfSPI (Special Pulse Identification)\u25cfTERR (Terrain)\u25cfTA (Traffic Advisory)\u25cfTAWS (Terrain Awareness Warning System)\u25cfTCAS (Traffic Alert and Collision Avoidance System)\u25cfXCVR (Transceiver)\u25cfXPDR (Transponder)\u25cfTCP (Tuning Control Panel)\u25cfWRAU (Weather Radar Antenna Unit)\u25cfWXR (Weather Radar).Figure\u00a01\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0INTEGRATED SURVEILLANCE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-54-00-06a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "54",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-54-00-06A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "FCAC System - Compressor Motor Controller \u2013 Component Description\nSystems Description Section\n787FCAC System - Compressor Motor Controller\nComponent Description\nDescription1.PurposeThe FCAC (Forward Cargo Air Conditioning) compressor MC (Motor Controller) controls the operation of the related compressor in the CRU (Cargo Refrigeration Unit).2.GeneralThere is a compressor MC (Motor Controller) for each of the two compressors in the CRU (Cargo Refrigeration Unit). The compressor MC (Motor Controller)s are outside the CRU (Cargo Refrigeration Unit). The MC (Motor Controller)s are aft of the CRU (Cargo Refrigeration Unit) in the forward cargo compartment. The compressor motor is a brushless DC (Direct Current), 12-pole, permanent magnet motor. The MC (Motor Controller) changes the 235V (Volts)AC (Alternating Current) power to \u00b1270V (Volts)DC (Direct Current) power to control the motor. Electrical power comes from the P100 and P200 panels.The FCAC (Forward Cargo Air Conditioning) cooling fluid flows through the MC (Motor Controller)s to decrease their temperature. The MC (Motor Controller) controls the speed of the compressor to control the temperature of the refrigerant and make sure that the air that flows through the CRU (Cargo Refrigeration Unit) can sufficiently control the cargo compartment temperature. The MC (Motor Controller)s have self-sealing quick disconnects for the parallel FCAC (Forward Cargo Air Conditioning) cooling fluid line connections. The CCS (Common Core System) controls the MC (Motor Controller)s.Figure\u00a01\u00a0\u00a0FCAC SYSTEM - COMPRESSOR MOTOR CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FCAC SYSTEM - COMPRESSOR MOTOR CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

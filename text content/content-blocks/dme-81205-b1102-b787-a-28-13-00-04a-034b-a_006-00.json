@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-13-00-04a-034b-a_006-00",
+  "ata": "28",
+  "subAta": "13",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-13-00-04A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Fuel Vent System - Fuel Vent Drain Valve \u2013 Component Description\nSystems Description Section\n787Fuel Vent System - Fuel Vent Drain Valve\nComponent Description\nDescription1.PurposeThere is a fuel vent drain valve for each fuel tank. The fuel vent drain valve lets fuel in the vent tubes drain into the tank. This increases usable fuel.2.Physical DescriptionThe valve lets the vent tubes drain into the tanks when fuel is below the level of the valves. The valve operates with a float. The valve closes when the fuel level is above it. Then fuel does not get into the vent channels through the drain valves. The valve opens when the fuel level is below it. Then fuel drains from the vent tube into the fuel tank.There are 10 fuel vent drain valves on the bottom of the vent tubing. There are four in the center tank and three in each main tank.Figure\u00a01\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0FUEL VENT SYSTEM - FUEL VENT DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

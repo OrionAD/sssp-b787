@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-52-00-32a-040b-a_007-00",
+  "ata": "21",
+  "subAta": "52",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-52-00-32A-040B-A_007-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pack Cooling and Pack Temperature Control System - Overheat Detection System \u2013 General System Description\nSystems Description Section\n787Pack Cooling and Pack Temperature Control System - Overheat Detection System\nGeneral System Description\nDescription1.GeneralThe ODS (Overheat Detection System) senses over-temperature conditions caused by a duct leak in different areas of the pack bays and the NGS (Nitrogen Generation System) bay. The overheat detection system controller gets over-temperature data from the sensors and sends it to the CCS (Common Core System).2.System DescriptionEach ECS (Environmental Control System) bay has two sensor loops. The NGS (Nitrogen Generation System) bay has one sensor loop. The loops have a routing through the important heat areas and connect to the ODS (Overheat Detection System) controller. An over-temperature condition causes a change in the sensor loops. The sensor data goes to the ODS (Overheat Detection System) controller. The ODS (Overheat Detection System) controller sends data to the CCS (Common Core System), which can cause a pack shutdown.Figure\u00a01\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

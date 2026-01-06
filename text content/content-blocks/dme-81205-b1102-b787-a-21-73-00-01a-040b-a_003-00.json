@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-73-00-01a-040b-a_003-00",
+  "ata": "21",
+  "subAta": "73",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-73-00-01A-040B-A_003-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Ozone Control \u2013 General System Description\nSystems Description Section\n787Ozone Control\nGeneral System Description\nDescription1.GeneralThe ozone converter is a catalytic device that removes ozone concentrations. Air goes through the converter before it flows into the pack. A chemical reaction in the converter changes ozone molecules to oxygen molecules.2.Components and InterfacesThe ozone converter is the only component in the ozone control system.The ozone control system has an interface with these systems:\u25cfPack flow control system\u25cfPack cooling and pack temperature control system\u25cfZone trim system.Figure\u00a01\u00a0\u00a0OZONE CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0OZONE CONTROL - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

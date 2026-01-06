@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-31-00-07a-034b-a_008-00",
+  "ata": "21",
+  "subAta": "31",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-31-00-07A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cabin Pressure Control System - Outflow Valve \u2013 Component Description\nSystems Description Section\n787Cabin Pressure Control System - Outflow Valve\nComponent Description\nDescription1.PurposeThe OFV (Outflow Valve)s let air flow out of the airplane to control the internal air pressure.2.GeneralThere are two OFV (Outflow Valve)s in the airplane. One is in the forward left side of the fuselage and the other is in the aft right side of the fuselage. The OFV (Outflow Valve) uses two gates: a control gate and a ground gate. The control gate modulates during flight and the ground gate opens during landing.The OFV (Outflow Valve) has three control motors. Two of the control motors are for the automatic mode of operation controlled by the VCU (Valve Control Unit). Only one motor operates at a time. There is also a motor for manual control of the OFV (Outflow Valve) from the flight deck. The manual control motor connects directly to the P5 control panel. When you select the manual mode of control, the two automatic motors do not operate.Figure\u00a01\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - OUTFLOW VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN PRESSURE CONTROL SYSTEM - OUTFLOW VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

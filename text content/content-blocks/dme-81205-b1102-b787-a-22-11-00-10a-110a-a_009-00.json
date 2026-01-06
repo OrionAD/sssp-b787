@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-11-00-10a-110a-a_009-00",
+  "ata": "22",
+  "subAta": "11",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-11-00-10A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "AFDS - TO/GA, A/P Disconnect, and Heading Reference Switches \u2013 Operation\nSystems Description Section\n787AFDS - TO/GA, A/P Disconnect, and Heading Reference Switches\nOperation\nDescription1.Takeoff/Go-Around SwitchesYou use the TO/GA (Takeoff/Go-Around) switches to select takeoff and go-around operations.If you push a TO/GA (Takeoff/Go-Around) switch on the ground, this engages the A/T (Auto Throttle) and causes TO/GA (Takeoff/Go-Around) to become the active pitch and roll modes. TO/GA (Takeoff/Go-Around) are also the active pitch and roll modes when you turn on the FD (Flight Director) during normal preflight procedures.If you push a TO/GA (Takeoff/Go-Around) switch after takeoff, this happens:\u25cfIf armed, LNAV (Lateral Navigation) and VNAV (Vertical Navigation) disarm\u25cfAny A/T (Auto Throttle) thrust derates are removed\u25cfThe A/T (Auto Throttle) engages in the THR REF (Thrust Reference) mode.On approach, the TO/GA (Takeoff/Go-Around) switches are enabled when the flaps are not up. Push a TO/GA (Takeoff/Go-Around) switch to make TO/GA (Takeoff/Go-Around) the active pitch and roll modes. You can push the TO/GA (Takeoff/Go-Around) switch either one time or two times:\u25cfOne push \u2013 the A/T (Auto Throttle) engages in the THR (Thrust) mode and the airplane climbs at 2,000 feet per minute.\u25cfTwo pushes \u2013 the A/T (Auto Throttle) engages in the THR REF (Thrust Reference) mode and the engines increase power to the go-around thrust limit.2.Autopilot Disconnect SwitchesYou push an A/P (Autopilot) disconnect switch on either control wheel to disconnect the A/P (Autopilot). The first push disconnects the A/P (Autopilot)and causes visual and aural alerts to come on. The second push cancels the alerts.While the A/P (Autopilot) is disengaged, the A/P (Autopilot) disconnect warning indications come on if you push either A/P (Autopilot) disconnect switch. You do this to do a test of the A/P (Autopilot) disconnect warning function.3.Heading Reference SwitchUsing the heading reference switch is a manual way to change between magnetic north and true north. When the heading reference switch is in the normal (NORM) position, the AFF (Autoflight Function) uses magnetic north for heading reference. In the TRUE position, the AFF (Autoflight Function) uses true north for heading reference. Normally, the AFF (Autoflight Function) changes automatically between magnetic north and true north when the airplane is in the polar regions. Figure\u00a01\u00a0\u00a0AFDS - TO/GA, A/P DISCONNECT, AND HEADING REFERENCE SWITCHES - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AFDS - TO/GA, A/P DISCONNECT, AND HEADING REFERENCE SWITCHES - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-25-00-02a-042a-a_010-00",
+  "ata": "24",
+  "subAta": "25",
+  "system": "Electrical Power",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-25-00-02A-042A-A_010-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Autotransformer Unit - ATU \u2013 Description of Function\nSystems Description Section\n787Autotransformer Unit - ATU\nDescription of Function\nDescription1.GeneralThe ATU (Autotransformer Unit) normally changes 235V (Volts)AC (Alternating Current) variable frequency power into 115V (Volts)AC (Alternating Current) variable frequency power.On the ground when external power is connected, it changes 115V (Volts)AC (Alternating Current) power to 235V (Volts)AC (Alternating Current) power.2.Functional Description \u2013 External PowerWhen external power is connected to the forward external power receptacles and the airplane is in ground handling mode, the BPCU (Bus Power Control Unit)s close the applicable EPC (External Power Contactor) and the ATU (Autotransformer Unit) receives low voltage 115V (Volts)AC (Alternating Current), 400 Hz (Hertz) power.The BPCU (Bus Power Control Unit)s command the GCU (Generator Control Unit) to close the ATUC (Autotransformer Unit Contactor).NOTE:Primary control for the left ATUC (Autotransformer Unit Contactor) is the L1 GCU (Generator Control Unit), with the L2 GCU (Generator Control Unit) as secondary. Primary control for the right ATUC (Autotransformer Unit Contactor) is the R1 GCU (Generator Control Unit), with the R2 GCU (Generator Control Unit) as secondary.When the ATUC (Autotransformer Unit Contactor)s are closed, the ATU (Autotransformer Unit)s supply 235V (Volts)AC (Alternating Current), 400 Hz (Hertz) power to the L1 and R1 235V (Volts)AC (Alternating Current) buses.3.Functional Description \u2013 Airplane PowerWhen the VFSG (Variable Frequency Starter Generator) or the ASG (APU Starter Generator) are the power source on the main 235V (Volts)AC (Alternating Current) buses, the BPCU (Bus Power Control Unit)s command the GCU (Generator Control Unit)s to close the ATUC (Autotransformer Unit Contactor)s.The ATU (Autotransformer Unit)s convert the 235V (Volts)AC (Alternating Current) variable frequency power to 115V (Volts)AC (Alternating Current) variable frequency power.At the same time, the BPCU (Bus Power Control Unit)s close the BSB (Bus Source Breaker) and the ATU (Autotransformer Unit)s supply 115V (Volts)AC (Alternating Current) power to the 115V (Volts)AC (Alternating Current) bus.4.Failure DetectionThe BPCU (Bus Power Control Unit)s do these protection functions:\u25cfInput over/undervoltage\u25cfOvercurrent protection\u25cfDifferential protection\u25cfGround fault protection\u25cfUnbalanced current protection\u25cfOpen phase protection\u25cfATUC (Autotransformer Unit Contactor) monitoring.When the system finds a fault, the BPCU (Bus Power Control Unit)s command the GCU (Generator Control Unit)s to open the ATUC (Autotransformer Unit Contactor) and the BPCU (Bus Power Control Unit)s send fault data through the CDN (Common Data Network) to the CCS (Common Core System).The DCAS (Display Crew Alerting System) shows an EICAS (Engine Indication and Crew Alerting System) message and the CMCF (Central Maintenance Computing Function) records the fault.Figure\u00a01\u00a0\u00a0AUTOTRANSFORMER UNIT - ATU - DESCRIPTION OF FUNCTION \u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AUTOTRANSFORMER UNIT - ATU - DESCRIPTION OF FUNCTION LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

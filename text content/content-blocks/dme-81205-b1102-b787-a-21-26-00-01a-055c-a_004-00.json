@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-26-00-01a-055c-a_004-00",
+  "ata": "21",
+  "subAta": "26",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-26-00-01A-055C-A_004-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Lavatory/Galley Ventilation System \u2013 Component Location\nSystems Description Section\n787Lavatory/Galley Ventilation System\nComponent Location\nDescription1.Bulk Cargo AreaThese components of the lavatory/galley ventilation system are behind the right sidewall of the bulk cargo area:\u25cfLavatory/galley ventilation muffler\u25cfLavatory/galley ventilation PECS (Power Electronics Cooling System) liquid heat exchanger barrier filter\u25cfLavatory/galley ventilation PECS (Power Electronics Cooling System) liquid heat exchanger\u25cfLavatory/galley ventilation flow and temperature sensor\u25cfLavatory/galley ventilation fans (2).2.Crown AreaThese components of the lavatory/galley ventilation system are in the crown area of the passenger compartment:\u25cfLavatory/galley crown temperature sensor\u25cfGalley ventilation filter.Figure\u00a01\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LAVATORY/GALLEY VENTILATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

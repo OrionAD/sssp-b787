@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-18-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "18",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-18-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Overheat Detection - Duct Leak Overheat Detector \u2013 Component Description\nSystems Description Section\n787Engine Overheat Detection - Duct Leak Overheat Detector\nComponent Description\nDescription1.General The two sensing elements are loop A and loop B elements. They are connected to discrete loops that operate independently. Each loop is connected to an isolated overheat detection circuit to make redundant systems. During normal operation, the sensing elements operate in an AND logic mode. In this mode, the two loops must detect an overheat condition to send the overheat signal. They are monitored by the PFPS (Propulsion Fire Protection System).If the DLODS (Duct Leak Overheat Detection System) detects an overheat condition, these events automatically occur:\u25cfA signal is sent to the engine anti-ice controller to close the core anti-ice valve\u25cfAn EICAS (Engine Indication and Crew Alerting System) caution message shows\u25cfMaster caution lights illuminate\u25cfEICAS (Engine Indication and Crew Alerting System) caution aural alert sounds.The DLODS (Duct Leak Overheat Detection System) detector is set to a threshold of 229\u00b0F (109\u00b0C).Figure\u00a01\u00a0\u00a0DETECTION - DUCT LEAK OVERHEAT DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DETECTION - DUCT LEAK OVERHEAT DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

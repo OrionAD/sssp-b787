@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-21-00-04a-018a-a_011-00",
+  "ata": "24",
+  "subAta": "21",
+  "system": "Electrical Power",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-21-00-04A-018A-A_011-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Electrical Power Generation and Start System \u2013 Introduction\nSystems Description Section\n787Electrical Power Generation and Start System\nIntroduction\nDescription1.GeneralThe Electrical Power Generation and Start System (EPGSS) does these functions for the variable frequency 235V (Volts) Alternating Current (AC) electrical power supplied to the airplane systems:\u25cfSupplies\u25cfControls\u25cfMonitors.2.Abbreviations and Acronyms\u25cfAC (Alternating Current)\u25cfAGCU (APU Generator Control Unit)\u25cfAPB (Auxiliary Power Breaker)\u25cfAPU (Auxiliary Power Unit)\u25cfARINC (Aeronautical Radio Incorporated)\u25cfASG (APU Starter Generator)\u25cfATRUC (Autotransformer Rectifier Unit Contactor)\u25cfATUC (Autotransformer Unit Contactor)\u25cfAUTO (Automatic)\u25cfAVAIL (Available)\u25cfBATT (Battery)\u25cfBPCU (Bus Power Control Unit)\u25cfBTB (Bus Tie Breaker)\u25cfCAPT (Captain)\u25cfCHGR (Charger)\u25cfCMCF (Central Maintenance Computing Function)\u25cfCPU (Central Processing Unit)\u25cfCT (Current Transformer)\u25cfDC (Direct Current)\u25cfDISC (Disconnect)\u25cfEEC (Engine Electronic Controller)\u25cfEICAS (Engine Indication and Crew Alerting System)\u25cfELCU (Electrical Load Control Unit)\u25cfEMI (Electro-Magnetic Interference)\u25cfEPGSS (Electrical Power Generation and Start System)\u25cfENG (Engine)\u25cfEP (External Power)\u25cfEPC (External Power Contactor)\u25cfESDS (Electrostatic Discharge Sensitive)\u25cfETOPS (Extended Twin Operations)\u25cfEXT (External)\u25cfFAR (Federal Aviation Regulation)\u25cfFBW (Fly-by-Wire)\u25cfFC (Flight Control)\u25cfFDE (Flight Deck Effect)\u25cfFLT (Flight)\u25cfF/O (First Officer)\u25cfGCB (Generator Control Breaker)\u25cfGCS (Generator Control Switch)\u25cfGCT (Generator Current Transformer)\u25cfGCU (Generator Control Unit)\u25cfGEC (Generator Excitation Contactor)\u25cfGEN (Generator)\u25cfGH (Ground Handling)\u25cfGND (Ground)\u25cfHDLG (Handling)\u25cfINST (Instrument)\u25cfI/O (Input/Output)\u25cfISLN (Isolation)\u25cfKVA (Kilovolt Amperes)\u25cfLRM (Line Replaceable Module)\u25cfLRU (Line Replaceable Unit)\u25cfMFD (Multi Function Display)\u25cfNVM (Non Volatile Memory)\u25cfOVHT (Overheat)\u25cfPMG (Permanent Magnetic Generator)\u25cfPOR (Point of Regulation)\u25cfPSU (Power Supply Unit)\u25cfPWR (Power)\u25cfQAD (Quick Attach/Detach)\u25cfRAT (Ram Air Turbine)\u25cfRLY (Relay)\u25cfSEC (Secondary)\u25cfSPS (Sustained Parallel Source)\u25cfSPSP (Sustained Parallel Source Protection)\u25cfSTBY (Standby)\u25cfSERV (Service)\u25cfTRU (Transformer Rectifier Unit)\u25cfUB (Utility Bus)\u25cfUTIL (Utility)\u25cfUV (Under Voltage)\u25cfVFSG (Variable Frequency Starter Generator)\u25cfV (Volts)\u25cfXFER (Transfer).Figure\u00a01\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL POWER GENERATION AND START SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

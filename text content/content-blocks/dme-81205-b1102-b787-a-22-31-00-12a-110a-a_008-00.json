@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-22-31-00-12a-110a-a_008-00",
+  "ata": "22",
+  "subAta": "31",
+  "system": "Auto Flight",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-22-31-00-12A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Thrust Management System - VNAV Cruise \u2013 Operation\nSystems Description Section\n787Thrust Management System - VNAV Cruise\nOperation\nDescription1.GeneralIn cruise, the master FMF (Flight Management Function) supplies the applicable speed targets to the TMS (Thrust Management System).2.Mode SelectionThe thrust limit mode engages in CRZ (Cruise) before the cruise altitude capture. The change from CLB (Climb) to CRZ (Cruise) is automatic with inputs from the master FMCF (Flight Management Computer Function) to the TMF (Thrust Management Function).3.Cruise OperationWhen the airplane is at the FMF (Flight Management Function) altitude or AFDS (Autopilot Flight Director System)MCP (Mode Control Panel) altitude, the thrust limit mode changes to CRZ (Cruise) and the A/T (Auto throttle) mode changes to SPD (Speed). The TMF (Thrust Management Function) commands the TL (Thrust Lever) to move to a speed command with inputs from the master FMF (Flight Management Function). The magenta thrust limit cursor changes to green on the EICAS (Engine Indication and Crew Alerting System) display.Figure\u00a01\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV CRUISE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0THRUST MANAGEMENT SYSTEM - VNAV CRUISE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

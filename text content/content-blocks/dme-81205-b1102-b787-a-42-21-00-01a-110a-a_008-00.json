@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-42-21-00-01a-110a-a_008-00",
+  "ata": "42",
+  "subAta": "21",
+  "system": "General",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-42-21-00-01A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Common Core System \u2013 Operation\nSystems Description Section\n787Common Core System\nOperation\nDescription1.GeneralThe P5 panels have PIP (Panel Interface Pod)CCA (Circuit Card Assembly)s.The PIP (Panel Interface Pod)s do these functions:\u25cfConvert switch position data to digital data and transmit it to the CDN (Common Data Network)\u25cfConvert digital data from the CDN (Common Data Network) to analog signal data to turn on the panel annunciators.The PIP (Panel Interface Pod)s interface with the CDN (Common Data Network) on a CAN (Controller Area Network) bus to the RDC (Remote Data Concentrator)s. The RDC (Remote Data Concentrator)s send the data to GPM (General Processor Module)s L6 and R6 in the CCR (Common Computing Resource) cabinets.The GPM (General Processor Module)s have the FDCP (Flight Deck Control Panel)HA (Hosted Application) software.The PIP (Panel Interface Pod)s have built-in fault monitoring. If a PIP (Panel Interface Pod) channel fails, the applicable status message shows.The PIP (Panel Interface Pod)CCA (Circuit Card Assembly)s are not LRU (Line Replaceable Unit)s.Figure\u00a01\u00a0\u00a0CCS - OPERATION - P5 PANEL SWITCHES\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CCS - OPERATION - P5 PANEL SWITCHESLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

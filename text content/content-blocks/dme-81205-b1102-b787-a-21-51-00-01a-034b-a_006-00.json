@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-51-00-01a-034b-a_006-00",
+  "ata": "21",
+  "subAta": "51",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-51-00-01A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pack Flow Control System - Cabin Air Compressor Inlet Deflector Door \u2013 Component Description\nSystems Description Section\n787Pack Flow Control System - Cabin Air Compressor Inlet Deflector Door\nComponent Description\nDescription1.PurposeThe CAC (Cabin Air Compressor) inlet deflector door deflects water spray and objects from entering the CAC (Cabin Air Compressor) inlet duct.2.GeneralThere is a deflector door on the two sides of the fuselage forward of the inlets to the CAC (Cabin Air Compressor)s of each air conditioning system. A gear-driven linear actuator moves the deflector door. The door has three positions:\u25cfDeployed\u25cfRetracted\u25cfPre-position.In the deployed position, the deflector door extends out into the airflow in front of the CAC (Cabin Air Compressor) inlet. This keeps water spray and objects that could damage the compressor from the CAC (Cabin Air Compressor) inlets. In the retracted position, the deflector door moves to a fuselage-flush position. Pre-position moves the deflector door to a partially deployed position (50%).3.Functional DescriptionOn the ground, the deflector door does these things:\u25cfDeploys when one CAC (Cabin Air Compressor) in a related pack operates\u25cfRetracts when two CAC (Cabin Air Compressor)s in a related pack are operating\u25cfRetracts when one CAC (Cabin Air Compressor) in a related pack operates and temperature is 95\u00b0F (35\u00b0C) and above (hot day) (Temperature reference is linear from 95\u00b0F (35\u00b0C) at sea level to 40\u00b0F (4\u00b0C) at 14,000\u00a0ft (4267\u00a0m).)\u25cfRetracts to 50% pre-position when one CAC (Cabin Air Compressor) in a related pack operates and temperature is 35\u00b0F (2\u00b0C) and below (cold day).During takeoff, the deflector door does these things:\u25cfDeploys on hot days when N2 (Engine High Pressure Rotor RPM) on an engine is 85% and above\u25cfDeploys on cold days when N2 (Engine High Pressure Rotor RPM) on an engine is 75% and above\u25cfDeploys if TAS (True Airspeed) is more than 60 KTS (Knots)\u25cfRetracts at weight off wheels (air/ground).In flight, the deflector door has these characteristics:\u25cfIs normally retracted\u25cfDeploys on approach (1000\u00a0ft (305\u00a0m) of landing altitude)\u25cfDeploys when the two CAC (Cabin Air Compressor)s in a related pack have a failure or are off.A CAC (Cabin Air Compressor) deflector door actuator moves the deflector door. The PCU (Pack Control Unit) controls the actuator. The PCU (Pack Control Unit) uses data from the CCS (Cabin Core System) to calculate control of the door.Figure\u00a01\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR INLET DEFLECTOR DOOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PACK FLOW CONTROL SYSTEM - CABIN AIR COMPRESSOR INLET DEFLECTOR DOOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

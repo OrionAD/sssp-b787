@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-14-00-06a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "14",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-14-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NGS Air Conditioning - Ram Duct Check Valve \u2013 Component Description\nSystems Description Section\n787NGS Air Conditioning - Ram Duct Check Valve\nComponent Description\nDescription1.PurposeThe ram duct check valve separates the ECS (Environmental Control System) ram air duct from the NGS (Nitrogen Generation System) ram air duct circuits.2.GeneralThe ram duct check valve is a 7\u00a0in. (18\u00a0cm), dual flapper check valve.The valve opens in flight with air conditioning ram air duct flow pressure. When that occurs, the ground valve is closed. The valve in the ram air cooling duct is also connected to the ground cooling valve.When closed, the ram duct check valve prevents the loss of the NGS (Nitrogen Generation System) cooling airflow from the ground cooling valve through the ECS (Environmental Control System) ram air system during ground operations.It is in the forward section of the right ECS (Environmental Control System) pack bay in the ducts that come from the right ECS (Environmental Control System) ram air duct.Figure\u00a01\u00a0\u00a0NGS AIR CONDITIONING - RAM DUCT CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - RAM DUCT CHECK VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NGS AIR CONDITIONING - RAM DUCT CHECK VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NGS AIR CONDITIONING - RAM DUCT CHECK VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

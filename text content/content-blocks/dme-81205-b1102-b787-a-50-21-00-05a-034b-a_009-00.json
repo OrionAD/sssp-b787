@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-50-21-00-05a-034b-a_009-00",
+  "ata": "50",
+  "subAta": "21",
+  "system": "Cargo/Accessory",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-50-21-00-05A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "CHS - Power Drive Unit (Self-Lift) \u2013 Component Description\nSystems Description Section\n787CHS - Power Drive Unit (Self-Lift)\nComponent Description\nDescription1.PurposeThe lateral self-lift PDU (Power Drive Unit)s let you move ULD (Unit Loading Devices) (containers) and pallets into and out of the cargo compartment. The longitudinal self-lift PDU (Power Drive Unit)s let you move ULD (Unit Loading Devices) and pallets onto or off the ball mats in the forward or aft direction in the cargo compartment.2. GeneralThe self-lift PDU (Power Drive Unit)s are in the ball mats. The self-lift PDU (Power Drive Unit)s are installed in the ball mat laterally to move containers and pallets into and out of the cargo compartments. They are installed longitudinally to move containers and pallets forward and aft in the cargo compartments.The self-lift PDU (Power Drive Unit)s are usually below the top surface of the ball mat area. A mechanical gear-driven cam in the PDU (Power Drive Unit) turns to make the PDU (Power Drive Unit) go up or down. The optical sensor on the top surface of the PDU (Power Drive Unit) senses when there is a container or pallet above it. The optical sensor commands the self-lift PDU (Power Drive Unit)'s gear-driven cam to raise when there is a container or pallet above it.The self-lift PDU (Power Drive Unit) raises and moves containers and pallets only when both of these conditions exist:\u25cfA container or pallet is above it\u25cfIt is commanded to operate by the MCP (Main Control Panel) or CMDU (Cargo Maintenance Display Unit).The self-lift PDU (Power Drive Unit)s can move cargo forward and aft or side-to-side.The longitudinal self-lift PDU (Power Drive Unit)s are down during movement of containers and pallets into and out of the cargo compartment. During longitudinal movement onto or off the ball mats, the lateral self-lift PDU (Power Drive Unit)s go down and the longitudinal self-lift PDU (Power Drive Unit)s go up.There are two temperature sensors in each PDU (Power Drive Unit). One of the temperature sensors is for motor overheat conditions. The other is for electronics overheat conditions. The PDU (Power Drive Unit) sends sensor data to the CMDU (Cargo Maintenance Display Unit). The CMDU (Cargo Maintenance Display Unit) uses the data to calculate control of the motor in the PDU (Power Drive Unit). The PDU (Power Drive Unit)s use 115V (Volts)AC (Alternating Current) power for motor operation and 28V (Volts)DC (Direct Current) power for control and indication. The PDU (Power Drive Unit)s connect over a CAN (Controller Area Network) bus for control. The PDU (Power Drive Unit)s receive commands on two CAN (Controller Area Network) buses, one for control of the PDU (Power Drive Unit)s on the left side of the cargo compartment, and one for control of the PDU (Power Drive Unit)s on the right side of the cargo compartment.The PDU (Power Drive Unit) commands come from inputs made by ground personnel using the joystick and switches on the MCP (Main Control Panel) or the switches on the CMDU (Cargo Maintenance Display Unit).Figure\u00a01\u00a0\u00a0CHS - POWER DRIVE UNIT (SELF-LIFT) - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CHS - POWER DRIVE UNIT (SELF-LIFT) - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

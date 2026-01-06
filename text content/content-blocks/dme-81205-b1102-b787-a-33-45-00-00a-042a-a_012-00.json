@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-45-00-00a-042a-a_012-00",
+  "ata": "33",
+  "subAta": "45",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-45-00-00A-042A-A_012-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Logo Light System \u2013 Description of Function\nSystems Description Section\n787Logo Light System\nDescription of Function\nDescription1.GeneralThe logo light system shows light on the vertical stabilizer to make the airline identification more visible.2.Logo LightsThe RPDS (Remote Power Distribution System) gives 115V (Volts)AC (Alternating Current) power to the logo lights.Use the LOGO switch on the P5 overhead panel to set the logo lights. The signal goes to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets.The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) software is in the CCR (Common Computing Resource) cabinet. It controls these lights: \u25cfExterior\u25cfCargo\u25cfService.The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) sends a signal through the CDN (Common Data Network) to the appropriate RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit)s give power to the lights.Figure\u00a01\u00a0\u00a0Logo Light System - Description of Function\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Logo Light System - Description of FunctionLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

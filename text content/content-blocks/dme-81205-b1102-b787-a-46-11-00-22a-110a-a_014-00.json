@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-22a-110a-a_014-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-22A-110A-A_014-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "EFB - Load Mode \u2013 Operation\nSystems Description Section\n787EFB - Load Mode\nOperation\nDescription1.GeneralDo this to go to the LOAD MODE page:\u25cfSelect SYSTEM PAGE on the MAIN MENU page\u25cfSelect EFB MAINTENANCE on the SYSTEM PAGE\u25cfSelect LOAD MODE on the EFB MAINTENANCE page.The EFB (Electronic Flight Bag) reports configuration information to the CMCF (Central Maintenance Computing Function). The report is limited to 120 part numbers.If more than 120 LSAP (Loadable Software Airplane Part)s are loaded, the EFB (Electronic Flight Bag) report to the CMCF (Central Maintenance Computing Function) stops, and the CMCF (Central Maintenance Computing Function) can no longer be used to get EFB (Electronic Flight Bag) configuration data. The complete EFB (Electronic Flight Bag) configuration is still available by using the SYSTEM CONFIGURATION menu item on the EFB (Electronic Flight Bag)DU (Display Unit).2.LOAD MODE PageThe LOAD MODE function gives access to these load functions:\u25cfEXTERNAL DATALOAD \u2013 upload and download to the EFB (Electronic Flight Bag)EU (Electronic Unit) with a portable data loader\u25cfCROSSLOAD \u2013 load software from one EU (Electronic Unit) to the other\u25cfDISK UTILITIES \u2013 repair or re-image disk\u25cfDELETE LSAP \u2013 delete LSAP (Loadable Software Airplane Part)s from the EU (Electronic Unit)\u25cfSTAGED LOADS \u2013 load LSAP (Loadable Software Airplane Part)s from the left EU (Electronic Unit) staging area to the left or right EU (Electronic Unit)s\u25cfREBOOT TO MAIN \u2013 do a reset and a power-up to the EFB (Electronic Flight Bag) MAIN MENU page.\u00a0Figure\u00a01\u00a0\u00a0EFB - LOAD MODE - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - LOAD MODE - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

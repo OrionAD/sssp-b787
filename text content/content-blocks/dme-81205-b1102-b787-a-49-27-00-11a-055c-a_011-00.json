@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-27-00-11a-055c-a_011-00",
+  "ata": "49",
+  "subAta": "27",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-27-00-11A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU and Generator Lubrication System \u2013 Component Location\nSystems Description Section\n787APU and Generator Lubrication System\nComponent Location\nDescription1.APUThese components of the APU (Auxiliary Power Unit) and generator lubrication system are on the APU (Auxiliary Power Unit) accessory gearbox:\u25cfAPU (Auxiliary Power Unit) supply oil filter\u25cfAPU (Auxiliary Power Unit) generator scavenge oil filters (2)\u25cfAPU (Auxiliary Power Unit)MCC (Magnetic Chip Collector) and drain plug\u25cfAPU (Auxiliary Power Unit) oil pump de-prime valve\u25cfAPU (Auxiliary Power Unit) oil pressure relief valve\u25cfAPU (Auxiliary Power Unit) dual oil pressure P1/P2 sensor\u25cfAPU (Auxiliary Power Unit) scavenge pressure P3/P4 sensor\u25cfAPU (Auxiliary Power Unit) oil pressure regulator valve.The APU (Auxiliary Power Unit) oil cooler is on the APU (Auxiliary Power Unit) exhaust housing.Figure\u00a01\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU AND GENERATOR LUBRICATION SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

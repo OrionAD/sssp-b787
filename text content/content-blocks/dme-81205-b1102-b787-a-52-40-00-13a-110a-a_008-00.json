@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-40-00-13a-110a-a_008-00",
+  "ata": "52",
+  "subAta": "40",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-40-00-13A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Service and Miscellaneous Doors - Equipment Doors \u2013 Operation\nSystems Description Section\n787Service and Miscellaneous Doors - Equipment Doors\nOperation\nDescription1.PurposeEquipment doors give access to equipment bays on the airplane.2.Forward Access DoorThe FAD (Forward Access Door) operates with an internal handle or an external handle. The external handle is in a recess. A spring latches the handle flush with the fuselage in the closed, latched, and locked position. The FAD (Forward Access Door) moves open on a hinge into the airplane. A symbol on the door synoptic page has an amber ring around it when the door is not correctly closed, latched, and locked.3.Forward Electronic Equipment Access DoorThe FEEAD (Forward Electronic Equipment Access Door) operates with an internal handle or an external handle. A spring latches the handle flush with the fuselage in the closed, latched, and locked position. The FEEAD (Forward Electronic Equipment Access Door) access door moves up and to the right on a track. A symbol on the door synoptic page has an amber ring around it when the door is not correctly closed, latched, and locked.4.Aft Electronic Equipment Access DoorThe AEEAD (Aft Electronic Equipment Access Door) operates with an internal handle or an external handle. The internal and external handles are not in a recess. A symbol on the door synoptic page has an amber ring around it when the door is not correctly closed, latched, and locked. Access to the AEEAD (Aft Electronic Equipment Access Door) is through the aft keel beam fairing door. The aft keel beam fairing door is not in the pressurized part of the airplane, has four quick-release latches, has a flag door, and has an interface with the AEEAD (Aft Electronic Equipment Access Door). The flags on the aft keel beam fairing door open when the AEEAD (Aft Electronic Equipment Access Door) latch opens. When the flags are open, they are a visual indication that the AEEAD (Aft Electronic Equipment Access Door) is not correctly closed, latched, and locked.5.Environmental Control Systems Access DoorsThe ECS (Environmental Control System) access doors have three hinges that attach on the inboard side to the WTBF (Wing-to-Body Fairing). Each door has nine spring-operated push latches and a snubber-type hold-open rod on the end of each door. The left ECS (Environmental Control System) access door has a small door in it for access to the low-pressure external air connection. This small door has four quick-release latches.6.Service Access DoorThe service access door has a hinge on the forward edge and two spring-operated latches on the aft edge of the door. The latches operate with a straight slot screwdriver. The spring latches give the door a blowout function if section 48 becomes pressurized.7.Controls Access DoorThe controls access door has a hinge on the forward edge and two spring-operated push latches on the aft edge of the door. The spring latches give the door a blowout function if section 48 becomes pressurized.8.Auxiliary Power Unit Access DoorsThe APU (Auxiliary Power Unit) compartment has two access doors and two vent doors on the bottom of the APU (Auxiliary Power Unit) compartment. The access doors have five J-type latches. A vent door is on the aft end of each APU (Auxiliary Power Unit) access door with two hinges and a pushbutton latch. A hold-open rod is on the forward end of each APU (Auxiliary Power Unit) access door. The vent doors release compartment pressure before you open the APU (Auxiliary Power Unit) access doors.Figure\u00a01\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - EQUIPMENT DOORS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SERVICE AND MISCELLANEOUS DOORS - EQUIPMENT DOORS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

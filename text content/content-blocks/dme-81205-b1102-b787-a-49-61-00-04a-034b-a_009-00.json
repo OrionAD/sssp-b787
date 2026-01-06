@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-61-00-04a-034b-a_009-00",
+  "ata": "49",
+  "subAta": "61",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-61-00-04A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Control System - APU Controller \u2013 Component Description\nSystems Description Section\n787APU Control System - APU Controller\nComponent Description\nDescription1.PurposeThe APUC (Auxiliary Power Unit Controller) controls the APU (Auxiliary Power Unit) during APU (Auxiliary Power Unit) start, continued operation, and APU (Auxiliary Power Unit) shutdown. It also monitors and gives protection for the APU (Auxiliary Power Unit).2.GeneralThe APUC (Auxiliary Power Unit Controller) is an electronic control unit that does these functions:\u25cfControl\u25cfCondition monitoring\u25cfFault detection\u25cfFault isolation\u25cfProtection of the APU (Auxiliary Power Unit) engine assembly. The APUC (Auxiliary Power Unit Controller) transmits the fault data to the airplane. The APUC (Auxiliary Power Unit Controller)NVM (Non Volatile Memory) keeps the fault data. The NVM (Non Volatile Memory) also keeps this data:\u25cfEGT (Exhaust Gas Temperature)\u25cfAmbient temperature\u25cfAmbient pressure\u25cfAPU (Auxiliary Power Unit) speed\u25cfHours and cycles of APU (Auxiliary Power Unit) operation.This data is downloaded through an Ethernet connector to the UMD (Universal Maintenance Device) or to repair equipment.The APUC (Auxiliary Power Unit Controller) also has interfaces with these functions of the CCS (Common Core System):\u25cfDCAF (Display and Crew Alerting Function)\u25cfFuel management function.Figure\u00a01\u00a0\u00a0APU CONTROL SYSTEM - APU CONTROLLER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU CONTROL SYSTEM - APU CONTROLLER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

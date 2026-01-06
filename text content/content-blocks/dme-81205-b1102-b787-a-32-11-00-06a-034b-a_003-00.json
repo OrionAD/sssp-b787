@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-06a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-06A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Brake Rod \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Brake Rod\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) brake rods absorb forces caused by brake counter-torque.2.GeneralThe MLG (Main Landing Gear) brake rods attach from the bottom of the brake assembly to the bottom of the MLG (Main Landing Gear) shock strut inner cylinder.3.Physical DescriptionThe MLG (Main Landing Gear) brake rods are titanium.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG BRAKE RODS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG BRAKE RODS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

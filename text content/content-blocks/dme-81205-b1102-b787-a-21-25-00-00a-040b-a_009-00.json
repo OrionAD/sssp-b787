@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-25-00-00a-040b-a_009-00",
+  "ata": "21",
+  "subAta": "25",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-25-00-00A-040B-A_009-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Recirculation System \u2013 General System Description\nSystems Description Section\n787Recirculation System\nGeneral System Description\nDescription1.GeneralThe recirculation systems get filtered air from one area in the airplane and move it to a different area. This is to help with ventilation of the areas. The upper recirculation system moves air from the passenger compartment crown area to connections with the distribution ducts. The lower recirculation systems move air from the mix bay to the compact mixers in the air conditioning packs.2.System DescriptionThe upper and lower recirculation systems use fans to pull air through HEPA (High Efficiency Particulate Air) filters and into their distribution ducts. These ducts cause air to move to other areas and to connect with other systems. The ducts used by these systems have structural interfaces with other systems.The upper recirculation system has connections to these systems:\u25cfMain distribution system\u25cfSupplemental heating systems for zone A (A1) and zone B (B1).The supply air for the upper recirculation fans comes from the passenger cabin crown. The air from the fan goes through ducts to the six temperature control areas. There are supplemental heaters for temperature control zones A1 and B1.The lower recirculation systems connect to their related air conditioning packs as a second input to the compact mixers. The supply air comes from the mix bay area. The air is pulled through HEPA (High Efficiency Particulate Air) filters by the fan in the related pack bay. A bulkhead high flow shutoff check valve between the mix bay and pack bay prevents depressurization if a duct breaks in the pack bay. Air from the fan goes through the lower recirculation HX (Heat Exchanger) and then to the compact mixer. The lower recirculation system has connections to these systems:\u25cfAir conditioning packs\u25cfICS (Integrated Cooling System).The lower and upper recirculation fans are off when the AVS (Alternate Ventilation System) is on. Each recirculation system has an interface with the CCS (Common Core System) for control and display.Figure\u00a01\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR DISTRIBUTION/ZONE TEMPERATURE CONTROL 787-8 (21-20/61)Figure\u00a02\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - AIR CONDITIONING PACK 787-8 (21-52)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

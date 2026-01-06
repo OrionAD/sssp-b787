@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-21-00-20a-110a-a_010-00",
+  "ata": "30",
+  "subAta": "21",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-21-00-20A-110A-A_010-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Engine Anti-Ice \u2013 Operation\nSystems Description Section\n787Engine Anti-Ice\nOperation\nDescription1.GeneralControl of the pneumatic EAI (Engine Anti-Ice) system is from the CCS (Common Core System) through the MEDC (Main Engine Data Concentrator). There is a manual control on the P5 panel for the two EAI (Engine Anti-Ice) systems. The control sets the system operation to one of these control modes:\u25cfOff\u25cfAutomatic\u25cfOn.In the off mode, the EAI (Engine Anti-Ice) does not operate. In the automatic mode, when the CCS (Common Core System) receives ice conditions data from the PIDS (Primary Ice Detection System), the CCS (Common Core System) tells the MEDC (Main Engine Data Concentrator) to cause the EAI (Engine Anti-Ice) to operate. In the on mode, the MEDC (Main Engine Data Concentrator) causes the EAI (Engine Anti-Ice) to operate continuously. The EAI (Engine Anti-Ice) functions are the same in the automatic and on modes.2.Mode SelectionThe ANTI-ICE control panel has two selectors (ENGINE L and ENGINE R) for the EAI (Engine Anti-Ice) mode control. The selectors have three positions:\u25cfOFF\u25cfAUTO\u25cfON.3.Head-Down DisplayThe HDD (Head-Down Display) shows EAI (Engine Anti-Ice) on the EICAS (Engine Indication and Crew Alerting System) page for each engine when the EAI (Engine Anti-Ice) is in an operational mode. There are caution messages that show EAI (Engine Anti-Ice) malfunctions or indicate when flight crew action is necessary. There are many status messages that show if EAI (Engine Anti-Ice) devices fail. The EAI (Engine Anti-Ice) maintenance page shows this EAI (Engine Anti-Ice) data:\u25cfEAI (Engine Anti-Ice)PRSOV (Pressure Regulating and Shutoff Valve) command and valve position\u25cfMuscle air temperature\u25cfMuscle air pressure\u25cfPressure sensor status (2)\u25cfDuct pressure\u25cfFire/overheat status.Figure\u00a01\u00a0\u00a0Ice and Rain Protection - EAI\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0Ice and Rain Protection - EAILINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

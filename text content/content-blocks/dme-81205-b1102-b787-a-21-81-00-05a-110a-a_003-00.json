@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-81-00-05a-110a-a_003-00",
+  "ata": "21",
+  "subAta": "81",
+  "system": "Air Conditioning",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-81-00-05A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Power Electronics Cooling System - Special Functions \u2013 Operation\nSystems Description Section\n787Power Electronics Cooling System - Special Functions\nOperation\nDescription1.GeneralSPECIAL FUNCTIONS - 21 Power Electronics Cooling System has these selections.Figure\u00a01\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - SPECIAL FUNCTIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0POWER ELECTRONICS COOLING SYSTEM - SPECIAL FUNCTIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

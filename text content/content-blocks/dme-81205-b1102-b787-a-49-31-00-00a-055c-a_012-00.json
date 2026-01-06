@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-00a-055c-a_012-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System \u2013 Component Location\nSystems Description Section\n787APU Engine Fuel System\nComponent Location\nDescription1.APUThese APU (Auxiliary Power Unit) engine fuel and control components are on the APU (Auxiliary Power Unit):\u25cfAPU (Auxiliary Power Unit)FOHE (Fuel/Oil Heat Exchanger)\u25cfAPU (Auxiliary Power Unit) fuel module\u25cfAPU (Auxiliary Power Unit) fuel filter element\u25cfAPU (Auxiliary Power Unit) start (primary) fuel manifold\u25cfAPU (Auxiliary Power Unit) main (secondary) fuel manifold\u25cfAPU (Auxiliary Power Unit) duplex fuel nozzle (6)\u25cfAPU (Auxiliary Power Unit) simplex fuel nozzle (6)\u25cfAPU (Auxiliary Power Unit)PMG (Permanent Magnet Generator) stator.The forward end of the APU (Auxiliary Power Unit) fuel hose connects to a steel fuel line attached to the APU (Auxiliary Power Unit) firewall. The other end of the fuel hose connects to the FOHE (Fuel/Oil Heat Exchanger), installed on the APU (Auxiliary Power Unit).Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

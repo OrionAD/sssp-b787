@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-63-00-01a-034b-a_001-00",
+  "ata": "25",
+  "subAta": "63",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-63-00-01A-034B-A_001-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Emergency Signaling Equipment - Decompression Warning Horn \u2013 Component Description\nSystems Description Section\n787Emergency Signaling Equipment - Decompression Warning Horn\nComponent Description\nDescription1.PurposeThe decompression warning horn gives an audio warning of cabin decompression.2.LocationA decompression warning horn is in the OFCR (Overhead Flight Crew Rest).A decompression warning horn is in the OFAR (Overhead Flight Attendant Rest).3.Description of FunctionThe decompression horn gives an audio alert for these conditions:\u25cfLoss of cabin pressure\u25cfPASS OXYGEN switch (P5) is in the ON position.Figure\u00a01\u00a0\u00a0EMERGENCY - DECOMPRESSION WARNING HORN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY - DECOMPRESSION WARNING HORN - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0EMERGENCY - DECOMPRESSION WARNING HORN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY - DECOMPRESSION WARNING HORN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-28-00-02a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "28",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-28-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Stowage Compartments - Outboard Stowage Bin \u2013 Component Description\nSystems Description Section\n787Stowage Compartments - Outboard Stowage Bin\nComponent Description\nDescription1.PurposeThe outboard stowage bins are overhead stowage areas for passengers' belongings and for emergency equipment.2.GeneralThe outboard stowage bins have interfaces with these components:\u25cfIndirect ceiling lights and sidewall lights\u25cfPSU (Passenger Service Unit)s.The indirect ceiling lights are attached above the outboard stowage bins. The sidewall lights are a part of the outboard PSU (Passenger Service Unit) assemblies that connect to the outboard stowage bins.Each PSU (Passenger Service Unit) aligns directly with a stowage bin.Seals on the edges and sides of the stowage bins decrease vibration noise.You open an outboard stowage bin by using a latch on the front of the bin. A tool unlocks the emergency release latch if the storage bin does not open normally.Figure\u00a01\u00a0\u00a0STOWAGE COMPARTMENTS - OUTBOARD STOWAGE BIN - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STOWAGE COMPARTMENTS - OUTBOARD STOWAGE BIN - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-43-00-00a-042a-a_011-00",
+  "ata": "33",
+  "subAta": "43",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-43-00-00A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Position Light System \u2013 Description of Function\nSystems Description Section\n787Position Light System\nDescription of Function\nDescription1.GeneralThe position lights show light to make the airplane more visible to others. The lights are on the wing tips and the tail cone.2.Position LightsThe RPDS (Remote Power Distribution System) gives 115V (Volts)DC (Direct Current) power to the position lights.Move the NAV (navigation) switch on the P5 overhead panel to set the position lights. The signal goes to the RDC (Remote Data Concentrator). The RDC (Remote Data Concentrator) sends the signal through the CDN (Common Data Network) to the CCR (Common Computing Resource) cabinets. The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) software is in the CCR (Common Computing Resource) cabinet. It controls these lights: \u25cfExterior\u25cfCargo\u25cfService.The 31 DCA (Display and Crew Alerting)OPS (Operational Program Software) software sends a signal through the CDN (Common Data Network) to the appropriate RPDU (Remote Power Distribution Unit). The RPDU (Remote Power Distribution Unit)s give power to the lights.Figure\u00a01\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - WINGS/RUNWAY/TURNOFF/TAXI/POSITION/ANTI-COLLISION/LOGO LIGHTS (33-41/42/43/44/45)Figure\u00a02\u00a0\u00a0POSITION LIGHT SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0POSITION LIGHT SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

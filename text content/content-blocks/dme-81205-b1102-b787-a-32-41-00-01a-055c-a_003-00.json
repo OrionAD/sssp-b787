@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-41-00-01a-055c-a_003-00",
+  "ata": "32",
+  "subAta": "41",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-41-00-01A-055C-A_003-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Brake Actuation System \u2013 Component Location\nSystems Description Section\n787Brake Actuation System\nComponent Location\nDescription1.Flight DeckThese wheels and brake system components are in the flight deck:\u25cfAutobrake selector switch on the landing gear lever module\u25cfParking brake and alternate pitch trim module on the aisle stand.2.Forward CompartmentThe brake pedal sensors are in the forward compartment below the flight deck floor. The sensors are on the brake pedal assembly.3.Forward EE CompartmentThe left and right BSCU (Brake System Control Unit)s are just forward of the P500 and P600 panels on each side of the forward EE (Electronic Equipment) compartment.4.Aft EE CompartmentThe four EBAC (Electric Brake Actuator Controller)s are in the aft EE (Electronic Equipment) compartment.Figure\u00a01\u00a0\u00a0BRAKE ACTUATION SYSTEM - COMPONENT LOCATION - FORWARD FUSELAGE\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - COMPONENT LOCATION - FORWARD FUSELAGEFigure\u00a02\u00a0\u00a0BRAKE ACTUATION SYSTEM - COMPONENT LOCATION - EE COMPARTMENT\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0BRAKE ACTUATION SYSTEM - COMPONENT LOCATION - EE COMPARTMENTLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

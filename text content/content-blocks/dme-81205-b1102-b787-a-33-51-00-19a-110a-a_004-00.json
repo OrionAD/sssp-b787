@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-51-00-19a-110a-a_004-00",
+  "ata": "33",
+  "subAta": "51",
+  "system": "Lights",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-51-00-19A-110A-A_004-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Emergency Lights - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Emergency Lights - CMCF Ground Tests - System Test\nOperation\nDescription1.Ground TestsThere are CMCF (Central Maintenance Computing Function) system tests and operational tests for the emergency lights system. These are the system tests:\u25cfQuick Emergency Lighting System\u25cfFull Emergency Lighting System\u25cfEmergency Lighting System ReKey.Figure\u00a01\u00a0\u00a0EMERGENCY LIGHTS - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EMERGENCY LIGHTS - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

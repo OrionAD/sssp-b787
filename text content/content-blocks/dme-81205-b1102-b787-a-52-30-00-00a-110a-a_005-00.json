@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-30-00-00a-110a-a_005-00",
+  "ata": "52",
+  "subAta": "30",
+  "system": "Doors",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-30-00-00A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cargo Doors \u2013 Operation\nSystems Description Section\n787Cargo Doors\nOperation\nDescription1.GeneralThere is a forward cargo door, an aft cargo door, and a bulk cargo door. The forward and aft cargo doors operate in the same way.2.Operation of the Forward and Aft Cargo DoorsThe control to operate the forward and aft cargo door is a handle on each door that locks and unlocks the door. A control panel is adjacent to each door to operate the door in either the normal or the alternate mode. For normal operation, the control panel has a control switch with these three positions:\u25cfUp (OPEN)\u25cfCenter (OFF)\u25cfDown (CLOSED).The switch is a momentary action toggle switch, spring-loaded to return to the center position (OFF) when released. You must pull out the switch lever before you can move it. Door motion stops if the control switch is released. When you move the switch to operate the door, a signal goes to the CCS (Common Core System) through a RDC (Remote Data Concentrator). The signal goes from the CCS (Common Core System) and through a RPDU (Remote Power Distribution Unit) to energize the operation.For alternate, exterior operation, the control panel has a two-position switch and a manual pump drive.These are the indications on the control panel:\u25cfWhite light \u2013 FULL OPEN\u25cfYellow light \u2013 READY TO LOCK\u25cfGreen light \u2013 CLOSED & LOCKED.These are the manual indications of a door that is closed, latched, and locked:\u25cfThe door is flush with the door frame.\u25cfThe vent door is closed and flush.\u25cfThe five view holes at the bottom of the door show locked.\u25cfThe handle is in its recess.There is an internal cargo door control switch in the lower lobe ceiling, inboard of the door, for maintenance or servicing. There is no interior lock handle. The door must be locked and unlocked from outside the airplane. 3.Operation of the Bulk Cargo DoorThe bulk cargo door has two handles, an outer handle and inner handle. When the outer handle is out of its recess, it engages the latch mechanism. The inner handle always engages the latch mechanism. A fully closed, latched, and locked door is flush with the door frame and the handle is in its recess.4.Flight Deck IndicationsThe doors synoptic page shows the position of the airplane doors. Each unlocked door shows as a black box with an amber line around it. The box and amber line around it become an empty space when the door is closed, latched, and locked. Proximity sensors on the latch mechanisms of each door give an EICAS (Engine Indication and Crew Alerting System) message for an incorrectly closed door.Figure\u00a01\u00a0\u00a0CARGO DOORS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO DOORS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-33-00-02a-034b-a_010-00",
+  "ata": "24",
+  "subAta": "33",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-33-00-02A-034B-A_010-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Standby Power - RAT Generator Control Unit \u2013 Component Description\nSystems Description Section\n787Standby Power - RAT Generator Control Unit\nComponent Description\nDescription1.GeneralThe RGCU (RAT Generator Control Unit) controls and monitors the output voltage of the RAT (Ram Air Turbine) generator. It also controls the RCB (RAT Control Breaker).The RGCU (RAT Generator Control Unit) gets power from the PMG (Permanent Magnetic Generator) in the RAT (Ram Air Turbine) generator.It controls the RAT (Ram Air Turbine) generator output to 235 +/-4V (Volts)AC (Alternating Current) with a frequency range of 360 to 543 Hz (Hertz).2.Physical CharacteristicsThe GCU (Generator Control Unit) has these components:\u25cfOne PWB (Printed Wiring Board)\u25cfCase and identification plate\u25cfLocking retainers.These are the properties of the RGCU (RAT Generator Control Unit):\u25cfWeight: 2.2\u00a0lb (1.0\u00a0kg) (approximate)\u25cfLength: 10.35\u00a0in. (26.3\u00a0cm)\u25cfWidth: 6.2\u00a0in. (15.7\u00a0cm)\u25cfHeight: 2.5\u00a0in. (6.35\u00a0cm).Figure\u00a01\u00a0\u00a0STANDBY POWER - RAT GENERATOR CONTROL UNIT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDBY POWER - RAT GENERATOR CONTROL UNIT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

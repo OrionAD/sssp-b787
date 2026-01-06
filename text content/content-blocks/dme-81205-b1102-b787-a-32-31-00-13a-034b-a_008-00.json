@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-13a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-13A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - MLG Hydraulic Pressure Transducer \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - MLG Hydraulic Pressure Transducer\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) hydraulic pressure transducer gives an analog output for the hydraulic pressure at the output of the MLG (Main Landing Gear) bypass/auto-off valve module. The pressure transducer is in the left wheel well, below the PSDC (Proximity Sensing Data Concentrator)s.2.GeneralAn RDC (Remote Data Concentrator) puts the transducer pressure data on the CDN (Common Data Network). The pressure indication shows on the LNDG GEAR INDN AND STRNG (landing gear indication and steering) maintenance page.Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG HYDRAULIC PRESSURE TRANSDUCER - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG HYDRAULIC PRESSURE TRANSDUCER - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

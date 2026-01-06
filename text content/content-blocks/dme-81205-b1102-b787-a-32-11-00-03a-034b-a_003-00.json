@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-11-00-03a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "11",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-11-00-03A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Main Landing Gear - MLG Shock Strut \u2013 Component Description\nSystems Description Section\n787Main Landing Gear - MLG Shock Strut\nComponent Description\nDescription1.GeneralThe MLG (Main Landing Gear) shock strut has an inner cylinder that moves up and down in an outer cylinder. A static seal is between a bearing and the outer cylinder. A dynamic seal is between the bearing and the inner cylinder. Spare seals on the bearing let you replace defective seals without removal of the inner cylinder.The MLG (Main Landing Gear) torsion links keep the shock strut inner and outer cylinders aligned but let the inner cylinder move up and down in the outer cylinder.Fill ports (not shown) on the inboard and forward sides of the outer strut are for the servicing of nitrogen and hydraulic fluid.2.DescriptionTypes of green tweed \u201cT\u201d seals:\u25cfStatic \u2013 between bearing and outer cylinder\u25cfDynamic \u2013 between bearing and inner cylinder.Figure\u00a01\u00a0\u00a0MAIN LANDING GEAR - MLG SHOCK STRUT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0MAIN LANDING GEAR - MLG SHOCK STRUT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

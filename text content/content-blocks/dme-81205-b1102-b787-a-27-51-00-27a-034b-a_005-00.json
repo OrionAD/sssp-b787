@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-51-00-27a-034b-a_005-00",
+  "ata": "27",
+  "subAta": "51",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-51-00-27A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Trailing Edge Flap System - Trailing Edge Flap Drive Gearbox \u2013 Component Description\nSystems Description Section\n787Trailing Edge Flap System - Trailing Edge Flap Drive Gearbox\nComponent Description\nDescription1.PurposeThe TE (Trailing Edge) flap drive gearboxes connect torque tubes (transmission shafts) that are at different angles or are offset from each other.2.GeneralThese are the TE (Trailing Edge) flap drive gearboxes:\u25cfWheel well angle gearboxes\u25cfWheel well angle gearbox noise isolators\u25cfTwo inboard flap auxiliary C angle gearboxes\u25cfInboard flap inboard offset gearbox\u25cfInboard flap outboard offset gearbox\u25cfInboard flap spoiler beam offset gearbox.The gearboxes do not change the speed of the TE (Trailing Edge) flap torque drive torque tubes.The gearboxes let the TE (Trailing Edge) flap torque drive tubes change direction where it is required because of airplane or wing structure.The gearboxes with bevel gears can change the direction of the torque tubes at different angles.The gearboxes with spur and idler gears change the direction of the torque tubes at 90 degrees only.Figure\u00a01\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP DRIVE GEARBOX - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0TRAILING EDGE FLAP SYSTEM - TRAILING EDGE FLAP DRIVE GEARBOX - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

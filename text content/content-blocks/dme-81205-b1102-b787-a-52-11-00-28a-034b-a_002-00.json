@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-28a-034b-a_002-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-28A-034B-A_002-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "PED System - Emergency Power Assist System Safety Switch \u2013 Component Description\nSystems Description Section\n787PED System - Emergency Power Assist System Safety Switch\nComponent Description\nDescription1.GeneralEach door has an EPAS (Emergency Power Assist System) maintenance safety switch behind the movable hinge cover. This safety switch prevents the EPAS (Emergency Power Assist System) squib from firing during maintenance.The switch has two positions:\u25cfNormal\u25cfSafe.In the NORMAL position, EPAS (Emergency Power Assist System)monitors sensors and operates to help door opening in an emergency. In the SAFE position, EPAS (Emergency Power Assist System) does not operate if the sensors detect door open.Switch position signals go to the EPAS (Emergency Power Assist System) module.Figure\u00a01\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM SAFETY SWITCH - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PED SYSTEM - EMERGENCY POWER ASSIST SYSTEM SAFETY SWITCH - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

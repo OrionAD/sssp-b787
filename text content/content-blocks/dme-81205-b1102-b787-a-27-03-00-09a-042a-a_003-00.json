@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-03-00-09a-042a-a_003-00",
+  "ata": "27",
+  "subAta": "03",
+  "system": "Flight Controls",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-03-00-09A-042A-A_003-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "High Lift Function - Primary Mode \u2013 Description of Function\nSystems Description Section\n787High Lift Function - Primary Mode\nDescription of Function\nDescription1.GeneralThe flap selector module controls the LE (Leading Edge) devices and TE (Trailing Edge) flaps.When the HLF (High Lift Function) is in the primary mode, the flaps and slats use the center hydraulic system power to extend and retract.2.Description of FunctionEach FCM (Flight Control Module) gets command signals from the flap lever module and independently calculates commands for the LE (Leading Edge) devices and TE (Trailing Edge) flaps. Each FCM (Flight Control Module) sends these commands to the ACE (Actuator Control Electronics) modules in FCE (Flight Control Electronics) cabinets C1 (center 1) and R (right), where they are voted and go to the flap/slat HCM (Hydraulic Control Module). The HCM (Hydraulic Control Module) contains seven dual-coil solenoid valves to make two independent control lanes that operate at the same time (active-active control). One coil from all the solenoid valves is a control lane. The ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet C1 controls one HCM (Hydraulic Control Module) control lane. The ACE (Actuator Control Electronics) in FCE (Flight Control Electronics) cabinet R controls one HCM (Hydraulic Control Module) control lane. There are two speeds of operation in the HLF (High Lift Function) primary mode, high speed and low speed. The system moves at high speed until the surfaces are near the commanded position. Low speed moves at one-eighth of high speed. Low speed increases the position accuracy of the high lift surfaces when they get to the commanded position.The HLF (High Lift Function) primary mode has these functions:\u25cfAutogap\u25cfPregap\u25cfFlap load relief\u25cfTEVC-DR (Trailing Edge Variable Camber Drag Reduction)\u25cfFlap/slat sequencing\u25cfLow speed droop\u25cfCruise inhibit.Autogap automatically extends the slats from the middle to the extended position for stall protection. This improves lift and stall handling characteristics.Pregap moves the slats automatically from the middle to the extended position when specific failures occur.Flap load relief retracts the flaps to protect the surfaces from excessive air loads.TEVC-DR (Trailing Edge Variable Camber Drag Reduction) automatically adjusts the trailing edge surfaces during cruise to reduce drag and make better cruise performance.Flap and slat operation is sequenced and only one system moves at a time.During low speed droop, the FCE (Flight Control Electronics) cabinet sends commands to move the spoilers from the neutral (faired) position up a small amount when the TE (Trailing Edge) flaps move. This protects flaps and spoilers from damage due to contact while moving. During takeoff, approach, and landing, the ailerons, flaperons, and spoilers symmetrically lower (droop) with flap extension to enhance low-speed performance. Spoilers are symmetrically lowered (drooped) with flap extension to fill the wing trailing edge to flap leading edge gap.Cruise inhibit locks out flap lever commands during cruise to avoid inadvertent surface extension.Figure\u00a01\u00a0\u00a0HIGH LIFT FUNCTION - PRIMARY MODE - DESCRIPTION OF FUNCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HIGH LIFT FUNCTION - PRIMARY MODE - DESCRIPTION OF FUNCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

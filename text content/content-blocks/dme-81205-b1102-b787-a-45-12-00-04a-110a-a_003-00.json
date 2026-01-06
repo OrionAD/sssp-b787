@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-45-12-00-04a-110a-a_003-00",
+  "ata": "45",
+  "subAta": "12",
+  "system": "Central Maintenance",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-45-12-00-04A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Airplane Condition Monitoring Function - Onboard Programmable Report \u2013 Operation\nSystems Description Section\n787Airplane Condition Monitoring Function - Onboard Programmable Report\nOperation\nDescription1.GeneralThe ACMF (Airplane Condition Monitoring Function) menu has three programmable report menu items.The programmable reports let you create a limited logic unit and record airplane parameters onboard the airplane. Each programmable report menu item cascades into the SPECIFICATION page.2.Report Specification PageThe report specification page lets you select these:\u25cfA report title\u25cfThe report trigger parameters\u25cfThe data collection specifications\u25cfAutomatic data link\u25cfThe report collection parameters.You use text fields, selection boxes, and cascading menu selections to define and control the report trigger parameters.Select SEARCH PARAMETER and the parameter search dialog box shows. Use this to choose the collection parameters.Select DELETE PARAMETER to remove a collection parameter from the list.Select ARM to enable the report. The defined report trigger then causes collection of the report data.Select DISARM to disable the report.Select DISPLAY RESULTS to see the report results page.Select CLEAR REPORT to clear the current report specifications.Select PRINT to print a copy of the programmable report specification page.Figure\u00a01\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - ONBOARD PROGRAMMABLE REPORT - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AIRPLANE CONDITION MONITORING FUNCTION - ONBOARD PROGRAMMABLE REPORT - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

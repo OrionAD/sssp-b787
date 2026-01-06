@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-23-00-04a-034b-a_005-00",
+  "ata": "26",
+  "subAta": "23",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-23-00-04A-034B-A_005-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Bottle Squib \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Fire Extinguishing - Cargo Compartment Fire Extinguishing Bottle Squib\nComponent Description\nDescription1.GeneralThe cargo compartment fire extinguishing bottle squibs get 28V (Volts)DC (Direct Current) power from the SMCU (Squib Monitor and Control Unit). It is near a bottle diaphragm (safety relief rupture disc) that can break. The diaphragm seals the pressurized bottle. You can remove and replace the squib without removing the fire extinguishing bottle.When the squib operates, it makes a hole in the diaphragm at the bottle/discharge port interface. If there is too much pressure in the bottle, the diaphragm will break and discharge the bottle contents. The safety relief rupture disc will break between 1435\u00a0psig (9894\u00a0kPa) and 1635\u00a0psig (11,273\u00a0kPa) at 200\u00b0F (93\u00b0C).For either condition (squib operation or pressure rupture) from an HRD (High Rate Discharge) bottle, the agent releases into the discharge manifold before the flow valves. For either condition (squib operation or pressure rupture) from an LRD (Low Rate Discharge) bottle, the agent releases into the LRD (Low Rate Discharge) discharge manifold before the filter/regulator.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT FIRE EXTINGUISHING - CARGO COMPARTMENT FIRE EXTINGUISHING BOTTLE SQUIB - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

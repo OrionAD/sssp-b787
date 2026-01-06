@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-a1a-110a-a_003-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-A1A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Test - Engineering Tests - Shop Faults \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Test - Engineering Tests - Shop Faults\nOperation\nDescription1.GeneralThe SHOP FAULTS menu is in the ENGINEERING TESTS submenu of the CABIN TEST menu. These are the menu selections for SHOP FAULTS:\u25cfCSS CONTROLLER (CSSC)\u25cfCABIN ATTENDANT PANEL (CAP)\u25cfCABIN ZONE UNIT (CZU)\u25cfSPEAKER DRIVE MODULE (SDM)\u25cfPASSENGER SERVICE MODULE (PSM)\u25cfCSS HANDSET (CHS)\u25cf485 LRU\u25cfEXTERNAL ETHERNET LRU.Each LRU (Line Replaceable Unit) keeps shop fault data in the NVM (Non Volatile Memory). Use the SHOP FAULTS function to see the shop fault data.2.Example \u2013 Figure 2Each LRU (Line Replaceable Unit) keeps shop fault data in the NVM (Non Volatile Memory). Use the SHOP FAULTS function to see the shop fault data. Set the applicable address of the LRU (Line Replaceable Unit) to see the shop fault data for a specified LRU (Line Replaceable Unit). Push the CONTINUE button to start the SHOP FAULTS function.This shows the selection for a CAP (Cabin Attendant Panel) as an example.3.Complete \u2013 Figure 3During the SHOP FAULTS operation, \u201cShop Faults Operating\u201d shows in the status bar.If the shop faults operation does not operate correctly, the status bar shows \u201cShop Faults Failed.\u201dWhen the operation of the SHOP FAULTS function completes, the status bar shows \u201cShop Faults Complete.\u201dData for the specified LRU (Line Replaceable Unit) shows in the top half of the screen. If the specified LRU (Line Replaceable Unit) does not respond, LRU (Line Replaceable Unit) does not respond shows in the top half of the screen.Data for the first shop fault shows in the bottom half of the screen.4.Scroll OperationThe up and down scroll arrows on the top window operate the top window.The up and down scroll arrows on the inside bottom window operate the inside bottom window.The up and down scroll arrows on the outside bottom window operate the outside bottom window.The list moves up by one item during these conditions:\u25cfYou push the up scroll button.\u25cfThe list is longer than the display area.\u25cfThe first item in the list is not at the top of the display area.The list moves down by one item during these conditions:\u25cfYou push the down scroll button.\u25cfThe list is longer than the display area.\u25cfThe last item in the list is not at the top of the display area.Select the space between the up scroll arrow and the scroll box to cause the list to move up two thirds of the screen.Select the space between the down scroll arrow and the scroll box to cause the list to move down two thirds of the screen.The scroll box shows while there is a minimum of two items in the list. Select the scroll box and move the Scroll box up or down to move the list.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATIONFigure\u00a02\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATION - EXAMPLE\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATION - EXAMPLEFigure\u00a03\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATION - COMPLETE\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - ENGINEERING TESTS - SHOP FAULTS - OPERATION - COMPLETELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

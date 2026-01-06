@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-09a-034b-a_003-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-09A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Tubes, Fittings, and Couplings \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Tubes, Fittings, and Couplings\nComponent Description\nDescription1.PurposeThe NGS (Nitrogen Generation System) tubes, fittings, and couplings let the NEA (Nitrogen Enriched Air) go to the fuel tanks.2.General The tubes gives a flow path for NEA (Nitrogen Enriched Air) to the piccolo tubes to let NEA (Nitrogen Enriched Air) flow into the fuel tanks.Tubes go from the output of the NGS (Nitrogen Generation System) pack through valves for control of the NEA (Nitrogen Enriched Air). The first section of tubing is external to the fuel tank. The other sections are in the fuel tanks.The tubes go into the tanks at the NEA (Nitrogen Enriched Air) supply check arrestor on the forward spar of the right wing.The couplings connect sections of the NGS (Nitrogen Generation System) tubing.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - TUBES, FITTINGS, AND COUPLINGS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - TUBES, FITTINGS, AND COUPLINGS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

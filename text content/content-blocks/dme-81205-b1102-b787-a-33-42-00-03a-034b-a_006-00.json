@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-33-42-00-03a-034b-a_006-00",
+  "ata": "33",
+  "subAta": "42",
+  "system": "Lights",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-33-42-00-03A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing, Runway Turnoff, and Taxi Lights - Wing Landing Light \u2013 Component Description\nSystems Description Section\n787Landing, Runway Turnoff, and Taxi Lights - Wing Landing Light\nComponent Description\nDescription1.PurposeThe wing landing light illuminates in front of the airplane. It gives light to the runway when the airplane is landing or taking off.2.Physical DescriptionThe wing landing light has these components: \u25cfLens\u25cfLens retainer\u25cfAdjustment screw (3)\u25cfReflector housing\u25cfIgnition unit\u25cfLamp.Figure\u00a01\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - WING LANDING LIGHT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING, RUNWAY TURNOFF, AND TAXI LIGHTS - WING LANDING LIGHT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

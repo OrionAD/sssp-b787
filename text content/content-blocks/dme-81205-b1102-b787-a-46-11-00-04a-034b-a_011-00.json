@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-46-11-00-04a-034b-a_011-00",
+  "ata": "46",
+  "subAta": "11",
+  "system": "Information Systems",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-46-11-00-04A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "EFB - Terminal Wireless LAN Unit Antenna \u2013 Component Description\nSystems Description Section\n787EFB - Terminal Wireless LAN Unit Antenna\nComponent Description\nDescription1.GeneralThe TWLU (Terminal Wireless LAN Unit) antenna is part of a wireless network that connects the airplane to the terminal wireless system. The TWLU (Terminal Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the terminal. It sends the RF (Radio Frequency) signals to the TWLU (Terminal Wireless LAN Unit) module. The TWLU (Terminal Wireless LAN Unit) antenna receives RF (Radio Frequency) signals from the TWLU (Terminal Wireless LAN Unit) module.There is one TWLU (Terminal Wireless LAN Unit) antenna. It is a blade antenna.The CWLU (Crew Wireless LAN Unit) antenna and the TWLU (Terminal Wireless LAN Unit) antenna are interchangeable.2.Physical DescriptionThese are the dimensions of the TWLU (Terminal Wireless LAN Unit) antenna:\u25cfLength: 5.17\u00a0in. (13.13\u00a0cm)\u25cfWidth: 1.75\u00a0in. (4.44\u00a0cm)\u25cfHeight: 1.30\u00a0in. (3.30\u00a0cm).The TWLU (Terminal Wireless LAN Unit) antenna weighs 4.0\u00a0oz (0.11\u00a0kg).3.Functional DescriptionThe TWLU (Terminal Wireless LAN Unit) antenna operates in a frequency range of 2,200 to 2,500 MHz (Megahertz).Figure\u00a01\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT ANTENNA - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EFB - TERMINAL WIRELESS LAN UNIT ANTENNA - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

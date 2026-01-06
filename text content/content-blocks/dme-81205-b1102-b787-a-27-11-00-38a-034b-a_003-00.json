@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-11-00-38a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "11",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-11-00-38A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Aileron and Flaperon Control System - Control Wheel \u2013 Component Description\nSystems Description Section\n787Aileron and Flaperon Control System - Control Wheel\nComponent Description\nDescription1.PurposeThe control wheel supplies inputs for roll control of the airplane.2.GeneralEach of the two control wheels is part of an assembly that connects together. These items are on each control wheel:\u25cfPitch trim switch\u25cfAutopilot disconnect switch\u25cfHUD (Head-Up Display) de-clutter switch\u25cfIntercom/interphone switch\u25cfChart holder.Each control wheel connects to an assembly through a lateral shaft. The lateral shafts on each side move torque tubes that connect through a jam override mechanism (pogo). There is a centering and feel mechanism on each control wheel assembly.Control wheel movement moves the lateral shafts. Each lateral shaft drives a RVDT (Rotary Variable Differential Transformer) cluster and a feel unit. Each cluster assembly has four RVDT (Rotary Variable Differential Transformer)s.Figure\u00a01\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - CONTROL WHEEL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0AILERON AND FLAPERON CONTROL SYSTEM - CONTROL WHEEL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-14-00-00a-018a-a_009-00",
+  "ata": "44",
+  "subAta": "14",
+  "system": "Cabin Systems",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-14-00-00A-018A-A_009-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Cabin Interphone System \u2013 Introduction\nSystems Description Section\n787Cabin Interphone System\nIntroduction\nDescription1.PurposeThe CIS (Cabin Interphone System) gives direct voice communications between crew members in these areas:\u25cfFlight deck\u25cfCrew rest areas\u25cfPassenger compartment.These are the CIS (Cabin Interphone System) call types:\u25cfCAH (Cabin Attendant Handset) to CAH (Cabin Attendant Handset)\u25cfCAH (Cabin Attendant Handset) to FDH (Flight Deck Handset)\u25cfAll call \u2013FDH (Flight Deck Handset) and CAH (Cabin Attendant Handset)s\u25cfNet conference call \u2013 two, three, or four CAH (Cabin Attendant Handset)s\u25cfConference call \u2013 maximum of 10 configurations.Figure\u00a01\u00a0\u00a0CABIN INTERPHONE SYSTEM - INTRODUCTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CABIN INTERPHONE SYSTEM - INTRODUCTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

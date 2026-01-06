@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-16-00-02a-110a-a_003-00",
+  "ata": "26",
+  "subAta": "16",
+  "system": "Fire Protection",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-16-00-02A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Smoke Detection - Indications \u2013 Operation\nSystems Description Section\n787Cargo Compartment Smoke Detection - Indications\nOperation\nDescription1.IndicationsThe cargo compartment smoke detection system is manually tested using the FIRE/OVHT TEST switch on the P5 panel.These are the flight deck indications for a cargo fire condition:\u25cfFWD or AFT cargo fire switch light comes on\u25cfMaster warning lights come on\u25cfEICAS (Engine Indication and Crew Alerting System) alert message shows\u25cfAural fire bell comes on.The master warning lights and fire bell are inhibited for fire warnings during a segment of the takeoff. When the inhibit is removed, the master warning lights and fire bell operate if the fire condition continues.Figure\u00a01\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - INDICATIONS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - INDICATIONS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-28a-110a-a_003-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-28A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "ISS - CMCF Ground Tests - LRU Replacement Test \u2013 Operation\nSystems Description Section\n787ISS - CMCF Ground Tests - LRU Replacement Test\nOperation\nDescription1.GeneralYou use the CMCF (Central Maintenance Computing Function) to run ground tests of the ISSPU (Integrated Surveillance System Processor Unit). To run a test of all ISSPU (Integrated Surveillance System Processor Unit) functions, select the LRU (Line Replaceable Unit) replacement test option.When you run the LRU (Line Replaceable Unit) replacement test, you test all functions of the ISSPU (Integrated Surveillance System Processor Unit), and you can have visual and aural test outputs to the flight deck for each of the different ISS (Integrated Surveillance System) functions.Figure\u00a01\u00a0\u00a0ISS - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - CMCF GROUND TESTS - LRU REPLACEMENT TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

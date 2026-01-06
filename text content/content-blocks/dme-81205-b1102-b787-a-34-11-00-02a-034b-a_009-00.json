@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-11-00-02a-034b-a_009-00",
+  "ata": "34",
+  "subAta": "11",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-11-00-02A-034B-A_009-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Pitot-Static System - Pitot Probe \u2013 Component Description\nSystems Description Section\n787Pitot-Static System - Pitot Probe\nComponent Description\nDescription1.PurposeThe pitot probe senses air pressure caused by the forward movement of the airplane.2.DescriptionThe opening of the pitot head connects to a pitot line fitting at the base of the probe. The line fitting connects by a short hose to the associated ADM (Air Data Module).The installation of the pitot probe and its associated ADM (Air Data Module) makes sure that water drains out through the probe. There are no water traps or drains.The probe has internal wire heaters to prevent ice. The PIDS (Primary Ice Detection System) controls the heater.The probe heat is on when an engine is running.Figure\u00a01\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBE - COMPONENT DESCRIPTIONFigure\u00a03\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBE\u25cf\u00a0Figure\u00a03\u00a0(Sheet\u00a01)\u00a0\u00a0PITOT-STATIC SYSTEM - PITOT PROBELINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-71-00-00a-040b-a_016-00",
+  "ata": "24",
+  "subAta": "71",
+  "system": "Electrical Power",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-71-00-00A-040B-A_016-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Remote Power Distribution System \u2013 General System Description\nSystems Description Section\n787Remote Power Distribution System\nGeneral System Description\nDescription1.GeneralThe RPDS (Remote Power Distribution System) supplies 115V (Volts)AC (Alternating Current) and 28V (Volts)DC (Direct Current) electrical power to individual airplane loads that are less than 10 AMP (Ampere).The RPDS (Remote Power Distribution System) has 17 RPDU (Remote Power Distribution Unit)s. There are four gateway RPDU (Remote Power Distribution Unit)s and 13 standard RPDU (Remote Power Distribution Unit)s.These are the electrical buses that give power to the RPDU (Remote Power Distribution Unit)s:\u25cfLeft and right 115V (Volts)AC (Alternating Current) buses\u25cfLeft and right main 28V (Volts)DC (Direct Current) buses\u25cfCaptain instrument bus\u25cfFirst officer instrument bus. The electrical buses are in the P300 and the P400 power distribution panels.The EPS (Electrical Power System)HA (Hosted Application)s and the other airplane system HA (Hosted Application)s communicate with the gateway RPDU (Remote Power Distribution Unit)s. This is through the CDN (Common Data Network). The HA (Hosted Application)s are in the CCR (Common Computing Resource) cabinets.The gateway RPDU (Remote Power Distribution Unit)s then communicate with the standard RPDU (Remote Power Distribution Unit)s. This is through the PPDN (Power Panel Data Network).The RPDU (Remote Power Distribution Unit)s receive 115V (Volts)AC (Alternating Current) power from ELCU (Electrical Load Control Unit)s. The ELCU (Electrical Load Control Unit)s are in the P300 and the P400 power distribution panels.The RPDU (Remote Power Distribution Unit)s receive 28V (Volts)DC (Direct Current) power from the SPDU (Secondary Power Distribution Unit)s. The SPDU (Secondary Power Distribution Unit)s are in the P300 and the P400 power distribution panels.Each RPDU (Remote Power Distribution Unit) has two microprocessors and six power modules. Each power module uses the SSPC (Solid State Power Controller)s to supply the 115V (Volts)AC (Alternating Current) and the 28V (Volts)DC (Direct Current) power to the individual airplane loads.These are the controls of the SSPC (Solid State Power Controller)s in the RPDU (Remote Power Distribution Unit)s:\u25cfDSC (Direct System Control)\u25cfCBIC (Circuit Breaker Indication and Control)\u25cfBPCU (Bus Power Control Unit)\u25cfExternal power switch on the P5 electrical panel\u25cfGround service switch on the master attendant panel.Figure\u00a01\u00a0\u00a0SYNOPTIC - REMOTE POWER DISTRIBUTION SYSTEM (24-71)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - REMOTE POWER DISTRIBUTION SYSTEM (24-71)Figure\u00a02\u00a0\u00a0REMOTE POWER DISTRIBUTION SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0REMOTE POWER DISTRIBUTION SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-81-00-02a-034b-a_006-00",
+  "ata": "49",
+  "subAta": "81",
+  "system": "APU",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-81-00-02A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "APU Exhaust System - APU Exhaust Bellows \u2013 Component Description\nSystems Description Section\n787APU Exhaust System - APU Exhaust Bellows\nComponent Description\nDescription1.PurposeThe APU (Auxiliary Power Unit) exhaust bellows isolates the vibration and movement of the APU (Auxiliary Power Unit) from the airplane structure.2.GeneralThe bellows is a flexible section of the exhaust duct system. The material of the bellows is silicone. The bellows lets the sections of the APU (Auxiliary Power Unit) exhaust system get larger and smaller from heat. It also lets the APU (Auxiliary Power Unit) move independently from the airplane structure. The bellows is between the oil cooler and the exhaust duct.Figure\u00a01\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST BELLOWS - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU EXHAUST SYSTEM - APU EXHAUST BELLOWS - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

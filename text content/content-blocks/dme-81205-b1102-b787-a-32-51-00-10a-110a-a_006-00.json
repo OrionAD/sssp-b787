@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-51-00-10a-110a-a_006-00",
+  "ata": "32",
+  "subAta": "51",
+  "system": "Landing Gear",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-51-00-10A-110A-A_006-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Nose Wheel Steering System - CMCF Ground Tests - System Test \u2013 Operation\nSystems Description Section\n787Nose Wheel Steering System - CMCF Ground Tests - System Test\nOperation\nDescription1.GeneralThese are the 32 Nose Wheel Steering System - System Tests.Figure\u00a01\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONFigure\u00a02\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE WHEEL STEERING SYSTEM - CMCF GROUND TESTS - SYSTEM TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

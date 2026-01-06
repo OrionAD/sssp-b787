@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-14-00-03a-110a-a_005-00",
+  "ata": "44",
+  "subAta": "14",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-14-00-03A-110A-A_005-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CIS - Flight Deck \u2013 Operation\nSystems Description Section\n787CIS - Flight Deck\nOperation\nDescription1.GeneralThe flight crew can use one of these to make a cabin interphone call:\u25cfACP (Audio Control Panel)\u25cfTCP (Tuning Control Panel)\u25cfFDH (Flight Deck Handset).The flight crew can use these to talk:\u25cfBoom microphones\u25cfOxygen mask microphones\u25cfHand microphones.The flight crew uses the FDH (Flight Deck Handset) to answer calls from the cabin attendants.2.Audio Control Panel CallsThe flight crew uses the ACP (Audio Control Panel) to make a priority call to an airline-defined attendant station. You push the CAB switch two times within 1 second to make the connection. This connects the station to the flight deck. The station that is called with a priority call is set by software programming. A priority call does not override a PA (Passenger Address) announcement.3.Tuning Control Panel Calls and IndicationsSelect the CAB key on a TCP (Tuning Control Panel) to see the cabin interphone menu. A speed dial menu shows predefined stations or groups of stations. Then push the DIRECTORY key to show the directory page. This page gives you access to other areas in the airplane that the airline defines. The CAB INT key takes you back to the main page.These messages can show on either page:\u25cfPA IN USE\u25cfVIDEO IN USE.Push a transmitter select switch on an ACP (Audio Control Panel) to select a transceiver. The MIC light comes on and other MIC lights go off. This connects the transmitter to the microphone key line to let you hear the receiver audio. Turn the volume control switch to adjust the receiver volume. To select more receivers, push the volume control switch and turn to adjust the volume. The receiver light comes on.When you select one MIC switch, the other MIC selections go off. You can connect the microphone line to only one system at a time except for CAB and SAT.When the CAB MIC switch light is on, selecting a SAT MIC switch on the same ACP (Audio Control Panel) causes the CAB and the SAT MIC lights to come on. This shows that a cabin interphone and satellite phone conference call is active. Select the CAB and SAT switches in any order. When the CAB and the SAT MIC lights are on, push CAB to cause the CAB MIC light to go off and remove the cabin interphone from the conference call. Selecting any other MIC select switch deselects the conference call. The CAB and SAT lights will go off. Only one ACP (Audio Control Panel) can enable a cabin interphone to a satellite phone conference call at a time.These messages can show on the TCP (Tuning Control Panel) page:\u25cfPA IN USE\u25cfVIDEO IN USE4.Flight Deck Handset CallsThe FDH (Flight Deck Handset) has a LCD (Liquid Crystal Display) that shows the dial codes for the attendant stations. Push the step up/step down switch to go to the correct station. Then use the select switch to start the call. Use the keypad to manually enter a dial code. An INVALID ENTRY message shows if an incorrect entry is made. Use the RESET switch to start a new call.To answer a call, lift the handset and talk. The dial code and description for the call shows on the LCD (Liquid Crystal Display). Use the RESET switch or return the handset to the cradle to end the call.Figure\u00a01\u00a0\u00a0CIS - OPERATION - FLIGHT DECK\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CIS - OPERATION - FLIGHT DECKLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

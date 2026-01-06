@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-28-22-00-05a-034b-a_008-00",
+  "ata": "28",
+  "subAta": "22",
+  "system": "Fuel",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-28-22-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Engine Fuel Feed System - Water Scavenge Jet Pump \u2013 Component Description\nSystems Description Section\n787Engine Fuel Feed System - Water Scavenge Jet Pump\nComponent Description\nDescription1.PurposeThe water scavenge jet pumps prevent buildup of water in each main tank. The jet pump takes fluid from the low points in the main tank and sends it to a boost pump inlet.2.GeneralThere is one water scavenge jet pump in each main tank.The jet pumps operate on fuel pump flow and pressure. The fuel pump flow is motive flow. The motive flow comes from the aft boost pump in each main tank. The motive flow causes suction and pulls fuel from the bottom of the main tank.The fuel pulled from the bottom of the tank is induced flow. The induced flow mixes with the motive flow fuel and discharges at the inlet of the aft boost pump. This makes sure that if there is water, it goes with fuel to the engine to burn in small drops.3.Physical DescriptionThe water scavenge jet pump is a self-priming jet pump. It is constructed primarily of aluminum alloy.The jet pump has a strainer on the inlet to the induced port.There is a check valve at the motive flow input.There are two connections to manifolds and four bolts to hold the pump in position.Figure\u00a01\u00a0\u00a0ENGINE FUEL FEED SYSTEM - WATER SCAVENGE JET PUMP - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ENGINE FUEL FEED SYSTEM - WATER SCAVENGE JET PUMP - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

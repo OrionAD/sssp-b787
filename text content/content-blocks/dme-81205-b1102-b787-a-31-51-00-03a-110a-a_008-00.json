@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-51-00-03a-110a-a_008-00",
+  "ata": "31",
+  "subAta": "51",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-51-00-03A-110A-A_008-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Caution and Warning Systems - Master Warning Lights, Master Caution Lights, and Aural Alerts \u2013 Operation\nSystems Description Section\n787Caution and Warning Systems - Master Warning Lights, Master Caution Lights, and Aural Alerts\nOperation\nDescription1.GeneralThe caution and warning systems control the master warning and caution lights. The lights are part of a momentary-action switch.2.Master Warning LightsThe two red master warning lights come on in these conditions:\u25cfA new warning message shows on the EICAS (Engine Indication and Crew Alerting System)\u25cfA time-critical warning shows on the PFD (Primary Flight Display).These are time-critical warnings:\u25cfENGINE FAIL\u25cfPULL UP\u25cfSPEEDBRAKE\u25cfWINDSHEAR.Each master warning light is also a switch. You can push either switch to turn off (reset) the master warning lights. You can also push either switch to cancel the aural alerts that go with these EICAS (Engine Indication and Crew Alerting System) messages:\u25cfCABIN ALTITUDE\u25cfFIRE\u25cfPILOT RESPONSE\u25cfCONFIG GEAR.3.Master Caution LightsThe two amber master caution lights come on when a new caution message shows on EICAS (Engine Indication and Crew Alerting System).Each master caution light is also a switch. You can push either switch to turn off (reset) the master caution lights. Unless you push one of the switches, the master caution lights will stay on until the condition for the caution no longer occurs.4.Aural AlertsThe crew alerting function makes tone aural alerts and voice aural alerts.These are the tone aural alerts:\u25cfSiren\u25cfFire bell\u25cfWailer, for the autopilot disconnect\u25cfCaution beeper\u25cfChime\u25cfC-chord, for the MCP (Mode Control Panel) selected altitude capture\u25cfTone, for evacuation, or to test the function of the FRS (Flight Recorder System) flight deck area microphone.There are many possible voice aural alerts. These are some of them:\u25cfEngine Fail\u25cfAirspeed\u25cfTerrain, Terrain\u25cfPull Up.5.Aural Cancel SwitchPush the AURAL CANCEL switch to cancel an aural alert. The AURAL CANCEL switch is a guarded switch on the ATP (Alerting and Transponder Panel). When you push the switch, the aural alert stops and the amber CANCEL light on the switch comes on.The AURAL CANCEL switch cancels only the aural alert that is in operation. If the canceled alert starts to operate or if there is a new alert, the aural alert comes on and the CANCEL light goes off.When you push the AURAL CANCEL switch, the applicable advisory message shows on EICAS (Engine Indication and Crew Alerting System).The aural alert cancel function resets when one of these two conditions occurs:\u25cfThe airplane is on the ground and the two engines are off\u25cfAirplane power goes off and on.Figure\u00a01\u00a0\u00a0CAUTION AND WARNING SYSTEMS - MASTER WARNING LIGHTS, MASTER CAUTION LIGHTS, AND AURAL ALERTS - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CAUTION AND WARNING SYSTEMS - MASTER WARNING LIGHTS, MASTER CAUTION LIGHTS, AND AURAL ALERTS - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

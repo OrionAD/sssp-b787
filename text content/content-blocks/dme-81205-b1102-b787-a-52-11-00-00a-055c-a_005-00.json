@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-52-11-00-00a-055c-a_005-00",
+  "ata": "52",
+  "subAta": "11",
+  "system": "Doors",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-52-11-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Passenger Entry Door System \u2013 Component Location\nSystems Description Section\n787Passenger Entry Door System\nComponent Location\nDescription1.PurposeThe eight translating PED (Passenger Entry Door)s are in four pairs on the left and right sides of the fuselage at these stations:\u25cfSTA (Station) 304\u25cfSTA (Station) 658.5\u25cfSTA (Station) 1330.5\u25cfSTA (Station) 1770.5.Each PED (Passenger Entry Door) can function as these three things:\u25cfA PED (Passenger Entry Door)\u25cfA service door\u25cfAn mergency exit.The door mechanisms and sensing systems are the same for all doors, regardless of location. Each PED (Passenger Entry Door) has these components:\u25cfPED (Passenger Entry Door) door handle\u25cfPED (Passenger Entry Door) external door handle mechanism\u25cfPED (Passenger Entry Door) internal handle\u25cfPED (Passenger Entry Door) clutch assembly\u25cfPED (Passenger Entry Door) external handle fairing\u25cfPED (Passenger Entry Door) latch mechanism\u25cfPED (Passenger Entry Door) vent flap\u25cfPED (Passenger Entry Door) gas spring (2)\u25cfPED (Passenger Entry Door) hinge mechanism\u25cfPED (Passenger Entry Door) hold-up rod\u25cfPED (Passenger Entry Door) hold-open mechanism\u25cfPED (Passenger Entry Door) stop fitting assembly (12)\u25cfPED (Passenger Entry Door) mode select mechanism\u25cfPED (Passenger Entry Door) mode select handle\u25cfPED (Passenger Entry Door) mode select plate\u25cfPED (Passenger Entry Door) push and pull cable\u25cfPED (Passenger Entry Door) pull cable\u25cfPED (Passenger Entry Door) girt bar mechanism assembly\u25cfPED (Passenger Entry Door) girt bar floor fittings\u25cfPED (Passenger Entry Door) slide upper bracket\u25cfEPAS (Emergency Power Assist System) module\u25cfEPAS (Emergency Power Assist System) safety switch\u25cfEPAS (Emergency Power Assist System) pressure bottle assembly\u25cfEPAS (Emergency Power Assist System) squib\u25cfEPAS (Emergency Power Assist System) actuator\u25cfDoor liners, panels, and covers (10)\u25cfPED (Passenger Entry Door) flight lock mechanism.2.Mode Select and EPASThe mode select plate is on the inside of the door, under the mode select handle and attached to the mode select mechanism.The mode select handle is on the mode select mechanism on the mode select plate.The mode select mechanism is on the inside of the door.The push/pull cable is on the inside of the door. It connects the mode select mechanism to the girt bar mechanism.The EPAS (Emergency Power Assist System) module is on the inside center of the door under the liner and blanket insulation.The EPAS (Emergency Power Assist System) safety switch is on the inside of the door under the movable hinge cover.The EPAS (Emergency Power Assist System) pressure bottle is on the outboard side of the hinge arm.The EPAS (Emergency Power Assist System) squib is on the EPAS (Emergency Power Assist System) pressure bottle.The EPAS (Emergency Power Assist System) transducer is on the EPAS (Emergency Power Assist System) pressure bottle.The EPAS (Emergency Power Assist System) actuator is on the outboard side of the hinge arm.The EPAS (Emergency Power Assist System) rack gear is on the end of the EPAS (Emergency Power Assist System) actuator.The EPAS (Emergency Power Assist System) body is on the outboard side of the hinge arm.Figure\u00a01\u00a0\u00a0PASSENGER ENTRY DOORS - COMPONENT LOCATION - INTERNAL VIEW\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ENTRY DOORS - COMPONENT LOCATION - INTERNAL VIEWFigure\u00a02\u00a0\u00a0PASSENGER ENTRY DOORS - COMPONENT LOCATION - EXTERNAL VIEW\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER ENTRY DOORS - COMPONENT LOCATION - EXTERNAL VIEWLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

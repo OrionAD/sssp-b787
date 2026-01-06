@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-21-00-05a-034b-a_004-00",
+  "ata": "27",
+  "subAta": "21",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-21-00-05A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Rudder Control System - Rudder Pedal Assembly \u2013 Component Description\nSystems Description Section\n787Rudder Control System - Rudder Pedal Assembly\nComponent Description\nDescription1.PurposeThe rudder pedal assembly supplies inputs for yaw control of the airplane.2.GeneralThe captain and first officer command yaw control with two sets of rudder pedals. Pushing on the left rudder pedal results in a rudder left command and causes an airplane nose-left yaw moment.Pushing on the right rudder pedal results in a rudder right command and causes an airplane nose-right yaw moment.Each set of rudder pedals connects through a linkage of pushrods and a jackshaft assembly. A rudder pedal adjustment crank in front of each pilot is attached to a flexible cable drive that turns a screw inside the jackshaft assembly. Rotation of this screw causes the outer sleeve of the jackshaft to move forward or aft. This causes both pedals to move forward or aft. Each set of rudder pedals can be adjusted independently of the other set without any input to the rudder control system.Figure\u00a01\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0RUDDER CONTROL SYSTEM - RUDDER PEDAL ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-31-61-00-59a-110a-a_007-00",
+  "ata": "31",
+  "subAta": "61",
+  "system": "Indicating & Recording",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-31-61-00-59A-110A-A_007-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "Primary Display System - EICAS Transfer and Manual Switching \u2013 Operation\nSystems Description Section\n787Primary Display System - EICAS Transfer and Manual Switching\nOperation\nDescription1.GeneralWhen the airplane powers up, EICAS (Engine Indication and Crew Alerting System) shows on the inboard side of the left inboard HDD (Head-Down Display). Only one EICAS (Engine Indication and Crew Alerting System) display can show.2.EICAS Transfer SwitchUse the EICAS (Engine Indication and Crew Alerting System) transfer switch on either the captain or first officer EFIS/DSP (Electronic Flight Instrument System/Display Select Panel) to move the EICAS (Engine Indication and Crew Alerting System) display between the captain side and the first officer side.If there is an HDD (Head-Down Display) failure, EICAS (Engine Indication and Crew Alerting System) transfers to the operating HDD (Head-Down Display) on the selected side. If both inboard HDD (Head-Down Display)s fail, use a PFD/MFD (Primary Flight Display/Multi Function Display) selector on an ISSP (Instrument Source Select Panel) to move the EICAS (Engine Indication and Crew Alerting System) display to an outboard HDD (Head-Down Display).The EICAS (Engine Indication and Crew Alerting System) transfer switch operates with or without HDD (Head-Down Display) failures.Figure\u00a01\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EICAS TRANSFER AND MANUAL SWITCHING - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRIMARY DISPLAY SYSTEM - EICAS TRANSFER AND MANUAL SWITCHING - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

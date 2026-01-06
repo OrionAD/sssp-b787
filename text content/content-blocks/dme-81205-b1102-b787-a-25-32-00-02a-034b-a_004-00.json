@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-25-32-00-02a-034b-a_004-00",
+  "ata": "25",
+  "subAta": "32",
+  "system": "Equipment & Furnishings",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-25-32-00-02A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Galley Equipment - Galley Equipment \u2013 Component Description\nSystems Description Section\n787Galley Equipment - Galley Equipment\nComponent Description\nDescription1.PurposeThe coffee maker is the storage location in the galley for coffee. It also increases the temperature of the coffee.The water boiler is the storage location in the galley for water. It also increases the temperature of the water.The espresso machine is the storage location in the galley for espresso. It also increases the temperature of the espresso.The convection oven and steam oven are the storage locations in the galley for food. They also increase the temperature of the food.The refrigerator/freezer/wine chiller is the storage location in the galley for food and wine. It also decreases the temperature of the food and wine.The bun warmer is the storage location in the galley for buns and breads. It also increases the temperature of the buns and breads.The trash compactor is the storage location in the galley for unwanted material. It also compresses the unwanted material.The food storage cart is the storage location for food and drinks. The cart is also used while serving meals and beverages to passengers.2.GeneralThe coffee maker, water boiler, and espresso machine have the ARINC (Aeronautical Radio Incorporated) Specification 810-1 for a size 1 galley insert. The dimensions and electrical connections let the coffee maker, water boiler, and espresso machine locations be interchangeable.The convection oven, steam oven, and refrigerator/freezer/wine chiller have the ARINC (Aeronautical Radio Incorporated) Specification 810-1 for a size 2 galley insert. The dimensions and electrical connections let the oven locations be interchangeable with the refrigerator/freezer/wine chiller.The trash compactor and food storage carts have the ARINC (Aeronautical Radio Incorporated) Specification 810-1 for a size 3 galley insert.The bun warmer has the ARINC (Aeronautical Radio Incorporated) Specification 810-1 for a size 4 galley insert.Figure\u00a01\u00a0\u00a0GALLEY EQUIPMENT- COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0GALLEY EQUIPMENT- COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

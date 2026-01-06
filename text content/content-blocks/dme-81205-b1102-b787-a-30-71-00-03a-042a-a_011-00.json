@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-30-71-00-03a-042a-a_011-00",
+  "ata": "30",
+  "subAta": "71",
+  "system": "Ice & Rain Protection",
+  "mode": "operate",
+  "type": "system-operation",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-30-71-00-03A-042A-A_011-00.HTM",
+    "taskCode": "042A"
+  },
+  "content": {
+    "rawText": "Water/Waste Heating \u2013 Description of Function\nSystems Description Section\n787Water/Waste Heating\nDescription of Function\nDescription1.GeneralThe water/waste heating prevents ice in the water lines and in the waste tank rinse fittings. The system uses electrical heaters to keep the water lines warm.2.PowerThe temperature control for the water/waste heating is from the CCS (Common Core System) through many RPDU (Remote Power Distribution Unit)s. The RPDU (Remote Power Distribution Unit)s send 115V (Volts)AC (Alternating Current) electrical power to energize the heaters.Temperature sensors send temperature data to the CCS (Common Core System) for heater control.3.Water Heat/Water Lines Heat OperationThe CCS (Common Core System) causes the RPDU (Remote Power Distribution Unit)s to send electrical power to the heaters when these two things occur:\u25cfThe airplane has electrical power\u25cfThe CCS (Common Core System) receives temperature data that shows that the water temperature is too lowWhen these things occur, the temperature of the water inside the water lines increases to prevent ice. Each of the heaters operates in the same way.4.Waste Tank Rinse Fitting Heat OperationWhen the airplane has electrical power, the CCS (Common Core System) causes an RPDU (Remote Power Distribution Unit) to send electrical power to the rinse fitting heaters for the two waste tanks. Figure\u00a01\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WATER/WASTE HEATING (30-71)\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0SYNOPTIC - ICE AND RAIN PROTECTION - WATER/WASTE HEATING (30-71)LINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

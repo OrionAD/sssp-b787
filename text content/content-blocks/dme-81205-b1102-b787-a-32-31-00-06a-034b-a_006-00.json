@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-31-00-06a-034b-a_006-00",
+  "ata": "32",
+  "subAta": "31",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-31-00-06A-034B-A_006-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Landing Gear Control System - MLG Bypass/Auto-off Valve Module \u2013 Component Description\nSystems Description Section\n787Landing Gear Control System - MLG Bypass/Auto-off Valve Module\nComponent Description\nDescription1.PurposeThe MLG (Main Landing Gear) bypass/auto-off valve module opens and closes center hydraulic system pressure to the MLG (Main Landing Gear) extension/retraction components.2.GeneralEnable solenoids operate the MLG (Main Landing Gear) bypass/auto-off valve module. The LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) control function closes the MLG (Main Landing Gear) bypass/auto-off valve module after an MLG (Main Landing Gear) retraction sequence in normal flight. An internal spring holds the valve module closed.The MLG (Main Landing Gear) and NLG (Nose Landing Gear) bypass/auto-off valve modules are almost the same. The MLG (Main Landing Gear) bypass/auto-off valve is sized for the maximum flow rate required to operate the left and right MLG (Main Landing Gear) and MLG (Main Landing Gear) doors.3.LocationThe MLG (Main Landing Gear) bypass/auto-off valve is in the left wheel well.4.Functional DescriptionThe valve is a two-position valve (enable and bypass) and is controlled by a dual-coil solenoid. If the solenoids are energized and center hydraulic system pressure is available, the valve is pressure-driven to the enable position and supplies pressure to MLG (Main Landing Gear) normal actuation hydraulic components. When electrical power is removed from the enable solenoids, the valve is spring-driven to the bypass/auto-off position and pressure goes to return.The valve will be de-energized 10 seconds after the landing gear is retracted and the LGA/NWS (Landing Gear Actuation/Nose Wheel Steering) software agrees. The valve will also de-energize when the alternate extension system is used (to include ground door operation).Figure\u00a01\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG BYPASS/AUTO-OFF VALVE MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LANDING GEAR CONTROL SYSTEM - MLG BYPASS/AUTO-OFF VALVE MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

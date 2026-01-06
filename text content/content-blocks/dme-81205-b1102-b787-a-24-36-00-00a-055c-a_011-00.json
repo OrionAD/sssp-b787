@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-36-00-00a-055c-a_011-00",
+  "ata": "24",
+  "subAta": "36",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-36-00-00A-055C-A_011-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Electrical Brake Power Conversion System \u2013 Component Location\nSystems Description Section\n787Electrical Brake Power Conversion System\nComponent Location\nDescription1.P500 PanelThe EBPCS (Electrical Brake Power Conversion System) has these components in the P500 power conversion panel:\u25cfEBPSU (Electric Brake Power Supply Unit)\u25cfHBBC (Hot Battery Bus Contactor)\u25cfEBPSU (Electric Brake Power Supply Unit)CB (Circuit Breaker)\u25cfEBAC (Electric Brake Actuator Controller)CB (Circuit Breaker)s\u25cfBSCU (Brake System Control Unit)CB (Circuit Breaker)s.There are two of each of these components, one left and one C (Center) 1.2.P600 PanelThe EBPCS (Electrical Brake Power Conversion System) has these components in the P600 power conversion panel:\u25cfEBPSU (Electric Brake Power Supply Unit)\u25cfHBBC (Hot Battery Bus Contactor)\u25cfEBPSU (Electric Brake Power Supply Unit)CB (Circuit Breaker)\u25cfEBAC (Electric Brake Actuator Controller)CB (Circuit Breaker)s\u25cfBSCU (Brake System Control Unit)CB (Circuit Breaker)s.There are two of each of these components, one R (Right) and one C (Center)2.Figure\u00a01\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM - COMPONENT LOCATION - P500 PANEL\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM - COMPONENT LOCATION - P500 PANELFigure\u00a02\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM- COMPONENT LOCATION - P600 PANEL\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ELECTRICAL BRAKE POWER CONVERSION SYSTEM- COMPONENT LOCATION - P600 PANELLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

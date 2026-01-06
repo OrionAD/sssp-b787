@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-30-00-00a-040b-a_013-00",
+  "ata": "21",
+  "subAta": "30",
+  "system": "Air Conditioning",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-30-00-00A-040B-A_013-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "Pressurization Control \u2013 General System Description\nSystems Description Section\n787Pressurization Control\nGeneral System Description\nDescription1.GeneralThe CPCS (Cabin Pressure Control System) controls the cabin pressure by controlling the quantity of air that goes out of the airplane through the two CPCS (Cabin Pressure Control System)OFV (Outflow Valve)s. The airplane internal pressure increases when the CPCS (Cabin Pressure Control System) lets less air out of the airplane than goes into it by the air conditioning system operation.The cabin pressure relief system limits the positive and negative cabin pressure differentials.2.Components and InterfacesThese are the components of the CPCS (Cabin Pressure Control System):\u25cfVCU (Valve Control Unit) (2)\u25cfOFV (Outflow Valve) (2)\u25cfRSU (Remote Sensor Unit) (2).The CPCS (Cabin Pressure Control System) has an interface with the CCS (Common Core System) for control and indication.These are the components of the cabin pressure relief systems:\u25cfPPRV (Positive Pressure Relief Valve) (2)\u25cfNPRV (Negative Pressure Relief Valve) (4).3.System DescriptionThe CPCS (Cabin Pressure Control System) uses two OFV (Outflow Valve)s, one forward and one aft, to control airplane pressure. Each OFV (Outflow Valve) has a dual-channel VCU (Valve Control Unit). Each VCU (Valve Control Unit) channel has an interface with one of the dual motors. Each motor can control the two doors of the related OFV (Outflow Valve). The OFV (Outflow Valve)s control the airplane pressure by controlling the quantity of air let out of the airplane and the rate of its exhaust. Control of the open position of the OFV (Outflow Valve) doors during airplane altitude changes gives control of the rate of change of pressure in the airplane. A third motor in each OFV (Outflow Valve) allows manual control of the OFV (Outflow Valve).The CPCS (Cabin Pressure Control System) can use an RSU (Remote Sensor Unit) to give backup cabin pressure in the general area of the related VCU (Valve Control Unit) for control data if the normal cabin pressure data system fails.Positive pressure relief occurs through two PPRV (Positive Pressure Relief Valve)s. Pressure sensors cause these valves to open out when they sense a maximum internal positive cabin pressure. Negative pressure relief occurs through four NPRV (Negative Pressure Relief Valve)s. A cabin pressure that is less than the external air pressure causes these valves to open in until the pressure is equal.Figure\u00a01\u00a0\u00a0PRESSURIZATION CONTROL - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PRESSURIZATION CONTROL - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

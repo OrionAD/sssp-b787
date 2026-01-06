@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-21-00-07a-034b-a_003-00",
+  "ata": "32",
+  "subAta": "21",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-21-00-07A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nose Landing Gear - NLG Shock Strut \u2013 Component Description\nSystems Description Section\n787Nose Landing Gear - NLG Shock Strut\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) shock strut inner cylinder moves up and down in the shock strut to absorb vertical forces during landing.2.GeneralThere are two types of green tweed \u201cT\u201d seals:\u25cfStatic \u2013 between the bearing and outer cylinder (corrosion-resistant steel)\u25cfDynamic \u2013 between the bearing and inner cylinder (titanium coated with polished tungsten carbide).A static seal is between a bearing and the outer cylinder of the shock strut. A dynamic seal is between the bearing and the inner cylinder. Spare seals on the bearing can replace defective seals without removing the inner cylinder. Fill ports on the top and right side of the outer strut are for servicing the nitrogen and hydraulic fluid.Internal cams move the inner cylinder and nose wheels to the center position when the NLG (Nose Landing Gear) is extended.Torque links attach between the shock strut and lower cylinder to let the inner cylinder move up and down and turn for NWS (Nose Wheel Steering).There is a jack point at the bottom of the inner cylinder.The wear surface of the shock strut inner cylinder is tungsten carbide.Figure\u00a01\u00a0\u00a0NOSE LANDING GEAR - NLG SHOCK STRUT - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NOSE LANDING GEAR - NLG SHOCK STRUT - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-21-27-00-16a-034b-a_013-00",
+  "ata": "21",
+  "subAta": "27",
+  "system": "Air Conditioning",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-21-27-00-16A-034B-A_013-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Equipment Cooling System - Aft EE Cooling Smoke Detector \u2013 Component Description\nSystems Description Section\n787Equipment Cooling System - Aft EE Cooling Smoke Detector\nComponent Description\nDescription1.PurposeThe aft EE (Electronic Equipment) cooling smoke detector senses smoke in the aft EE (Electronic Equipment) cooling system air and sends data to the CCS (Common Core System).2.GeneralThe smoke detector is downstream of the aft EE (Electronic Equipment) cooling override valve. The smoke detector uses two different light sources and an internal microprocessor-controlled photodiode to sense if there is smoke. A smoke alarm causes data to go to the CCS (Common Core System) to control the cooling system. The smoke detectors get a 30-second BIT (Built-In-Test) when each flight completes to make sure that the smoke detector can sense a low airflow condition.The smoke detector uses a small, flexible duct that connects it to the aft EE (Electronic Equipment) cooling supply duct for its operation. It sends smoke data to the CCS (Common Core System) for control of the aft EE (Electronic Equipment) cooling system. 28V (Volts)DC (Direct Current) power goes to the smoke detector from a RPDU (Remote Power Distribution Unit).Figure\u00a01\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0EQUIPMENT COOLING SYSTEM - AFT EE COOLING SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

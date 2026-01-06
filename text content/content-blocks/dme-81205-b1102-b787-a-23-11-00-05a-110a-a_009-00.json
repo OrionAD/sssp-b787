@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-11-00-05a-110a-a_009-00",
+  "ata": "23",
+  "subAta": "11",
+  "system": "Communications",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-11-00-05A-110A-A_009-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "HF Communication System - CMCF Ground Tests - Operational Test \u2013 Operation\nSystems Description Section\n787HF Communication System - CMCF Ground Tests - Operational Test\nOperation\nDescription1.Ground TestsUse the CMCF (Central Maintenance Computing Function) to select an operational test for either the left or right HF (High Frequency) system.Select Ground Tests from the CMCF (Central Maintenance Computing Function) drop-down menu, then select ATA (Air Transport Association) 23 HF (High Frequency) Communication System.Select either the left or right HF (High Frequency) Operational Test.Figure\u00a01\u00a0\u00a0HF COMMUNICATION SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0HF COMMUNICATION SYSTEM - CMCF GROUND TESTS - OPERATIONAL TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

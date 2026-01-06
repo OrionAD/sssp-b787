@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-26-16-00-01a-034b-a_003-00",
+  "ata": "26",
+  "subAta": "16",
+  "system": "Fire Protection",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-26-16-00-01A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Cargo Compartment Smoke Detection - Cargo Smoke Detector \u2013 Component Description\nSystems Description Section\n787Cargo Compartment Smoke Detection - Cargo Smoke Detector\nComponent Description\nDescription1.PurposeThe cargo smoke detectors are strategically installed to detect smoke and temperature inside the cargo compartments.2.DescriptionThe cargo smoke detectors are installed in system trays that run the length of the respective forward, aft, or bulk cargo compartments.Each cargo smoke detector has a smoke labyrinth, optic circuit, temperature sensor, circuit board, and a connector.The smoke labyrinth extends into the cargo compartment a small amount below the smoke detector mounting plate. The labyrinth is covered by a mesh screen to prevent insects and debris from getting inside the labyrinth and contaminating the optic circuit. The labyrinth is designed to let smoke reach the optic circuit but prevent stray light from entering.The smoke detector uses two different wavelengths of light from a green LED (Light Emitting Diode) and a red LED (Light Emitting Diode). The two wavelengths make different reflections if they are from smoke or from non-smoke particles. When smoke particles go into the labyrinth, the smoke detector makes an analysis of the reflection and determines if it is from smoke or from non-smoke particles. Other circuits monitor the ambient temperature.3.SMOKE DETECTOR LED INDICATION\u00a0Table\u00a01INDICATIONWHENMEANINGOffAnytimeDetector not powered Flashing GREEN lightAnytimeDetector OKSteady RED light AnytimeDetector fault or fireFlashing RED light AnytimeDetector requires maintenance, but is serviceableFigure\u00a01\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - CARGO SMOKE DETECTOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CARGO COMPARTMENT SMOKE DETECTION - CARGO SMOKE DETECTOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

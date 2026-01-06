@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-23-75-00-00a-055c-a_012-00",
+  "ata": "23",
+  "subAta": "75",
+  "system": "Communications",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-23-75-00-00A-055C-A_012-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "Video Surveillance System \u2013 Component Location\nSystems Description Section\n787Video Surveillance System\nComponent Location\nDescription1.Passenger CompartmentThese are the VSS (Video Surveillance System) components in the passenger compartment:\u25cfFlight deck entry camera 1\u25cfFlight deck entry camera 2\u25cfFlight deck entry camera 3\u25cfSCIU (Surveillance Camera Interface Unit).Figure\u00a01\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0VIDEO SURVEILLANCE SYSTEM - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

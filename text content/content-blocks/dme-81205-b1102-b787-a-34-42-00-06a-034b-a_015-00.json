@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-34-42-00-06a-034b-a_015-00",
+  "ata": "34",
+  "subAta": "42",
+  "system": "Navigation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-34-42-00-06A-034B-A_015-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "ISS - Weather Radar Receiver/Transmitter Module \u2013 Component Description\nSystems Description Section\n787ISS - Weather Radar Receiver/Transmitter Module\nComponent Description\nDescription1.PurposeThere are two WXR (Weather Radar)RTM (Receiver/Transmitter Module)s mounted on the WRAU (Weather Radar Antenna Unit).The WXR (Weather Radar)RTM (Receiver/Transmitter Module)s do these functions:\u25cfControl the operation of the waveguide switch on the WRAU (Weather Radar Antenna Unit)\u25cfMake the WXR (Weather Radar) transmit signal\u25cfAmplify the WXR (Weather Radar) return signals\u25cfControl the timing for the transmit and receive signals\u25cfChange the radar return signal to digital data\u25cfSend the digital return signal to the ISSPU (Integrated Surveillance System Processor Unit)\u25cfMake the antenna drive signals.The RTM (Receiver/Transmitter Module)s get control data such as display range, WXR (Weather Radar) mode, and antenna tilt selection values from the onside ISSPU (Integrated Surveillance System Processor Unit). The RTM (Receiver/Transmitter Module)s use those values to select the correct antenna tilt angle and PRF (Pulse Repetition Frequency) to transmit through the flat plate antenna. The WXR (Weather Radar) return signals are converted to digital and sent along with WRAU (Weather Radar Antenna Unit) status data to the ISSPU (Integrated Surveillance System Processor Unit) through a fiber-optic interface.When you load the ISSPU (Integrated Surveillance System Processor Unit) software, it is also loaded to the onside RTM (Receiver/Transmitter Module).\u25cfIf the RTM (Receiver/Transmitter Module) does not have power, is failed, or has no data connection, the ISSPU (Integrated Surveillance System Processor Unit) software load fails.Figure\u00a01\u00a0\u00a0ISS - WEATHER RADAR RECEIVER/TRANSMITTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR RECEIVER/TRANSMITTER MODULE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0ISS - WEATHER RADAR RECEIVER/TRANSMITTER MODULE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0ISS - WEATHER RADAR RECEIVER/TRANSMITTER MODULE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

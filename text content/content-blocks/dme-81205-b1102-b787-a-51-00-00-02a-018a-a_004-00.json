@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-51-00-00-02a-018a-a_004-00",
+  "ata": "51",
+  "subAta": "00",
+  "system": "Standard Practices",
+  "mode": "understand",
+  "type": "intro",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-51-00-00-02A-018A-A_004-00.HTM",
+    "taskCode": "018A"
+  },
+  "content": {
+    "rawText": "Standard Practices and Structures - General - General Dimensions \u2013 Introduction\nSystems Description Section\n787Standard Practices and Structures - General - General Dimensions\nIntroduction\nDescription1.General DimensionsThese are the principal dimensions of the 787:\u25cfHeight: 55 feet, 6 inches (ground to top of vertical stabilizer tip)\u25cfLength: 186 feet, 1 inch (nose to tail end of strobe light)\u25cfWidth: 197 feet, 3 inches (wing span \u2013 left wing tip to right wing tip).Figure\u00a01\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - INTRODUCTION - GENERAL DIMENSIONS\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0STANDARD PRACTICES AND STRUCTURES - GENERAL - INTRODUCTION - GENERAL DIMENSIONSLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

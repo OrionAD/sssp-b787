@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-35-21-00-02a-034b-a_011-00",
+  "ata": "35",
+  "subAta": "21",
+  "system": "Oxygen",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-35-21-00-02A-034B-A_011-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Passenger Oxygen System - Passenger Service Unit Oxygen Cylinder and Initiator Assembly \u2013 Component Description\nSystems Description Section\n787Passenger Oxygen System - Passenger Service Unit Oxygen Cylinder and Initiator Assembly\nComponent Description\nDescription1.PurposeThe PSU (Passenger Service Unit) oxygen cylinder and initiator assembly contains the gaseous oxygen for passengers and cabin crew to use in emergencies.2.GeneralThe assembly has a steel cylinder that is a one-time-use device. The cylinder is sealed with an internal rupture disc, made of nickel, which also provides over-pressure protection. The cylinder pressure is 3,000 PSI (Pounds per Square Inch).The cylinder is attached to a high-pressure manifold. A small hole in the manifold provides visual rupture indication of cylinder leakage. If leakage occurs, a white vinyl leak indicator opens.A pyrotechnic initiator is installed in the end of the manifold. When activated, a lance punctures the cylinder seal to let oxygen flow to a pressure regulator.There is a regulator on the manifold that connects the oxygen cylinder to a polyurethane supply hose. The single-stage regulator decreases the oxygen supply pressure of 3,000 PSI (Pounds per Square Inch) from the cylinder to 16 PSIG (Pounds per Square Inch Gauge) for distribution to the PSU (Passenger Service Unit) oxygen controller.Figure\u00a01\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN CYLINDER AND INITIATOR ASSEMBLY - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0PASSENGER OXYGEN SYSTEM - PASSENGER SERVICE UNIT OXYGEN CYLINDER AND INITIATOR ASSEMBLY - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

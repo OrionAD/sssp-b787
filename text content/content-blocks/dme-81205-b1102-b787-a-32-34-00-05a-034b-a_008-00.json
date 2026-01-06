@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-32-34-00-05a-034b-a_008-00",
+  "ata": "32",
+  "subAta": "34",
+  "system": "Landing Gear",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-32-34-00-05A-034B-A_008-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "NLG Extension and Retraction System - NLG Door Actuator \u2013 Component Description\nSystems Description Section\n787NLG Extension and Retraction System - NLG Door Actuator\nComponent Description\nDescription1.PurposeThe NLG (Nose Landing Gear) door actuator opens and closes the NLG (Nose Landing Gear) forward doors.2.GeneralRestrictors in the NLG (Nose Landing Gear) door actuator rod-end and head-end ports control the rate of actuator operation. A snubber engages in the extended position of the actuator.The NLG (Nose Landing Gear) door actuator has an internal mechanical lock that sets in the retracted position. Hydraulic extension pressure releases this lock during normal operation. A mechanical unlock crank arm at the top of the NLG (Nose Landing Gear) door actuator turns to mechanically release the lock for alternate extension.Figure\u00a01\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR ACTUATOR - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NLG EXTENSION AND RETRACTION SYSTEM - NLG DOOR ACTUATOR - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

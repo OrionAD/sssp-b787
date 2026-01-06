@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-27-81-00-14a-034b-a_003-00",
+  "ata": "27",
+  "subAta": "81",
+  "system": "Flight Controls",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-27-81-00-14A-034B-A_003-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Leading Edge Slat System - Leading Edge Slat Pressure Seal \u2013 Component Description\nSystems Description Section\n787Leading Edge Slat System - Leading Edge Slat Pressure Seal\nComponent Description\nDescription1.PurposeThe LE (Leading Edge) slat pressure seals are in a metal tube that creates a seal between the angle gearboxes and the fuselage to let the torque tube pass from an unpressurized wing to a pressurized fuselage and back.27-81-48 LEADING EDGE SLAT PRESSURE SEAL - Illustration (Photographs), MTP B787-A-27-81-48-10A-911E-T2.GeneralThe airplane has two LE (Leading Edge) slat pressure seals.One LE (Leading Edge) slat pressure seal is in the left side. The other LE (Leading Edge) slat pressure seal is in the right side of the forward cargo bay, aft bulkhead.Because the leading edge slat system torque tube travels from wing to wing, it passes through the fuselage.This item is not necessary on the TE (Trailing Edge) flap system because the torque tube goes through the main landing gear wheel wells, which are not pressurized.Figure\u00a01\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT PRESSURE SEAL - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0LEADING EDGE SLAT SYSTEM - LEADING EDGE SLAT PRESSURE SEAL - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

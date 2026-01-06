@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-44-11-00-a4a-110a-a_003-00",
+  "ata": "44",
+  "subAta": "11",
+  "system": "Cabin Systems",
+  "mode": "operate",
+  "type": "mode-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-44-11-00-A4A-110A-A_003-00.HTM",
+    "taskCode": "110A"
+  },
+  "content": {
+    "rawText": "CSS - CAP - Cabin Maintenance - Cabin Test - Lamps Test \u2013 Operation\nSystems Description Section\n787CSS - CAP - Cabin Maintenance - Cabin Test - Lamps Test\nOperation\nDescription1.GeneralThe LAMPS TEST function lets you test the operation of all of the lamps for each function.These are the selections for the LAMPS TEST function:\u25cfCOLOR LIGHTING\u25cfWHITE LIGHTING\u25cfDIMMABLE WINDOWS.The CDB (Configuration Database) defines which test controls which lights.When you start a LAMPS TEST function, the system does the BITE (Built-In-Test Equipment) Enable check. If the BITE (Built-In-Test Equipment) Enable is not active, the BITE Not Enabled pop-up window shows.The screen has these indications when you select this function during normal system operation:\u25cfThe action buttons are green if previously selected at any CAP (Cabin Attendant Panel).\u25cfThe action buttons are white if not previously selected at any CAP (Cabin Attendant Panel).The indications are different for this function after you apply power to the system. Action buttons are white.These buttons do not operate:\u25cfSAVE\u25cfPRINT.2.COLOR LIGHTING FunctionThese are the selections for the LAMPS TEST - COLOR LIGHTING function:\u25cfSidewall\u25cfIndirect Ceiling\u25cfCross Bin\u25cfDirect\u25cfKeyhole/Glimpse.These are the options for the COLOR LIGHTING functions:\u25cfON\u25cfCYCLE COLOR\u25cfOFF.3.WHITE LIGHTING FunctionThese are the selections for the LAMPS TEST - WHITE LIGHTING function:\u25cfReading Lights\u25cfGLY/PWS (galley/purser work station) Work Lights\u25cfAttendant Work lights\u25cfMisc. Lights\u25cfLavatory Lights\u25cfCrew Rest Lights.These are the options for the WHITE LIGHTING functions:\u25cfON\u25cfOFF.4.DIMMABLE WINDOWS FunctionThese are the options for the LAMPS TEST - DIMMABLE WINDOWS function:\u25cfWINDOWS DARK\u25cfWINDOWS CLEAR\u25cfLED CYCLE.Figure\u00a01\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - LAMPS TEST - OPERATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0CSS - CAP - CABIN MAINTENANCE - CABIN TEST - LAMPS TEST - OPERATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

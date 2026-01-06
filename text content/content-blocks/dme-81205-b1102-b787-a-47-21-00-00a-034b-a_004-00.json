@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-47-21-00-00a-034b-a_004-00",
+  "ata": "47",
+  "subAta": "21",
+  "system": "Nitrogen Generation",
+  "mode": "maintain",
+  "type": "component-description",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-47-21-00-00A-034B-A_004-00.HTM",
+    "taskCode": "034B"
+  },
+  "content": {
+    "rawText": "Nitrogen-Enriched Air Distribution System - Drain Valve \u2013 Component Description\nSystems Description Section\n787Nitrogen-Enriched Air Distribution System - Drain Valve\nComponent Description\nDescription1.PurposeThe NEA (Nitrogen Enriched Air) drain valve permits a periodic inspection to make sure that the NEA (Nitrogen Enriched Air) distribution check valves and isolation valves are not leaking. Examining the drain valves can also show these:\u25cfEvidence of accumulated moisture\u25cfFuel leaking into the ASM (Air Separation Module) and NGS (Nitrogen Generation System) pack. Fuel leaks can damage the ASM (Air Separation Module), and leaks into the NGS (Nitrogen Generation System) are a fire hazard.2.GeneralThe drain valve is a poppet type, push-to-test valve that is spring-loaded closed. It has a valve housing and insert. Do these to do a check for fuel:\u25cfPut a drain tool under the valve\u25cfPush up to drain.The drain is below the NGS (Nitrogen Generation System) pack. The valve is forward of the NGS (Nitrogen Generation System) ram exhaust port.Access to the drain is through a hole in a wing-to-body fairing panel and does not require panel access to open.The drain connects to a flex hose. The other end of the flex hose connects to the NEA (Nitrogen Enriched Air) distribution duct downstream of the ASM (Air Separation Module).The drain valve is on wing-to-body fairing access panel 196AR.Figure\u00a01\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - COMPONENT DESCRIPTIONFigure\u00a02\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - COMPONENT DESCRIPTION\u25cf\u00a0Figure\u00a02\u00a0(Sheet\u00a01)\u00a0\u00a0NITROGEN-ENRICHED AIR DISTRIBUTION SYSTEM - DRAIN VALVE - COMPONENT DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

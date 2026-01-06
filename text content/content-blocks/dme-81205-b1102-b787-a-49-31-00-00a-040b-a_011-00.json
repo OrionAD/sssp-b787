@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-49-31-00-00a-040b-a_011-00",
+  "ata": "49",
+  "subAta": "31",
+  "system": "APU",
+  "mode": "explore",
+  "type": "reference",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-49-31-00-00A-040B-A_011-00.HTM",
+    "taskCode": "040B"
+  },
+  "content": {
+    "rawText": "APU Engine Fuel System \u2013 General System Description\nSystems Description Section\n787APU Engine Fuel System\nGeneral System Description\nDescription1.Components and InterfacesThe APU (Auxiliary Power Unit) engine fuel system has these components:\u25cfAPU (Auxiliary Power Unit) fuel hose\u25cfAPU (Auxiliary Power Unit)FOHE (Fuel/Oil Heat Exchanger)\u25cfAPU (Auxiliary Power Unit) fuel module\u25cfAPU (Auxiliary Power Unit)PMG (Permanent Magnet Generator) stator\u25cfAPU (Auxiliary Power Unit) start (primary) fuel manifold\u25cfAPU (Auxiliary Power Unit) main (secondary) fuel manifold\u25cfAPU (Auxiliary Power Unit) duplex fuel nozzles (6)\u25cfAPU (Auxiliary Power Unit) simplex fuel nozzles (6)\u25cfAPU (Auxiliary Power Unit) fuel filter element.The APU (Auxiliary Power Unit) engine fuel system has these interfaces:\u25cfAPU (Auxiliary Power Unit) battery\u25cfAPUC (Auxiliary Power Unit Controller).2.System DescriptionThe airplane fuel system supplies fuel through the APU (Auxiliary Power Unit) fuel hose to the APU (Auxiliary Power Unit)FOHE (Fuel/Oil Heat Exchanger). The FOHE (Fuel/Oil Heat Exchanger) uses hot APU (Auxiliary Power Unit) engine oil to prevent ice in the fuel. After the FOHE (Fuel/Oil Heat Exchanger), the fuel goes to the fuel module for APU (Auxiliary Power Unit) operation. The APU (Auxiliary Power Unit) fuel module is an assembly of mechanical and electrical components. It controls the fuel to start, operate, and stop the APU (Auxiliary Power Unit). The fuel module gets electrical power from the airplane or from the APU (Auxiliary Power Unit) battery to start the APU (Auxiliary Power Unit). After the APU (Auxiliary Power Unit) speed increases to 70 percent RPM (Revolutions Per Minute), the fuel module gets electrical power from the PMG (Permanent Magnet Generator). The fuel module supplies high-pressure fuel to the two APU (Auxiliary Power Unit) fuel manifolds. The fuel manifolds supply fuel to the APU (Auxiliary Power Unit) fuel nozzles.There are six duplex and six simplex fuel nozzles. They supply the correct fuel to get and keep the correct engine speed. Each of the duplex nozzles has a primary (start) orifice and a secondary (main) orifice. The primary orifices make a spray of fuel for APU (Auxiliary Power Unit) start. When the speed of the APU (Auxiliary Power Unit) increases during acceleration, the secondary orifices supply more fuel necessary for continued operation. At the same time, the simplex fuel nozzles also send fuel to the combustion chamber.The APU (Auxiliary Power Unit) fuel filter is a part of the fuel module. You can replace the fuel filter element.The APU (Auxiliary Power Unit) battery supplies electrical power to start the APU (Auxiliary Power Unit). The APU (Auxiliary Power Unit) uses the battery (APU (Auxiliary Power Unit)HBB (Hot Battery Bus)) if there is no power from the airplane or from a ground power source. The battery also supplies power to the fuel module during the APU (Auxiliary Power Unit) start. It supplies power until the APU (Auxiliary Power Unit) engine gets to 70 percent RPM (Revolutions Per Minute).The APUC (Auxiliary Power Unit Controller) monitors engine shaft speed, EGT (Exhaust Gas Temperature), and other APU (Auxiliary Power Unit) signals and airplane signals to control the APU (Auxiliary Power Unit). The APUC (Auxiliary Power Unit Controller) uses this data to give the fuel flow necessary to keep a correct shaft speed. The correct engine speed keeps the ASG (APU Starter Generator) frequency in the range of 380 to 440 Hz (Hertz).Figure\u00a01\u00a0\u00a0APU ENGINE FUEL SYSTEM - GENERAL SYSTEM DESCRIPTION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0APU ENGINE FUEL SYSTEM - GENERAL SYSTEM DESCRIPTIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}

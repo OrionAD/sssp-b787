@@ -1,0 +1,20 @@
+{
+  "id": "dme-81205-b1102-b787-a-24-32-00-00a-055c-a_005-00",
+  "ata": "24",
+  "subAta": "32",
+  "system": "Electrical Power",
+  "mode": "maintain",
+  "type": "fault-logic",
+  "source": {
+    "dme": "DME-81205-B1102-B787-A-24-32-00-00A-055C-A_005-00.HTM",
+    "taskCode": "055C"
+  },
+  "content": {
+    "rawText": "DC Power \u2013 Component Location\nSystems Description Section\n787DC Power\nComponent Location\nDescription1.GeneralThe DC (Direct Current) generation system components are in these panels in the forward EE (Electronic Equipment) bay:\u25cfP300 power distribution panel\u25cfP400 power distribution panel\u25cfP500 power conversion panel\u25cfP600 power conversion panel.2.P300 Power Distribution PanelThe DC (Direct Current) generation system has these components in the P300 power distribution panel:\u25cfLeft BPCU (Bus Power Control Unit)\u25cfC (Center) 1 TRU (Transformer Rectifier Unit) isolation relay\u25cfLeft TRU (Transformer Rectifier Unit) relay.3.P400 Power Distribution PanelThe DC (Direct Current) generation system has these components in the P400 power distribution panel:\u25cfRight BPCU (Bus Power Control Unit)\u25cfBackup TRU (Transformer Rectifier Unit) isolation relay\u25cfC (Center) 2 TRU (Transformer Rectifier Unit) relay\u25cfRight TRU (Transformer Rectifier Unit) relay.4.P500 Power Conversion PanelThe DC (Direct Current) generation system has these components in the P500 power conversion panel:\u25cfLeft MTR (Multi-tap Relay)\u25cfC (Center)1 MTR (Multi-tap Relay)\u25cfLeft TRU (Transformer Rectifier Unit)\u25cfC (Center)1 TRU (Transformer Rectifier Unit).5.P600 Power Conversion PanelThe DC (Direct Current) generation system has these components in the P600 power conversion panel:\u25cfRight MTR (Multi-tap Relay)\u25cfC (Center)2 MTR (Multi-tap Relay)\u25cfRight TRU (Transformer Rectifier Unit)\u25cfC (Center)2 TRU (Transformer Rectifier Unit).Figure\u00a01\u00a0\u00a0DC POWER - COMPONENT LOCATION\u25cf\u00a0Figure\u00a01\u00a0(Sheet\u00a01)\u00a0\u00a0DC POWER - COMPONENT LOCATIONLINE 15, 22;"
+  },
+  "status": "draft",
+  "review": {
+    "engineering": false,
+    "ui": false
+  }
+}
